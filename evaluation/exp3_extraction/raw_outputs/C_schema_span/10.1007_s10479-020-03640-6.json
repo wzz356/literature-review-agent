@@ -1,0 +1,18 @@
+{
+  "paper_id": "10.1007/s10479-020-03640-6",
+  "raw": "{\n  \"research_question\": \"This paper theorizes a new notion—the viable supply chain (VSC), integrating agility, resilience, and sustainability perspectives.\",\n  \"method\": \"The study employs dynamic systems theory to illustrate the VSC model and categorizes VSC components across various structures.\",\n  \"main_findings\": \"The VSC model enables supply chains to adapt to positive changes and absorb negative disturbances, with resilience as the central perspective guaranteeing viability. The model aids in recovery and rebuilding after global crises such as the COVID-19 pandemic.\",\n  \"limitations\": \"\",\n  \"supporting_spans\": [\n    {\n      \"field\": \"research_question\",\n      \"text\": \"In this paper, we theorize a new notion—the viable supply chain (VSC).\"\n    },\n    {\n      \"field\": \"method\",\n      \"text\": \"Through the lens and guidance of dynamic systems theory, we illustrate the VSC model at the technical level.\"\n    },\n    {\n      \"field\": \"main_findings\",\n      \"text\": \"We emphasize that resilience is the central perspective in the VSC guaranteeing viability of the SCs of the future.\"\n    },\n    {\n      \"field\": \"main_findings\",\n      \"text\": \"The VSC model can help firms in guiding their decisions on recovery and re-building of their SCs after global, long-term crises such as the COVID-19 pandemic.\"\n    }\n  ]\n}",
+  "format_valid": true,
+  "fields": {
+    "research_question": "This paper theorizes a new notion—the viable supply chain (VSC), integrating agility, resilience, and sustainability perspectives.",
+    "method": "The study employs dynamic systems theory to illustrate the VSC model and categorizes VSC components across various structures.",
+    "main_findings": "The VSC model enables supply chains to adapt to positive changes and absorb negative disturbances, with resilience as the central perspective guaranteeing viability. The model aids in recovery and rebuilding after global crises such as the COVID-19 pandemic.",
+    "limitations": ""
+  },
+  "fields_complete": 3,
+  "verbatim_rate": 1.0,
+  "span_total": 4,
+  "claims": [
+    "This paper theorizes a new notion—the viable supply chain (VSC), integrating agility, resilience, and sustainability perspectives.",
+    "The VSC model enables supply chains to adapt to positive changes and absorb negative disturbances, with resilience as the central perspective guaranteeing viability. The model aids in recovery and rebuilding after global crises such as the COVID-19 pandemic."
+  ]
+}

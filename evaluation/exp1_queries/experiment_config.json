@@ -1,0 +1,13 @@
+{
+  "experiment": "exp1_queries",
+  "topic": "digital twin applications in supply chain resilience",
+  "variants": [
+    "A_free",
+    "B_facet",
+    "C_feedback"
+  ],
+  "backend": "deepseek (project .env)",
+  "retrieval": "OpenAlex only, per-page 10 (S2 rate-limited)",
+  "relevance_metric": "deterministic term-group proxy (core tech AND domain AND outcome), not LLM judgment",
+  "timestamp": "2026-08-09 18:21:50"
+}

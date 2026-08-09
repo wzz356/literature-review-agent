@@ -1,0 +1,4 @@
+﻿variant,word_count,citations_total,citation_validity_rate,invalid_citations,mean_papers_per_section,single_paper_paragraph_ratio,synthesis_1_5,logic_1_5,judge_rationale
+A_one_shot,858,25,1.0,,4.0,0.0,5,5,"The review thematically integrates papers across five dimensions, progressing logically from methods to governance, forming a coherent argument."
+B_staged,1129,42,1.0,,4.2,0.0,4,4,"Integrates papers by comparing methods, mechanisms and contexts; synthesises divergences and gaps. Paragraphs flow logically from methods to design to benchmarks, though introduction is missing."
+C_audited,1129,42,1.0,,4.2,0.0,4,4,"Thematic sections integrate papers via comparison, not listing. Argument flows from methods to evaluation, but missing introduction disrupts opening coherence."

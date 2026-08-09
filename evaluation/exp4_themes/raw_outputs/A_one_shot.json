@@ -1,0 +1,137 @@
+{
+  "raw": "{\n  \"themes\": [\n    {\n      \"theme_id\": \"T1\",\n      \"name\": \"Digital Twin for Supply Chain Management\",\n      \"description\": \"Studies that directly apply or review digital twin technology in supply chain, logistics, and operations for visibility, smart management, and resilience.\"\n    },\n    {\n      \"theme_id\": \"T2\",\n      \"name\": \"Digital Technologies for Supply Chain Resilience\",\n      \"description\": \"Research on AI, blockchain, data analytics, and other digital innovations that enhance supply chain resilience without necessarily using digital twins.\"\n    },\n    {\n      \"theme_id\": \"T3\",\n      \"name\": \"Supply Chain Resilience Modeling and Frameworks\",\n      \"description\": \"Papers proposing or reviewing general supply chain resilience models, frameworks, and disruption management strategies, not tied to a specific digital tool.\"\n    },\n    {\n      \"theme_id\": \"T4\",\n      \"name\": \"Digital Twin in Non-Supply Chain Sectors\",\n      \"description\": \"Applications of digital twins in healthcare, construction, and critical infrastructure, illustrating broader relevance but not supply chain focus.\"\n    },\n    {\n      \"theme_id\": \"T5\",\n      \"name\": \"Traceability-Enabled Resilience\",\n      \"description\": \"Research linking supply chain traceability systems to resilience outcomes, often enabled by digital technologies.\"\n    }\n  ],\n  \"assignments\": [\n    {\n      \"paper_id\": \"10.1007/s10479-020-03640-6\",\n      \"theme_id\": \"T3\",\n      \"reason\": \"Proposes viable supply chain model integrating resilience, not focusing on specific digital technologies.\"\n    },\n    {\n      \"paper_id\": \"10.1007/s10479-020-03685-7\",\n      \"theme_id\": \"T3\",\n      \"reason\": \"Presents a research agenda for SC management amid epidemics, covering digitalization as one perspective among many.\"\n    },\n    {\n      \"paper_id\": \"10.1007/s40436-020-00302-5\",\n      \"theme_id\": \"T1\",\n      \"reason\": \"Reviews digital twin-based intelligent manufacturing, a direct SC digital twin application.\"\n    },\n    {\n      \"paper_id\": \"10.1016/j.ijpe.2023.108790\",\n      \"theme_id\": \"T2\",\n      \"reason\": \"Examines dynamic digital capabilities and government role in resilience, aligning with digital technologies.\"\n    },\n    {\n      \"paper_id\": \"10.1038/s41746-022-00640-7\",\n      \"theme_id\": \"T4\",\n      \"reason\": \"Focuses on health digital twin for cardiovascular disease, not supply chain.\"\n    },\n    {\n      \"paper_id\": \"10.1016/j.crm.2021.100387\",\n      \"theme_id\": \"T4\",\n      \"reason\": \"Discusses digital technologies for critical infrastructure climate resilience, outside supply chain.\"\n    },\n    {\n      \"paper_id\": \"10.1080/00207543.2023.2179859\",\n      \"theme_id\": \"T2\",\n      \"reason\": \"Investigates AI adoption for SCR in SMEs, a digital technology approach.\"\n    },\n    {\n      \"paper_id\": \"10.1080/09537287.2021.1983661\",\n      \"theme_id\": \"T5\",\n      \"reason\": \"Reviews traceability benefits for supply chain resilience, a distinct enablement mechanism.\"\n    },\n    {\n      \"paper_id\": \"10.1108/scm-01-2021-0053\",\n      \"theme_id\": \"T1\",\n      \"reason\": \"Bibliometric review of digital twin in operations and SCM, core DT-SCM literature.\"\n    },\n    {\n      \"paper_id\": \"10.3390/asi4020029\",\n      \"theme_id\": \"T1\",\n      \"reason\": \"Proposes digital twins for logistics visibility, a direct SC visibility application.\"\n    },\n    {\n      \"paper_id\": \"10.1007/s42524-021-0186-9\",\n      \"theme_id\": \"T1\",\n      \"reason\": \"Proposes digital twin-driven smart supply chain framework for better performance.\"\n    },\n    {\n      \"paper_id\": \"10.1109/access.2023.3295495\",\n      \"theme_id\": \"T1\",\n      \"reason\": \"Applies digital twins to ports, a logistics and supply chain context.\"\n    },\n    {\n      \"paper_id\": \"10.1007/s10479-021-03956-x\",\n      \"theme_id\": \"T2\",\n      \"reason\": \"Examines AI-driven innovation effect on SCR and performance under dynamism.\"\n    },\n    {\n      \"paper_id\": \"10.1007/s10479-020-03912-1\",\n      \"theme_id\": \"T3\",\n      \"reason\": \"Major review of supply chain disruptions and resilience strategies, not digital-twin specific.\"\n    },\n    {\n      \"paper_id\": \"10.1007/s10669-020-09777-w\",\n      \"theme_id\": \"T3\",\n      \"reason\": \"Systematic review of resilience analytics in supply chain modeling, focusing on modeling methods.\"\n    },\n    {\n      \"paper_id\": \"10.1016/j.cie.2021.107133\",\n      \"theme_id\": \"T2\",\n      \"reason\": \"Comprehensive analysis of blockchain applications in SC, a key digital technology.\"\n    },\n    {\n      \"paper_id\": \"10.1007/s10479-022-04735-y\",\n      \"theme_id\": \"T2\",\n      \"reason\": \"Examines digital technologies, SC integration, and firm resilience during COVID-19.\"\n    },\n    {\n      \"paper_id\": \"10.1007/s10479-022-04785-2\",\n      \"theme_id\": \"T2\",\n      \"reason\": \"Explores AI and blockchain interplay for sustainability and data monetisation in SC.\"\n    },\n    {\n      \"paper_id\": \"10.1515/auto-2021-0104\",\n      \"theme_id\": \"T4\",\n      \"reason\": \"Proposes DT framework for critical infrastructure resilience, not SC.\"\n    },\n    {\n      \"paper_id\": \"10.1007/s10479-022-04765-6\",\n      \"theme_id\": \"T2\",\n      \"reason\": \"Bibliometric review on digital innovation and data analytics for SC resiliency.\"\n    },\n    {\n      \"paper_id\": \"10.3390/su151410908\",\n      \"theme_id\": \"T4\",\n      \"reason\": \"Comprehensive review of DT in construction, another non-SC sector.\"\n    }\n  ]\n}",
+  "themes": [
+    {
+      "theme_id": "T1",
+      "name": "Digital Twin for Supply Chain Management",
+      "description": "Studies that directly apply or review digital twin technology in supply chain, logistics, and operations for visibility, smart management, and resilience."
+    },
+    {
+      "theme_id": "T2",
+      "name": "Digital Technologies for Supply Chain Resilience",
+      "description": "Research on AI, blockchain, data analytics, and other digital innovations that enhance supply chain resilience without necessarily using digital twins."
+    },
+    {
+      "theme_id": "T3",
+      "name": "Supply Chain Resilience Modeling and Frameworks",
+      "description": "Papers proposing or reviewing general supply chain resilience models, frameworks, and disruption management strategies, not tied to a specific digital tool."
+    },
+    {
+      "theme_id": "T4",
+      "name": "Digital Twin in Non-Supply Chain Sectors",
+      "description": "Applications of digital twins in healthcare, construction, and critical infrastructure, illustrating broader relevance but not supply chain focus."
+    },
+    {
+      "theme_id": "T5",
+      "name": "Traceability-Enabled Resilience",
+      "description": "Research linking supply chain traceability systems to resilience outcomes, often enabled by digital technologies."
+    }
+  ],
+  "assignments": [
+    {
+      "paper_id": "10.1007/s10479-020-03640-6",
+      "theme_id": "T3",
+      "reason": "Proposes viable supply chain model integrating resilience, not focusing on specific digital technologies."
+    },
+    {
+      "paper_id": "10.1007/s10479-020-03685-7",
+      "theme_id": "T3",
+      "reason": "Presents a research agenda for SC management amid epidemics, covering digitalization as one perspective among many."
+    },
+    {
+      "paper_id": "10.1007/s40436-020-00302-5",
+      "theme_id": "T1",
+      "reason": "Reviews digital twin-based intelligent manufacturing, a direct SC digital twin application."
+    },
+    {
+      "paper_id": "10.1016/j.ijpe.2023.108790",
+      "theme_id": "T2",
+      "reason": "Examines dynamic digital capabilities and government role in resilience, aligning with digital technologies."
+    },
+    {
+      "paper_id": "10.1038/s41746-022-00640-7",
+      "theme_id": "T4",
+      "reason": "Focuses on health digital twin for cardiovascular disease, not supply chain."
+    },
+    {
+      "paper_id": "10.1016/j.crm.2021.100387",
+      "theme_id": "T4",
+      "reason": "Discusses digital technologies for critical infrastructure climate resilience, outside supply chain."
+    },
+    {
+      "paper_id": "10.1080/00207543.2023.2179859",
+      "theme_id": "T2",
+      "reason": "Investigates AI adoption for SCR in SMEs, a digital technology approach."
+    },
+    {
+      "paper_id": "10.1080/09537287.2021.1983661",
+      "theme_id": "T5",
+      "reason": "Reviews traceability benefits for supply chain resilience, a distinct enablement mechanism."
+    },
+    {
+      "paper_id": "10.1108/scm-01-2021-0053",
+      "theme_id": "T1",
+      "reason": "Bibliometric review of digital twin in operations and SCM, core DT-SCM literature."
+    },
+    {
+      "paper_id": "10.3390/asi4020029",
+      "theme_id": "T1",
+      "reason": "Proposes digital twins for logistics visibility, a direct SC visibility application."
+    },
+    {
+      "paper_id": "10.1007/s42524-021-0186-9",
+      "theme_id": "T1",
+      "reason": "Proposes digital twin-driven smart supply chain framework for better performance."
+    },
+    {
+      "paper_id": "10.1109/access.2023.3295495",
+      "theme_id": "T1",
+      "reason": "Applies digital twins to ports, a logistics and supply chain context."
+    },
+    {
+      "paper_id": "10.1007/s10479-021-03956-x",
+      "theme_id": "T2",
+      "reason": "Examines AI-driven innovation effect on SCR and performance under dynamism."
+    },
+    {
+      "paper_id": "10.1007/s10479-020-03912-1",
+      "theme_id": "T3",
+      "reason": "Major review of supply chain disruptions and resilience strategies, not digital-twin specific."
+    },
+    {
+      "paper_id": "10.1007/s10669-020-09777-w",
+      "theme_id": "T3",
+      "reason": "Systematic review of resilience analytics in supply chain modeling, focusing on modeling methods."
+    },
+    {
+      "paper_id": "10.1016/j.cie.2021.107133",
+      "theme_id": "T2",
+      "reason": "Comprehensive analysis of blockchain applications in SC, a key digital technology."
+    },
+    {
+      "paper_id": "10.1007/s10479-022-04735-y",
+      "theme_id": "T2",
+      "reason": "Examines digital technologies, SC integration, and firm resilience during COVID-19."
+    },
+    {
+      "paper_id": "10.1007/s10479-022-04785-2",
+      "theme_id": "T2",
+      "reason": "Explores AI and blockchain interplay for sustainability and data monetisation in SC."
+    },
+    {
+      "paper_id": "10.1515/auto-2021-0104",
+      "theme_id": "T4",
+      "reason": "Proposes DT framework for critical infrastructure resilience, not SC."
+    },
+    {
+      "paper_id": "10.1007/s10479-022-04765-6",
+      "theme_id": "T2",
+      "reason": "Bibliometric review on digital innovation and data analytics for SC resiliency."
+    },
+    {
+      "paper_id": "10.3390/su151410908",
+      "theme_id": "T4",
+      "reason": "Comprehensive review of DT in construction, another non-SC sector."
+    }
+  ]
+}

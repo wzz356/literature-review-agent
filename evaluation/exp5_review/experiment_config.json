@@ -1,0 +1,14 @@
+{
+  "experiment": "exp5_review",
+  "topic": "digital twin applications in supply chain resilience",
+  "paper_count": 21,
+  "variants": [
+    "A_one_shot",
+    "B_staged",
+    "C_audited"
+  ],
+  "backend": "deepseek (project .env)",
+  "inputs": "frozen themes/synthesis/assignments/cards of run 20260808_151231",
+  "judge": "DeepSeek LLM-as-judge for synthesis/logic; automated, not human labels",
+  "timestamp": "2026-08-09 18:20:49"
+}

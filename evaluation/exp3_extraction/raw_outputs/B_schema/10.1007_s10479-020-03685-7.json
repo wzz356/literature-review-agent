@@ -1,0 +1,18 @@
+{
+  "paper_id": "10.1007/s10479-020-03685-7",
+  "raw": "{\n  \"research_question\": \"\",\n  \"method\": \"Structured literature review\",\n  \"main_findings\": \"Influenza was the most visible epidemic outbreak reported; optimization of resource allocation and distribution was the most popular topic; a framework for operations and supply chain management amid COVID-19 spanning adaptation, digitalization, preparedness, recovery, ripple effect, and sustainability was proposed; open research questions were identified.\",\n  \"limitations\": \"\"\n}",
+  "format_valid": true,
+  "fields": {
+    "research_question": "",
+    "method": "Structured literature review",
+    "main_findings": "Influenza was the most visible epidemic outbreak reported; optimization of resource allocation and distribution was the most popular topic; a framework for operations and supply chain management amid COVID-19 spanning adaptation, digitalization, preparedness, recovery, ripple effect, and sustainability was proposed; open research questions were identified.",
+    "limitations": ""
+  },
+  "fields_complete": 2,
+  "verbatim_rate": 0.0,
+  "span_total": 0,
+  "claims": [
+    "",
+    "Influenza was the most visible epidemic outbreak reported; optimization of resource allocation and distribution was the most popular topic; a framework for operations and supply chain management amid COVID-19 spanning adaptation, digitalization, preparedness, recovery, ripple effect, and sustainability was proposed; open research questions were identified."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "paper_id": "10.1007/s10669-020-09777-w",
+  "raw": "{\n  \"research_question\": \"\",\n  \"method\": \"Systematic literature review\",\n  \"main_findings\": \"Fast increase in relevant papers (94 in 2017-2019 vs 47 in 2007-2016); specific disruption scenarios used to develop and test models while uncertainty and 'unknown unknowns' remain rare; advanced models often exclude transportation and command and control networks, creating a gap; trade-offs of efficiency and leanness with flexibility and resilience may not be fully addressed; comprehensive network resilience quantification encompassing supply chain and other social and physical networks is needed.\",\n  \"limitations\": \"\"\n}",
+  "format_valid": true,
+  "fields": {
+    "research_question": "",
+    "method": "Systematic literature review",
+    "main_findings": "Fast increase in relevant papers (94 in 2017-2019 vs 47 in 2007-2016); specific disruption scenarios used to develop and test models while uncertainty and 'unknown unknowns' remain rare; advanced models often exclude transportation and command and control networks, creating a gap; trade-offs of efficiency and leanness with flexibility and resilience may not be fully addressed; comprehensive network resilience quantification encompassing supply chain and other social and physical networks is needed.",
+    "limitations": ""
+  },
+  "fields_complete": 2,
+  "verbatim_rate": 0.0,
+  "span_total": 0,
+  "claims": [
+    "",
+    "Fast increase in relevant papers (94 in 2017-2019 vs 47 in 2007-2016); specific disruption scenarios used to develop and test models while uncertainty and 'unknown unknowns' remain rare; advanced models often exclude transportation and command and control networks, creating a gap; trade-offs of efficiency and leanness with flexibility and resilience may not be fully addressed; comprehensive network resilience quantification encompassing supply chain and other social and physical networks is needed."
+  ]
+}

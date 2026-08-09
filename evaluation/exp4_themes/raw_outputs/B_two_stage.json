@@ -1,0 +1,147 @@
+{
+  "raw": "{\n  \"themes\": [\n    {\n      \"theme_id\": \"T1\",\n      \"name\": \"Digital Twin Technology for Real-time Visibility and Predictive Analytics in Supply Chains\",\n      \"description\": \"This theme encompasses research that leverages digital twin technology to create virtual replicas of supply chain assets, processes, or systems, enabling real-time monitoring, simulation, and predictive analytics to enhance visibility and resilience against disruptions.\",\n      \"inclusion_rule\": \"The paper explicitly discusses the development or application of digital twins in supply chain or logistics contexts, focusing on visibility, monitoring, simulation, or predictive capabilities for resilience.\",\n      \"exclusion_rule\": \"Papers that do not involve digital twin technology (e.g., only AI/ML, blockchain, or traditional simulation without a digital twin concept) or apply digital twins outside the supply chain/logistics domain (e.g., health, construction).\"\n    },\n    {\n      \"theme_id\": \"T2\",\n      \"name\": \"Artificial Intelligence and Machine Learning for Enhancing Supply Chain Resilience\",\n      \"description\": \"Research in this theme investigates how AI and ML techniques, such as predictive analytics, optimization, and adaptive learning, can be deployed to improve risk management, decision-making, and operational agility in supply chains, thereby strengthening resilience.\",\n      \"inclusion_rule\": \"The paper primarily focuses on AI/ML methods (e.g., genetic algorithms, neural networks, big data analytics) applied to supply chain risk, disruption management, or resilience; digital twin may be mentioned but is not the core mechanism.\",\n      \"exclusion_rule\": \"Papers that focus mainly on digital twin, blockchain, or non-AI technologies as the primary driver, or those that are solely conceptual frameworks without AI/ML implementation.\"\n    },\n    {\n      \"theme_id\": \"T3\",\n      \"name\": \"Blockchain-Enabled Traceability and Transparency for Resilient Supply Networks\",\n      \"description\": \"This theme covers studies that utilize blockchain technology to achieve traceability, transparency, and trust across supply chain networks, thereby reducing information asymmetry and enabling faster recovery from disruptions.\",\n      \"inclusion_rule\": \"The paper discusses blockchain as a key technology for supply chain traceability, smart contracts, or data integrity, with direct implications for resilience or disruption response.\",\n      \"exclusion_rule\": \"Papers that mention blockchain only peripherally without in-depth analysis, or focus on other technologies (DT, AI) as the primary resilience enabler.\"\n    },\n    {\n      \"theme_id\": \"T4\",\n      \"name\": \"Digital Technologies as Dynamic Capabilities for Supply Chain Resilience\",\n      \"description\": \"Studies in this theme conceptualize digital technologies (including digital twins, AI, and IT systems) as dynamic capabilities that enable firms to sense, seize, and transform their supply chain operations to maintain resilience in volatile environments.\",\n      \"inclusion_rule\": \"The paper adopts a dynamic capabilities perspective or explicitly links digital technology adoption to organizational capabilities for sensing, responding, and adapting to disruptions in supply chains.\",\n      \"exclusion_rule\": \"Papers that treat technology only as a tool without connecting to capability-building, or those that focus on static technological features rather than dynamic organizational processes.\"\n    },\n    {\n      \"theme_id\": \"T5\",\n      \"name\": \"Integrated Viability and Resilience Frameworks for Disruption Management\",\n      \"description\": \"This theme assembles research that proposes holistic, multi-dimensional frameworks integrating agility, resilience, sustainability, and recovery strategies to manage disruptions like pandemics, often incorporating digitalization as one element among many.\",\n      \"inclusion_rule\": \"The paper presents a comprehensive framework or review that addresses multiple aspects of supply chain resilience (e.g., viability, sustainability, ripple effect) and includes digitalization or technology as an enabler, but not as the sole focus.\",\n      \"exclusion_rule\": \"Papers centered on a single technology (DT, AI, blockchain) or that do not provide a holistic, multi-perspective framework.\"\n    }\n  ]\n}\n---\nbatch 0 done\n---\nbatch 1 done\n---\nbatch 2 done\n---\nbatch 3 done\n---\nbatch 4 done",
+  "themes": [
+    {
+      "theme_id": "T1",
+      "name": "Digital Twin Technology for Real-time Visibility and Predictive Analytics in Supply Chains",
+      "description": "This theme encompasses research that leverages digital twin technology to create virtual replicas of supply chain assets, processes, or systems, enabling real-time monitoring, simulation, and predictive analytics to enhance visibility and resilience against disruptions.",
+      "inclusion_rule": "The paper explicitly discusses the development or application of digital twins in supply chain or logistics contexts, focusing on visibility, monitoring, simulation, or predictive capabilities for resilience.",
+      "exclusion_rule": "Papers that do not involve digital twin technology (e.g., only AI/ML, blockchain, or traditional simulation without a digital twin concept) or apply digital twins outside the supply chain/logistics domain (e.g., health, construction)."
+    },
+    {
+      "theme_id": "T2",
+      "name": "Artificial Intelligence and Machine Learning for Enhancing Supply Chain Resilience",
+      "description": "Research in this theme investigates how AI and ML techniques, such as predictive analytics, optimization, and adaptive learning, can be deployed to improve risk management, decision-making, and operational agility in supply chains, thereby strengthening resilience.",
+      "inclusion_rule": "The paper primarily focuses on AI/ML methods (e.g., genetic algorithms, neural networks, big data analytics) applied to supply chain risk, disruption management, or resilience; digital twin may be mentioned but is not the core mechanism.",
+      "exclusion_rule": "Papers that focus mainly on digital twin, blockchain, or non-AI technologies as the primary driver, or those that are solely conceptual frameworks without AI/ML implementation."
+    },
+    {
+      "theme_id": "T3",
+      "name": "Blockchain-Enabled Traceability and Transparency for Resilient Supply Networks",
+      "description": "This theme covers studies that utilize blockchain technology to achieve traceability, transparency, and trust across supply chain networks, thereby reducing information asymmetry and enabling faster recovery from disruptions.",
+      "inclusion_rule": "The paper discusses blockchain as a key technology for supply chain traceability, smart contracts, or data integrity, with direct implications for resilience or disruption response.",
+      "exclusion_rule": "Papers that mention blockchain only peripherally without in-depth analysis, or focus on other technologies (DT, AI) as the primary resilience enabler."
+    },
+    {
+      "theme_id": "T4",
+      "name": "Digital Technologies as Dynamic Capabilities for Supply Chain Resilience",
+      "description": "Studies in this theme conceptualize digital technologies (including digital twins, AI, and IT systems) as dynamic capabilities that enable firms to sense, seize, and transform their supply chain operations to maintain resilience in volatile environments.",
+      "inclusion_rule": "The paper adopts a dynamic capabilities perspective or explicitly links digital technology adoption to organizational capabilities for sensing, responding, and adapting to disruptions in supply chains.",
+      "exclusion_rule": "Papers that treat technology only as a tool without connecting to capability-building, or those that focus on static technological features rather than dynamic organizational processes."
+    },
+    {
+      "theme_id": "T5",
+      "name": "Integrated Viability and Resilience Frameworks for Disruption Management",
+      "description": "This theme assembles research that proposes holistic, multi-dimensional frameworks integrating agility, resilience, sustainability, and recovery strategies to manage disruptions like pandemics, often incorporating digitalization as one element among many.",
+      "inclusion_rule": "The paper presents a comprehensive framework or review that addresses multiple aspects of supply chain resilience (e.g., viability, sustainability, ripple effect) and includes digitalization or technology as an enabler, but not as the sole focus.",
+      "exclusion_rule": "Papers centered on a single technology (DT, AI, blockchain) or that do not provide a holistic, multi-perspective framework."
+    }
+  ],
+  "assignments": [
+    {
+      "paper_id": "10.1007/s10479-020-03640-6",
+      "theme_id": "T5",
+      "reason": "Proposes a viable supply chain model integrating resilience and sustainability, fitting integrated viability frameworks."
+    },
+    {
+      "paper_id": "10.1007/s10479-020-03685-7",
+      "theme_id": "T5",
+      "reason": "Presents a pandemic OSCM framework covering adaptation, digitalization, and resilience; an integrated disruption management view."
+    },
+    {
+      "paper_id": "10.1007/s40436-020-00302-5",
+      "theme_id": "T1",
+      "reason": "Review of digital twin in manufacturing, emphasizing visibility and traceability, core to digital twin technology in supply chains."
+    },
+    {
+      "paper_id": "10.1016/j.ijpe.2023.108790",
+      "theme_id": "T4",
+      "reason": "Explicitly examines dynamic digital capabilities and government effectiveness for supply chain resilience, aligning with T4."
+    },
+    {
+      "paper_id": "10.1038/s41746-022-00640-7",
+      "theme_id": "T1",
+      "reason": "Focuses on digital twin technology, though in health; aligns with T1's core technology."
+    },
+    {
+      "paper_id": "10.1016/j.crm.2021.100387",
+      "theme_id": "T5",
+      "reason": "Proposes a digital-technology agenda to enhance critical infrastructure resilience, fitting an integrated disruption management framework."
+    },
+    {
+      "paper_id": "10.1080/00207543.2023.2179859",
+      "theme_id": "T2",
+      "reason": "Focuses on AI adoption as a pivot for supply chain resilience, using AI to enable data-driven decision-making."
+    },
+    {
+      "paper_id": "10.1080/09537287.2021.1983661",
+      "theme_id": "T5",
+      "reason": "Reviews traceability as an Industry 4.0 enabler and its relationship with resilience, aligning with a broad integrated framework."
+    },
+    {
+      "paper_id": "10.1108/scm-01-2021-0053",
+      "theme_id": "T1",
+      "reason": "Bibliometric review of digital twin in SCM, highlighting visibility, monitoring and dynamic capability for resilience."
+    },
+    {
+      "paper_id": "10.3390/asi4020029",
+      "theme_id": "T1",
+      "reason": "Examines digital twins to achieve predictive logistics visibility and metrics, directly supporting real-time supply chain resilience."
+    },
+    {
+      "paper_id": "10.1007/s42524-021-0186-9",
+      "theme_id": "T1",
+      "reason": "Proposes a digital twin-driven supply chain for smart operations, focusing on simulation and visibility."
+    },
+    {
+      "paper_id": "10.1109/access.2023.3295495",
+      "theme_id": "T1",
+      "reason": "Applies digital twins to ports for operational scenarios, enhancing resource use and visibility."
+    },
+    {
+      "paper_id": "10.1007/s10479-021-03956-x",
+      "theme_id": "T2",
+      "reason": "Empirically investigates AI-driven innovation for supply chain resilience, with AI as core."
+    },
+    {
+      "paper_id": "10.1007/s10479-020-03912-1",
+      "theme_id": "T5",
+      "reason": "Major review synthesizing disruption impacts, resilience methods, and recovery strategies; technology as enabler, not sole focus."
+    },
+    {
+      "paper_id": "10.1007/s10669-020-09777-w",
+      "theme_id": "T5",
+      "reason": "Systematic literature review on resilience analytics in supply chain modeling, covering multiple aspects during COVID-19."
+    },
+    {
+      "paper_id": "10.1016/j.cie.2021.107133",
+      "theme_id": "T5",
+      "reason": "singleton merged into largest theme"
+    },
+    {
+      "paper_id": "10.1007/s10479-022-04735-y",
+      "theme_id": "T4",
+      "reason": "Links digital technologies to firm resilience via integration, enabling sensing and responding capabilities."
+    },
+    {
+      "paper_id": "10.1007/s10479-022-04785-2",
+      "theme_id": "T5",
+      "reason": "Proposes a unified AI-blockchain framework for sustainability, addressing viability as a resilience dimension."
+    },
+    {
+      "paper_id": "10.1515/auto-2021-0104",
+      "theme_id": "T1",
+      "reason": "Applies digital twin to infrastructure resilience, aligning with real-time visibility and predictive analytics."
+    },
+    {
+      "paper_id": "10.1007/s10479-022-04765-6",
+      "theme_id": "T5",
+      "reason": "Bibliometric review of digital innovation and data analytics for supply chain resiliency, a comprehensive overview."
+    },
+    {
+      "paper_id": "10.3390/su151410908",
+      "theme_id": "T1",
+      "reason": "Paper reviews digital twin technology; though focused on construction, it aligns with T1's digital twin theme, not supply chain-specific."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "paper_id": "10.1007/s10479-022-04785-2",
+  "raw": "{\n  \"research_question\": \"Explores the joint implementation of Artificial Intelligence (AI) and Blockchain Technology (BCT) in supply chains for extending operations performance boundaries and fostering sustainable development and data monetisation.\",\n  \"method\": \"Empirically studied the tuna fish supply chain in Thailand by mapping business processes and system-level interactions to understand material, data, and information flows.\",\n  \"main_findings\": \"The mapping results illustrate the central role of AI and BCT in digital supply chains' management; the associated sustainability and data monetisation impact depends on the parameters and objectives set by the involved system stakeholders. A unified framework capturing key data elements for AI and BCT enabled food supply chains was proposed to drive value delivery.\",\n  \"limitations\": \"\"\n}",
+  "format_valid": true,
+  "fields": {
+    "research_question": "Explores the joint implementation of Artificial Intelligence (AI) and Blockchain Technology (BCT) in supply chains for extending operations performance boundaries and fostering sustainable development and data monetisation.",
+    "method": "Empirically studied the tuna fish supply chain in Thailand by mapping business processes and system-level interactions to understand material, data, and information flows.",
+    "main_findings": "The mapping results illustrate the central role of AI and BCT in digital supply chains' management; the associated sustainability and data monetisation impact depends on the parameters and objectives set by the involved system stakeholders. A unified framework capturing key data elements for AI and BCT enabled food supply chains was proposed to drive value delivery.",
+    "limitations": ""
+  },
+  "fields_complete": 3,
+  "verbatim_rate": 0.25,
+  "span_total": 0,
+  "claims": [
+    "Explores the joint implementation of Artificial Intelligence (AI) and Blockchain Technology (BCT) in supply chains for extending operations performance boundaries and fostering sustainable development and data monetisation.",
+    "The mapping results illustrate the central role of AI and BCT in digital supply chains' management; the associated sustainability and data monetisation impact depends on the parameters and objectives set by the involved system stakeholders. A unified framework capturing key data elements for AI and BCT enabled food supply chains was proposed to drive value delivery."
+  ]
+}

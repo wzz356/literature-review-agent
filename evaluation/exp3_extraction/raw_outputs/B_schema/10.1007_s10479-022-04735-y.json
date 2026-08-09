@@ -1,0 +1,18 @@
+{
+  "paper_id": "10.1007/s10479-022-04735-y",
+  "raw": "{\n  \"research_question\": \"How do digital technologies affect firm resilience in the context of COVID-19, and what roles do supply chain integration and information complexity play?\",\n  \"method\": \"Large-scale survey among Chinese manufacturers, with mediation and moderation analysis using information processing theory.\",\n  \"main_findings\": \"Supply chain integration mediates the effect of digital technologies on firm resilience, with customer integration mediation being particularly significant. Digital technologies have a stronger impact on firm resilience when information complexity is high.\",\n  \"limitations\": \"\"\n}",
+  "format_valid": true,
+  "fields": {
+    "research_question": "How do digital technologies affect firm resilience in the context of COVID-19, and what roles do supply chain integration and information complexity play?",
+    "method": "Large-scale survey among Chinese manufacturers, with mediation and moderation analysis using information processing theory.",
+    "main_findings": "Supply chain integration mediates the effect of digital technologies on firm resilience, with customer integration mediation being particularly significant. Digital technologies have a stronger impact on firm resilience when information complexity is high.",
+    "limitations": ""
+  },
+  "fields_complete": 3,
+  "verbatim_rate": 0.25,
+  "span_total": 0,
+  "claims": [
+    "How do digital technologies affect firm resilience in the context of COVID-19, and what roles do supply chain integration and information complexity play?",
+    "Supply chain integration mediates the effect of digital technologies on firm resilience, with customer integration mediation being particularly significant. Digital technologies have a stronger impact on firm resilience when information complexity is high."
+  ]
+}

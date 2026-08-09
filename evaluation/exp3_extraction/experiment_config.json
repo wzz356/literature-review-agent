@@ -1,0 +1,26 @@
+{
+  "experiment": "exp3_extraction",
+  "topic": "digital twin applications in supply chain resilience",
+  "sample_size": 10,
+  "sample_paper_ids": [
+    "10.1007/s10479-020-03640-6",
+    "10.1007/s10479-020-03685-7",
+    "10.1007/s10479-020-03912-1",
+    "10.1007/s10479-021-03956-x",
+    "10.1007/s10479-022-04735-y",
+    "10.1007/s10479-022-04765-6",
+    "10.1007/s10479-022-04785-2",
+    "10.1007/s10669-020-09777-w",
+    "10.1007/s40436-020-00302-5",
+    "10.1007/s42524-021-0186-9"
+  ],
+  "variants": [
+    "A_free_text",
+    "B_schema",
+    "C_schema_span"
+  ],
+  "backend": "deepseek (project .env)",
+  "inputs": "frozen fulltext_records.json of run 20260808_151231 (abstract/fulltext as recorded)",
+  "judge": "DeepSeek LLM-as-judge for claim support; automated, not human labels",
+  "timestamp": "2026-08-09 17:39:50"
+}

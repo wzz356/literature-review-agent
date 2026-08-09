@@ -1,0 +1,18 @@
+{
+  "paper_id": "10.1007/s10479-020-03912-1",
+  "raw": "{\n  \"research_question\": \"What are the types of SC disruptions, their impact, resilience methods, and popular modeling approaches and IT tools?\",\n  \"method\": \"Literature review with content analysis.\",\n  \"main_findings\": \"The review identified popular modeling approaches and IT tools for resilience.\",\n  \"limitations\": \"\",\n  \"supporting_spans\": [\n    {\n      \"field\": \"research_question\",\n      \"text\": \"Our study examines the literature that has been published in important journals on supply chain disruptions, a topic that has emerged the last 20 years, with an emphasis in the latest developments in the field.\"\n    },\n    {\n      \"field\": \"method\",\n      \"text\": \"Based on a review process important studies have been identified and analyzed. The content analysis of these studies synthesized existing information about the types of disruptions, their impact on supply chains, resilience methods in supply chain design and recovery strategies proposed by the studies supported by cost–benefit analysis.\"\n    },\n    {\n      \"field\": \"main_findings\",\n      \"text\": \"Our review also examines the most popular modeling approaches on the topic with indicative examples and the IT tools that enhance resilience and reduce disruption risks.\"\n    }\n  ]\n}",
+  "format_valid": true,
+  "fields": {
+    "research_question": "What are the types of SC disruptions, their impact, resilience methods, and popular modeling approaches and IT tools?",
+    "method": "Literature review with content analysis.",
+    "main_findings": "The review identified popular modeling approaches and IT tools for resilience.",
+    "limitations": ""
+  },
+  "fields_complete": 3,
+  "verbatim_rate": 1.0,
+  "span_total": 3,
+  "claims": [
+    "What are the types of SC disruptions, their impact, resilience methods, and popular modeling approaches and IT tools?",
+    "The review identified popular modeling approaches and IT tools for resilience."
+  ]
+}

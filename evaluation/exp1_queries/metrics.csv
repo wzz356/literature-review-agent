@@ -1,0 +1,4 @@
+﻿variant,query_count,unique_papers,query_redundancy_jaccard,top10_relevance_rate,facet_coverage,retrieval_errors
+A_free,5,26,0.575,0.1,1.0,0
+B_facet,8,42,0.454,0.1,1.0,0
+C_feedback,11,49,0.44,0.1,1.0,0

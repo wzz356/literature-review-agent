@@ -1,0 +1,18 @@
+{
+  "paper_id": "10.1007/s42524-021-0186-9",
+  "raw": "{\n  \"research_question\": \"How can a digital twin-driven supply chain be created as an innovative and integrated solution for the smart supply chain?\",\n  \"method\": \"Conceptual article explaining the digital twin concept, proposing a method for building a DT-driven supply chain, discussing research opportunities, and presenting a motivating case study from JD.COM.\",\n  \"main_findings\": \"A DT-driven supply chain (DTSC) is proposed as an integrated solution for the smart supply chain. Three research opportunities are identified: supply chain modeling, real-time supply chain optimization, and data usage in supply chain collaboration. The JD.COM case demonstrates application of DTSC for supply chain network reconfiguration during the COVID-19 pandemic.\",\n  \"limitations\": \"\"\n}",
+  "format_valid": true,
+  "fields": {
+    "research_question": "How can a digital twin-driven supply chain be created as an innovative and integrated solution for the smart supply chain?",
+    "method": "Conceptual article explaining the digital twin concept, proposing a method for building a DT-driven supply chain, discussing research opportunities, and presenting a motivating case study from JD.COM.",
+    "main_findings": "A DT-driven supply chain (DTSC) is proposed as an integrated solution for the smart supply chain. Three research opportunities are identified: supply chain modeling, real-time supply chain optimization, and data usage in supply chain collaboration. The JD.COM case demonstrates application of DTSC for supply chain network reconfiguration during the COVID-19 pandemic.",
+    "limitations": ""
+  },
+  "fields_complete": 3,
+  "verbatim_rate": 0.0,
+  "span_total": 0,
+  "claims": [
+    "How can a digital twin-driven supply chain be created as an innovative and integrated solution for the smart supply chain?",
+    "A DT-driven supply chain (DTSC) is proposed as an integrated solution for the smart supply chain. Three research opportunities are identified: supply chain modeling, real-time supply chain optimization, and data usage in supply chain collaboration. The JD.COM case demonstrates application of DTSC for supply chain network reconfiguration during the COVID-19 pandemic."
+  ]
+}

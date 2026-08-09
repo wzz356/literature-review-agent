@@ -1,0 +1,18 @@
+{
+  "paper_id": "10.1007/s40436-020-00302-5",
+  "raw": "{\n  \"research_question\": \"To fully understand the intelligent manufacturing that provides the digital twin, this study reviews both technologies and discusses the sustainability of intelligent manufacturing.\",\n  \"method\": \"This paper is devoted to reviewing digital twin-driven sustainable intelligent manufacturing, which summarizes the intelligent manufacturing that uses a digital twin from a sustainable perspective.\",\n  \"main_findings\": \"Sustainable intelligent manufacturing based on a digital twin has advantages in practical applications.\",\n  \"limitations\": \"\",\n  \"supporting_spans\": [\n    {\n      \"field\": \"research_question\",\n      \"text\": \"To fully understand the intelligent manufacturing that provides the digital twin, this study reviews both technologies and discusses the sustainability of intelligent manufacturing.\"\n    },\n    {\n      \"field\": \"method\",\n      \"text\": \"This paper is devoted to reviewing digital twin-driven sustainable intelligent manufacturing, which summarizes the intelligent manufacturing that uses a digital twin from a sustainable perspective.\"\n    },\n    {\n      \"field\": \"main_findings\",\n      \"text\": \"Sustainable intelligent manufacturing based on a digital twin has advantages in practical applications.\"\n    }\n  ]\n}",
+  "format_valid": true,
+  "fields": {
+    "research_question": "To fully understand the intelligent manufacturing that provides the digital twin, this study reviews both technologies and discusses the sustainability of intelligent manufacturing.",
+    "method": "This paper is devoted to reviewing digital twin-driven sustainable intelligent manufacturing, which summarizes the intelligent manufacturing that uses a digital twin from a sustainable perspective.",
+    "main_findings": "Sustainable intelligent manufacturing based on a digital twin has advantages in practical applications.",
+    "limitations": ""
+  },
+  "fields_complete": 3,
+  "verbatim_rate": 1.0,
+  "span_total": 3,
+  "claims": [
+    "To fully understand the intelligent manufacturing that provides the digital twin, this study reviews both technologies and discusses the sustainability of intelligent manufacturing.",
+    "Sustainable intelligent manufacturing based on a digital twin has advantages in practical applications."
+  ]
+}

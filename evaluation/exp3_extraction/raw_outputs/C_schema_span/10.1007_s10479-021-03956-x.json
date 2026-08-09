@@ -1,0 +1,18 @@
+{
+  "paper_id": "10.1007/s10479-021-03956-x",
+  "raw": "{\n  \"research_question\": \"The present study investigates the direct and indirect effects of AI, SCRes, and SCP under a context of dynamism and uncertainty of the supply chain.\",\n  \"method\": \"The developed framework was evaluated using a structural equation modeling (SEM) approach. Survey data was collected from 279 firms representing different sizes, operating in various sectors, and countries.\",\n  \"main_findings\": \"Our findings suggest that while AI has a direct impact on SCP in the short-term, it is recommended to exploit its information processing capabilities to build SCRes for long-lasting SCP.\",\n  \"limitations\": \"The study could be further extended using a longitudinal investigation to explore more facets of the phenomenon.\",\n  \"supporting_spans\": [\n    {\n      \"field\": \"research_question\",\n      \"text\": \"The present study investigates the direct and indirect effects of AI, SCRes, and SCP under a context of dynamism and uncertainty of the supply chain.\"\n    },\n    {\n      \"field\": \"method\",\n      \"text\": \"The developed framework was evaluated using a structural equation modeling (SEM) approach.\"\n    },\n    {\n      \"field\": \"method\",\n      \"text\": \"Survey data was collected from 279 firms representing different sizes, operating in various sectors, and countries.\"\n    },\n    {\n      \"field\": \"main_findings\",\n      \"text\": \"Our findings suggest that while AI has a direct impact on SCP in the short-term, it is recommended to exploit its information processing capabilities to build SCRes for long-lasting SCP.\"\n    },\n    {\n      \"field\": \"limitations\",\n      \"text\": \"The study could be further extended using a longitudinal investigation to explore more facets of the phenomenon.\"\n    }\n  ]\n}",
+  "format_valid": true,
+  "fields": {
+    "research_question": "The present study investigates the direct and indirect effects of AI, SCRes, and SCP under a context of dynamism and uncertainty of the supply chain.",
+    "method": "The developed framework was evaluated using a structural equation modeling (SEM) approach. Survey data was collected from 279 firms representing different sizes, operating in various sectors, and countries.",
+    "main_findings": "Our findings suggest that while AI has a direct impact on SCP in the short-term, it is recommended to exploit its information processing capabilities to build SCRes for long-lasting SCP.",
+    "limitations": "The study could be further extended using a longitudinal investigation to explore more facets of the phenomenon."
+  },
+  "fields_complete": 4,
+  "verbatim_rate": 0.8,
+  "span_total": 5,
+  "claims": [
+    "The present study investigates the direct and indirect effects of AI, SCRes, and SCP under a context of dynamism and uncertainty of the supply chain.",
+    "Our findings suggest that while AI has a direct impact on SCP in the short-term, it is recommended to exploit its information processing capabilities to build SCRes for long-lasting SCP."
+  ]
+}

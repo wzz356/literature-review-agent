@@ -1,0 +1,18 @@
+{
+  "paper_id": "10.1007/s42524-021-0186-9",
+  "raw": "{\n  \"research_question\": \"How to create and unlock the value of the smart supply chain?\",\n  \"method\": \"Background information provision, demonstration of DTSC building method, discussion of three research opportunities, and a motivating case study from JD.COM.\",\n  \"main_findings\": \"DTSC is proposed as an innovative and integrated solution for the smart supply chain. Three research opportunities: supply chain modeling, real-time supply chain optimization, and data usage in supply chain collaboration.\",\n  \"limitations\": \"\",\n  \"supporting_spans\": [\n    {\n      \"field\": \"research_question\",\n      \"text\": \"Hence, supply chain managers need to create and unlock the value of the smart supply chain.\"\n    },\n    {\n      \"field\": \"method\",\n      \"text\": \"We provide background information to explain the DT concept and to demonstrate the method for building a DTSC by using the DT concept.\"\n    },\n    {\n      \"field\": \"method\",\n      \"text\": \"We discuss three research opportunities in building a DTSC, including supply chain modeling, real-time supply chain optimization, and data usage in supply chain collaboration.\"\n    },\n    {\n      \"field\": \"main_findings\",\n      \"text\": \"We propose creating a DT-driven supply chain (DTSC) as an innovative and integrated solution for the smart supply chain.\"\n    },\n    {\n      \"field\": \"main_findings\",\n      \"text\": \"We discuss three research opportunities in building a DTSC, including supply chain modeling, real-time supply chain optimization, and data usage in supply chain collaboration.\"\n    }\n  ]\n}",
+  "format_valid": true,
+  "fields": {
+    "research_question": "How to create and unlock the value of the smart supply chain?",
+    "method": "Background information provision, demonstration of DTSC building method, discussion of three research opportunities, and a motivating case study from JD.COM.",
+    "main_findings": "DTSC is proposed as an innovative and integrated solution for the smart supply chain. Three research opportunities: supply chain modeling, real-time supply chain optimization, and data usage in supply chain collaboration.",
+    "limitations": ""
+  },
+  "fields_complete": 3,
+  "verbatim_rate": 1.0,
+  "span_total": 5,
+  "claims": [
+    "How to create and unlock the value of the smart supply chain?",
+    "DTSC is proposed as an innovative and integrated solution for the smart supply chain. Three research opportunities: supply chain modeling, real-time supply chain optimization, and data usage in supply chain collaboration."
+  ]
+}

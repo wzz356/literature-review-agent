@@ -1,0 +1,4 @@
+﻿variant,theme_count,theme_count_in_3_6,coverage,unassigned,singleton_themes,max_theme_share,coherence_1_5,distinctness_1_5,judge_rationale
+A_one_shot,5,1,1.0,0,1,0.333,5,4,"T2 and T5 both cover digital tech for resilience, with T5 focusing specifically on traceability, causing slight overlap. Other themes well-separated."
+B_two_stage,5,1,1.0,0,0,0.429,5,3,"T4 overlaps with T1 & T2 by covering digital twins and AI as dynamic capabilities, blurring boundaries. Other themes are distinct."
+C_balanced,4,1,1.0,0,0,0.429,4,3,"T1 & T2 are focused, but T4's dynamic capabilities and T5's integrated frameworks are broad, creating overlaps and potential subsumption of earlier themes."

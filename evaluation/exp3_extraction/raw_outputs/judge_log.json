@@ -1,0 +1,312 @@
+{
+  "A_free_text|10.1007/s10479-020-03640-6|1": {
+    "claim": "The provided SOURCE text does not contain any information about digital twin applications in supply chain resilience.",
+    "supported": true,
+    "reason": "The source text makes no mention of digital twin or related concepts."
+  },
+  "A_free_text|10.1007/s10479-020-03640-6|2": {
+    "claim": "The study is entirely focused on theorizing a viable supply chain (VSC) model that integrates agility, resilience, and sustainability.",
+    "supported": true,
+    "reason": "The abstract explicitly states the paper theorizes the VSC model, with viability spanning agility, resilience, and sustainability; no other focus is indicated."
+  },
+  "A_free_text|10.1007/s10479-020-03640-6|3": {
+    "claim": "Therefore, I cannot extract the requested facts on digital twin applications.",
+    "supported": false,
+    "reason": "The source does not mention digital twin applications or the extraction process."
+  },
+  "A_free_text|10.1007/s10479-020-03685-7|1": {
+    "claim": "The research question addresses the gap in understanding pandemic impacts on commercial supply chains, distinct from humanitarian logistics.",
+    "supported": true,
+    "reason": "The abstract explicitly identifies a research gap in pandemic impacts on commercial supply chains, distinct from extensively studied humanitarian logistics."
+  },
+  "A_free_text|10.1007/s10479-020-03685-7|2": {
+    "claim": "Employing a structured literature review, the study systematically collated and analyzed publications.",
+    "supported": true,
+    "reason": "The source states: 'guided by a structured literature review that collated a unique set of publications.'"
+  },
+  "A_free_text|10.1007/s10479-020-03685-7|3": {
+    "claim": "Key findings highlight that influenza was the most studied epidemic, and the primary focus was on optimizing resource allocation and distribution.",
+    "supported": true,
+    "reason": "The source states influenza was the most visible epidemic and optimization of resource allocation/distribution was the most popular topic."
+  },
+  "A_free_text|10.1007/s10479-020-03912-1|1": {
+    "claim": "The source paper does not address digital twin applications; it provides a broad literature review on supply chain disruptions and resilience.",
+    "supported": true,
+    "reason": "The abstract explicitly states the paper is a review on SC disruptions and resilience and mentions no digital twin applications."
+  },
+  "A_free_text|10.1007/s10479-020-03912-1|2": {
+    "claim": "The research question focuses on examining published studies in important journals on supply chain disruptions over the last 20 years, emphasizing recent developments.",
+    "supported": true,
+    "reason": "The abstract states the study examines literature in important journals on SC disruptions over the last 20 years, emphasizing latest developments."
+  },
+  "A_free_text|10.1007/s10479-020-03912-1|3": {
+    "claim": "The method involved a review process to identify and analyze significant studies, followed by content analysis to synthesize information.",
+    "supported": true,
+    "reason": "The source states: 'Based on a review process important studies have been identified and analyzed. The content analysis of these studies synthesized existing information...'"
+  },
+  "A_free_text|10.1007/s10479-021-03956-x|1": {
+    "claim": "The study investigates the direct and indirect effects of artificial intelligence (AI) on supply chain resilience (SCRes) and performance (SCP) under conditions of supply chain dynamism and uncertainty.",
+    "supported": true,
+    "reason": "The abstract states: 'investigates the direct and indirect effects of AI, SCRes, and SCP under a context of dynamism and uncertainty of the supply chain.'"
+  },
+  "A_free_text|10.1007/s10479-021-03956-x|2": {
+    "claim": "A framework grounded in organizational information processing theory was tested via structural equation modeling (SEM) using survey data from 279 firms across various sizes, sectors, and countries.",
+    "supported": true,
+    "reason": "Source states framework based on OIPT, evaluated via SEM with survey data from 279 firms of different sizes, sectors, and countries."
+  },
+  "A_free_text|10.1007/s10479-021-03956-x|3": {
+    "claim": "The findings reveal that AI directly improves SCP in the short term; however, to achieve sustained performance, firms should leverage AI’s information processing capabilities to first build SCRes.",
+    "supported": true,
+    "reason": "The abstract states: 'while AI has a direct impact on SCP in the short-term, it is recommended to exploit its information processing capabilities to build SCRes for long-lasting SCP.'"
+  },
+  "A_free_text|10.1007/s10479-022-04735-y|1": {
+    "claim": "This study investigates how digital technologies affect firm resilience during the COVID-19 pandemic, specifically examining the mediating roles of internal, customer, and supplier integration, and the moderating role of information complexity.",
+    "supported": true,
+    "reason": "The abstract states the study examines digital technologies' effect on firm resilience, with mediating roles of internal, customer, and supplier integration, and moderating role of information complexity."
+  },
+  "A_free_text|10.1007/s10479-022-04735-y|2": {
+    "claim": "Methodologically, it employs information processing theory as a framework and a large-scale survey of Chinese manufacturers.",
+    "supported": true,
+    "reason": "Abstract states study uses information processing theory lens and a large-scale survey of Chinese manufacturers."
+  },
+  "A_free_text|10.1007/s10479-022-04735-y|3": {
+    "claim": "The main findings reveal that supply chain integration mediates the relationship between digital technologies and firm resilience, with customer integration exhibiting a particularly significant mediation effect.",
+    "supported": true,
+    "reason": "The source states supply chain integration mediates the effect, with customer integration's mediation being particularly significant."
+  },
+  "A_free_text|10.1007/s10479-022-04765-6|1": {
+    "claim": "The paper addresses a clear research gap: although research on digital innovation, data analytics, and supply chain resilience has grown considerably, the lack of a comprehensive review left unclear which aspects have been studied and what future directions are most promising.",
+    "supported": true,
+    "reason": "The source states growth in research but lack of comprehensive review left unclear what aspects were investigated and future avenues, exactly matching the claim."
+  },
+  "A_free_text|10.1007/s10479-022-04765-6|2": {
+    "claim": "The authors integrated bibliometric analysis with a systematic review to examine 262 articles.",
+    "supported": true,
+    "reason": "The source states: 'Integrating bibliometric analysis with a systematic review approach, this paper offers the review of 262 articles'."
+  },
+  "A_free_text|10.1007/s10479-022-04765-6|3": {
+    "claim": "The analysis revealed critical research clusters, charted the evolution of research over time, traced knowledge trajectories, and evaluated methodological developments.",
+    "supported": true,
+    "reason": "The source states the analysis 'uncovers the critical research clusters, the evolution of research over time, knowledge trajectories and methodological development.'"
+  },
+  "A_free_text|10.1007/s10479-022-04785-2|1": {
+    "claim": "This research explores the joint implementation of Artificial Intelligence (AI) and Blockchain Technology (BCT) in supply chains, aiming to extend operational performance boundaries while fostering sustainable development and data monetisation.",
+    "supported": true,
+    "reason": "The source states: 'this research explores the joint implementation of AI and BCT... for extending operations performance boundaries and fostering sustainable development and data monetisation.'"
+  },
+  "A_free_text|10.1007/s10479-022-04785-2|2": {
+    "claim": "The method involved an empirical case study of the tuna fish supply chain in Thailand, where business processes and system-level interactions were mapped to understand material, data, and information flows that could be facilitated by AI and BCT.",
+    "supported": true,
+    "reason": "The source explicitly states the empirical study of the tuna fish supply chain and mapping of processes/interactions to understand flows facilitated by AI and BCT."
+  },
+  "A_free_text|10.1007/s10479-022-04785-2|3": {
+    "claim": "Based on this process mapping, a unified framework was proposed, capturing the key data elements required for digitally enabled food supply chains to drive value delivery.",
+    "supported": true,
+    "reason": "The source states: 'we proposed a unified framework that captures the key data elements...for driving value delivery.'"
+  },
+  "A_free_text|10.1007/s10669-020-09777-w|1": {
+    "claim": "A systematic literature review examined trends and applications of resilience analytics in supply chain modeling, motivated by the cascading failures exposed during the COVID‑19 pandemic.",
+    "supported": true,
+    "reason": "The title says 'systematic literature review' and abstract links COVID-19 pandemic's cascading failures to the need for resilience analytics."
+  },
+  "A_free_text|10.1007/s10669-020-09777-w|2": {
+    "claim": "The method involved identifying and analyzing relevant publications, with a surge from 47 papers in 2007–2016 to 94 in 2017–2019.",
+    "supported": true,
+    "reason": "Source explicitly notes the jump from 47 papers (2007–2016) to 94 (2017–2019) in their review process."
+  },
+  "A_free_text|10.1007/s10669-020-09777-w|3": {
+    "claim": "Main findings show that most models rely on specific disruption scenarios and rarely address “unknown unknowns.” Advanced approaches tend to isolate supply chain networks from transportation and command‑and‑control systems, and they often overlook trade‑offs between efficiency/leanness and flexibili",
+    "supported": true,
+    "reason": "The abstract states models rely on specific disruption scenarios, rarely address 'unknown unknowns,' often isolate supply chains from transportation/C2, and may not fully address efficiency-resilience trade-offs."
+  },
+  "A_free_text|10.1007/s40436-020-00302-5|1": {
+    "claim": "This review paper by He and Bai explores how digital twin technology can be integrated into sustainable intelligent manufacturing.",
+    "supported": true,
+    "reason": "The abstract states the study reviews digital twin and its application in intelligent manufacturing, discussing sustainability."
+  },
+  "A_free_text|10.1007/s40436-020-00302-5|2": {
+    "claim": "The research question centers on understanding the role of digital twins in enhancing intelligent manufacturing, with a focus on sustainability.",
+    "supported": false,
+    "reason": "The source describes reviewing technologies and discussing sustainability, not explicitly stating a research question centered on digital twins' role in enhancing manufacturing."
+  },
+  "A_free_text|10.1007/s40436-020-00302-5|3": {
+    "claim": "The method is a literature review that first analyzes intelligent manufacturing equipment, systems, and services, then discusses sustainability, and subsequently introduces digital twin applications across product design, manufacturing, and product service.",
+    "supported": false,
+    "reason": "The source does not mention digital twin applications specifically across product design, manufacturing, and product service."
+  },
+  "A_free_text|10.1007/s42524-021-0186-9|1": {
+    "claim": "This review article addresses how to create a smart supply chain that is complex and fragile by proposing a digital twin-driven supply chain (DTSC) as an innovative and integrated solution.",
+    "supported": false,
+    "reason": "The claim says the smart supply chain is complex and fragile, but the source states the existing supply chain is complex and fragile, motivating the smart supply chain."
+  },
+  "A_free_text|10.1007/s42524-021-0186-9|2": {
+    "claim": "The method combines background explanation of the digital twin concept, a demonstration of building a DTSC, discussion of three research opportunities, and a motivating case from JD.COM.",
+    "supported": true,
+    "reason": "The abstract explicitly lists all four components mentioned in the claim."
+  },
+  "A_free_text|10.1007/s42524-021-0186-9|3": {
+    "claim": "The main findings identify that a DTSC meets smart supply chain requirements of connectivity, visibility, agility, integration, and intelligence.",
+    "supported": true,
+    "reason": "The abstract states the DT concept satisfies these requirements, and DTSC is proposed as an integrated solution embodying that concept."
+  },
+  "B_schema|10.1007/s10479-020-03640-6|1": {
+    "claim": "The paper theorizes the viable supply chain (VSC) model, which integrates agility, resilience, and sustainability. Viability is defined as the ability to survive through structural redesign and performance replanning. The model features adaptable structural designs for supply-demand allocations and ",
+    "supported": true,
+    "reason": "All parts of the claim are explicitly stated in the abstract: theorization, viability definition, adaptable structures, component categories, framework, and resilience's central role."
+  },
+  "B_schema|10.1007/s10479-020-03685-7|1": {
+    "claim": "Influenza was the most visible epidemic outbreak reported; optimization of resource allocation and distribution was the most popular topic; a framework for operations and supply chain management amid COVID-19 spanning adaptation, digitalization, preparedness, recovery, ripple effect, and sustainabil",
+    "supported": true,
+    "reason": "All parts of the claim are explicitly stated in the abstract: influenza as most visible outbreak, optimization as most popular topic, framework with six perspectives, and open research questions."
+  },
+  "B_schema|10.1007/s10479-020-03912-1|1": {
+    "claim": "What is the existing literature on supply chain disruptions, including types, impact, resilience methods, recovery strategies, modeling approaches, and IT tools, and what are future research gaps?",
+    "supported": true,
+    "reason": "The abstract explicitly states the review synthesizes types, impact, resilience, recovery, modeling, IT tools, and identifies future research gaps."
+  },
+  "B_schema|10.1007/s10479-021-03956-x|1": {
+    "claim": "Investigates the direct and indirect effects of AI, supply chain resilience, and supply chain performance under supply chain dynamism and uncertainty",
+    "supported": true,
+    "reason": "The abstract explicitly states the study investigates these effects under supply chain dynamism and uncertainty."
+  },
+  "B_schema|10.1007/s10479-021-03956-x|2": {
+    "claim": "AI has a direct impact on supply chain performance in the short-term, but exploiting its information processing capabilities to build supply chain resilience is recommended for long-lasting performance",
+    "supported": true,
+    "reason": "The source explicitly states: 'AI has a direct impact on SCP in the short-term... exploit its information processing capabilities to build SCRes for long-lasting SCP.'"
+  },
+  "B_schema|10.1007/s10479-022-04735-y|1": {
+    "claim": "How do digital technologies affect firm resilience in the context of COVID-19, and what roles do supply chain integration and information complexity play?",
+    "supported": true,
+    "reason": "The abstract states the study examines digital technologies' effect on firm resilience, with supply chain integration as mediator and information complexity as moderator."
+  },
+  "B_schema|10.1007/s10479-022-04735-y|2": {
+    "claim": "Supply chain integration mediates the effect of digital technologies on firm resilience, with customer integration mediation being particularly significant. Digital technologies have a stronger impact on firm resilience when information complexity is high.",
+    "supported": true,
+    "reason": "The abstract explicitly states these findings: supply chain integration mediates the effect, customer integration mediation is significant, and digital technologies' impact is stronger when information complexity is high."
+  },
+  "B_schema|10.1007/s10479-022-04765-6|1": {
+    "claim": "What aspects of the subject of digital innovation, data analytics, and supply chain resilience have already been investigated and what are the avenues for impactful future research?",
+    "supported": true,
+    "reason": "The source explicitly states that it remains unclear what aspects have been investigated and what the future avenues are due to the absence of a comprehensive review."
+  },
+  "B_schema|10.1007/s10479-022-04765-6|2": {
+    "claim": "The analysis uncovers critical research clusters, the evolution of research over time, knowledge trajectories, and methodological development in the area.",
+    "supported": true,
+    "reason": "The abstract explicitly states that the analysis uncovers these exact elements."
+  },
+  "B_schema|10.1007/s10479-022-04785-2|1": {
+    "claim": "Explores the joint implementation of Artificial Intelligence (AI) and Blockchain Technology (BCT) in supply chains for extending operations performance boundaries and fostering sustainable development and data monetisation.",
+    "supported": true,
+    "reason": "The abstract states exactly this: 'explores the joint implementation... for extending operations performance boundaries and fostering sustainable development and data monetisation.'"
+  },
+  "B_schema|10.1007/s10479-022-04785-2|2": {
+    "claim": "The mapping results illustrate the central role of AI and BCT in digital supply chains' management; the associated sustainability and data monetisation impact depends on the parameters and objectives set by the involved system stakeholders. A unified framework capturing key data elements for AI and ",
+    "supported": true,
+    "reason": "The source contains the exact same statements about the mapping results and the proposed unified framework."
+  },
+  "B_schema|10.1007/s10669-020-09777-w|1": {
+    "claim": "Fast increase in relevant papers (94 in 2017-2019 vs 47 in 2007-2016); specific disruption scenarios used to develop and test models while uncertainty and 'unknown unknowns' remain rare; advanced models often exclude transportation and command and control networks, creating a gap; trade-offs of effi",
+    "supported": true,
+    "reason": "All points are explicitly stated in the abstract: the paper count, use of specific scenarios, rarity of unknown unknowns, exclusion of transportation/C2 networks, efficiency-resilience trade-offs, and need for comprehensive network resilience."
+  },
+  "B_schema|10.1007/s42524-021-0186-9|1": {
+    "claim": "How can a digital twin-driven supply chain be created as an innovative and integrated solution for the smart supply chain?",
+    "supported": true,
+    "reason": "Source states they 'demonstrate the method for building a DTSC by using the DT concept'."
+  },
+  "B_schema|10.1007/s42524-021-0186-9|2": {
+    "claim": "A DT-driven supply chain (DTSC) is proposed as an integrated solution for the smart supply chain. Three research opportunities are identified: supply chain modeling, real-time supply chain optimization, and data usage in supply chain collaboration. The JD.COM case demonstrates application of DTSC fo",
+    "supported": true,
+    "reason": "The abstract explicitly states all parts of the claim: DTSC as integrated solution, three opportunities, and JD.COM case for network reconfiguration during COVID-19."
+  },
+  "C_schema_span|10.1007/s10479-020-03640-6|1": {
+    "claim": "This paper theorizes a new notion—the viable supply chain (VSC), integrating agility, resilience, and sustainability perspectives.",
+    "supported": true,
+    "reason": "The abstract states the paper theorizes VSC and viability spans agility, resilience, and sustainability perspectives."
+  },
+  "C_schema_span|10.1007/s10479-020-03640-6|2": {
+    "claim": "The VSC model enables supply chains to adapt to positive changes and absorb negative disturbances, with resilience as the central perspective guaranteeing viability. The model aids in recovery and rebuilding after global crises such as the COVID-19 pandemic.",
+    "supported": true,
+    "reason": "The source explicitly states the VSC model enables adaptive reactions to positive changes and negative disturbances, with resilience as central to viability, and aids recovery after COVID-19."
+  },
+  "C_schema_span|10.1007/s10479-020-03685-7|1": {
+    "claim": "What is the state of research on the impacts of epidemic outbreaks on supply chains, particularly pandemic impacts in commercial SCs?",
+    "supported": true,
+    "reason": "The source states: 'there exists a research gap in understanding of pandemic impacts in commercial SCs' after noting extensive study of epidemic impacts in humanitarian logistics."
+  },
+  "C_schema_span|10.1007/s10479-020-03685-7|2": {
+    "claim": "Influenza was the most visible epidemic outbreak reported, and optimization of resource allocation and distribution was the most popular topic. A framework for operations and supply chain management during COVID-19 spanning adaptation, digitalization, preparedness, recovery, ripple effect, and susta",
+    "supported": true,
+    "reason": "The source explicitly states these findings: influenza as most visible outbreak, optimization of resource allocation as most popular topic, the six-perspective framework proposed, and open research questions teased out."
+  },
+  "C_schema_span|10.1007/s10479-020-03912-1|1": {
+    "claim": "What are the types of SC disruptions, their impact, resilience methods, and popular modeling approaches and IT tools?",
+    "supported": true,
+    "reason": "The abstract states the review synthesizes types of disruptions, impact, resilience methods, and examines modeling approaches and IT tools."
+  },
+  "C_schema_span|10.1007/s10479-020-03912-1|2": {
+    "claim": "The review identified popular modeling approaches and IT tools for resilience.",
+    "supported": true,
+    "reason": "The abstract explicitly states the review examines popular modeling approaches and IT tools that enhance resilience."
+  },
+  "C_schema_span|10.1007/s10479-021-03956-x|1": {
+    "claim": "The present study investigates the direct and indirect effects of AI, SCRes, and SCP under a context of dynamism and uncertainty of the supply chain.",
+    "supported": true,
+    "reason": "The abstract explicitly states: 'The present study investigates the direct and indirect effects of AI, SCRes, and SCP under a context of dynamism and uncertainty of the supply chain.'"
+  },
+  "C_schema_span|10.1007/s10479-021-03956-x|2": {
+    "claim": "Our findings suggest that while AI has a direct impact on SCP in the short-term, it is recommended to exploit its information processing capabilities to build SCRes for long-lasting SCP.",
+    "supported": true,
+    "reason": "The claim is a direct quote from the abstract of the source."
+  },
+  "C_schema_span|10.1007/s10479-022-04735-y|1": {
+    "claim": "This study aims to examine how digital technologies affect firm resilience in the context of COVID-19, specifically evaluating the mediating effect of supply chain integration and the moderating effect of information complexity.",
+    "supported": true,
+    "reason": "The abstract explicitly states the study examines digital technologies' effect on firm resilience, mediating role of supply chain integration, and moderating effect of information complexity."
+  },
+  "C_schema_span|10.1007/s10479-022-04735-y|2": {
+    "claim": "Supply chain integration plays a mediating role in the effect of digital technologies on firm resilience, with customer integration being particularly significant; digital technologies have a stronger impact on firm resilience when information complexity is high.",
+    "supported": true,
+    "reason": "The abstract directly states these findings, matching the claim verbatim."
+  },
+  "C_schema_span|10.1007/s10479-022-04765-6|1": {
+    "claim": "While the number of studies on the topic has been burgeoning, due to the absence of a comprehensive literature review, it remains unclear what aspects of the subject have already been investigated and what are the avenues for impactful future research.",
+    "supported": true,
+    "reason": "The claim is a direct quotation from the abstract."
+  },
+  "C_schema_span|10.1007/s10479-022-04765-6|2": {
+    "claim": "The analysis uncovers the critical research clusters, the evolution of research over time, knowledge trajectories and methodological development in the area. Our thorough analysis enriches contemporary knowledge on the subject by consolidating the dispersed literature on the significance of innovati",
+    "supported": true,
+    "reason": "The claim is a verbatim quote from the source abstract."
+  },
+  "C_schema_span|10.1007/s10479-022-04785-2|1": {
+    "claim": "This research explores the joint implementation of Artificial Intelligence (AI) and Blockchain Technology (BCT) in supply chains for extending operations performance boundaries and fostering sustainable development and data monetisation.",
+    "supported": true,
+    "reason": "The abstract verbatim states this as the research focus."
+  },
+  "C_schema_span|10.1007/s10479-022-04785-2|2": {
+    "claim": "The mapping results illustrate the central role of AI and BCT in digital supply chains' management. The associated sustainability and data monetisation impact depends on the parameters and objectives set by the involved system stakeholders. A unified framework captures the key data elements that nee",
+    "supported": true,
+    "reason": "The claim exactly reproduces sentences from the source abstract, explicitly describing the mapping results, dependency on stakeholders, and the unified framework."
+  },
+  "C_schema_span|10.1007/s40436-020-00302-5|1": {
+    "claim": "To fully understand the intelligent manufacturing that provides the digital twin, this study reviews both technologies and discusses the sustainability of intelligent manufacturing.",
+    "supported": true,
+    "reason": "The SOURCE text contains the exact same sentence in the abstract."
+  },
+  "C_schema_span|10.1007/s40436-020-00302-5|2": {
+    "claim": "Sustainable intelligent manufacturing based on a digital twin has advantages in practical applications.",
+    "supported": true,
+    "reason": "The source text directly states this claim."
+  },
+  "C_schema_span|10.1007/s42524-021-0186-9|1": {
+    "claim": "How to create and unlock the value of the smart supply chain?",
+    "supported": true,
+    "reason": "The source explicitly proposes a DT-driven supply chain as an innovative solution to create and unlock smart supply chain value."
+  },
+  "C_schema_span|10.1007/s42524-021-0186-9|2": {
+    "claim": "DTSC is proposed as an innovative and integrated solution for the smart supply chain. Three research opportunities: supply chain modeling, real-time supply chain optimization, and data usage in supply chain collaboration.",
+    "supported": true,
+    "reason": "The abstract states: 'propose creating a DT-driven supply chain (DTSC) as an innovative and integrated solution... discuss three research opportunities: supply chain modeling, real-time supply chain optimization, and data usage in supply chain collaboration.'"
+  }
+}

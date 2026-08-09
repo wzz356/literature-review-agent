@@ -1,0 +1,18 @@
+{
+  "paper_id": "10.1007/s10479-020-03912-1",
+  "raw": "{\n  \"research_question\": \"What is the existing literature on supply chain disruptions, including types, impact, resilience methods, recovery strategies, modeling approaches, and IT tools, and what are future research gaps?\",\n  \"method\": \"Literature review with content analysis of identified studies.\",\n  \"main_findings\": \"\",\n  \"limitations\": \"\"\n}",
+  "format_valid": true,
+  "fields": {
+    "research_question": "What is the existing literature on supply chain disruptions, including types, impact, resilience methods, recovery strategies, modeling approaches, and IT tools, and what are future research gaps?",
+    "method": "Literature review with content analysis of identified studies.",
+    "main_findings": "",
+    "limitations": ""
+  },
+  "fields_complete": 2,
+  "verbatim_rate": 0.0,
+  "span_total": 0,
+  "claims": [
+    "What is the existing literature on supply chain disruptions, including types, impact, resilience methods, recovery strategies, modeling approaches, and IT tools, and what are future research gaps?",
+    ""
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "paper_id": "10.1007/s10479-022-04765-6",
+  "raw": "{\n  \"research_question\": \"What aspects of the subject of digital innovation, data analytics, and supply chain resilience have already been investigated and what are the avenues for impactful future research?\",\n  \"method\": \"Bibliometric analysis integrated with a systematic review approach, analyzing 262 articles.\",\n  \"main_findings\": \"The analysis uncovers critical research clusters, the evolution of research over time, knowledge trajectories, and methodological development in the area.\",\n  \"limitations\": \"\"\n}",
+  "format_valid": true,
+  "fields": {
+    "research_question": "What aspects of the subject of digital innovation, data analytics, and supply chain resilience have already been investigated and what are the avenues for impactful future research?",
+    "method": "Bibliometric analysis integrated with a systematic review approach, analyzing 262 articles.",
+    "main_findings": "The analysis uncovers critical research clusters, the evolution of research over time, knowledge trajectories, and methodological development in the area.",
+    "limitations": ""
+  },
+  "fields_complete": 3,
+  "verbatim_rate": 0.0,
+  "span_total": 0,
+  "claims": [
+    "What aspects of the subject of digital innovation, data analytics, and supply chain resilience have already been investigated and what are the avenues for impactful future research?",
+    "The analysis uncovers critical research clusters, the evolution of research over time, knowledge trajectories, and methodological development in the area."
+  ]
+}

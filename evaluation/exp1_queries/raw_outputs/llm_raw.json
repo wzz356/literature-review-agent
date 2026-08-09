@@ -1,0 +1,39 @@
+{
+  "A_raw": "{\"queries\": [{\"query_id\": \"A1\", \"query\": \"\\\"digital twin\\\" AND \\\"supply chain\\\" AND resilience\", \"purpose\": \"Core intersection of digital twin, supply chain, resilience\"}, {\"query_id\": \"A2\", \"query\": \"\\\"digital twin\\\" AND (\\\"supply chain\\\" OR logistics) AND (resilience OR resilient OR disruption)\", \"purpose\": \"Broad coverage with synonyms for resilience\"}, {\"query_id\": \"A3\", \"query\": \"\\\"digital twin\\\" AND \\\"supply chain resilience\\\" AND (application OR framework OR \\\"case study\\\")\", \"purpose\": \"Focus on practical applications and case studies\"}, {\"query_id\": \"A4\", \"query\": \"\\\"digital twin\\\" AND \\\"supply chain\\\" AND (\\\"risk management\\\" OR resilience)\", \"purpose\": \"Combine risk management and resilience perspectives\"}, {\"query_id\": \"A5\", \"query\": \"\\\"digital twin\\\" AND \\\"supply network\\\" AND resilience\", \"purpose\": \"Alternative term supply network for broader retrieval\"}]}",
+  "B_raw": "{\n  \"queries\": [\n    {\n      \"query_id\": \"B1\",\n      \"query\": \"(digital twin OR digital twins) AND (supply chain) AND (resilience OR resiliency)\",\n      \"facet\": \"core technology & resilience\",\n      \"purpose\": \"Broad retrieval of digital twin and supply chain resilience literature\"\n    },\n    {\n      \"query_id\": \"B2\",\n      \"query\": \"(digital twin OR digital twins) AND (supply chain) AND (risk management OR risk mitigation)\",\n      \"facet\": \"core technology & risk outcome\",\n      \"purpose\": \"Broad coverage focusing on risk management aspects\"\n    },\n    {\n      \"query_id\": \"F1\",\n      \"query\": \"digital twin AND supply chain AND simulation AND resilience\",\n      \"facet\": \"technology, domain, method, resilience\",\n      \"purpose\": \"Studies using simulation methods for resilience\"\n    },\n    {\n      \"query_id\": \"F2\",\n      \"query\": \"digital twin AND logistics AND disruption recovery\",\n      \"facet\": \"technology, specific domain, resilience outcome\",\n      \"purpose\": \"Focus on logistics sub-domain and recovery from disruptions\"\n    },\n    {\n      \"query_id\": \"F3\",\n      \"query\": \"digital twin AND supply chain AND case study AND resilience\",\n      \"facet\": \"technology, domain, evaluation, resilience\",\n      \"purpose\": \"Empirical case studies evaluating digital twin for resilience\"\n    },\n    {\n      \"query_id\": \"F4\",\n      \"query\": \"digital twin AND supply chain AND predictive analytics AND risk\",\n      \"facet\": \"technology, domain, method, risk outcome\",\n      \"purpose\": \"Predictive analytics approaches to risk in digital twin contexts\"\n    },\n    {\n      \"query_id\": \"T1\",\n      \"query\": \"digital twin AND reinforcement learning AND supply chain resilience\",\n      \"facet\": \"method-specific: reinforcement learning\",\n      \"purpose\": \"Targeted retrieval of reinforcement learning methods for resilience\"\n    },\n    {\n      \"query_id\": \"T2\",\n      \"query\": \"digital twin AND supply chain resilience AND real-time decision support\",\n      \"facet\": \"evaluation setting: real-time decision support\",\n      \"purpose\": \"Studies on real-time decision-making enabled by digital twins\"\n    }\n  ]\n}",
+  "C_feedback_raw": "{\n  \"queries\": [\n    {\n      \"query_id\": \"C1\",\n      \"query\": \"(digital twin OR digital twins) AND (supply chain OR logistics OR supply network) AND (resilience OR resiliency OR disruption OR risk OR vulnerability)\",\n      \"facet\": \"general resilience synonyms and supply chain variants\",\n      \"purpose\": \"Loosen overly constrained queries by broadening resilience and supply chain terms\"\n    },\n    {\n      \"query_id\": \"C2\",\n      \"query\": \"(digital twin OR digital twins) AND supply chain AND (machine learning OR artificial intelligence OR reinforcement learning) AND (resilience OR risk OR disruption)\",\n      \"facet\": \"broader learning-based analytics for resilience\",\n      \"purpose\": \"Expand beyond reinforcement learning to capture ML/AI methods\"\n    },\n    {\n      \"query_id\": \"C3\",\n      \"query\": \"(digital twin OR digital twins OR digital shadow) AND supply chain AND (simulation OR modeling) AND (disruption OR resilience OR recovery)\",\n      \"facet\": \"simulation/modeling with digital shadow synonym\",\n      \"purpose\": \"Add digital shadow synonym and link simulation to recovery\"\n    }\n  ]\n}",
+  "B_hit_previews": [
+    {
+      "query": "(digital twin OR digital twins) AND (supply chain) AND (resilience OR resiliency)",
+      "hits_preview": 3
+    },
+    {
+      "query": "(digital twin OR digital twins) AND (supply chain) AND (risk management OR risk mitigation)",
+      "hits_preview": 3
+    },
+    {
+      "query": "digital twin AND supply chain AND simulation AND resilience",
+      "hits_preview": 3
+    },
+    {
+      "query": "digital twin AND logistics AND disruption recovery",
+      "hits_preview": 3
+    },
+    {
+      "query": "digital twin AND supply chain AND case study AND resilience",
+      "hits_preview": 3
+    },
+    {
+      "query": "digital twin AND supply chain AND predictive analytics AND risk",
+      "hits_preview": 3
+    },
+    {
+      "query": "digital twin AND reinforcement learning AND supply chain resilience",
+      "hits_preview": 3
+    },
+    {
+      "query": "digital twin AND supply chain resilience AND real-time decision support",
+      "hits_preview": 3
+    }
+  ]
+}

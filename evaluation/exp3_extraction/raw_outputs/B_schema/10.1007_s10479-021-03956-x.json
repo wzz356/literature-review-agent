@@ -1,0 +1,18 @@
+{
+  "paper_id": "10.1007/s10479-021-03956-x",
+  "raw": "{\n  \"research_question\": \"Investigates the direct and indirect effects of AI, supply chain resilience, and supply chain performance under supply chain dynamism and uncertainty\",\n  \"method\": \"Structural equation modeling (SEM) with survey data from 279 firms of varying sizes, sectors, and countries\",\n  \"main_findings\": \"AI has a direct impact on supply chain performance in the short-term, but exploiting its information processing capabilities to build supply chain resilience is recommended for long-lasting performance\",\n  \"limitations\": \"The study could be further extended using a longitudinal investigation to explore more facets of the phenomenon\"\n}",
+  "format_valid": true,
+  "fields": {
+    "research_question": "Investigates the direct and indirect effects of AI, supply chain resilience, and supply chain performance under supply chain dynamism and uncertainty",
+    "method": "Structural equation modeling (SEM) with survey data from 279 firms of varying sizes, sectors, and countries",
+    "main_findings": "AI has a direct impact on supply chain performance in the short-term, but exploiting its information processing capabilities to build supply chain resilience is recommended for long-lasting performance",
+    "limitations": "The study could be further extended using a longitudinal investigation to explore more facets of the phenomenon"
+  },
+  "fields_complete": 4,
+  "verbatim_rate": 0.0,
+  "span_total": 0,
+  "claims": [
+    "Investigates the direct and indirect effects of AI, supply chain resilience, and supply chain performance under supply chain dynamism and uncertainty",
+    "AI has a direct impact on supply chain performance in the short-term, but exploiting its information processing capabilities to build supply chain resilience is recommended for long-lasting performance"
+  ]
+}

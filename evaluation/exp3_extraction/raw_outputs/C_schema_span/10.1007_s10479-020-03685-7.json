@@ -1,0 +1,18 @@
+{
+  "paper_id": "10.1007/s10479-020-03685-7",
+  "raw": "{\n  \"research_question\": \"What is the state of research on the impacts of epidemic outbreaks on supply chains, particularly pandemic impacts in commercial SCs?\",\n  \"method\": \"structured literature review\",\n  \"main_findings\": \"Influenza was the most visible epidemic outbreak reported, and optimization of resource allocation and distribution was the most popular topic. A framework for operations and supply chain management during COVID-19 spanning adaptation, digitalization, preparedness, recovery, ripple effect, and sustainability was proposed. Open research questions were identified.\",\n  \"limitations\": \"\",\n  \"supporting_spans\": [\n    {\n      \"field\": \"research_question\",\n      \"text\": \"Humanitarian logistics literature has extensively studied epidemic impacts; however, there exists a research gap in understanding of pandemic impacts in commercial SCs.\"\n    },\n    {\n      \"field\": \"method\",\n      \"text\": \"To progress in this direction, we present a systematic analysis of the impacts of epidemic outbreaks on SCs guided by a structured literature review that collated a unique set of publications.\"\n    },\n    {\n      \"field\": \"main_findings\",\n      \"text\": \"The literature review findings suggest that influenza was the most visible epidemic outbreak reported, and that optimization of resource allocation and distribution emerged as the most popular topic.\"\n    },\n    {\n      \"field\": \"main_findings\",\n      \"text\": \"Most centrally, we propose a framework for operations and supply chain management at the times of COVID-19 pandemic spanning six perspectives, i.e., adaptation, digitalization, preparedness, recovery, ripple effect, and sustainability.\"\n    },\n    {\n      \"field\": \"main_findings\",\n      \"text\": \"Utilizing the outcomes of our analysis, we tease out a series of open research questions that would not be observed otherwise.\"\n    }\n  ]\n}",
+  "format_valid": true,
+  "fields": {
+    "research_question": "What is the state of research on the impacts of epidemic outbreaks on supply chains, particularly pandemic impacts in commercial SCs?",
+    "method": "structured literature review",
+    "main_findings": "Influenza was the most visible epidemic outbreak reported, and optimization of resource allocation and distribution was the most popular topic. A framework for operations and supply chain management during COVID-19 spanning adaptation, digitalization, preparedness, recovery, ripple effect, and sustainability was proposed. Open research questions were identified.",
+    "limitations": ""
+  },
+  "fields_complete": 3,
+  "verbatim_rate": 1.0,
+  "span_total": 5,
+  "claims": [
+    "What is the state of research on the impacts of epidemic outbreaks on supply chains, particularly pandemic impacts in commercial SCs?",
+    "Influenza was the most visible epidemic outbreak reported, and optimization of resource allocation and distribution was the most popular topic. A framework for operations and supply chain management during COVID-19 spanning adaptation, digitalization, preparedness, recovery, ripple effect, and sustainability was proposed. Open research questions were identified."
+  ]
+}

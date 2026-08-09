@@ -1,0 +1,10 @@
+{
+  "experiment": "exp2_screening",
+  "note": "Completed 2026-08-09 as the Gold Standard evaluation before the M4 experiment set was assembled.",
+  "variants": ["A_binary_phase1", "B_five_point_score", "C_ten_point_multidimensional"],
+  "sample_size": 36,
+  "human_labels": "outputs/phase2/screening_gold.csv (17 include / 13 exclude / 6 borderline)",
+  "metrics_file": "outputs/phase2/screening_strategy_metrics.json",
+  "borderline_policy": "reported separately; treated as non-include in binary metrics",
+  "labels_source": "human annotation by team member C; no model output used as ground truth"
+}
