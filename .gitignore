@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+outputs/*.json
+outputs/*.csv
+outputs/runs/*/pdf/
+outputs/phase2/pdf/
+dist/
+_run_*.ps1
+_*.log
+_*.EXITCODE
+_offline_baseline_smoke.*
+outputs/runs/_*
+outputs/runs/topic2_borderline_worksheet.json
