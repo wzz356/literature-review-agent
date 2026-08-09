@@ -11,6 +11,11 @@ Supported Markdown subset (everything the review writer emits):
   - bullet lists (``- ``) and numbered lists (``1. ``)
   - horizontal rules (``---``) are rendered as a thin separator paragraph
 
+The output is styled as an academic paper: A4 with 2.54 cm margins, Times New
+Roman 12 pt body (宋体 for CJK), 1.5 line spacing, justified paragraphs with
+first-line indent, black bold headings, hanging indents for reference lists,
+and centred page numbers in the footer.
+
 Usage:
     python export_review_docx.py <input.md> [-o OUTPUT.docx]
 
@@ -26,6 +31,10 @@ from pathlib import Path
 
 try:
     from docx import Document
+    from docx.enum.text import WD_ALIGN_PARAGRAPH
+    from docx.oxml import OxmlElement
+    from docx.oxml.ns import qn
+    from docx.shared import Cm, Pt, RGBColor
 except ImportError:  # pragma: no cover - friendly CLI failure
     sys.exit("python-docx is not installed; run: pip install python-docx")
 
@@ -54,6 +63,77 @@ def _add_inline(paragraph, text: str) -> None:
             paragraph.add_run(chunk[1:-1]).italic = True
         else:
             paragraph.add_run(chunk)
+
+
+_ASCII_FONT = "Times New Roman"
+_EAST_ASIA_FONT = "宋体"
+_BLACK = RGBColor(0, 0, 0)
+
+
+def _style_font(style, size_pt: float, bold: bool) -> None:
+    """Force a style to the academic font set (heading styles default to blue Calibri)."""
+    font = style.font
+    font.name = _ASCII_FONT
+    font.size = Pt(size_pt)
+    font.bold = bold
+    font.color.rgb = _BLACK
+    rpr = style.element.get_or_add_rPr()
+    rfonts = rpr.find(qn("w:rFonts"))
+    if rfonts is None:
+        rfonts = OxmlElement("w:rFonts")
+        rpr.append(rfonts)
+    rfonts.set(qn("w:ascii"), _ASCII_FONT)
+    rfonts.set(qn("w:hAnsi"), _ASCII_FONT)
+    rfonts.set(qn("w:eastAsia"), _EAST_ASIA_FONT)
+
+
+def _add_page_number(document) -> None:
+    """Centred PAGE field in the footer."""
+    footer_paragraph = document.sections[0].footer.paragraphs[0]
+    footer_paragraph.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    field = OxmlElement("w:fldSimple")
+    field.set(qn("w:instr"), "PAGE")
+    footer_paragraph._p.append(field)
+
+
+def apply_academic_style(document) -> None:
+    """Apply academic-paper formatting to every style the converter emits."""
+    section = document.sections[0]
+    section.page_width, section.page_height = Cm(21.0), Cm(29.7)  # A4
+    for side in ("top_margin", "bottom_margin", "left_margin", "right_margin"):
+        setattr(section, side, Cm(2.54))
+
+    normal = document.styles["Normal"]
+    _style_font(normal, 12, bold=False)
+    pf = normal.paragraph_format
+    pf.line_spacing = 1.5
+    pf.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+    pf.first_line_indent = Cm(0.74)  # two-character indent
+    pf.space_before, pf.space_after = Pt(0), Pt(0)
+
+    headings = {"Heading 1": (16, True), "Heading 2": (14, True),
+                "Heading 3": (12, True), "Heading 4": (12, True)}
+    for name, (size, bold) in headings.items():
+        style = document.styles[name]
+        _style_font(style, size, bold)
+        hpf = style.paragraph_format
+        hpf.first_line_indent = Cm(0)
+        hpf.space_before, hpf.space_after = Pt(12), Pt(6)
+        hpf.line_spacing = 1.5
+    # Level 1 is the review title: centred.
+    document.styles["Heading 1"].paragraph_format.alignment = WD_ALIGN_PARAGRAPH.CENTER
+
+    for name in ("List Bullet", "List Number"):
+        style = document.styles[name]
+        _style_font(style, 12, bold=False)
+        lpf = style.paragraph_format
+        lpf.line_spacing = 1.5
+        # Hanging indent so wrapped reference entries align after the marker.
+        lpf.left_indent = Cm(0.74)
+        lpf.first_line_indent = Cm(-0.74)
+        lpf.space_before, lpf.space_after = Pt(0), Pt(0)
+
+    _add_page_number(document)
 
 
 def markdown_to_docx(md_path: Path, docx_path: Path) -> Path:
@@ -91,6 +171,7 @@ def markdown_to_docx(md_path: Path, docx_path: Path) -> Path:
 
         _add_inline(document.add_paragraph(), line)
 
+    apply_academic_style(document)
     docx_path.parent.mkdir(parents=True, exist_ok=True)
     document.save(docx_path)
     return docx_path

@@ -232,6 +232,12 @@ pytest **26/26 复验通过**；git tag `final-submission-2026-08-20` 已创建
 - 配套：`python-docx>=1.1,<2.0` 入 requirements.txt；lock 干净 venv 重生成
   （47 包）；新增 `tests/test_docx_export.py` 3 项 → 全套 **29 项通过**；
   README 运行命令与输出文件表已更新；重打包并干净环境复验。
+- 格式升级（同日，应本人要求）：导出样式调整为学术论文格式——A4、四边距
+  2.54 cm、Times New Roman 12pt（中文宋体）、1.5 倍行距、两端对齐、首行
+  缩进 2 字符、标题黑色加粗（一级 16pt 居中/二级 14pt）、参考文献悬挂缩进、
+  页脚居中页码。两份 `review_v1.docx` 均已按此格式重新生成。
+- 注意事项：docx 被 Word 打开时会锁定文件，重新导出前需先关闭
+  （否则会报 PermissionError）。
 
 **配置现状**：LLM 后端 = DeepSeek `deepseek-v4-pro`（云端）；本地 Ollama
 qwen3:8b 保留为可回退后端（改 `.env` 的 `PHASE2_LLM_PROVIDER=ollama` 即可）；
