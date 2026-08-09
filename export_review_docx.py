@@ -16,6 +16,12 @@ Roman 12 pt body (宋体 for CJK), 1.5 line spacing, justified paragraphs with
 first-line indent, black bold headings, hanging indents for reference lists,
 and centred page numbers in the footer.
 
+Citations are renumbered for the Word version only: the internal ``[Pxxx]``
+traceability keys are mapped to sequential numeric citations ``[1]``, ``[2]``
+... following the order of the reference list (GB/T 7714 style); multi-key
+groups are sorted ascending. The Markdown source keeps its ``[Pxxx]`` keys so
+the citation audit remains reproducible.
+
 Usage:
     python export_review_docx.py <input.md> [-o OUTPUT.docx]
 
@@ -50,6 +56,42 @@ _CONTROL_RE = re.compile(r"[\x00-\x08\x0b-\x1f\x7f]")
 
 def _sanitize(text: str) -> str:
     return _CONTROL_RE.sub(" ", text)
+
+
+_PKEY_GROUP_RE = re.compile(r"\[((?:P\d{3})(?:\s*,\s*P\d{3})*)\]")
+_REF_ENTRY_RE = re.compile(r"^(\s*[-*]\s+)\[(P\d{3})\]")
+_PKEY_RE = re.compile(r"P\d{3}")
+
+
+def renumber_citations(text: str) -> str:
+    """Map internal [Pxxx] keys to sequential [n] citations for the Word export.
+
+    Numbering follows the order of entries in the reference list; keys absent
+    from the list fall back to order of first appearance in the text.
+    """
+    order: list[str] = []
+    for line in text.splitlines():
+        entry = _REF_ENTRY_RE.match(line)
+        if entry and entry.group(2) not in order:
+            order.append(entry.group(2))
+    if not order:
+        for group in _PKEY_GROUP_RE.finditer(text):
+            for key in _PKEY_RE.findall(group.group(1)):
+                if key not in order:
+                    order.append(key)
+    mapping = {key: index + 1 for index, key in enumerate(order)}
+
+    def replace_group(match: re.Match) -> str:
+        numbers = sorted(mapping[key] for key in _PKEY_RE.findall(match.group(1)) if key in mapping)
+        if not numbers:
+            return match.group(0)
+        return "[" + ", ".join(str(number) for number in numbers) + "]"
+
+    def replace_entry(match: re.Match) -> str:
+        return f"{match.group(1)}[{mapping[match.group(2)]}]"
+
+    lines = [_REF_ENTRY_RE.sub(replace_entry, line) for line in text.splitlines()]
+    return _PKEY_GROUP_RE.sub(replace_group, "\n".join(lines))
 
 
 def _add_inline(paragraph, text: str) -> None:
@@ -140,7 +182,7 @@ def markdown_to_docx(md_path: Path, docx_path: Path) -> Path:
     """Convert ``md_path`` to a Word document at ``docx_path``; return the path."""
     # Sanitize before splitlines: \x0b/\x0c are treated as line breaks by
     # str.splitlines() and would fragment paragraphs.
-    text = _sanitize(md_path.read_text(encoding="utf-8"))
+    text = renumber_citations(_sanitize(md_path.read_text(encoding="utf-8")))
     document = Document()
 
     for raw_line in text.splitlines():

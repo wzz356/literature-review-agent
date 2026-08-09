@@ -238,6 +238,11 @@ pytest **26/26 复验通过**；git tag `final-submission-2026-08-20` 已创建
   页脚居中页码。两份 `review_v1.docx` 均已按此格式重新生成。
 - 注意事项：docx 被 Word 打开时会锁定文件，重新导出前需先关闭
   （否则会报 PermissionError）。
+- 引用编号（同日，应本人要求）：Word 版按 GB/T 7714 顺序编码制将内部
+  追溯键 `[Pxxx]` 映射为数字引用 `[1]`–`[N]`（按参考文献表顺序，组合引用
+  升序排列，如 `[P020, P004]` → `[1, 3]`）。**Markdown 原件保留 P 键不动**
+  ——引用审计与证据追溯依赖该键，仅 Word 导出层做映射；未出现在参考文献表
+  中的键原样保留以暴露异常。测试增至 31 项。
 
 **配置现状**：LLM 后端 = DeepSeek `deepseek-v4-pro`（云端）；本地 Ollama
 qwen3:8b 保留为可回退后端（改 `.env` 的 `PHASE2_LLM_PROVIDER=ollama` 即可）；

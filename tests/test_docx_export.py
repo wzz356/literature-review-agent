@@ -36,7 +36,8 @@ def test_markdown_to_docx_structure(tmp_path: Path):
 
     assert by_style["Heading 1"] == ["Review title"]
     assert by_style["Heading 2"] == ["A theme"]
-    assert by_style["List Bullet"] == ["[P001] First reference entry.", "[P002] Second reference entry."]
+    # [Pxxx] keys are renumbered to [n] in reference-list order on export.
+    assert by_style["List Bullet"] == ["[1] First reference entry.", "[2] Second reference entry."]
     assert by_style["List Number"] == ["Numbered item one."]
 
     normal = document.paragraphs[2]
@@ -62,3 +63,31 @@ def test_cli_default_output_path(tmp_path: Path):
     md.write_text("# T\n\nBody.\n", encoding="utf-8")
     assert main([str(md)]) == 0
     assert (tmp_path / "review_v1.docx").is_file()
+
+
+def test_p_keys_renumbered_to_numeric_citations(tmp_path: Path):
+    from export_review_docx import renumber_citations
+
+    text = (
+        "# T\n\n"
+        "Claim one [P013]. Claim two [P020, P004]. Claim three [P013, P004].\n\n"
+        "## References\n\n"
+        "- [P004] Entry four.\n"
+        "- [P013] Entry thirteen.\n"
+        "- [P020] Entry twenty.\n"
+    )
+    out = renumber_citations(text)
+    assert "Claim one [2]." in out                      # P013 is the 2nd reference entry
+    assert "Claim two [1, 3]." in out                   # group sorted ascending
+    assert "Claim three [1, 2]." in out
+    assert "- [1] Entry four." in out                   # reference entries renumbered
+    assert "P013" not in out and "P020" not in out and "P004" not in out
+
+
+def test_unknown_p_key_left_untouched():
+    from export_review_docx import renumber_citations
+
+    text = "Body [P999].\n\n- [P001] Only entry.\n"
+    out = renumber_citations(text)
+    assert "[P999]" in out
+    assert "- [1] Only entry." in out
