@@ -28,6 +28,7 @@ Semantic Scholar 在该次运行中曾返回 HTTP 429 限流；OpenAlex 仍提�
 
 ```text
 phase2_cli.py                         # 唯一命令行入口
+export_review_docx.py                 # 综述 Markdown → Word 导出工具（C 增补）
 src/phase2/
   intake.py                            # 新主题检索式、双源初检、确定性筛选降级
   retrieval.py                         # OpenAlex 补检与元数据恢复
@@ -85,8 +86,8 @@ DEEPSEEK_MODEL=deepseek-v4-pro
 
 注意：DeepSeek 后端会将证据文本发送至云端，正式对比实验须在报告中披露后端差异；
 其推理模型的隐藏思维链计入 max_tokens，代码已对该后端放宽上限。OpenAI 仍是可选
-后端（`PHASE2_LLM_PROVIDER=openai` + `OPENAI_API_KEY`）。当前测试基线为 **26 项**
-（21 项原有 + 5 项鲁棒性场景）。
+后端（`PHASE2_LLM_PROVIDER=openai` + `OPENAI_API_KEY`）。当前测试基线为 **29 项**
+（21 项原有 + 5 项鲁棒性场景 + 3 项 Word 导出）。
 
 如果没有任何模型服务可用，不要中断演示准备；使用 `--offline-baseline`
 即可得到确定性、可审计的基线结果（跳过全部 LLM 调用，但文献检索仍需网络）。
@@ -223,8 +224,8 @@ Gold 表和指标 JSON 的摘录。
 - [x] 报告引用了实际产物和设计决策，而非未验证的功能声明。
   （`docs/技术报告.md`，引用 B1–B12 与各运行目录产物）
 - [x] 演示命令、依赖说明、离线降级方案和无密钥打包均已检查。
-  （干净 venv + requirements-lock.txt 安装后 26 项测试全部通过；`--offline-baseline` 实测；
-  最终 zip 12.2 MB / 341 文件，机器校验无 `.env`/密钥/PDF；git tag `final-submission-2026-08-20`）
+  （干净 venv + requirements-lock.txt 安装后 29 项测试全部通过；`--offline-baseline` 实测；
+  最终 zip 机器校验无 `.env`/密钥/PDF；git tag `final-submission-2026-08-20`）
 
 ## 9. 对照《逐日实施计划》的差距与收尾计划（人员 C，2026-08-09 增补）
 

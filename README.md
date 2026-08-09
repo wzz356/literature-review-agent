@@ -62,6 +62,9 @@ python phase2_cli.py --topic "your research topic" --run --offline-baseline
 # 调试快速运行（不补检）
 python phase2_cli.py --topic "your research topic" --run --max-refinement-rounds 0
 
+# 综述导出为 Word（生成 review_v1.docx，可用 -o 指定输出路径）
+python export_review_docx.py outputs/runs/<运行目录>/review_v1.md
+
 # 测试
 python -m pytest -q
 ```
@@ -78,6 +81,7 @@ python -m pytest -q
 | `themes.json` / `paper_theme_assignments.*` / `theme_synthesis.json` | 主题定义、归类与综合 |
 | `coverage_gaps.json` / `supplemental_*_round_*.*` | 缺口诊断与补检证据 |
 | `review_v1.md` / `references.bib` | 综述与参考文献 |
+| `review_v1.docx` | 综述的 Word 版本（由 `export_review_docx.py` 生成，供提交/编辑） |
 | `citation_audit.json` / `review_quality_audit.json` | 双重审计（pass=true 才可交付） |
 | `phase2_run_state.json` | 节点事件、错误与最终入选集 |
 

@@ -218,6 +218,21 @@ pytest **26/26 复验通过**；git tag `final-submission-2026-08-20` 已创建
   Prompt ✅ / 实验 ✅(evaluation/) / 双主题输出 ✅ / 报告 ✅ /
   压缩包可解压（干净环境复验）/ 命名规范 ✅
 
+### 10. 增补功能：综述导出 Word（2026-08-09，应本人要求）
+
+- 核查确认系统此前**无** md→docx 功能（源码无 docx/pandoc 引用）。
+- 新增 `export_review_docx.py`（根目录独立工具，不触碰核心节点）：基于
+  python-docx，支持 `#`–`####` 标题、`**粗体**`/`*斜体*`、无序/有序列表、
+  分隔线；默认输出同目录同名 `.docx`，可用 `-o` 指定。
+- 两个正式运行目录已生成 `review_v1.docx`（主题一：1×H1 + 8×H2 + 21 条参考
+  文献列表项；主题二：1×H1 + 6×H2 + 15 条）。
+- 过程修复：PDF 抽取证据带入的 XML 非法控制字符（\x0b/\x0c 等）会使
+  python-docx 抛 ValueError，且 \x0b/\x0c 会被 str.splitlines() 当换行
+  切碎段落——已在 splitlines 前统一清洗。
+- 配套：`python-docx>=1.1,<2.0` 入 requirements.txt；lock 干净 venv 重生成
+  （47 包）；新增 `tests/test_docx_export.py` 3 项 → 全套 **29 项通过**；
+  README 运行命令与输出文件表已更新；重打包并干净环境复验。
+
 **配置现状**：LLM 后端 = DeepSeek `deepseek-v4-pro`（云端）；本地 Ollama
 qwen3:8b 保留为可回退后端（改 `.env` 的 `PHASE2_LLM_PROVIDER=ollama` 即可）；
 `--offline-baseline` 仍为无模型兜底。

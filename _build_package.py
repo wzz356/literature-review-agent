@@ -54,7 +54,7 @@ def main():
         shutil.rmtree(PKG)
     PKG.mkdir(parents=True)
 
-    for name in ["README.md", "requirements.txt", "requirements-lock.txt", "phase2_cli.py", ".gitignore", ".env.example"]:
+    for name in ["README.md", "requirements.txt", "requirements-lock.txt", "phase2_cli.py", "export_review_docx.py", ".gitignore", ".env.example"]:
         shutil.copy2(ROOT / name, PKG / name)
     for name in ["src", "prompts", "tests", "docs", "evaluation"]:
         copy_tree(ROOT / name, PKG / name)
@@ -78,7 +78,7 @@ def main():
     manifest.write_text(
         "# 打包说明（人员 C 交付物）\n\n"
         "## 内容\n"
-        "- `src/` `prompts/` `tests/` `phase2_cli.py` `requirements.txt` `requirements-lock.txt`：系统源码与测试\n"
+        "- `src/` `prompts/` `tests/` `phase2_cli.py` `export_review_docx.py` `requirements.txt` `requirements-lock.txt`：系统源码与测试\n"
         "- `evaluation/`：M4 五项设计决策对比实验（配置/原始输出/指标/错误案例/结论五件套）\n"
         "- `docs/`：技术报告、答辩材料、实验记录、工作日志、设计决策等全部文档\n"
         "- `outputs/runs/20260808_151231_...`：主题一正式运行（数字孪生×供应链韧性，21 入选）\n"
@@ -90,9 +90,11 @@ def main():
         "## 演示命令\n"
         "```powershell\n"
         "pip install -r requirements.txt\n"
-        "pytest  # 21 项应全部通过\n"
+        "pytest  # 29 项应全部通过\n"
         "# 完整运行（需配置 LLM，见下）\n"
         "python phase2_cli.py --topic \"<主题>\" --run --max-refinement-rounds 2\n"
+        "# 综述导出 Word\n"
+        "python export_review_docx.py outputs/runs/<运行目录>/review_v1.md\n"
         "# 无模型降级演示（确定性基线，检索仍需网络）\n"
         "python phase2_cli.py --topic \"<主题>\" --run --offline-baseline\n"
         "# 直接查看产物：outputs/runs/<目录>/review_v1.md、citation_audit.json 等\n"
