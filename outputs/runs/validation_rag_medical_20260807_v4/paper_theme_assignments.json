@@ -1,0 +1,159 @@
+[
+  {
+    "paper_id": "10.1038/s41586-023-06291-2",
+    "primary_theme_id": "theme_clinical",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the recurring term 'clinical'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1038/s41591-024-03423-7",
+    "primary_theme_id": "theme_clinical",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the recurring term 'clinical'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.48550/arxiv.2312.10997",
+    "primary_theme_id": "theme_retrieval",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the recurring term 'retrieval'.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1056/aioa2300068",
+    "primary_theme_id": "theme_clinical",
+    "secondary_theme_ids": [
+      "theme_retrieval"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'clinical'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.18653/v1/2024.findings-acl.372",
+    "primary_theme_id": "theme_retrieval",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the recurring term 'retrieval'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1038/s41746-024-01091-y",
+    "primary_theme_id": "theme_retrieval",
+    "secondary_theme_ids": [
+      "theme_clinical",
+      "theme_healthcare"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'retrieval'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3389/frai.2024.1430984",
+    "primary_theme_id": "theme_review",
+    "secondary_theme_ids": [
+      "theme_retrieval",
+      "theme_healthcare",
+      "theme_clinical"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'review'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1371/journal.pdig.0000877",
+    "primary_theme_id": "theme_review",
+    "secondary_theme_ids": [
+      "theme_retrieval",
+      "theme_healthcare"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'review'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3390/medicina60030445",
+    "primary_theme_id": "theme_retrieval",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the recurring term 'retrieval'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1093/jamia/ocaf008",
+    "primary_theme_id": "theme_retrieval",
+    "secondary_theme_ids": [
+      "theme_clinical",
+      "theme_review"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'retrieval'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1038/s41746-025-01519-z",
+    "primary_theme_id": "theme_retrieval",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the recurring term 'retrieval'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1093/bioinformatics/btae238",
+    "primary_theme_id": "theme_retrieval",
+    "secondary_theme_ids": [
+      "theme_clinical"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'retrieval'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1038/s44401-024-00004-1",
+    "primary_theme_id": "theme_retrieval",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the recurring term 'retrieval'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1145/3696410.3714782",
+    "primary_theme_id": "theme_healthcare",
+    "secondary_theme_ids": [
+      "theme_retrieval"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'healthcare'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.48550/arxiv.2402.19473",
+    "primary_theme_id": "theme_retrieval",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the recurring term 'retrieval'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.18653/v1/2024.findings-acl.267",
+    "primary_theme_id": "theme_retrieval",
+    "secondary_theme_ids": [
+      "theme_healthcare"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'retrieval'.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.48550/arxiv.2009.13081",
+    "primary_theme_id": "theme_retrieval",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the recurring term 'retrieval'.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.3390/make6040116",
+    "primary_theme_id": "theme_retrieval",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the recurring term 'retrieval'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3390/ai6090226",
+    "primary_theme_id": "theme_retrieval",
+    "secondary_theme_ids": [
+      "theme_review",
+      "theme_healthcare"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'retrieval'.",
+    "confidence": "medium"
+  }
+]

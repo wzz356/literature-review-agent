@@ -1,0 +1,69 @@
+{
+  "topic": "digital twins and digital technologies for supply chain resilience",
+  "queries": [
+    {
+      "query_id": "IQ01",
+      "query": "digital twins and supply chain resilience",
+      "query_type": "broad",
+      "facet": "core concept",
+      "purpose": "Identify foundational literature on digital twins applied to supply chain resilience",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ02",
+      "query": "digital twin technology implementation in supply chain risk management",
+      "query_type": "focused",
+      "facet": "mechanisms or determinants",
+      "purpose": "Examine how digital twin technology addresses specific supply chain risks",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ03",
+      "query": "real-time data integration for supply chain resilience using digital twins",
+      "query_type": "targeted",
+      "facet": "methods",
+      "purpose": "Investigate technical approaches to real-time data integration in digital twin systems",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ04",
+      "query": "impact of digital twins on supply chain disruption recovery",
+      "query_type": "broad",
+      "facet": "outcomes",
+      "purpose": "Assess measurable outcomes of digital twins in mitigating supply chain disruptions",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ05",
+      "query": "digital twins in global supply chains versus regional supply chains",
+      "query_type": "focused",
+      "facet": "contexts",
+      "purpose": "Compare digital twin applications across global and regional supply chain contexts",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ06",
+      "query": "limitations of digital twin adoption in supply chain resilience",
+      "query_type": "targeted",
+      "facet": "limitations/governance",
+      "purpose": "Identify barriers to implementing digital twins for supply chain resilience",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ07",
+      "query": "recent advancements in digital twin technology for supply chain resilience",
+      "query_type": "broad",
+      "facet": "recent developments",
+      "purpose": "Capture the latest innovations in digital twin applications for supply chain resilience",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ08",
+      "query": "data interoperability challenges in digital twin supply chain systems",
+      "query_type": "focused",
+      "facet": "methods",
+      "purpose": "Address technical challenges in data integration across digital twin supply chain implementations",
+      "generator": "llm_structured"
+    }
+  ]
+}

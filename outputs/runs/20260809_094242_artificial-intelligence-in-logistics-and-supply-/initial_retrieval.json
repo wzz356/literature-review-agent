@@ -1,0 +1,1307 @@
+{
+  "topic": "artificial intelligence in logistics and supply chain management",
+  "queries": [
+    {
+      "query_id": "IQ01",
+      "query": "(\"artificial intelligence\" OR \"AI\") AND (\"supply chain\" OR logistics)",
+      "query_type": "broad",
+      "facet": "Core Concept",
+      "purpose": "Retrieve general literature on AI applications in supply chain and logistics.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ02",
+      "query": "(\"artificial intelligence\" OR \"machine learning\") AND (demand forecasting OR inventory management OR route optimization) AND (\"supply chain\" OR logistics)",
+      "query_type": "focused",
+      "facet": "Mechanisms",
+      "purpose": "Focus on AI-driven mechanisms in key SCM functions like forecasting and optimization.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ03",
+      "query": "(\"machine learning\" OR \"deep learning\" OR \"reinforcement learning\") AND (\"supply chain\" AND optimization)",
+      "query_type": "targeted",
+      "facet": "Methods",
+      "purpose": "Target papers employing specific AI methods for supply chain optimization.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ04",
+      "query": "(\"artificial intelligence\" AND (\"supply chain\" OR logistics)) AND (performance OR efficiency OR cost OR sustainability)",
+      "query_type": "targeted",
+      "facet": "Outcomes",
+      "purpose": "Capture studies measuring AI's impact on supply chain performance metrics.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ05",
+      "query": "(\"AI\" OR \"artificial intelligence\") AND (\"last-mile delivery\" OR \"warehouse automation\" OR \"cold chain\")",
+      "query_type": "focused",
+      "facet": "Contexts",
+      "purpose": "Focus on specific application contexts like last-mile delivery and warehouse automation.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ06",
+      "query": "(\"artificial intelligence\" AND (\"supply chain\" OR logistics)) AND (challenges OR barriers OR risks OR ethics OR bias OR governance)",
+      "query_type": "focused",
+      "facet": "Limitations & Governance",
+      "purpose": "Identify challenges, ethical concerns, and governance issues in AI adoption for SCM.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ07",
+      "query": "(\"digital twin\" OR \"generative AI\" OR \"autonomous vehicles\") AND (\"supply chain\" OR logistics)",
+      "query_type": "targeted",
+      "facet": "Recent Developments",
+      "purpose": "Capture cutting-edge AI technologies like digital twins and generative AI in supply chains.",
+      "generator": "llm_structured"
+    }
+  ],
+  "candidate_count": 36,
+  "statistics": {
+    "query_count": 7,
+    "raw_source_counts": {
+      "openalex": 66,
+      "semantic_scholar": 1
+    },
+    "deduplicated_candidate_count": 40,
+    "returned_candidate_count": 36
+  },
+  "query_errors": [
+    {
+      "source": "semantic_scholar",
+      "query_id": "IQ02",
+      "query": "(\"artificial intelligence\" OR \"machine learning\") AND (demand forecasting OR inventory management OR route optimization) AND (\"supply chain\" OR logistics)",
+      "message": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=%28%22artificial+intelligence%22+OR+%22machine+learning%22%29+AND+%28demand+forecasting+OR+inventory+management+OR+route+optimization%29+AND+%28%22supply+chain%22+OR+logistics%29&limit=10&fields=paperId%2Ctitle%2Cauthors%2Cyear%2Cabstract%2Cvenue%2CcitationCount%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source": "semantic_scholar",
+      "query_id": "IQ03",
+      "query": "(\"machine learning\" OR \"deep learning\" OR \"reinforcement learning\") AND (\"supply chain\" AND optimization)",
+      "message": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=%28%22machine+learning%22+OR+%22deep+learning%22+OR+%22reinforcement+learning%22%29+AND+%28%22supply+chain%22+AND+optimization%29&limit=10&fields=paperId%2Ctitle%2Cauthors%2Cyear%2Cabstract%2Cvenue%2CcitationCount%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "10.1016/j.ijinfomgt.2019.08.002",
+      "title": "Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy",
+      "authors": [
+        "Yogesh K. Dwivedi",
+        "Laurie Hughes",
+        "Elvira Ismagilova",
+        "Gert Aarts",
+        "Crispin Coombs",
+        "Tom Crick",
+        "Yanqing Duan",
+        "Rohita Dwivedi",
+        "John S. Edwards",
+        "Aled Eirug",
+        "Vassilis Galanos",
+        "P. Vigneswara Ilavarasan",
+        "Marijn Janssen",
+        "Paul Jones",
+        "Arpan Kumar Kar",
+        "Hatice Kizgin",
+        "Bianca Kronemann",
+        "Banita Lal",
+        "Biagio Lucini",
+        "Rony Medaglia",
+        "Kenneth Le Meunier‐FitzHugh",
+        "Leslie Caroline Le Meunier-FitzHugh",
+        "Santosh K. Misra",
+        "Emmanuel Mogaji",
+        "Sujeet Kumar Sharma",
+        "Jang Bahadur Singh",
+        "Vishnupriya Raghavan",
+        "Ramakrishnan Raman",
+        "Nripendra P. Rana",
+        "Spyridon Samothrakis",
+        "Jak Spencer",
+        "Kuttimani Tamilmani",
+        "Annie Tubadji",
+        "Paul Walton",
+        "Michael D. Williams"
+      ],
+      "year": 2019,
+      "abstract": "As far back as the industrial revolution, significant development in technical innovation has succeeded in transforming numerous manual tasks and processes that had been in existence for decades where humans had reached the limits of physical capacity. Artificial Intelligence (AI) offers this same transformative potential for the augmentation and potential replacement of human tasks and activities within a wide range of industrial, intellectual and social applications. The pace of change for this new AI technological age is staggering, with new breakthroughs in algorithmic machine learning and autonomous decision-making, engendering new opportunities for continued innovation. The impact of AI could be significant, with industries ranging from: finance , healthcare, manufacturing, retail, supply chain , logistics and utilities, all potentially disrupted by the onset of AI technologies. The study brings together the collective insight from a number of leading expert contributors to highlight the significant opportunities, realistic assessment of impact, challenges and potential research agenda posed by the rapid emergence of AI within a number of domains: business and management, government, public sector, and science and technology . This research offers significant and timely insight to AI technology and its impact on the future of industry and society in general, whilst recognising the societal and industrial influence on pace and direction of AI development.",
+      "venue": "International Journal of Information Management",
+      "doi": "10.1016/j.ijinfomgt.2019.08.002",
+      "url": "https://doi.org/10.1016/j.ijinfomgt.2019.08.002",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ04",
+        "IQ06",
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 4185,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S026840121930917X",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2969625533"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.agsy.2017.01.023",
+      "title": "Big Data in Smart Farming – A review",
+      "authors": [
+        "J. Wolfert",
+        "Lan Ge",
+        "C.N. Verdouw",
+        "M.J. Bogaardt"
+      ],
+      "year": 2017,
+      "abstract": "Smart Farming is a development that emphasizes the use of information and communication technology in the cyber-physical farm management cycle. New technologies such as the Internet of Things and Cloud Computing are expected to leverage this development and introduce more robots and artificial intelligence in farming. This is encompassed by the phenomenon of Big Data, massive volumes of data with a wide variety that can be captured, analysed and used for decision-making. This review aims to gain insight into the state-of-the-art of Big Data applications in Smart Farming and identify the related socio-economic challenges to be addressed. Following a structured approach, a conceptual framework for analysis was developed that can also be used for future studies on this topic. The review shows that the scope of Big Data applications in Smart Farming goes beyond primary production; it is influencing the entire food supply chain. Big data are being used to provide predictive insights in farming operations, drive real-time operational decisions, and redesign business processes for game-changing business models. Several authors therefore suggest that Big Data will cause major shifts in roles and power relations among different players in current food supply chain networks. The landscape of stakeholders exhibits an interesting game between powerful tech companies, venture capitalists and often small start-ups and new entrants. At the same time there are several public institutions that publish open data, under the condition that the privacy of persons must be guaranteed. The future of Smart Farming may unravel in a continuum of two extreme scenarios: 1) closed, proprietary systems in which the farmer is part of a highly integrated food supply chain or 2) open, collaborative systems in which the farmer and every other stakeholder in the chain network is flexible in choosing business partners as well for the technology as for the food production side. The further development of data and application infrastructures (platforms and standards) and their institutional embedment will play a crucial role in the battle between these scenarios. From a socio-economic perspective, the authors propose to give research priority to organizational issues concerning governance issues and suitable business models for data sharing in different supply chain scenarios.",
+      "venue": "Agricultural Systems",
+      "doi": "10.1016/j.agsy.2017.01.023",
+      "url": "https://doi.org/10.1016/j.agsy.2017.01.023",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 3136,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S0308521X16303754/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2587466508"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1186/s12909-023-04698-z",
+      "title": "Revolutionizing healthcare: the role of artificial intelligence in clinical practice",
+      "authors": [
+        "Shuroug A. Alowais",
+        "Sahar S. Alghamdi",
+        "Nada Alsuhebany",
+        "Tariq Alqahtani",
+        "Abdulrahman Alshaya",
+        "Sumaya N. Almohareb",
+        "Atheer Aldairem",
+        "Mohammed Alrashed",
+        "Khalid Bin Saleh",
+        "Hisham A. Badreldin",
+        "Majed S. Al Yami",
+        "Shmeylan Al Harbi",
+        "Abdulkareem Albekairy"
+      ],
+      "year": 2023,
+      "abstract": "INTRODUCTION: Healthcare systems are complex and challenging for all stakeholders, but artificial intelligence (AI) has transformed various fields, including healthcare, with the potential to improve patient care and quality of life. Rapid AI advancements can revolutionize healthcare by integrating it into clinical practice. Reporting AI's role in clinical practice is crucial for successful implementation by equipping healthcare providers with essential knowledge and tools. RESEARCH SIGNIFICANCE: This review article provides a comprehensive and up-to-date overview of the current state of AI in clinical practice, including its potential applications in disease diagnosis, treatment recommendations, and patient engagement. It also discusses the associated challenges, covering ethical and legal considerations and the need for human expertise. By doing so, it enhances understanding of AI's significance in healthcare and supports healthcare organizations in effectively adopting AI technologies. MATERIALS AND METHODS: The current investigation analyzed the use of AI in the healthcare system with a comprehensive review of relevant indexed literature, such as PubMed/Medline, Scopus, and EMBASE, with no time constraints but limited to articles published in English. The focused question explores the impact of applying AI in healthcare settings and the potential outcomes of this application. RESULTS: Integrating AI into healthcare holds excellent potential for improving disease diagnosis, treatment selection, and clinical laboratory testing. AI tools can leverage large datasets and identify patterns to surpass human performance in several healthcare aspects. AI offers increased accuracy, reduced costs, and time savings while minimizing human errors. It can revolutionize personalized medicine, optimize medication dosages, enhance population health management, establish guidelines, provide virtual health assistants, support mental health care, improve patient education, and influence patient-physician trust. CONCLUSION: AI can be used to diagnose diseases, develop personalized treatment plans, and assist clinicians with decision-making. Rather than simply automating tasks, AI is about developing technologies that can enhance patient care across healthcare settings. However, challenges related to data privacy, bias, and the need for human expertise must be addressed for the responsible and effective implementation of AI in healthcare.",
+      "venue": "BMC Medical Education",
+      "doi": "10.1186/s12909-023-04698-z",
+      "url": "https://doi.org/10.1186/s12909-023-04698-z",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ02",
+        "IQ04",
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 2941,
+        "oa_pdf_url": "https://bmcmededuc.biomedcentral.com/counter/pdf/10.1186/s12909-023-04698-z",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4386958277"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1109/access.2020.2998358",
+      "title": "Digital Twin: Enabling Technologies, Challenges and Open Research",
+      "authors": [
+        "Aidan Fuller",
+        "Zhong Fan",
+        "Charles Day",
+        "Chris Barlow"
+      ],
+      "year": 2020,
+      "abstract": "Digital Twin technology is an emerging concept that has become the centre of attention for industry and, in more recent years, academia. The advancements in industry 4.0 concepts have facilitated its growth, particularly in the manufacturing industry. The Digital Twin is defined extensively but is best described as the effortless integration of data between a physical and virtual machine in either direction. The challenges, applications, and enabling technologies for Artificial Intelligence, Internet of Things (IoT) and Digital Twins are presented. A review of publications relating to Digital Twins is performed, producing a categorical review of recent papers. The review has categorised them by research areas: manufacturing, healthcare and smart cities, discussing a range of papers that reflect these areas and the current state of research. The paper provides an assessment of the enabling technologies, challenges and open research for Digital Twins.",
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2020.2998358",
+      "url": "https://doi.org/10.1109/access.2020.2998358",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 2629,
+        "oa_pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/8948470/09103025.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2982936646"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.cirpj.2020.02.002",
+      "title": "Characterising the Digital Twin: A systematic literature review",
+      "authors": [
+        "David Jones",
+        "Chris Snider",
+        "Aydin Nassehi",
+        "Jason Yon",
+        "Ben Hicks"
+      ],
+      "year": 2020,
+      "abstract": "While there has been a recent growth of interest in the Digital Twin, a variety of definitions employed across industry and academia remain. There is a need to consolidate research such to maintain a common understanding of the topic and ensure future research efforts are to be based on solid foundations. Through a systematic literature review and a thematic analysis of 92 Digital Twin publications from the last ten years, this paper provides a characterisation of the Digital Twin, identification of gaps in knowledge, and required areas of future research. In characterising the Digital Twin, the state of the concept, key terminology, and associated processes are identified, discussed, and consolidated to produce 13 characteristics (Physical Entity/Twin; Virtual Entity/Twin; Physical Environment; Virtual Environment; State; Realisation; Metrology; Twinning; Twinning Rate; Physical-to-Virtual Connection/Twinning; Virtual-to-Physical Connection/Twinning; Physical Processes; and Virtual Processes) and a complete framework of the Digital Twin and its process of operation. Following this characterisation, seven knowledge gaps and topics for future research focus are identified: Perceived Benefits; Digital Twin across the Product Life-Cycle; Use-Cases; Technical Implementations; Levels of Fidelity; Data Ownership; and Integration between Virtual Entities; each of which are required to realise the Digital Twin.",
+      "venue": "CIRP journal of manufacturing science and technology",
+      "doi": "10.1016/j.cirpj.2020.02.002",
+      "url": "https://doi.org/10.1016/j.cirpj.2020.02.002",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 2235,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S1755581720300110/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3012041784"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.ejor.2014.07.012",
+      "title": "Reverse logistics and closed-loop supply chain: A comprehensive review to explore the future",
+      "authors": [
+        "Kannan Govindan",
+        "Hamed Soleimani",
+        "Devika Kannan"
+      ],
+      "year": 2014,
+      "abstract": "Based on environmental, legal, social, and economic factors, reverse logistics and closed-loop supply chain issues have attracted attention among both academia and practitioners. This attention is evident by the vast number of publications in scientific journals which have been published in recent years. Hence, a comprehensive literature review of recent and state-of-the-art papers is vital to draw a framework of the past, and to shed light on future directions. The aim of this paper is to review recently published papers in reverse logistic and closed-loop supply chain in scientific journals. A total of 382 papers published between January 2007 and March 2013 are selected and reviewed. The papers are then analyzed and categorized to construct a useful foundation of past research. Finally, gaps in the literature are identified to clarify and to suggest future research opportunities.",
+      "venue": "European Journal of Operational Research",
+      "doi": "10.1016/j.ejor.2014.07.012",
+      "url": "https://doi.org/10.1016/j.ejor.2014.07.012",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ02",
+        "IQ04",
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1926,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S0377221714005633/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2020833085"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1109/access.2020.2970143",
+      "title": "Digital Twin: Values, Challenges and Enablers From a Modeling Perspective",
+      "authors": [
+        "Adil Rasheed",
+        "Omer San",
+        "Trond Kvamsdal"
+      ],
+      "year": 2020,
+      "abstract": "Digital twin can be defined as a virtual representation of a physical asset enabled through data and simulators for real-time prediction, optimization, monitoring, controlling, and improved decision making. Recent advances in computational pipelines, multiphysics solvers, artificial intelligence, big data cybernetics, data processing and management tools bring the promise of digital twins and their impact on society closer to reality. Digital twinning is now an important and emerging trend in many applications. Also referred to as a computational megamodel, device shadow, mirrored system, avatar or a synchronized virtual prototype, there can be no doubt that a digital twin plays a transformative role not only in how we design and operate cyber-physical intelligent systems, but also in how we advance the modularity of multi-disciplinary systems to tackle fundamental barriers not addressed by the current, evolutionary modeling practices. In this work, we review the recent status of methodologies and techniques related to the construction of digital twins mostly from a modeling perspective. Our aim is to provide a detailed coverage of the current challenges and enabling technologies along with recommendations and reflections for various stakeholders.",
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2020.2970143",
+      "url": "https://doi.org/10.1109/access.2020.2970143",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1783,
+        "oa_pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/8948470/08972429.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3003667836"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1007/s11023-020-09517-8",
+      "title": "The Ethics of AI Ethics: An Evaluation of Guidelines",
+      "authors": [
+        "Thilo Hagendorff"
+      ],
+      "year": 2020,
+      "abstract": "Abstract Current advances in research, development and application of artificial intelligence (AI) systems have yielded a far-reaching discourse on AI ethics. In consequence, a number of ethics guidelines have been released in recent years. These guidelines comprise normative principles and recommendations aimed to harness the “disruptive” potentials of new AI technologies. Designed as a semi-systematic evaluation, this paper analyzes and compares 22 guidelines, highlighting overlaps but also omissions. As a result, I give a detailed overview of the field of AI ethics. Finally, I also examine to what extent the respective ethical principles and values are implemented in the practice of research, development and application of AI systems—and how the effectiveness in the demands of AI ethics can be improved.",
+      "venue": "Minds and Machines",
+      "doi": "10.1007/s11023-020-09517-8",
+      "url": "https://doi.org/10.1007/s11023-020-09517-8",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1684,
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s11023-020-09517-8.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3003385079"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1007/s11747-020-00749-9",
+      "title": "A strategic framework for artificial intelligence in marketing",
+      "authors": [
+        "Ming‐Hui Huang",
+        "Roland T. Rust"
+      ],
+      "year": 2020,
+      "abstract": "Abstract The authors develop a three-stage framework for strategic marketing planning, incorporating multiple artificial intelligence (AI) benefits: mechanical AI for automating repetitive marketing functions and activities, thinking AI for processing data to arrive at decisions, and feeling AI for analyzing interactions and human emotions. This framework lays out the ways that AI can be used for marketing research, strategy (segmentation, targeting, and positioning, STP), and actions. At the marketing research stage, mechanical AI can be used for data collection, thinking AI for market analysis, and feeling AI for customer understanding. At the marketing strategy (STP) stage, mechanical AI can be used for segmentation (segment recognition), thinking AI for targeting (segment recommendation), and feeling AI for positioning (segment resonance). At the marketing action stage, mechanical AI can be used for standardization, thinking AI for personalization, and feeling AI for relationalization. We apply this framework to various areas of marketing, organized by marketing 4Ps/4Cs, to illustrate the strategic use of AI.",
+      "venue": "Journal of the Academy of Marketing Science",
+      "doi": "10.1007/s11747-020-00749-9",
+      "url": "https://doi.org/10.1007/s11747-020-00749-9",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1670,
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s11747-020-00749-9.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3094793347"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1080/09537287.2020.1768450",
+      "title": "A digital supply chain twin for managing the disruption risks and resilience in the era of Industry 4.0",
+      "authors": [
+        "Dmitry Ivanov",
+        "Alexandre Dolgui"
+      ],
+      "year": 2020,
+      "abstract": "We theorize a notion of a digital supply chain (SC) twin – a computerized model that represents network states for any given moment in real time. We explore the conditions surrounding the design and implementation of the digital twins when managing disruption risks in SCs. The combination of model-based and data-driven approaches allows uncovering the interrelations of risk data, disruption modeling, and performance assessment. The SC shocks and adaptations amid the COVID-19 pandemic along with post-pandemic recoveries provide indisputable evidences for the urgent needs of digital twins for mapping supply networks and ensuring visibility. The results of this study contribute to the research and practice of SC risk management by enhancing predictive and reactive decisions to utilize the advantages of SC visualization, historical disruption data analysis, and real-time disruption data and ensure end-to-end visibility and business continuity in global companies.",
+      "venue": "Production Planning & Control",
+      "doi": "10.1080/09537287.2020.1768450",
+      "url": "https://doi.org/10.1080/09537287.2020.1768450",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1631,
+        "oa_pdf_url": null,
+        "source_ids": {
+          "openalex": "https://openalex.org/w3026226282"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.promfg.2017.07.198",
+      "title": "A Review of the Roles of Digital Twin in CPS-based Production Systems",
+      "authors": [
+        "Elisa Negri",
+        "Luca Fumagalli",
+        "Marco Macchi"
+      ],
+      "year": 2017,
+      "abstract": "The Digital Twin (DT) is one of the main concepts associated to the Industry 4.0 wave. This term is more and more used in industry and research initiatives; however, the scientific literature does not provide a unique definition of this concept. The paper aims at analyzing the definitions of the DT concept in scientific literature, retracing it from the initial conceptualization in the aerospace field, to the most recent interpretations in the manufacturing domain and more specifically in Industry 4.0 and smart manufacturing research. DT provides virtual representations of systems along their lifecycle. Optimizations and decisions making would then rely on the same data that are updated in real-time with the physical system, through synchronization enabled by sensors. The paper also proposes the definition of DT for Industry 4.0 manufacturing, elaborated by the European H2020 project MAYA, as a contribution to the research discussion about DT concept.",
+      "venue": "Procedia Manufacturing",
+      "doi": "10.1016/j.promfg.2017.07.198",
+      "url": "https://doi.org/10.1016/j.promfg.2017.07.198",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1579,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S2351978917304067/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2755214325"
+        }
+      }
+    },
+    {
+      "paper_id": "10.38124/ijisrt/ijisrt24may207",
+      "title": "Revolutionizing Supply Chain Management: Real-time Data Processing and Concurrency",
+      "authors": [
+        "Suwarna Shukla",
+        "Prabhneet Singh"
+      ],
+      "year": 2024,
+      "abstract": "In the contemporary business landscape, effective supply chain management (SCM) is paramount for organizations seeking to thrive amidst evolving market dynamics and heightened customer expectations. This research paper presents a pioneering approach to SCM that harnesses cutting-edge technologies, namely Kafka and Akka, to revolutionize data integration and decision-making processes. By leveraging Kafka as a robust distributed event streaming platform and Akka as a versatile toolkit for developing concurrent and distributed applications, our system facilitates seamless communication and coordination across diverse nodes within the supply chain network. This paper elucidates the intricacies of the proposed architecture, detailing the implementation methodology and performance evaluation metrics. Through a comprehensive examination, we demonstrate how our solution enhances supply chain visibility, fosters operational agility, and enables real-time responsiveness to market fluctuations and customer demands. Moreover, practical use cases exemplify the transformative impact of our approach on inventory management optimization, order fulfillment efficiency, and logistics optimization. Furthermore, we delve into the challenges encountered during implementation and deployment, offering insights into potential mitigative strategies. Finally, we outline avenues for future research, exploring emerging trends and opportunities in the realm of SCM empowered by Kafka and Akka technologies.",
+      "venue": "International Journal of Innovative Science and Research Technology (IJISRT)",
+      "doi": "10.38124/ijisrt/ijisrt24may207",
+      "url": "https://doi.org/10.38124/ijisrt/ijisrt24may207",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02",
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1322,
+        "oa_pdf_url": "https://www.ijisrt.com/assets/upload/files/IJISRT24MAY207.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4396831394"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1080/21693277.2016.1192517",
+      "title": "Machine learning in manufacturing: advantages, challenges, and applications",
+      "authors": [
+        "Thorsten Wuest",
+        "D. R. Weimer",
+        "Christopher Irgens",
+        "Klaus‐Dieter Thoben"
+      ],
+      "year": 2016,
+      "abstract": "The nature of manufacturing systems faces ever more complex, dynamic and at times even chaotic behaviors. In order to being able to satisfy the demand for high-quality products in an efficient manner, it is essential to utilize all means available. One area, which saw fast pace developments in terms of not only promising results but also usability, is machine learning. Promising an answer to many of the old and new challenges of manufacturing, machine learning is widely discussed by researchers and practitioners alike. However, the field is very broad and even confusing which presents a challenge and a barrier hindering wide application. Here, this paper contributes in presenting an overview of available machine learning techniques and structuring this rather complicated area. A special focus is laid on the potential benefit, and examples of successful applications in a manufacturing environment.",
+      "venue": "Production & Manufacturing Research",
+      "doi": "10.1080/21693277.2016.1192517",
+      "url": "https://doi.org/10.1080/21693277.2016.1192517",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1274,
+        "oa_pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/21693277.2016.1192517?needAccess=true",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2464234006"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.autcon.2020.103179",
+      "title": "Towards a semantic Construction Digital Twin: Directions for future research",
+      "authors": [
+        "Calin Boje",
+        "Annie Guerriero",
+        "S Kubicki",
+        "Yacine Rezgui"
+      ],
+      "year": 2020,
+      "abstract": "As the Architecture, Engineering and Construction sector is embracing the digital age, the processes involved in the design, construction and operation of built assets are more and more influenced by technologies dealing with value-added monitoring of data from sensor networks, management of this data in secure and resilient storage systems underpinned by semantic models, as well as the simulation and optimisation of engineering systems. Aside from enhancing the efficiency of the value chain, such information-intensive models and associated technologies play a decisive role in minimising the lifecycle impacts of our buildings. While Building Information Modelling provides procedures, technologies and data schemas enabling a standardised semantic representation of building components and systems, the concept of a Digital Twin conveys a more holistic socio-technical and process-oriented characterisation of the complex artefacts involved by leveraging the synchronicity of the cyber-physical bi-directional data flows. Moreover, BIM lacks semantic completeness in areas such as control systems, including sensor networks, social systems, and urban artefacts beyond the scope of buildings, thus requiring a holistic, scalable semantic approach that factors in dynamic data at different levels. The paper reviews the multi-faceted applications of BIM during the construction stage and highlights limits and requirements, paving the way to the concept of a Construction Digital Twin. A definition of such a concept is then given, described in terms of underpinning research themes, while elaborating on areas for future research.",
+      "venue": "Automation in Construction",
+      "doi": "10.1016/j.autcon.2020.103179",
+      "url": "https://doi.org/10.1016/j.autcon.2020.103179",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1221,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S0926580519314785/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3013120860"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1109/access.2020.2992341",
+      "title": "A Comprehensive Review of the COVID-19 Pandemic and the Role of IoT, Drones, AI, Blockchain, and 5G in Managing its Impact",
+      "authors": [
+        "Vinay Chamola",
+        "Vikas Hassija",
+        "Vatsal Gupta",
+        "Mohsen Guizani"
+      ],
+      "year": 2020,
+      "abstract": "The unprecedented outbreak of the 2019 novel coronavirus, termed as COVID-19 by the World Health Organization (WHO), has placed numerous governments around the world in a precarious position. The impact of the COVID-19 outbreak, earlier witnessed by the citizens of China alone, has now become a matter of grave concern for virtually every country in the world. The scarcity of resources to endure the COVID-19 outbreak combined with the fear of overburdened healthcare systems has forced a majority of these countries into a state of partial or complete lockdown. The number of laboratory-confirmed coronavirus cases has been increasing at an alarming rate throughout the world, with reportedly more than 3 million confirmed cases as of 30 April 2020. Adding to these woes, numerous false reports, misinformation, and unsolicited fears in regards to coronavirus, are being circulated regularly since the outbreak of the COVID-19. In response to such acts, we draw on various reliable sources to present a detailed review of all the major aspects associated with the COVID-19 pandemic. In addition to the direct health implications associated with the outbreak of COVID-19, this study highlights its impact on the global economy. In drawing things to a close, we explore the use of technologies such as the Internet of Things (IoT), Unmanned Aerial Vehicles (UAVs), blockchain, Artificial Intelligence (AI), and 5G, among others, to help mitigate the impact of COVID-19 outbreak.",
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2020.2992341",
+      "url": "https://doi.org/10.1109/access.2020.2992341",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1126,
+        "oa_pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/8948470/09086010.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3023617420"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.cogr.2023.04.001",
+      "title": "Artificial intelligence, machine learning and deep learning in advanced robotics, a review",
+      "authors": [
+        "Mohsen Soori",
+        "Behrooz Arezoo",
+        "Roza Dastres"
+      ],
+      "year": 2023,
+      "abstract": "Artificial Intelligence (AI), Machine Learning (ML), and Deep Learning (DL) have revolutionized the field of advanced robotics in recent years. AI, ML, and DL are transforming the field of advanced robotics, making robots more intelligent, efficient, and adaptable to complex tasks and environments. Some of the applications of AI, ML, and DL in advanced robotics include autonomous navigation, object recognition and manipulation, natural language processing, and predictive maintenance. These technologies are also being used in the development of collaborative robots (cobots) that can work alongside humans and adapt to changing environments and tasks. The AI, ML, and DL can be used in advanced transportation systems in order to provide safety, efficiency, and convenience to the passengers and transportation companies . Also, the AI, ML, and DL are playing a critical role in the advancement of manufacturing assembly robots, enabling them to work more efficiently, safely, and intelligently. Furthermore, they have a wide range of applications in aviation management, helping airlines to improve efficiency, reduce costs, and improve customer satisfaction. Moreover, the AI, ML, and DL can help taxi companies in order to provide better, more efficient, and safer services to customers. The research presents an overview of current developments in AI, ML, and DL in advanced robotics systems and discusses various applications of the systems in robot modification. Further research works regarding the applications of AI, ML, and DL in advanced robotics systems are also suggested in order to fill the gaps between the existing studies and published papers. By reviewing the applications of AI, ML, and DL in advanced robotics systems, it is possible to investigate and modify the performances of advanced robots in various applications in order to enhance productivity in advanced robotic industries.",
+      "venue": "Cognitive Robotics",
+      "doi": "10.1016/j.cogr.2023.04.001",
+      "url": "https://doi.org/10.1016/j.cogr.2023.04.001",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02",
+        "IQ03",
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1069,
+        "oa_pdf_url": null,
+        "source_ids": {
+          "openalex": "https://openalex.org/w4362663195"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/asi4020036",
+      "title": "Digital Twin: Origin to Future",
+      "authors": [
+        "Maulshree Singh",
+        "Evert Fuenmayor",
+        "Eoin P. Hinchy",
+        "Yuansong Qiao",
+        "Niall Murray",
+        "Declan M. Devine"
+      ],
+      "year": 2021,
+      "abstract": "Digital Twin (DT) refers to the virtual copy or model of any physical entity (physical twin) both of which are interconnected via exchange of data in real time. Conceptually, a DT mimics the state of its physical twin in real time and vice versa. Application of DT includes real-time monitoring, designing/planning, optimization, maintenance, remote access, etc. Its implementation is expected to grow exponentially in the coming decades. The advent of Industry 4.0 has brought complex industrial systems that are more autonomous, smart, and highly interconnected. These systems generate considerable amounts of data useful for several applications such as improving performance, predictive maintenance, training, etc. A sudden influx in the number of publications related to ‘Digital Twin’ has led to confusion between different terminologies related to the digitalization of industries. Another problem that has arisen due to the growing popularity of DT is a lack of consensus on the description of DT as well as so many different types of DT, which adds to the confusion. This paper intends to consolidate the different types of DT and different definitions of DT throughout the literature for easy identification of DT from the rest of the complimentary terms such as ‘product avatar’, ‘digital thread’, ‘digital model’, and ‘digital shadow’. The paper looks at the concept of DT since its inception to its predicted future to realize the value it can bring to certain sectors. Understanding the characteristics and types of DT while weighing its pros and cons is essential for any researcher, business, or sector before investing in the technology.",
+      "venue": "Applied System Innovation",
+      "doi": "10.3390/asi4020036",
+      "url": "https://doi.org/10.3390/asi4020036",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 977,
+        "oa_pdf_url": "https://www.mdpi.com/2571-5577/4/2/36/pdf?version=1622015323",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3164800436"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1080/00207543.2018.1530476",
+      "title": "Supply chain risk management and artificial intelligence: state of the art and future research directions",
+      "authors": [
+        "George Baryannis",
+        "Sahar Validi",
+        "Samir Dani",
+        "Grigoris Antoniou"
+      ],
+      "year": 2018,
+      "abstract": "Supply chain risk management (SCRM) encompasses a wide variety of strategies aiming to identify, assess, mitigate and monitor unexpected events or conditions which might have an impact, mostly adverse, on any part of a supply chain. SCRM strategies often depend on rapid and adaptive decision-making based on potentially large, multidimensional data sources. These characteristics make SCRM a suitable application area for artificial intelligence (AI) techniques. The aim of this paper is to provide a comprehensive review of supply chain literature that addresses problems relevant to SCRM using approaches that fall within the AI spectrum. To that end, an investigation is conducted on the various definitions and classifications of supply chain risk and related notions such as uncertainty. Then, a mapping study is performed to categorise existing literature according to the AI methodology used, ranging from mathematical programming to Machine Learning and Big Data Analytics, and the specific SCRM task they address (identification, assessment or response). Finally, a comprehensive analysis of each category is provided to identify missing aspects and unexplored areas and propose directions for future research at the confluence of SCRM and AI.",
+      "venue": "International Journal of Production Research",
+      "doi": "10.1080/00207543.2018.1530476",
+      "url": "https://pure.hud.ac.uk/en/publications/dc5e9493-d5b6-404f-b574-40328fdf51d3",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ02",
+        "IQ03",
+        "IQ04",
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 958,
+        "oa_pdf_url": "https://pure.hud.ac.uk/ws/files/14514165/2018_IJPR.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2893740026"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.jobe.2021.103299",
+      "title": "Artificial intelligence in the construction industry: A review of present status, opportunities and future challenges",
+      "authors": [
+        "Sofiat Abioye",
+        "Lukumon O. Oyedele",
+        "Lukman Akanbi",
+        "Anuoluwapo Ajayi",
+        "Juan Manuel Dávila Delgado",
+        "Muhammad Bilal",
+        "Olúgbénga O. Akinadé",
+        "Ashraf Ahmed"
+      ],
+      "year": 2021,
+      "abstract": "The growth of the construction industry is severely limited by the myriad complex challenges it faces such as cost and time overruns, health and safety, productivity and labour shortages. Also, construction industry is one the least digitized industries in the world, which has made it difficult for it to tackle the problems it currently faces. An advanced digital technology, Artificial Intelligence (AI), is currently revolutionising industries such as manufacturing, retail, and telecommunications. The subfields of AI such as machine learning, knowledge-based systems, computer vision, robotics and optimisation have successfully been applied in other industries to achieve increased profitability, efficiency, safety and security. While acknowledging the benefits of AI applications, numerous challenges which are relevant to AI still exist in the construction industry. This study aims to unravel AI applications, examine AI techniques being used and identify opportunites and challenges for AI applications in the construction industry. A critical review of available literature on AI applications in the construction industry such as activity monitoring, risk management, resource and waste optimisation was conducted. Furthermore, the opportunities and challenges of AI applications in construction were identified and presented in this study. This study provides insights into key AI applications as it applies to construction-specific challenges, as well as the pathway to realise the acrueable benefits of AI in the construction industry.",
+      "venue": "Journal of Building Engineering",
+      "doi": "10.1016/j.jobe.2021.103299",
+      "url": "https://doi.org/10.1016/j.jobe.2021.103299",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 950,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S2352710221011578/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3203241482"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.autcon.2022.104440",
+      "title": "Artificial intelligence and smart vision for building and construction 4.0: Machine and deep learning methods and applications",
+      "authors": [
+        "Shanaka Kristombu Baduge",
+        "Sadeep Thilakarathna",
+        "Jude Shalitha Perera",
+        "Mehrdad Arashpour",
+        "P. Sharafi",
+        "Bertrand Teodosio",
+        "Ankit Shringi",
+        "Priyan Mendis"
+      ],
+      "year": 2022,
+      "abstract": "This article presents a state-of-the-art review of the applications of Artificial Intelligence (AI), Machine Learning (ML), and Deep Learning (DL) in building and construction industry 4.0 in the facets of architectural design and visualization; material design and optimization; structural design and analysis; offsite manufacturing and automation; construction management, progress monitoring, and safety; smart operation, building management and health monitoring; and durability, life cycle analysis, and circular economy. This paper presents a unique perspective on applications of AI/DL/ML in these domains for the complete building lifecycle, from conceptual stage, design stage, construction stage, operational and maintenance stage until the end of life. Furthermore, data collection strategies using smart vision and sensors, data cleaning methods (post-processing), data storage for developing these models are discussed, and the challenges in model development and strategies to overcome these challenges are elaborated. Future trends in these domains and possible research avenues are also presented.",
+      "venue": "Automation in Construction",
+      "doi": "10.1016/j.autcon.2022.104440",
+      "url": "https://doi.org/10.1016/j.autcon.2022.104440",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 948,
+        "oa_pdf_url": "https://ars.els-cdn.com/content/image/1-s2.0-S0926580522003132-ga1_lrg.jpg",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4283392904"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.jbusres.2020.09.009",
+      "title": "Artificial intelligence in supply chain management: A systematic literature review",
+      "authors": [
+        "Reza Toorajipour",
+        "Vahid Sohrabpour",
+        "Ali Nazarpour",
+        "Pejvak Oghazi",
+        "Maria Fischl"
+      ],
+      "year": 2020,
+      "abstract": "This paper seeks to identify the contributions of artificial intelligence (AI) to supply chain management (SCM) through a systematic review of the existing literature. To address the current scientific gap of AI in SCM, this study aimed to determine the current and potential AI techniques that can enhance both the study and practice of SCM. Gaps in the literature that need to be addressed through scientific research were also identified. More specifically, the following four aspects were covered: (1) the most prevalent AI techniques in SCM; (2) the potential AI techniques for employment in SCM; (3) the current AI-improved SCM subfields; and (4) the subfields that have high potential to be enhanced by AI. A specific set of inclusion and exclusion criteria are used to identify and examine papers from four SCM fields: logistics, marketing, supply chain and production. This paper provides insights through systematic analysis and synthesis.",
+      "venue": "Journal of Business Research",
+      "doi": "10.1016/j.jbusres.2020.09.009",
+      "url": "https://doi.org/10.1016/j.jbusres.2020.09.009",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ02",
+        "IQ03",
+        "IQ04",
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 940,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S014829632030583X/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3089252064"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1139/er-2020-0019",
+      "title": "A review of machine learning applications in wildfire science and management",
+      "authors": [
+        "Piyush Jain",
+        "Sean C.P. Coogan",
+        "Sriram Ganapathi Subramanian",
+        "Mark Crowley",
+        "Steve Taylor",
+        "Mike D. Flannigan"
+      ],
+      "year": 2020,
+      "abstract": "Artificial intelligence has been applied in wildfire science and management since the 1990s, with early applications including neural networks and expert systems. Since then, the field has rapidly progressed congruently with the wide adoption of machine learning (ML) methods in the environmental sciences. Here, we present a scoping review of ML applications in wildfire science and management. Our overall objective is to improve awareness of ML methods among wildfire researchers and managers, as well as illustrate the diverse and challenging range of problems in wildfire science available to ML data scientists. To that end, we first present an overview of popular ML approaches used in wildfire science to date and then review the use of ML in wildfire science as broadly categorized into six problem domains, including (i) fuels characterization, fire detection, and mapping; (ii) fire weather and climate change; (iii) fire occurrence, susceptibility, and risk; (iv) fire behavior prediction; (v) fire effects; and (vi) fire management. Furthermore, we discuss the advantages and limitations of various ML approaches relating to data size, computational requirements, generalizability, and interpretability, as well as identify opportunities for future advances in the science and management of wildfires within a data science context. In total, to the end of 2019, we identified 300 relevant publications in which the most frequently used ML methods across problem domains included random forests, MaxEnt, artificial neural networks, decision trees, support vector machines, and genetic algorithms. As such, there exists opportunities to apply more current ML methods — including deep learning and agent-based learning — in the wildfire sciences, especially in instances involving very large multivariate datasets. We must recognize, however, that despite the ability of ML models to learn on their own, expertise in wildfire science is necessary to ensure realistic modelling of fire processes across multiple scales, while the complexity of some ML methods such as deep learning requires a dedicated and sophisticated knowledge of their application. Finally, we stress that the wildfire research and management communities play an active role in providing relevant, high-quality, and freely available wildfire data for use by practitioners of ML methods.",
+      "venue": "Environmental Reviews",
+      "doi": "10.1139/er-2020-0019",
+      "url": "https://doi.org/10.1139/er-2020-0019",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 733,
+        "oa_pdf_url": null,
+        "source_ids": {
+          "openalex": "https://openalex.org/w3008626511"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1017/dce.2020.16",
+      "title": "Construction with digital twin information systems",
+      "authors": [
+        "Rafael Sacks",
+        "Ioannis Brilakis",
+        "Ergo Pikas",
+        "Haiyan Xie",
+        "Mark Girolami"
+      ],
+      "year": 2020,
+      "abstract": "Abstract The concept of a “digital twin” as a model for data-driven management and control of physical systems has emerged over the past decade in the domains of manufacturing, production, and operations. In the context of buildings and civil infrastructure, the notion of a digital twin remains ill-defined, with little or no consensus among researchers and practitioners of the ways in which digital twin processes and data-centric technologies can support design and construction. This paper builds on existing concepts of Building Information Modeling (BIM), lean project production systems, automated data acquisition from construction sites and supply chains, and artificial intelligence to formulate a mode of construction that applies digital twin information systems to achieve closed loop control systems. It contributes a set of four core information and control concepts for digital twin construction (DTC), which define the dimensions of the conceptual space for the information used in DTC workflows. Working from the core concepts, we propose a DTC information system workflow—including information stores, information processing functions, and monitoring technologies—according to three concentric control workflow cycles. DTC should be viewed as a comprehensive mode of construction that prioritizes closing the control loops rather than an extension of BIM tools integrated with sensing and monitoring technologies.",
+      "venue": "Data-Centric Engineering",
+      "doi": "10.1017/dce.2020.16",
+      "url": "https://doi.org/10.1017/dce.2020.16",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 571,
+        "oa_pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C88A0AE68BBA09517D7534B9DBE24FEF/S2632673620000167a.pdf/div-class-title-construction-with-digital-twin-information-systems-div.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3107782157"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1515/nanoph-2019-0474",
+      "title": "Deep learning enabled inverse design in nanophotonics",
+      "authors": [
+        "Sunae So",
+        "Trevon Badloe",
+        "Jaebum Noh",
+        "Junsuk Rho",
+        "Jorge Bravo‐Abad"
+      ],
+      "year": 2020,
+      "abstract": "Abstract Deep learning has become the dominant approach in artificial intelligence to solve complex data‐driven problems. Originally applied almost exclusively in computer‐science areas such as image analysis and nature language processing, deep learning has rapidly entered a wide variety of scientific fields including physics, chemistry and material science. Very recently, deep neural networks have been introduced in the field of nanophotonics as a powerful way of obtaining the nonlinear mapping between the topology and composition of arbitrary nanophotonic structures and their associated functional properties. In this paper, we have discussed the recent progress in the application of deep learning to the inverse design of nanophotonic devices, mainly focusing on the three existing learning paradigms of supervised‐, unsupervised‐, and reinforcement learning. Deep learning forward modelling i.e. how artificial intelligence learns how to solve Maxwell’s equations, is also discussed, along with an outlook of this rapidly evolving research area.",
+      "venue": "Nanophotonics",
+      "doi": "10.1515/nanoph-2019-0474",
+      "url": "https://doi.org/10.1515/nanoph-2019-0474",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 550,
+        "oa_pdf_url": "https://www.degruyter.com/document/doi/10.1515/nanoph-2019-0474/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3008967825"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1108/ijlm-02-2021-0094",
+      "title": "Artificial intelligence for supply chain resilience: learning from Covid-19",
+      "authors": [
+        "Sachin Modgil",
+        "Rohit Kumar Singh",
+        "Claire Hannibal"
+      ],
+      "year": 2021,
+      "abstract": "Purpose Many supply chains have faced disruption during Covid-19. Artificial intelligence (AI) is one mechanism that can be used to improve supply chain resilience by developing business continuity capabilities. This study examines how firms employ AI and consider the opportunities for AI to enhance supply chain resilience by developing visibility, risk, sourcing and distribution capabilities. Design/methodology/approach The authors have gathered rich data by conducting semistructured interviews with 35 experts from the e-commerce supply chain. The authors have adopted a systematic approach of coding using open, axial and selective methods to map and identify the themes that represent the critical elements of AI-enabled supply chain resilience. Findings The results of the study highlight the emergence of five critical areas where AI can contribute to enhanced supply chain resilience; (1) transparency, (2) ensuring last-mile delivery, (3) offering personalized solutions to both upstream and downstream supply chain stakeholders, (4) minimizing the impact of disruption and (5) facilitating an agile procurement strategy. Research limitations/implications The study offers interesting implications for bridging the theory–practice gap by drawing on contemporary empirical data to demonstrate how enhancing dynamic capabilities via AI technologies further strengthens supply chain resilience. The study also offers suggestions for utilizing the findings and proposes a framework to strengthen supply chain resilience through AI. Originality/value The study presents the dynamic capabilities for supply chain resilience through the employment of AI. AI can contribute to readying supply chains to reduce their risk of disruption through enhanced resilience.",
+      "venue": "The International Journal of Logistics Management",
+      "doi": "10.1108/ijlm-02-2021-0094",
+      "url": "https://doi.org/10.1108/ijlm-02-2021-0094",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 544,
+        "oa_pdf_url": "https://researchonline.ljmu.ac.uk/id/eprint/15291/3/Artificial%20intelligence%20for%20supply%20chain%20resilience%20%20Learning%20from%20Covid-19.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3185283549"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1080/13675560902736537",
+      "title": "Artificial intelligence in supply chain management: theory and applications",
+      "authors": [
+        "Hokey Min"
+      ],
+      "year": 2009,
+      "abstract": "Artificial intelligence (AI) was introduced to develop and create “thinking machines” that are capable of mimicking, learning, and replacing human intelligence. Since the late 1970s, AI has shown great promise in improving human decision-making processes and the subsequent productivity in various business endeavors due to its ability to recognise business patterns, learn business phenomena, seek information, and analyse data intelligently. Despite its widespread acceptance as a decision-aid tool, AI has seen limited application in supply chain management (SCM). To fully exploit the potential benefits of AI for SCM, this paper explores various sub-fields of AI that are most suitable for solving practical problems relevant to SCM. In so doing, this paper reviews the past record of success in AI applications to SCM and identifies the most fruitful areas of SCM in which to apply AI.",
+      "venue": "International Journal of Logistics Research and Applications",
+      "doi": "10.1080/13675560902736537",
+      "url": "https://doi.org/10.1080/13675560902736537",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 540,
+        "oa_pdf_url": null,
+        "source_ids": {
+          "openalex": "https://openalex.org/w2117871237"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1080/09537287.2021.1882690",
+      "title": "Artificial intelligence in operations management and supply chain management: an exploratory case study",
+      "authors": [
+        "Petri Helo",
+        "Yuqiuge Hao"
+      ],
+      "year": 2021,
+      "abstract": "With the development and evolution of information technology, competition has become more and more intensive on a global scale. Many companies have forecast that the future of operation and supply chain management (SCM) may change dramatically, from planning, scheduling, optimisation, to transportation, with the presence of artificial intelligence (AI). People will be more and more interested in machine learning, AI, and other intelligent technologies, in terms of SCM. Within this context, this particular research study provides an overview of the concept of AI and SCM. It then focuses on timely and critical analysis of AI-driven supply chain research and applications. In this exploratory research, the emerging AI-based business models of different case companies are analysed. Their relevant AI solutions and related values to companies are also evaluated. As a result, this research identifies several areas of value creation for the application of AI in the supply chain. It also proposes an approach to designing business models for AI supply chain applications.",
+      "venue": "Production Planning & Control",
+      "doi": "10.1080/09537287.2021.1882690",
+      "url": "https://doi.org/10.1080/09537287.2021.1882690",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 506,
+        "oa_pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/09537287.2021.1882690?needAccess=true",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3142712062"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1111/jbl.12364",
+      "title": "Artificial intelligence in logistics and supply chain management: A primer and roadmap for research",
+      "authors": [
+        "R. Glenn Richey",
+        "Soumyadeb Chowdhury",
+        "Beth Davis‐Sramek",
+        "Mihalis Giannakis",
+        "Yogesh K. Dwivedi"
+      ],
+      "year": 2023,
+      "abstract": "Abstract The dawn of generative artificial intelligence (AI) has the potential to transform logistics and supply chain management radically. However, this promising innovation is met with a scholarly discourse grappling with an interplay between the promising capabilities and potential drawbacks. This conversation frequently includes dystopian forecasts of mass unemployment and detrimental repercussions concerning academic research integrity. Despite the current hype, existing research exploring the intersection between AI and the logistics and supply chain management (L&amp;SCM) sector remains limited. Therefore, this editorial seeks to fill this void, synthesizing the potential applications of AI within the L&amp;SCM domain alongside an analysis of the implementation challenges. In doing so, we propose a robust research framework as a primer and roadmap for future research. This will give researchers and organizations comprehensive insights and strategies to navigate the complex yet promising landscape of AI integration within the L&amp;SCM domain.",
+      "venue": "Journal of Business Logistics",
+      "doi": "10.1111/jbl.12364",
+      "url": "https://doi.org/10.1111/jbl.12364",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ02",
+        "IQ04",
+        "IQ05",
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 418,
+        "oa_pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jbl.12364",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4387163553"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/su16219145",
+      "title": "Artificial Intelligence in Logistics Optimization with Sustainable Criteria: A Review",
+      "authors": [
+        "Wenwen Chen",
+        "Yangchongyi Men",
+        "Noelia Fuster",
+        "Celia Osorio",
+        "Ángel A. Juan"
+      ],
+      "year": 2024,
+      "abstract": "In recent years, the integration of artificial intelligence (AI) into logistics optimization has gained significant attention, particularly concerning sustainability criteria. This article provides an overview of the diverse AI models and algorithms employed in logistics optimization, with a focus on sustainable practices. The discussion covers several techniques, including generative models, machine learning methods, metaheuristic algorithms, and their synergistic combinations with traditional optimization and simulation methods. By employing AI capabilities, logistics stakeholders can enhance decision-making processes, optimize resource utilization, and minimize environmental impacts. Moreover, this paper identifies and analyzes prominent challenges within sustainable logistics, such as reducing carbon emissions, minimizing waste generation, and optimizing transportation routes while considering ecological factors. Furthermore, the paper explores emerging trends in AI-driven logistics optimization, such as the integration of real-time data analytics, blockchain technology, and autonomous systems, which hold immense potential for enhancing efficiency and sustainability. Finally, the paper outlines future research directions, emphasizing the need for further exploration of hybrid AI approaches, robust optimization frameworks, and scalable solutions that accommodate dynamic and uncertain logistics environments.",
+      "venue": "Sustainability",
+      "doi": "10.3390/su16219145",
+      "url": "https://doi.org/10.3390/su16219145",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 208,
+        "oa_pdf_url": "https://www.mdpi.com/2071-1050/16/21/9145/pdf?version=1729584422",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4403651750"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/app11135909",
+      "title": "Digital Twin for Supply Chain Coordination in Modular Construction",
+      "authors": [
+        "Dongmin Lee",
+        "Sang Hyun Lee"
+      ],
+      "year": 2021,
+      "abstract": "Over the past decades, the construction industry has been attracted to modular construction because of its benefits for reduced project scheduling and costs. However, schedule deviation risks in the logistics process of modular construction can derail its benefits and thus interfere with its widespread application. To address this issue, we aim to develop a digital twin framework for real-time logistics simulation, which can predict potential logistics risks and accurate module arrival time. The digital twin, a virtual replica of the physical module, updates its virtual asset based on building information modeling (BIM) in near real-time using internet of thing (IoT) sensors. Then, the virtual asset is transferred and exploited for logistics simulation in a geographic information system (GIS)-based routing application. We tested this framework in a case project where modules are manufactured at a factory, delivered to the site via a truck, and assembled onsite. The results show that potential logistical risks and accurate module arrival time can be detected via the suggested digital twin framework. This paper’s primary contribution is the development of a framework that mediates IoT, BIM, and GIS for reliable simulation which predicts potential logistics risks and accurate module delivery time. Such reliable risk prediction enables effective supply chain coordination, which can improve project performance and the widespread application of modular construction.",
+      "venue": "Applied Sciences",
+      "doi": "10.3390/app11135909",
+      "url": "https://doi.org/10.3390/app11135909",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 208,
+        "oa_pdf_url": "https://www.mdpi.com/2076-3417/11/13/5909/pdf?version=1624611881",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3173248453"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/agronomy13051397",
+      "title": "Artificial Intelligence: Implications for the Agri-Food Sector",
+      "authors": [
+        "Akriti Taneja",
+        "Gayathri Nair",
+        "Manisha Joshi",
+        "Somesh Sharma",
+        "Somesh Sharma",
+        "Surabhi Sharma",
+        "Surabhi Sharma",
+        "Anet ­Režek ­Jambrak",
+        "Elena Roselló‐Soto",
+        "Francisco J. Barba",
+        "Juan Manuel Castagnini",
+        "Noppol Leksawasdi",
+        "Yuthana Phimolsiripol"
+      ],
+      "year": 2023,
+      "abstract": "Artificial intelligence (AI) involves the development of algorithms and computational models that enable machines to process and analyze large amounts of data, identify patterns and relationships, and make predictions or decisions based on that analysis. AI has become increasingly pervasive across a wide range of industries and sectors, with healthcare, finance, transportation, manufacturing, retail, education, and agriculture are a few examples to mention. As AI technology continues to advance, it is expected to have an even greater impact on industries in the future. For instance, AI is being increasingly used in the agri-food sector to improve productivity, efficiency, and sustainability. It has the potential to revolutionize the agri-food sector in several ways, including but not limited to precision agriculture, crop monitoring, predictive analytics, supply chain optimization, food processing, quality control, personalized nutrition, and food safety. This review emphasizes how recent developments in AI technology have transformed the agri-food sector by improving efficiency, reducing waste, and enhancing food safety and quality, providing particular examples. Furthermore, the challenges, limitations, and future prospects of AI in the field of food and agriculture are summarized.",
+      "venue": "Agronomy",
+      "doi": "10.3390/agronomy13051397",
+      "url": "https://doi.org/10.3390/agronomy13051397",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 202,
+        "oa_pdf_url": "https://www.mdpi.com/2073-4395/13/5/1397/pdf?version=1684413976",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4377020544"
+        }
+      }
+    },
+    {
+      "paper_id": "10.30574/gscarr.2024.18.2.0063",
+      "title": "AI-driven warehouse automation: A comprehensive review of systems",
+      "authors": [
+        "Enoch Oluwademilade Sodiya",
+        "Uchenna Joseph Umoga",
+        "Olukunle Oladipupo Amoo",
+        "Akoh Atadoga"
+      ],
+      "year": 2024,
+      "abstract": "This comprehensive review explores the profound impact of artificial intelligence (AI) on warehouse automation, providing an in-depth examination of various AI-driven systems. As industries increasingly embrace automation to enhance efficiency and streamline operations, the integration of AI technologies into warehouse management systems has become pivotal, reshaping the landscape of logistics and supply chain management. AI-driven warehouse automation systems leverage advanced algorithms to optimize various aspects of warehouse operations, from inventory management to order fulfillment. Machine learning algorithms play a key role in demand forecasting, allowing warehouses to predict and adapt to changing customer needs. Computer vision technologies enhance robotic vision, facilitating tasks such as item recognition, pick-and-place operations, and quality control. These advancements significantly contribute to increased accuracy, speed, and cost-effectiveness in warehouse processes. The review provides a detailed examination of the applications of AI in warehouse automation, encompassing autonomous mobile robots (AMRs), robotic arms, and automated guided vehicles (AGVs). AMRs equipped with AI algorithms navigate warehouse environments autonomously, optimizing pick routes and adapting to changes in the warehouse layout. Robotic arms, enhanced by AI, enable precise and adaptable material handling, contributing to the efficiency of tasks like packing and palletizing. AGVs, guided by AI, ensure seamless material transport within warehouses, enhancing overall operational agility. Recent trends in AI-driven warehouse automation systems underscore the dynamic evolution of this field. Edge computing solutions empower these systems to process data locally, reducing latency and enhancing real-time decision-making. Reinforcement learning algorithms enable robotic systems to learn and adapt their behavior based on changing environmental conditions, contributing to continuous improvement and efficiency gains. In conclusion, this review illuminates the pivotal role of AI in transforming warehouse automation systems, revolutionizing the way logistics and supply chain operations are conducted. The collaborative synergy between AI and warehouse automation promises to drive unprecedented advancements in efficiency, accuracy, and adaptability within the evolving landscape of modern warehouses.",
+      "venue": "GSC Advanced Research and Reviews",
+      "doi": "10.30574/gscarr.2024.18.2.0063",
+      "url": "https://doi.org/10.30574/gscarr.2024.18.2.0063",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 138,
+        "oa_pdf_url": "https://gsconlinepress.com/journals/gscarr/sites/default/files/GSCARR-2024-0063.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4391977257"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/ijerph20064839",
+      "title": "Opinions Related to the Potential Application of Artificial Intelligence (AI) by the Responsible in Charge of the Administrative Management Related to the Logistics and Supply Chain of Medical Stock in Health Centers in North of Chile",
+      "authors": [
+        "T. G. Bas",
+        "P. Astudillo",
+        "D. Rojo",
+        "Angel Trigo"
+      ],
+      "year": 2023,
+      "abstract": "The research evaluated the opinion of those in charge of the administrative management of the logistics and supply chain of medical and pharmaceutical stocks of health care centers in the north of Chile and a potential improvement of their operations through the use of artificial intelligence (AI). The identification of the problem arose from the empirical analysis, where serious deficiencies in the manual handling and management of the stock of medicines and hospital supplies were evidenced. This deficiency does not allow a timely response to the demand of the logistics and supply chain, causing stock ruptures in health centers. Based on this finding, we asked ourselves how AI was observed as the most efficient tool to solve this difficulty. The results were obtained through surveys of personnel in charge of hospital and pharmacy supplies. The questions focused on the level of training, seniority in positions related to the problem, knowledge of regulations, degree of innovation in the procedures used in logistics and supply chain and procurement. However, a very striking fact was related to the importance of the use of AI, where, very surprisingly, 64.7% considered that it would not help to reduce human errors generated in the areas analyzed.",
+      "venue": "International Journal of Environmental Research and Public Health",
+      "doi": "10.3390/ijerph20064839",
+      "url": "https://www.semanticscholar.org/paper/bb0239922168292520e675ecbee7d715662f7a53",
+      "source": "semantic_scholar",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 11,
+        "oa_pdf_url": "https://www.mdpi.com/1660-4601/20/6/4839/pdf?version=1678359017",
+        "source_ids": {
+          "semantic_scholar": "bb0239922168292520e675ecbee7d715662f7a53"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1007/s42979-021-00592-x",
+      "title": "Machine Learning: Algorithms, Real-World Applications and Research Directions",
+      "authors": [
+        "Iqbal H. Sarker"
+      ],
+      "year": 2021,
+      "abstract": null,
+      "venue": "SN Computer Science",
+      "doi": "10.1007/s42979-021-00592-x",
+      "url": "https://doi.org/10.1007/s42979-021-00592-x",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_only",
+      "matched_queries": [
+        "IQ02",
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 5245,
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s42979-021-00592-x.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3135028703"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.ijinfomgt.2017.12.005",
+      "title": "1 Blockchain’s roles in meeting key supply chain management objectives",
+      "authors": [
+        "Nir Kshetri"
+      ],
+      "year": 2017,
+      "abstract": null,
+      "venue": "International Journal of Information Management",
+      "doi": "10.1016/j.ijinfomgt.2017.12.005",
+      "url": "https://doi.org/10.1016/j.ijinfomgt.2017.12.005",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_only",
+      "matched_queries": [
+        "IQ04",
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 2084,
+        "oa_pdf_url": "http://libres.uncg.edu/ir/uncg/f/N_Kshetri_Blockchains_Roles_2018.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2773929027"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1007/s10479-021-03956-x",
+      "title": "Artificial intelligence-driven innovation for enhancing supply chain resilience and performance under the effect of supply chain dynamism: an empirical investigation",
+      "authors": [
+        "Amine Belhadi",
+        "Venkatesh Mani",
+        "Sachin Kamble",
+        "Syed Abdul Rehman Khan",
+        "Surabhi Verma"
+      ],
+      "year": 2021,
+      "abstract": null,
+      "venue": "Annals of Operations Research",
+      "doi": "10.1007/s10479-021-03956-x",
+      "url": "https://doi.org/10.1007/s10479-021-03956-x",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_only",
+      "matched_queries": [
+        "IQ01",
+        "IQ04"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 728,
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s10479-021-03956-x.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3126924255"
+        }
+      }
+    }
+  ]
+}

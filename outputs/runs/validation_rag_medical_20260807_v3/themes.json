@@ -1,0 +1,51 @@
+[
+  {
+    "theme_id": "theme_rag",
+    "name": "Rag: research mechanisms and evidence",
+    "description": "Studies whose extracted questions, methods, or findings repeatedly foreground 'Rag'.",
+    "inclusion_rule": "Assign when the evidence card explicitly contains the recurring concept 'rag' in its title, question, method, or finding.",
+    "exclusion_rule": "Do not assign solely because a paper was returned by the same database query.",
+    "representative_paper_ids": [
+      "10.48550/arxiv.2312.10997",
+      "10.18653/v1/2024.findings-acl.372",
+      "10.3390/medicina60030445"
+    ],
+    "distinction": "This theme is induced from repeated evidence-card language for the current topic, not from a fixed domain taxonomy."
+  },
+  {
+    "theme_id": "theme_retrieval",
+    "name": "Retrieval: research mechanisms and evidence",
+    "description": "Studies whose extracted questions, methods, or findings repeatedly foreground 'Retrieval'.",
+    "inclusion_rule": "Assign when the evidence card explicitly contains the recurring concept 'retrieval' in its title, question, method, or finding.",
+    "exclusion_rule": "Do not assign solely because a paper was returned by the same database query.",
+    "representative_paper_ids": [
+      "10.1038/s41586-023-06291-2",
+      "10.1056/aioa2300068",
+      "10.1038/s41746-024-01091-y"
+    ],
+    "distinction": "This theme is induced from repeated evidence-card language for the current topic, not from a fixed domain taxonomy."
+  },
+  {
+    "theme_id": "theme_applications",
+    "name": "Applications: research mechanisms and evidence",
+    "description": "Studies whose extracted questions, methods, or findings repeatedly foreground 'Applications'.",
+    "inclusion_rule": "Assign when the evidence card explicitly contains the recurring concept 'applications' in its title, question, method, or finding.",
+    "exclusion_rule": "Do not assign solely because a paper was returned by the same database query.",
+    "representative_paper_ids": [
+      "10.1038/s41591-024-03423-7",
+      "10.1007/s10462-024-10921-0"
+    ],
+    "distinction": "This theme is induced from repeated evidence-card language for the current topic, not from a fixed domain taxonomy."
+  },
+  {
+    "theme_id": "theme_healthcare",
+    "name": "Healthcare: research mechanisms and evidence",
+    "description": "Studies whose extracted questions, methods, or findings repeatedly foreground 'Healthcare'.",
+    "inclusion_rule": "Assign when the evidence card explicitly contains the recurring concept 'healthcare' in its title, question, method, or finding.",
+    "exclusion_rule": "Do not assign solely because a paper was returned by the same database query.",
+    "representative_paper_ids": [
+      "10.3389/frai.2024.1430984"
+    ],
+    "distinction": "This theme is induced from repeated evidence-card language for the current topic, not from a fixed domain taxonomy."
+  }
+]

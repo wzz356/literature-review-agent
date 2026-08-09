@@ -1,0 +1,172 @@
+[
+  {
+    "theme_id": "theme_application",
+    "consensus": [
+      {
+        "text": "The grouped studies address a shared mechanism, but substantive consensus must be read from the cited findings rather than inferred from retrieval membership.",
+        "supporting_paper_ids": [
+          "10.1038/s41591-024-03423-7",
+          "10.1056/aioa2300068",
+          "10.3389/frai.2024.1430984"
+        ]
+      }
+    ],
+    "disagreements": [
+      {
+        "text": "The available findings should be compared for differences in focal setting, outcome, and stated boundary conditions; the corpus does not justify collapsing them into a single effect.",
+        "supporting_paper_ids": [
+          "10.1038/s41591-024-03423-7",
+          "10.1056/aioa2300068",
+          "10.3389/frai.2024.1430984"
+        ]
+      }
+    ],
+    "method_differences": [
+      {
+        "text": "Method statements are retained to support comparison of how this mechanism has been investigated.",
+        "supporting_paper_ids": [
+          "10.3389/frai.2024.1430984"
+        ]
+      }
+    ],
+    "evolution": [],
+    "limitations": [
+      {
+        "text": "Some records have abstract-only or incomplete evidence fields, which limits confident cross-study comparison.",
+        "supporting_paper_ids": [
+          "10.1038/s41591-024-03423-7",
+          "10.1056/aioa2300068"
+        ]
+      }
+    ],
+    "research_gaps": []
+  },
+  {
+    "theme_id": "theme_evaluation",
+    "consensus": [
+      {
+        "text": "The grouped studies address a shared mechanism, but substantive consensus must be read from the cited findings rather than inferred from retrieval membership.",
+        "supporting_paper_ids": [
+          "10.1038/s41586-023-06291-2",
+          "10.18653/v1/2024.findings-acl.372"
+        ]
+      }
+    ],
+    "disagreements": [
+      {
+        "text": "The available findings should be compared for differences in focal setting, outcome, and stated boundary conditions; the corpus does not justify collapsing them into a single effect.",
+        "supporting_paper_ids": [
+          "10.1038/s41586-023-06291-2",
+          "10.18653/v1/2024.findings-acl.372"
+        ]
+      }
+    ],
+    "method_differences": [
+      {
+        "text": "Method statements are retained to support comparison of how this mechanism has been investigated.",
+        "supporting_paper_ids": [
+          "10.1038/s41586-023-06291-2",
+          "10.18653/v1/2024.findings-acl.372"
+        ]
+      }
+    ],
+    "evolution": [],
+    "limitations": [
+      {
+        "text": "Some records have abstract-only or incomplete evidence fields, which limits confident cross-study comparison.",
+        "supporting_paper_ids": [
+          "10.1038/s41586-023-06291-2"
+        ]
+      }
+    ],
+    "research_gaps": [
+      {
+        "text": "This theme has fewer than three primary studies and needs targeted supplementary retrieval before strong generalisation.",
+        "supporting_paper_ids": [
+          "10.1038/s41586-023-06291-2",
+          "10.18653/v1/2024.findings-acl.372"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "theme_system_design",
+    "consensus": [
+      {
+        "text": "The grouped studies address a shared mechanism, but substantive consensus must be read from the cited findings rather than inferred from retrieval membership.",
+        "supporting_paper_ids": [
+          "10.48550/arxiv.2312.10997",
+          "10.1038/s41746-024-01091-y",
+          "10.1371/journal.pdig.0000877",
+          "10.3390/medicina60030445",
+          "10.1093/jamia/ocaf008",
+          "10.1038/s41746-025-01519-z",
+          "10.1093/bioinformatics/btae238",
+          "10.1038/s44401-024-00004-1",
+          "10.1145/3696410.3714782",
+          "10.48550/arxiv.2402.19473",
+          "10.48550/arxiv.2009.13081",
+          "10.3390/make6040116",
+          "10.3390/ai6090226"
+        ]
+      }
+    ],
+    "disagreements": [
+      {
+        "text": "The available findings should be compared for differences in focal setting, outcome, and stated boundary conditions; the corpus does not justify collapsing them into a single effect.",
+        "supporting_paper_ids": [
+          "10.48550/arxiv.2312.10997",
+          "10.1038/s41746-024-01091-y",
+          "10.1371/journal.pdig.0000877",
+          "10.3390/medicina60030445",
+          "10.1093/jamia/ocaf008",
+          "10.1038/s41746-025-01519-z",
+          "10.1093/bioinformatics/btae238",
+          "10.1038/s44401-024-00004-1",
+          "10.1145/3696410.3714782",
+          "10.48550/arxiv.2402.19473",
+          "10.48550/arxiv.2009.13081",
+          "10.3390/make6040116",
+          "10.3390/ai6090226"
+        ]
+      }
+    ],
+    "method_differences": [
+      {
+        "text": "Method statements are retained to support comparison of how this mechanism has been investigated.",
+        "supporting_paper_ids": [
+          "10.48550/arxiv.2312.10997",
+          "10.1038/s41746-024-01091-y",
+          "10.1371/journal.pdig.0000877",
+          "10.3390/medicina60030445",
+          "10.1093/jamia/ocaf008",
+          "10.1038/s41746-025-01519-z",
+          "10.1093/bioinformatics/btae238",
+          "10.1145/3696410.3714782",
+          "10.48550/arxiv.2402.19473",
+          "10.48550/arxiv.2009.13081",
+          "10.3390/make6040116"
+        ]
+      }
+    ],
+    "evolution": [],
+    "limitations": [
+      {
+        "text": "Some records have abstract-only or incomplete evidence fields, which limits confident cross-study comparison.",
+        "supporting_paper_ids": [
+          "10.1038/s41746-024-01091-y",
+          "10.3390/medicina60030445",
+          "10.1093/jamia/ocaf008",
+          "10.1038/s41746-025-01519-z",
+          "10.1093/bioinformatics/btae238",
+          "10.1038/s44401-024-00004-1",
+          "10.1145/3696410.3714782",
+          "10.48550/arxiv.2009.13081",
+          "10.3390/make6040116",
+          "10.3390/ai6090226"
+        ]
+      }
+    ],
+    "research_gaps": []
+  }
+]

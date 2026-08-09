@@ -1,0 +1,1322 @@
+{
+  "topic": "blockchain applications in cold chain logistics",
+  "queries": [
+    {
+      "query_id": "IQ01",
+      "query": "blockchain applications in cold chain logistics",
+      "query_type": "broad",
+      "facet": "core concept",
+      "purpose": "Retrieve literature on the core concept facet of the stated topic.",
+      "generator": "deterministic_fallback"
+    },
+    {
+      "query_id": "IQ02",
+      "query": "blockchain applications in cold chain logistics mechanisms determinants pathways",
+      "query_type": "focused",
+      "facet": "mechanisms",
+      "purpose": "Retrieve literature on the mechanisms facet of the stated topic.",
+      "generator": "deterministic_fallback"
+    },
+    {
+      "query_id": "IQ03",
+      "query": "blockchain applications in cold chain logistics empirical study model methodology",
+      "query_type": "focused",
+      "facet": "methods",
+      "purpose": "Retrieve literature on the methods facet of the stated topic.",
+      "generator": "deterministic_fallback"
+    },
+    {
+      "query_id": "IQ04",
+      "query": "blockchain applications in cold chain logistics outcomes effects performance impact",
+      "query_type": "focused",
+      "facet": "outcomes",
+      "purpose": "Retrieve literature on the outcomes facet of the stated topic.",
+      "generator": "deterministic_fallback"
+    },
+    {
+      "query_id": "IQ05",
+      "query": "blockchain applications in cold chain logistics contexts applications case study",
+      "query_type": "targeted",
+      "facet": "contexts",
+      "purpose": "Retrieve literature on the contexts facet of the stated topic.",
+      "generator": "deterministic_fallback"
+    },
+    {
+      "query_id": "IQ06",
+      "query": "blockchain applications in cold chain logistics governance policy ethics limitations",
+      "query_type": "targeted",
+      "facet": "governance and limits",
+      "purpose": "Retrieve literature on the governance and limits facet of the stated topic.",
+      "generator": "deterministic_fallback"
+    },
+    {
+      "query_id": "IQ07",
+      "query": "blockchain applications in cold chain logistics 2023 2024 2025",
+      "query_type": "targeted",
+      "facet": "recent work",
+      "purpose": "Retrieve literature on the recent work facet of the stated topic.",
+      "generator": "deterministic_fallback"
+    }
+  ],
+  "candidate_count": 36,
+  "statistics": {
+    "query_count": 7,
+    "raw_source_counts": {
+      "openalex": 70,
+      "semantic_scholar": 0
+    },
+    "deduplicated_candidate_count": 44,
+    "returned_candidate_count": 36
+  },
+  "query_errors": [
+    {
+      "source": "semantic_scholar",
+      "query_id": "IQ01",
+      "query": "blockchain applications in cold chain logistics",
+      "message": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=blockchain+applications+in+cold+chain+logistics&limit=10&fields=paperId%2Ctitle%2Cauthors%2Cyear%2Cabstract%2Cvenue%2CcitationCount%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source": "semantic_scholar",
+      "query_id": "IQ02",
+      "query": "blockchain applications in cold chain logistics mechanisms determinants pathways",
+      "message": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=blockchain+applications+in+cold+chain+logistics+mechanisms+determinants+pathways&limit=10&fields=paperId%2Ctitle%2Cauthors%2Cyear%2Cabstract%2Cvenue%2CcitationCount%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source": "semantic_scholar",
+      "query_id": "IQ03",
+      "query": "blockchain applications in cold chain logistics empirical study model methodology",
+      "message": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=blockchain+applications+in+cold+chain+logistics+empirical+study+model+methodology&limit=10&fields=paperId%2Ctitle%2Cauthors%2Cyear%2Cabstract%2Cvenue%2CcitationCount%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "10.1016/j.ijinfomgt.2022.102542",
+      "title": "Metaverse beyond the hype: Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy",
+      "authors": [
+        "Yogesh K. Dwivedi",
+        "Laurie Hughes",
+        "Abdullah M. Baabdullah",
+        "Samuel Ribeiro‐Navarrete",
+        "Mihalis Giannakis",
+        "Mutaz M. Al‐Debei",
+        "Denis Dennehy",
+        "Bhimaraya Metri",
+        "Dimitrios Buhalis",
+        "Christy M.K. Cheung",
+        "Kieran Conboy",
+        "Ronan Doyle",
+        "Rameshwar Dubey",
+        "Vincent Dutot",
+        "Reto Felix",
+        "D.P. Goyal",
+        "Anders Gustafsson",
+        "Chris Hinsch",
+        "Ikram Jebabli",
+        "Marijn Janssen",
+        "Young‐Gab Kim",
+        "Joo-Young Kim",
+        "Stefan Koos",
+        "David Kreps",
+        "Nir Kshetri",
+        "Vikram Kumar",
+        "Keng‐Boon Ooi",
+        "Savvas Papagiannidis",
+        "Ilias O. Pappas",
+        "Ariana Polyviou",
+        "Sang‐Min Park",
+        "Neeraj Pandey",
+        "Maciel M. Queiroz",
+        "Ramakrishnan Raman",
+        "Philipp A. Rauschnabel",
+        "Anuragini Shirish",
+        "Μαριάννα Σιγάλα",
+        "Konstantina Spanaki",
+        "Garry Wei‐Han Tan",
+        "Manoj Kumar Tiwari",
+        "Giampaolo Viglia",
+        "Samuel Fosso Wamba"
+      ],
+      "year": 2022,
+      "abstract": "The metaverse has the potential to extend the physical world using augmented and virtual reality technologies allowing users to seamlessly interact within real and simulated environments using avatars and holograms. Virtual environments and immersive games (such as, Second Life, Fortnite, Roblox and VRChat) have been described as antecedents of the metaverse and offer some insight to the potential socio-economic impact of a fully functional persistent cross platform metaverse. Separating the hype and “meta…” rebranding from current reality is difficult, as “big tech” paints a picture of the transformative nature of the metaverse and how it will positively impact people in their work, leisure, and social interaction. The potential impact on the way we conduct business, interact with brands and others, and develop shared experiences is likely to be transformational as the distinct lines between physical and digital are likely to be somewhat blurred from current perceptions. However, although the technology and infrastructure does not yet exist to allow the development of new immersive virtual worlds at scale - one that our avatars could transcend across platforms, researchers are increasingly examining the transformative impact of the metaverse. Impacted sectors include marketing, education, healthcare as well as societal effects relating to social interaction factors from widespread adoption, and issues relating to trust, privacy, bias, disinformation, application of law as well as psychological aspects linked to addiction and impact on vulnerable people. This study examines these topics in detail by combining the informed narrative and multi-perspective approach from experts with varied disciplinary backgrounds on many aspects of the metaverse and its transformational impact. The paper concludes by proposing a future research agenda that is valuable for researchers, professionals and policy makers alike.",
+      "venue": "International Journal of Information Management",
+      "doi": "10.1016/j.ijinfomgt.2022.102542",
+      "url": "https://doi.org/10.1016/j.ijinfomgt.2022.102542",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 2634,
+        "oa_pdf_url": null,
+        "source_ids": {
+          "openalex": "https://openalex.org/w4285585446"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.tifs.2019.07.034",
+      "title": "The rise of blockchain technology in agriculture and food supply chains",
+      "authors": [
+        "Andreas Kamilaris",
+        "Agusti Fonts",
+        "Francesc X. Prenafeta‐Boldú"
+      ],
+      "year": 2019,
+      "abstract": "Blockchain is an emerging digital technology allowing ubiquitous financial transactions among distributed untrusted parties, without the need of intermediaries such as banks. This article examines the impact of blockchain technology in agriculture and food supply chain, presents existing ongoing projects and initiatives, and discusses overall implications, challenges and potential, with a critical view over the maturity of these projects. Our findings indicate that blockchain is a promising technology towards a transparent supply chain of food, with many ongoing initiatives in various food products and food-related issues, but many barriers and challenges still exist, which hinder its wider popularity among farmers and systems. These challenges involve technical aspects, education, policies and regulatory frameworks.",
+      "venue": "Trends in Food Science & Technology",
+      "doi": "10.1016/j.tifs.2019.07.034",
+      "url": "https://doi.org/10.1016/j.tifs.2019.07.034",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1218,
+        "oa_pdf_url": null,
+        "source_ids": {
+          "openalex": "https://openalex.org/w2965761488"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1109/access.2020.2988579",
+      "title": "Blockchain for Industry 4.0: A Comprehensive Review",
+      "authors": [
+        "Umesh Bodkhe",
+        "Sudeep Tanwar",
+        "Karan Parekh",
+        "Pimal Khanpara",
+        "Sudhanshu Tyagi",
+        "Neeraj Kumar",
+        "Mamoun Alazab"
+      ],
+      "year": 2020,
+      "abstract": "Due to the proliferation of ICT during the last few decades, there is an exponential increase in the usage of various smart applications such as smart farming, smart healthcare, supply-chain & logistics, business, tourism and hospitality, energy management etc. However, for all the aforementioned applications, security and privacy are major concerns keeping in view of the usage of the open channel, i.e., Internet for data transfer. Although many security solutions and standards have been proposed over the years to enhance the security levels of aforementioned smart applications, but the existing solutions are either based upon the centralized architecture (having single point of failure) or having high computation and communication costs. Moreover, most of the existing security solutions have focussed only on few aspects and fail to address scalability, robustness, data storage, network latency, auditability, immutability, and traceability. To handle the aforementioned issues, blockchain technology can be one of the solutions. Motivated from these facts, in this paper, we present a systematic review of various blockchain-based solutions and their applicability in various Industry 4.0-based applications. Our contributions in this paper are in four fold. Firstly, we explored the current state-of-the-art solutions in the blockchain technology for the smart applications. Then, we illustrated the reference architecture used for the blockchain applicability in various Industry 4.0 applications. Then, merits and demerits of the traditional security solutions are also discussed in comparison to their countermeasures. Finally, we provided a comparison of existing blockchain-based security solutions using various parameters to provide deep insights to the readers about its applicability in various applications.",
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2020.2988579",
+      "url": "https://doi.org/10.1109/access.2020.2988579",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ03",
+        "IQ04",
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 748,
+        "oa_pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/8948470/09069885.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3017089210"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/su10103652",
+      "title": "Blockchain Practices, Potentials, and Perspectives in Greening Supply Chains",
+      "authors": [
+        "Mahtab Kouhizadeh",
+        "Joseph Sarkis"
+      ],
+      "year": 2018,
+      "abstract": "Blockchain technology is an inchoate technology whose current popularity is peaking. Some of the most pervasive blockchain technology use cases exist for supply chains. Sustainable, and especially green, supply chains can benefit from blockchain technology, but there are also caveats. The sustainability and environmental management research and academic literature is only starting to investigate this emergent field. This paper seeks to help advance the discussion and motivate additional practice and research related to green supply chains and blockchain technology. This viewpoint paper provides insight into some of the main dimensions of blockchain technology, an overview of the use cases and issues, and some general research areas for further investigation.",
+      "venue": "Sustainability",
+      "doi": "10.3390/su10103652",
+      "url": "https://doi.org/10.3390/su10103652",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ03",
+        "IQ04",
+        "IQ05",
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 708,
+        "oa_pdf_url": "https://www.mdpi.com/2071-1050/10/10/3652/pdf?version=1539331276",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2897961228"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.bcra.2022.100067",
+      "title": "A survey on blockchain technology and its security",
+      "authors": [
+        "Huaqun Guo",
+        "Xingjie Yu"
+      ],
+      "year": 2022,
+      "abstract": "Blockchain is a technology that has desirable features of decentralization, autonomy, integrity, immutability, verification, fault-tolerance, anonymity, auditability, and transparency. In this paper, we first carry out a deeper survey about blockchain technology, especially its history, consensus algorithms' quantitative comparisons, details of cryptography in terms of public key cryptography, Zero-Knowledge Proofs, and hash functions used in the blockchain, and the comprehensive list of blockchain applications. Further, the security of blockchain itself is a focus in this paper. In particular, we assess the blockchain security from risk analysis to derive comprehensive blockchain security risk categories, analyze the real attacks and bugs against blockchain, and summarize the recently developed security measures on blockchain. Finally, the challenges and research trends are presented to achieve more scalable and securer blockchain systems for the massive deployments.",
+      "venue": "Blockchain Research and Applications",
+      "doi": "10.1016/j.bcra.2022.100067",
+      "url": "https://doi.org/10.1016/j.bcra.2022.100067",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 550,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S2096720922000070/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4214667959"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.bcra.2021.100027",
+      "title": "Blockchain technology applications for Industry 4.0: A literature-based review",
+      "authors": [
+        "Mohd Javaid",
+        "Abid Haleem",
+        "Ravi Pratap Singh",
+        "Shahbaz Khan",
+        "Rajiv Suman"
+      ],
+      "year": 2021,
+      "abstract": "Industry 4.0 involves innovations with upcoming digital technologies, and blockchain is one of them. Blockchain can be incorporated to improve security, privacy, and data transparency both for small and large enterprises. Industry 4.0 is a synthesis of the new production methods that allow manufacturers to achieve their target more rapidly. Research has been conducted on various Industry 4.0 technologies like Artificial Intelligence (AI), Internet of Things (IoT), Big data, and Blockchain, and how they could create significant interruptions in recent years. These technologies provide various possibilities in the world of manufacturing and supply chain. Blockchain is a technology that has gained much recognition and can enhance the manufacturing and supply chain environment. Various fields now have fascinating insights into the advantages of blockchain. Several research articles on “Blockchain” and “Industry 4.0” from Google Scholar, Scopus, and other relevant sources are identified and reviewed for this study. This paper discusses the major potential of Blockchain in Industry 4.0. Various drivers, enablers, and associated capabilities of Blockchain technology for Industry 4.0 are discussed for insights. Different Industry 4.0 spheres/sub-domains for Blockchain technology realisation are also discussed. Finally, we have identified and studied fourteen significant applications of Blockchain in Industry 4.0. It is a range of new developments and hope for immense opportunities that are changing Industry 4.0. This technology would work to achieve amplified outcomes and work individually to enhance the process.",
+      "venue": "Blockchain Research and Applications",
+      "doi": "10.1016/j.bcra.2021.100027",
+      "url": "https://doi.org/10.1016/j.bcra.2021.100027",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ04",
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 416,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S2096720921000221/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3193905042"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1108/scm-08-2019-0300",
+      "title": "Blockchain: case studies in food supply chain visibility",
+      "authors": [
+        "Michael Rogerson",
+        "Glenn Parry"
+      ],
+      "year": 2020,
+      "abstract": "Purpose This paper aims to investigate how blockchain has moved beyond cryptocurrencies and is being deployed to enhance visibility and trust in supply chains, their limitations and potential impact. Design/methodology/approach Qualitative analysis are undertaken via case studies drawn from food companies using semi-structured interviews. Findings Blockchain is demonstrated as an enabler of visibility in supply chains. Applications at scale are most likely for products where the end consumer is prepared to pay the premium currently required to fund the technology, e.g. baby food. Challenges remain in four areas: trust of the technology, human error and fraud at the boundaries, governance, consumer data access and willingness to pay. Research limitations/implications The paper shows that blockchain can be utilised as part of a system generating visibility and trust in supply chains. Research directs academic attention to issues that remain to be addressed. The challenges pertaining to the technology itself we believe to be generalisable; those specific to the food industry may not hold elsewhere. Practical implications From live case studies, we provide empirical evidence that blockchain provides visibility of exchanges and reliable data in fully digitised supply chains. This provides provenance and guards against counterfeit goods. However, firms will need to work to gain consumer buy-in for the technology following repeated past claims of trustworthiness. Originality/value This paper provides primary evidence from blockchain use cases “in the wild”. The exploratory case studies examine application of blockchain for supply chain visibility.",
+      "venue": "Supply Chain Management An International Journal",
+      "doi": "10.1108/scm-08-2019-0300",
+      "url": "https://researchportal.bath.ac.uk/en/publications/e951d8d9-58ec-46a6-8367-2e430c48210d",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ03",
+        "IQ04",
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 411,
+        "oa_pdf_url": "https://purehost.bath.ac.uk/ws/files/203166044/Blockchain_case_studies_in_supply_chain_visibility.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2999510791"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.iot.2020.100318",
+      "title": "Internet of Things research in Supply Chain Management and Logistics: A Bibliometric Analysis",
+      "authors": [
+        "Abderahman Rejeb",
+        "Steve Simske",
+        "Karim Rejeb",
+        "Horst Treiblmaier",
+        "Suhaiza Zailani"
+      ],
+      "year": 2020,
+      "abstract": "This study reviews Internet of Things (IoT) research in supply chain management (SCM) and logistics. A thorough review and bibliometric analysis were conducted to analytically and objectively unearth the knowledge development in IoT research within the context of SCM and logistics. The analysis started with the selection of 807 journal articles published over a two-decade period. Then, the articles were analyzed according to bibliometric parameters such as year of publication, sources, authors, and institutions. A keyword co-occurrence network was used to cluster the pertinent literature. Results of the review and bibliometric analysis reveal that IoT research has attracted significant attention from the SCM and logistics community. Three leading journals published widely on IoT and the fifteen most productive authors are identified. Based on the keyword co-occurrence clustering, the IoT literature in SCM and logistics is focalized on RFID technology, Industry 4.0 technologies, reverse logistics, and additionally covers various industries, such as the food, retailing, construction, and the pharmaceutical sector. The study provides researchers with a better understanding of IoT research in SCM and logistics and existing knowledge gaps for further research. Practitioners may benefit from the review to keep abreast of the current discussions and applications of IoT in diverse industrial sectors. To the best of the authors' knowledge, the current review is one of the few attempts to investigate IoT research in SCM and logistics using a comprehensive set of articles published during the past two decades.",
+      "venue": "Internet of Things",
+      "doi": "10.1016/j.iot.2020.100318",
+      "url": "https://doi.org/10.1016/j.iot.2020.100318",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03",
+        "IQ04"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 374,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S2542660520301499/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3096341508"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/logistics2030018",
+      "title": "Blockchain for and in Logistics: What to Adopt and Where to Start",
+      "authors": [
+        "Mario Dobrovnik",
+        "David M. Herold",
+        "Elmar Fürst",
+        "Sebastian Kummer"
+      ],
+      "year": 2018,
+      "abstract": "Despite the claim that blockchain will revolutionise business and redefine logistics, existing research so far is limited concerning frameworks that categorise blockchain application potentials and their implications. In particular, academic literature in transport and logistics to date has not sufficiently distinguished between blockchain adoption (‘what to adopt’) and the identification of the right business opportunity (‘where to start’). In response, this paper (1) uses Rogers’ (2003) ‘attributes of innovation framework’ to identify potential blockchain applications and (2) presents a framework explicating four transformation phases to subsequently categorise the identified areas of application according to their effects on organisational structures and processes. Using academic and practitioner literature, we classify possible applications for adoption and provide a framework to identify blockchain opportunities in the logistics industry, thereby helping managers to systematically assess where to start building organisational capabilities in order to successfully adopt and deploy blockchain-based technology.",
+      "venue": "Logistics",
+      "doi": "10.3390/logistics2030018",
+      "url": "https://doi.org/10.3390/logistics2030018",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ03",
+        "IQ04",
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 338,
+        "oa_pdf_url": "https://www.mdpi.com/2305-6290/2/3/18/pdf?version=1535951144",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2889009057"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1177/1550147719853984",
+      "title": "Smart cities survey: Technologies, application domains and challenges for the cities of the future",
+      "authors": [
+        "Rubén Sánchez",
+        "Adrián Núñez-Marcos",
+        "Jesus Sesma-Solance",
+        "Aritz Bilbao-Jayo",
+        "Rubén Mulero",
+        "Unai Zulaika",
+        "Gorka Azkune",
+        "Aitor Almeida"
+      ],
+      "year": 2019,
+      "abstract": "The introduction of the Information and Communication Technologies throughout the last decades has created a trend of providing daily objects with smartness, aiming to make human life more comfortable. The paradigm of Smart Cities arises as a response to the goal of creating the city of the future, where (1) the well-being and rights of their citizens are guaranteed, (2) industry and (3) urban planning is assessed from an environmental and sustainable viewpoint. Smart Cities still face some challenges in their implementation, but gradually more research projects of Smart Cities are funded and executed. Moreover, cities from all around the globe are implementing Smart City features to improve services or the quality of life of their citizens. Through this article, (1) we go through various definitions of Smart Cities in the literature, (2) we review the technologies and methodologies used nowadays, (3) we summarise the different domains of applications where these technologies and methodologies are applied (e.g. health and education), (4) we show the cities that have integrated the Smart City paradigm in their daily functioning and (5) we provide a review of the open research challenges. Finally, we discuss about the future opportunities for Smart Cities and the issues that must be tackled in order to move towards the cities of the future.",
+      "venue": "International Journal of Distributed Sensor Networks",
+      "doi": "10.1177/1550147719853984",
+      "url": "https://doi.org/10.1177/1550147719853984",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 329,
+        "oa_pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/1550147719853984",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2952957939"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1007/s10479-022-04785-2",
+      "title": "Artificial intelligence and blockchain implementation in supply chains: a pathway to sustainability and data monetisation?",
+      "authors": [
+        "Naoum Tsolakis",
+        "Roman Schumacher",
+        "Manoj Dora",
+        "Mukesh Kumar"
+      ],
+      "year": 2022,
+      "abstract": "Digitalisation is expected to transform end-to-end supply chain operations by leveraging the technical capabilities of advanced technology applications. Notwithstanding the operations-wise merits associated with the implementation of digital technologies, individually, their combined effect has been overlooked owing to limited real-world evidence. In this regard, this research explores the joint implementation of Artificial Intelligence (AI) and Blockchain Technology (BCT) in supply chains for extending operations performance boundaries and fostering sustainable development and data monetisation. Specifically, this study empirically studied the tuna fish supply chain in Thailand to identify respective end-to-end operations, observe material and data-handling processes, and envision the implementation of AI and BCT. Therefore, we first mapped the business processes and the system-level interactions to understand the governing material, data, and information flows that could be facilitated through the combined implementation of AI and BCT in the respective supply chain. The mapping results illustrate the central role of AI and BCT in digital supply chains' management, while the associated sustainability and data monetisation impact depends on the parameters and objectives set by the involved system stakeholders. Afterwards, we proposed a unified framework that captures the key data elements that need to be digitally handled in AI and BCT enabled food supply chains for driving value delivery. Overall, the empirically-driven modelling approach is anticipated to support academics and practitioners' decision-making in studying and introducing digital interventions toward sustainability and data monetisation.",
+      "venue": "Annals of Operations Research",
+      "doi": "10.1007/s10479-022-04785-2",
+      "url": "https://doi.org/10.1007/s10479-022-04785-2",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02",
+        "IQ03",
+        "IQ04",
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 304,
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s10479-022-04785-2.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4283275376"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.dajour.2023.100344",
+      "title": "A comprehensive review of blockchain technology: Underlying principles and historical background with future challenges",
+      "authors": [
+        "Gautami Tripathi",
+        "Mohd Abdul Ahad",
+        "Gabriella Casalino"
+      ],
+      "year": 2023,
+      "abstract": "Blockchain is a distributed digital ledger technology that has revolutionized businesses, industries, and commerce by eliminating the need for a central storage and control authority. Blockchain presents time-stamped and immutable blocks of data that are not owned by any single entity but rather managed by a group of nodes or computers where each block is secured and linked using cryptographic principles. The immutable and decentralized nature of blockchain has redefined trust, ownership, identity, and financial systems by providing a secure, fast, transparent, and pseudo-anonymous solution. This paper provides a comprehensive review of blockchain technology focusing on the historical background, underlying principles, and the sudden rise in the popularity of blockchain technology. The paper also discusses the various consensus algorithms of blockchain technology. Next, the paper focuses on the various application areas and prospective use cases of blockchain technology with the underlying challenges and issues. Further, the paper presents some unconventional use cases of blockchain technology. The study also reviews state-of-the-art articles to provide a comprehensive overview of the various aspects of blockchain technology in varied domains. The comparison between traditional database systems and blockchain technology is presented, and the appropriate scenarios where blockchain-based solutions may or may not provide the best solutions are also discussed. Further, it discusses some of the most infamous security breaches that impacted the blockchain industry in the recent past.",
+      "venue": "Decision Analytics Journal",
+      "doi": "10.1016/j.dajour.2023.100344",
+      "url": "https://doi.org/10.1016/j.dajour.2023.100344",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 289,
+        "oa_pdf_url": null,
+        "source_ids": {
+          "openalex": "https://openalex.org/w4387826485"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1080/09537287.2021.1983661",
+      "title": "Supply chain traceability: a review of the benefits and its relationship with supply chain resilience",
+      "authors": [
+        "Ghadafi M. Razak",
+        "Linda C. Hendry",
+        "Mark Stevenson"
+      ],
+      "year": 2021,
+      "abstract": "There has been considerable recent growth in supply chain (SC) traceability research due to increased Industry 4.0 solutions and the potential of traceability systems to enable SCs to bounce back from a crisis, thereby having a long-term impact on firm/SC performance. However, to date, the relationship between SC traceability and SC Resilience (SCRes) has not been fully explored. Using a systematic literature review, this paper first provides a comprehensive state-of-the-art understanding of traceability to enable an appreciation of the inherent benefits of its implementation and its role in the improvement of SCRes. Building on this understanding, a conceptual framework is developed showing that there is a direct relationship between traceability benefits, such as improved risk awareness, and SCRes. The framework also demonstrates indirect relationships between these benefits and four enablers of SCRes: flexibility, velocity, visibility and collaboration. Finally, a future research agenda is proposed, including further development of this conceptual framework.",
+      "venue": "Production Planning & Control",
+      "doi": "10.1080/09537287.2021.1983661",
+      "url": "https://doi.org/10.1080/09537287.2021.1983661",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 202,
+        "oa_pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/09537287.2021.1983661?needAccess=true",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3199176645"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1007/s10479-021-04423-3",
+      "title": "Antecedents for blockchain technology-enabled sustainable agriculture supply chain",
+      "authors": [
+        "Kirti Nayal",
+        "Rakesh D. Raut",
+        "Balkrishna E. Narkhede",
+        "Pragati Priyadarshinee",
+        "Gajanan Panchal",
+        "Vidyadhar V. Gedam"
+      ],
+      "year": 2021,
+      "abstract": "Blockchain can solve the problems that the agriculture supply chain (ASC) is facing to achieve sustainable growth. In a nation like India, blockchain application in the supply chain is still new; therefore, supply chain players need a better understanding and awareness of blockchain through valuable insights. This article aims to study the mediating role of blockchain technology adoption (BLCT) for sustainable supply chain performance (SSCP). This study investigates the influence of numerous factors such as green and lean practices, supply chain integration, supply chain risk, performance expectancy, top management support, cost, internal and external environmental conditions, regulatory support, and innovation capability on BLCT adoption. A sample of 316 respondents from Indian ASC industries was collected, and structural equation modeling (SEM) was used. This study's outcomes show that green and lean practices, supply chain integration, supply chain risks, internal and external conditions, regulatory support, innovation capability, and cost positively influence BLCT adoption. Moreover, BLCT positively influences sustainable agriculture supply chain performance. This article is valuable for policymakers, managers, service providers, researchers, and academicians to understand the role of factors in influencing BLCT and BLCT's role in improving sustainable supply chain performance (SSCP).",
+      "venue": "Annals of Operations Research",
+      "doi": "10.1007/s10479-021-04423-3",
+      "url": "https://doi.org/10.1007/s10479-021-04423-3",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ04"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 184,
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s10479-021-04423-3.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4200267421"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/pr8111431",
+      "title": "Recent Advances in Reducing Food Losses in the Supply Chain of Fresh Agricultural Produce",
+      "authors": [
+        "Daniel Onwude",
+        "Guangnan Chen",
+        "Nnanna Eke-emezie",
+        "Abraham Kabutey",
+        "Alfadhl Yahya Khaled",
+        "Barbara Sturm"
+      ],
+      "year": 2020,
+      "abstract": "Fruits and vegetables are highly nutritious agricultural produce with tremendous human health benefits. They are also highly perishable and as such are easily susceptible to spoilage, leading to a reduction in quality attributes and induced food loss. Cold chain technologies have over the years been employed to reduce the quality loss of fruits and vegetables from farm to fork. However, a high amount of losses (≈50%) still occur during the packaging, pre-cooling, transportation, and storage of these fresh agricultural produce. This study highlights the current state-of-the-art of various advanced tools employed to reducing the quality loss of fruits and vegetables during the packaging, storage, and transportation cold chain operations, including the application of imaging technology, spectroscopy, multi-sensors, electronic nose, radio frequency identification, printed sensors, acoustic impulse response, and mathematical models. It is shown that computer vision, hyperspectral imaging, multispectral imaging, spectroscopy, X-ray imaging, and mathematical models are well established in monitoring and optimizing process parameters that affect food quality attributes during cold chain operations. We also identified the Internet of Things (IoT) and virtual representation models of a particular fresh produce (digital twins) as emerging technologies that can help monitor and control the uncharted quality evolution during its postharvest life. These advances can help diagnose and take measures against potential problems affecting the quality of fresh produce in the supply chains. Plausible future pathways to further develop these emerging technologies and help in the significant reduction of food losses in the supply chain of fresh produce are discussed. Future research should be directed towards integrating IoT and digital twins for multiple shipments in order to intensify real-time monitoring of the cold chain environmental conditions, and the eventual optimization of the postharvest supply chains. This study gives promising insight towards the use of advanced technologies in reducing losses in the postharvest supply chain of fruits and vegetables.",
+      "venue": "Processes",
+      "doi": "10.3390/pr8111431",
+      "url": "https://doi.org/10.3390/pr8111431",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 179,
+        "oa_pdf_url": "https://www.mdpi.com/2227-9717/8/11/1431/pdf?version=1605508107",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3106283302"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1007/s42452-025-06472-w",
+      "title": "Leveraging artificial intelligence and advanced food processing techniques for enhanced food safety, quality, and security: a comprehensive review",
+      "authors": [
+        "Sambandh Bhusan Dhal",
+        "Debashish Kar"
+      ],
+      "year": 2025,
+      "abstract": "Abstract Artificial intelligence is emerging as a transformative force in addressing the multifaceted challenges of food safety, food quality, and food security. This review synthesizes advancements in AI-driven technologies, such as machine learning, deep learning, natural language processing, and computer vision, and their applications across the food supply chain, based on a comprehensive analysis of literature published from 1990 to 2024. AI enhances food safety through real-time contamination detection, predictive risk modeling, and compliance monitoring, reducing public health risks. It improves food quality by automating defect detection, optimizing shelf-life predictions, and ensuring consistency in taste, texture, and appearance. Furthermore, AI addresses food security by enabling resource-efficient agriculture, yield forecasting, and supply chain optimization to ensure the availability and accessibility of nutritious food resources. This review also highlights the integration of AI with advanced food processing techniques such as high-pressure processing, ultraviolet treatment, pulsed electric fields, cold plasma, and irradiation, which ensure microbial safety, extend shelf life, and enhance product quality. Additionally, the integration of AI with emerging technologies such as the Internet of Things, blockchain, and AI-powered sensors enables proactive risk management, predictive analytics, and automated quality control. By examining these innovations' potential to enhance transparency, efficiency, and decision-making within food systems, this review identifies current research gaps and proposes strategies to address barriers such as data limitations, model generalizability, and ethical concerns. These insights underscore the critical role of AI in advancing safer, higher-quality, and more secure food systems, guiding future research and fostering sustainable food systems that benefit public health and consumer trust.",
+      "venue": "Discover Applied Sciences",
+      "doi": "10.1007/s42452-025-06472-w",
+      "url": "https://doi.org/10.1007/s42452-025-06472-w",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 171,
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s42452-025-06472-w.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4406279744"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1108/ijlm-03-2017-0059",
+      "title": "Decision-making in cold chain logistics using data analytics: a literature review",
+      "authors": [
+        "Atanu Chaudhuri",
+        "Iskra Dukovska‐Popovska",
+        "Nachiappan Subramanian",
+        "Hing Kai Chan",
+        "Ruibin Bai"
+      ],
+      "year": 2018,
+      "abstract": "Purpose The purpose of the paper is to identify the multiple types of data that can be collected and analyzed by practitioners across the cold chain, the ICT infrastructure required to enable data capture and how to utilize the data for decision making in cold chain logistics. Design/methodology/approach Content analysis based literature review of 38 selected research articles, published between 2000 and 2016, was used to create an overview of data capture, technologies used for collection and sharing of data, and decision making that can be supported by the data, across the cold chain and for different types of perishable food products. Findings There is a need to understand how continuous monitoring of conditions such as temperature, humidity, and vibration can be translated to support real-time assessment of quality, determination of actual remaining shelf life of products and use of those for decision making in cold chains. Firms across the cold chain need to adopt appropriate technologies suited to the specific contexts to capture data across the cold chain. Analysis of such data over longer periods can also unearth patterns of product deterioration under different transportation conditions, which can lead to redesigning the transportation network to minimize quality loss or to take precautions to avoid the adverse transportation conditions. Research limitations/implications The findings need to be validated through further empirical research and modeling. There are opportunities to identify all relevant parameters to capture product condition as well as transaction data across the cold chain processes for fish, meat and dairy products. Such data can then be used for supply chain (SC) planning and pricing products in the retail stores based on product conditions and traceability information. Addressing some of the above research gaps will call for multi-disciplinary research involving food science and engineering, information technologies, computer science and logistics and SC management scholars. Practical implications The findings of this research can be beneficial for multiple players involved in the cold chain like food processing companies, logistics service providers, ports and wholesalers and retailers to understand how data can be effectively used for better decision making in cold chain and to invest in the specific technologies, which will suit the purpose. To ensure adoption of data analytics across the cold chain, it is also important to identify the player in the cold chain, which will drive and coordinate the effort. Originality/value This paper is one of the earliest to recognize the need for a comprehensive assessment for adoption and application of data analytics in cold chain management and provides directions for future research.",
+      "venue": "The International Journal of Logistics Management",
+      "doi": "10.1108/ijlm-03-2017-0059",
+      "url": "https://vbn.aau.dk/da/publications/b14931a8-1cd5-4942-9925-a028105fce76",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 165,
+        "oa_pdf_url": "https://vbn.aau.dk/ws/files/319297413/IJLM.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2786470824"
+        }
+      }
+    },
+    {
+      "paper_id": "10.24251/hicss.2019.824",
+      "title": "Blockchain Technology in Supply Chain Management: An Application Perspective",
+      "authors": [
+        "Gregor Blossey",
+        "Jannick Eisenhardt",
+        "Gerd J. Hahn"
+      ],
+      "year": 2019,
+      "abstract": "Given the hype around the cryptocurrency Bitcoin, blockchain technology (BCT) has also received considerable attention outside the financial sector. Multiple applications of BCT in supply chain management (SCM) are discussed in business practice and there is increasing interest in this topic within the academic community. In this paper, we intend to combine these two perspectives on BCT in SCM to summarize a current state of the art and to derive avenues for further research. For this purpose, a comprehensive framework of use case clusters of BCT in SCM is developed according to the distinctive features of BCT. The framework is used to analyze 53 applications of BCT in SCM which are derived from a systematic literature review and a secondary dataset of blockchain-driven innovations in SCM. We identify five emerging use case clusters of BCT in SCM which clearly extend the scope beyond frequently mentioned applications such as product tracking and tracing.",
+      "venue": "Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences",
+      "doi": "10.24251/hicss.2019.824",
+      "url": "https://doi.org/10.24251/hicss.2019.824",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03",
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 163,
+        "oa_pdf_url": "http://scholarspace.manoa.hawaii.edu/bitstream/10125/60124/1/0684.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2931498375"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3389/fenrg.2022.899632",
+      "title": "Blockchain Adoption for Sustainable Supply Chain Management: Economic, Environmental, and Social Perspectives",
+      "authors": [
+        "A Munir",
+        "Muhammad Salman Habib",
+        "Amjad Hussain",
+        "Muhammad Ali Shahbaz",
+        "Adnan Qamar",
+        "Tariq Masood",
+        "Muhammad Sultan",
+        "M.A. Mujtaba",
+        "Shahid Imran",
+        "Mudassir Hasan",
+        "Muhammad Saeed Akhtar",
+        "Hafiz Muhammad Uzair Ayub",
+        "Chaudhary Awais Salman"
+      ],
+      "year": 2022,
+      "abstract": "Due to the rapid increase in environmental degradation and depletion of natural resources, the focus of researchers is shifted from economic to socio-environmental problems. Blockchain is a disruptive technology that has the potential to restructure the entire supply chain for sustainable practices. Blockchain is a distributed ledger that provides a digital database for recording all the transactions of the supply chain. The main purpose of this research is to explore the literature relevant to blockchain for sustainable supply chain management. The focus of this review is on the sustainability of the blockchain-based supply chain concerning environmental conservation, social equality, and governance effectiveness. Using a systematic literature review, a total of 136 articles were evaluated and categorized according to the triple bottom-line aspects of sustainability. Challenges and barriers during blockchain adoption in different industrial sectors such as aviation, shipping, agriculture and food, manufacturing, automotive, pharmaceutical, and textile industries were critically examined. This study has not only explored the economic, environmental, and social impacts of blockchain but also highlighted the emerging trends in a circular supply chain with current developments of advanced technologies along with their critical success factors. Furthermore, research areas and gaps in the existing research are discussed, and future research directions are suggested. The findings of this study show that blockchain has the potential to revolutionize the entire supply chain from a sustainability perspective. Blockchain will not only improve the economic sustainability of the supply chain through effective traceability, enhanced visibility through information sharing, transparency in processes, and decentralization of the entire structure but also will help in achieving environmental and social sustainability through resource efficiency, accountability, smart contracts, trust development, and fraud prevention. The study will be helpful for managers and practitioners to understand the procedure of blockchain adoption and to increase the probability of its successful implementation to develop a sustainable supply chain network.",
+      "venue": "Frontiers in Energy Research",
+      "doi": "10.3389/fenrg.2022.899632",
+      "url": "https://doi.org/10.3389/fenrg.2022.899632",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 149,
+        "oa_pdf_url": "https://www.frontiersin.org/articles/10.3389/fenrg.2022.899632/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4282017777"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/su14010083",
+      "title": "Digitalization in Food Supply Chains: A Bibliometric Review and Key-Route Main Path Analysis",
+      "authors": [
+        "Abderahman Rejeb",
+        "Karim Rejeb",
+        "Alireza Abdollahi",
+        "Suhaiza Zailani",
+        "Mohammad Iranmanesh",
+        "Morteza Ghobakhloo"
+      ],
+      "year": 2021,
+      "abstract": "Technological advances such as blockchain, artificial intelligence, big data, social media, and geographic information systems represent a building block of the digital transformation that supports the resilience of the food supply chain (FSC) and increases its efficiency. This paper reviews the literature surrounding digitalization in FSCs. A bibliometric and key-route main path analysis was carried out to objectively and analytically uncover the knowledge development in digitalization within the context of sustainable FSCs. The research began with the selection of 2140 articles published over nearly five decades. Then, the articles were examined according to several bibliometric metrics such as year of publication, countries, institutions, sources, authors, and keywords frequency. A keyword co-occurrence network was generated to cluster the relevant literature. Findings of the review and bibliometric analysis indicate that research at the intersection of technology and the FSC has gained substantial interest from scholars. On the basis of keyword co-occurrence network, the literature is focused on the role of information communication technology for agriculture and food security, food waste and circular economy, and the merge of the Internet of Things and blockchain in the FSC. The analysis of the key-route main path uncovers three critical periods marking the development of technology-enabled FSCs. The study offers scholars a better understanding of digitalization within the agri-food industry and the current knowledge gaps for future research. Practitioners may find the review useful to remain ahead of the latest discussions of technology-enabled FSCs. To the authors’ best knowledge, the current study is one of the few endeavors to explore technology-enabled FSCs using a comprehensive sample of journal articles published during the past five decades.",
+      "venue": "Sustainability",
+      "doi": "10.3390/su14010083",
+      "url": "https://doi.org/10.3390/su14010083",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 119,
+        "oa_pdf_url": "https://www.mdpi.com/2071-1050/14/1/83/pdf?version=1640175489",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4200504340"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1002/dac.5886",
+      "title": "A GSO‐based multi‐objective technique for performance optimization of blockchain‐based industrial Internet of things",
+      "authors": [
+        "Kouros Zanbouri",
+        "Mehdi Darbandi",
+        "Mohammad Nassr",
+        "Arash Heidari",
+        "Nima Jafari Navimipour",
+        "Şenay Yalçın"
+      ],
+      "year": 2024,
+      "abstract": "Summary The latest developments in the industrial Internet of things (IIoT) have opened up a collection of possibilities for many industries. To solve the massive IIoT data security and efficiency problems, a potential approach is considered to satisfy the main needs of IIoT, such as high throughput, high security, and high efficiency, which is named blockchain. The blockchain mechanism is considered a significant approach to boosting data protection and performance. In the quest to amplify the capabilities of blockchain‐based IIoT, a pivotal role is accorded to the Glowworm Swarm Optimization (GSO) algorithm. Inspired by the collaborative brilliance of glowworms in nature, the GSO algorithm offers a unique approach to harmonizing these conflicting aims. This paper proposes a new approach to improve the performance optimization of blockchain‐based IIoT using the GSO algorithm due to the blockchain's contradictory objectives. The proposed blockchain‐based IIoT system using the GSO algorithm addresses scalability challenges typically associated with blockchain technology by efficiently managing interactions among nodes and dynamically adapting to network demands. The GSO algorithm optimizes the allocation of resources and decision‐making, reducing inefficiencies and bottlenecks. The method demonstrates considerable performance improvements through extensive simulations compared to traditional algorithms, offering a more scalable and efficient solution for industrial applications in the context of the IIoT. The extensive simulation and computational study have shown that the proposed method using GSO considerably improves the objective function and blockchain‐based IIoT systems' performance compared to traditional algorithms. It provides more efficient and secure systems for industries and corporations.",
+      "venue": "International Journal of Communication Systems",
+      "doi": "10.1002/dac.5886",
+      "url": "https://doi.org/10.1002/dac.5886",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 87,
+        "oa_pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/dac.5886",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4400660594"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1186/s40100-024-00301-1",
+      "title": "Exploring the role of blockchain technology in modern high-value food supply chains: global trends and future research directions",
+      "authors": [
+        "Giulia Chiaraluce",
+        "Deborah Bentivoglio",
+        "Adele Finco",
+        "Mariantonietta Fiore",
+        "Francesco Contò",
+        "Antonino Galati"
+      ],
+      "year": 2024,
+      "abstract": "Abstract Trust, safety, and quality are among the most important factors in the agri-food supply chains. Traceability is a powerful tool to ensure them, but implementing a transparent and effective system is a complex operation. As a result, innovative systems, like blockchain, could be introduced. Although research on its impacts in the agri-food is recent, the literature appears fragmented. The objective is to investigate the studied aspects of the blockchain adoption in agri-food, with the purpose of retrieving meaningful considerations about the current state of the art about strategic high-value supply chains, such as wine and olive oil, particularly subjected to fraudulent behaviors. A productivity measurement was applied to retrieve the evolution of the number of documents through the years, the most productive countries, the sources, the research areas, and the most significant papers in terms of number of citations received. To understand the research trends, a co-occurrence analysis was employed. Results show that most of the existing studies focus on the role of blockchain in the resolution of some critical issues as food safety and frauds. While wine is currently an emerging sector in which this approach can be implemented, olive oil still needs more attention. In both cases, blockchain could potentially help to support the profitability and sustainability of the production. The research underlines the importance of focusing on the environmental and social dimension of the blockchain phenomenon and the use of technology to improve the efficiency of agri-food chains and reduce waste and resource use.",
+      "venue": "Agricultural and Food Economics",
+      "doi": "10.1186/s40100-024-00301-1",
+      "url": "https://doi.org/10.1186/s40100-024-00301-1",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 74,
+        "oa_pdf_url": "https://agrifoodecon.springeropen.com/counter/pdf/10.1186/s40100-024-00301-1",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4391655450"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.clscn.2022.100074",
+      "title": "Information sharing in supply chains – Interoperability in an era of circular economy",
+      "authors": [
+        "Athar Ajaz Khan",
+        "János Abonyi"
+      ],
+      "year": 2022,
+      "abstract": "In order to realize the goals of Industry 5.0 (I5.0), which has data interoperability as one of its core principles, the future research in the Supply Chain (SC) visibility has to be aligned with socially, economically and environmentally sustainable objectives. Within the purview of circular economy, this paper indicates various aspects and implications of data sharing in the SCs in light of the published research. Taking into consideration the heterogeneity of data sources and standards, this article also catalogs all the major data-sharing technologies being employed in sharing data digitally across the SCs. Drawing on the published research from 2015 to 2021, following the PRISMA framework, this paper presents the state of research in the field of data sharing in SCs in terms of their standardization, optimization, simulation, automation, security and more notably sustainability. Using the co-occurrence metric, bibliometric analysis has been conducted such that the collected research is categorized under various keyword clusters and regional themes. This article brings together two major themes in reviewing the research in the field. Firstly, the bibliometric analysis of the published articles demonstrates the contours of the current state of research and the future possibilities in the field. Secondly, in synthesizing the research on the foundations of sustainability within the CRoss Industry Standard Process for Data Mining (CRISP-DM) framework, this article deals with various aspects and implications of information sharing in the SCs. By bringing these two themes together, this paper affords a prospective researcher with the research vis-à-vis the information sharing in SC, starting from the actual data standards in use to the modality and consequence of their application within the perspective of the circular economy. This article, in essence, indicates how all the aspects of data sharing in SCs may be brought together in service of the paradigm of I5.0.",
+      "venue": "Cleaner Logistics and Supply Chain",
+      "doi": "10.1016/j.clscn.2022.100074",
+      "url": "https://doi.org/10.1016/j.clscn.2022.100074",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 69,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S2772390922000476/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4288753566"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/app13020686",
+      "title": "Blockchain for the Healthcare Supply Chain: A Systematic Literature Review",
+      "authors": [
+        "Matteo Fiore",
+        "Angelo Capodici",
+        "Paola Rucci",
+        "Alessandro Bianconi",
+        "Giulia Longo",
+        "Matteo Ricci",
+        "Francesco Sanmarchi",
+        "Davide Golinelli"
+      ],
+      "year": 2023,
+      "abstract": "A supply chain (SC) is a network of interests, information, and materials involved in processes that produce value for customers. The implementation of blockchain technology in SC management in healthcare has had results. This review aims to summarize how blockchain technology has been used to address SC challenges in healthcare, specifically for drugs, medical devices (DMDs), and blood, organs, and tissues (BOTs). A systematic review was conducted by following the PRISMA guidelines and searching the PubMed and Proquest databases. English-language studies were included, while non-primary studies, as well as surveys, were excluded. After full-text assessment, 28 articles met the criteria for inclusion. Of these, 15 (54%) were classified as simulation studies, 12 (43%) were classified as theoretical, and only one was classified as a real case study. Most of the articles (n = 23, 82%) included the adoption of smart contracts. The findings of this systematic review indicated a significant but immature interest in the topic, with diverse ideas and methodologies, but without effective real-life applications.",
+      "venue": "Applied Sciences",
+      "doi": "10.3390/app13020686",
+      "url": "https://doi.org/10.3390/app13020686",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 65,
+        "oa_pdf_url": null,
+        "source_ids": {
+          "openalex": "https://openalex.org/w4313494311"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/app15095168",
+      "title": "Blockchain-Enabled Supply Chain Management: A Review of Security, Traceability, and Data Integrity Amid the Evolving Systemic Demand",
+      "authors": [
+        "Özgür Karaduman",
+        "Gülsena Gülhas"
+      ],
+      "year": 2025,
+      "abstract": "As supply chains become increasingly digitized and decentralized, ensuring security, traceability, and data integrity has emerged as a critical concern. Blockchain technology has shown significant potential to address these challenges by providing immutable records, transparent data flows, and tamper-resistant transaction logs. However, the effective application of blockchain in real-world supply chains requires the careful evaluation of both architectural design and technical limitations, including scalability, interoperability, and privacy. This review systematically examines existing blockchain-based supply chain solutions, classifying them based on their structural models, cryptographic foundations, and storage strategies. Special attention is also given to underexplored humanitarian logistics scenarios. It introduces a three-dimensional evaluation framework to assess security, traceability, and integrity across different architectural approaches. In doing so, it explores key technological enablers, including advanced mechanisms such as zero-knowledge proofs (ZKPs) and cross-chain architectures, to meet evolving privacy and interoperability demands. Furthermore, this study outlines a conceptual cross-chain interaction scenario involving permissioned and permissionless blockchain networks, connected through a bridge mechanism and supported by representative smart contract logic. The model illustrates how decentralized stakeholders can interact securely across heterogeneous blockchain platforms. By integrating quantitative metrics, architectural simulations, and qualitative analyses, this paper contributes to a deeper understanding of blockchain’s role in next-generation supply chains, offering guidance for researchers and practitioners aiming to design resilient and trustworthy supply chain management (SCM) systems.",
+      "venue": "Applied Sciences",
+      "doi": "10.3390/app15095168",
+      "url": "https://doi.org/10.3390/app15095168",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 64,
+        "oa_pdf_url": "https://www.mdpi.com/2076-3417/15/9/5168/pdf?version=1746539247",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4410118644"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/info16050399",
+      "title": "Intelligent Supply Chain Management: A Systematic Literature Review on Artificial Intelligence Contributions",
+      "authors": [
+        "António R. Teixeira",
+        "José Vasconcelos Ferreira",
+        "Ana Luísa Ramos"
+      ],
+      "year": 2025,
+      "abstract": "This systematic literature review investigates the recent applications of artificial intelligence (AI) in supply chain management (SCM), particularly in the domains of resilience, process optimization, sustainability, and implementation challenges. The study is motivated by gaps identified in previous reviews, which often exclude literature published after 2020 and lack an integrated analysis of AI’s contributions across multiple supply chain phases. The review aims to provide an updated synthesis of AI technologies—such as machine learning, deep learning, and generative AI—and their practical implementation between 2021 and 2024. Following the PRISMA framework, a rigorous methodology was applied using the Scopus database, complemented by bibliometric and content analyses. A total of 66 studies were selected based on predefined inclusion criteria and evaluated for methodological quality and thematic relevance. The findings reveal a diverse classification of AI applications across strategic and operational SCM phases and highlight emerging techniques like explainable AI, neurosymbolic systems, and federated learning. The review also identifies persistent barriers such as data governance, ethical concerns, and scalability. Future research should focus on hybrid AI–human collaboration, transparency through explainable models, and integration with technologies such as IoT and blockchain. This review contributes to the literature by offering a structured synthesis of AI’s transformative impact on SCM and by outlining key research directions to guide future investigations and managerial practice.",
+      "venue": "Information",
+      "doi": "10.3390/info16050399",
+      "url": "https://doi.org/10.3390/info16050399",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 55,
+        "oa_pdf_url": "https://www.mdpi.com/2078-2489/16/5/399/pdf?version=1747128204",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4410321280"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1109/access.2023.3348813",
+      "title": "Blockchain Technology Applications in Healthcare Supply Chains—A Review",
+      "authors": [
+        "Sarthak Dhingra",
+        "Rakesh D. Raut",
+        "Koteswararao Naik",
+        "Kamalakanta Muduli"
+      ],
+      "year": 2024,
+      "abstract": "Understanding the prospective of blockchain technology and its uses in the healthcare sector is essential so that its considerable implementation can support the industry’s much-needed digitization. Furthermore, blockchain can provide answers to the issues in the healthcare industry today. Blockchain’s features like security, traceability, transparency, cost efficiency etc. can help bring supply chain transparency, health record management and prevent drug counterfeiting. Blockchain has emerged as a promising technology with great ability to bring changes to the healthcare sector. Therefore, this study aims to comprehend the current state of blockchain technology research in the healthcare supply chains. Further, it presents potential repercussions and the potential routes it may open for future research initiatives in this area. A systematic literature (SLR) process has been used and conducted in two stages. In the first stage, articles were identified through literature search and were subjected to keyword selection, database search and screening process. Finally, 124 papers were categorized through bibliographic coupling. A detailed investigation of these included papers was performed in the second stage with descriptive and content analysis. The results reveal that research related to blockchain applications or implementation is at a nascent stage. The publications in this area have been rising steadily over the past few years. When it comes to publishing in this field, India is the most productive nation while IEEE Access is the most productive journal. Applications for blockchain technology in healthcare include medical insurance, remote patient monitoring, medication supply chain management, electronic health records (EHRs), and more. The most popular use case is EHR management. The analysis further conveys that findings are less generalizable due to more theoretical or less empirically designed studies published in this domain. This study will help stakeholders, policymakers, researchers, and managers in taking strategic decisions regarding the adoption of the technology in the healthcare industry. This study is done concerning the blockchain’s use in the healthcare sector context, so other emerging technologies and sectors not taken must be considered while generalizing the results. This study is among the few up-to-date consolidated attempts to present a systematic literature review and bibliometric analysis for assessing blockchain technology’s potential in the healthcare sector. It provides an overview of the published work with implications and proposed cluster-wise future research directions.",
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2023.3348813",
+      "url": "https://doi.org/10.1109/access.2023.3348813",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 51,
+        "oa_pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/10379101.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4390489104"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1108/ejim-07-2024-0787",
+      "title": "Green Logistics 5.0: a review of sustainability-oriented innovation with foundation models in logistics",
+      "authors": [
+        "Bernardo Nicoletti",
+        "Andrea Appolloni"
+      ],
+      "year": 2024,
+      "abstract": "Purpose The paper uses foundation models to integrate the green approach in Logistics 5.0. Such integration is innovative in logistics and leads to a more sustainable and prosperous future. By harnessing the power of foundation models and incorporating sustainable principles, this paper can systematize the logistics industry’s environmental framework, increase its social responsibility and ensure its long-term economic viability. Design/methodology/approach Generalizing environmental sustainability goals requires a multi-layered innovation approach incorporating corporate philosophy, products, processes and business models. In this paper, this comprehensive approach is not just a strategy but a necessity in the current global context. This paper uses the sustainability-oriented innovation (SOI) method, crucial for achieving explicit environmental, social and economic impacts. Findings Artificial intelligence, especially foundation models, can contribute to green logistics by optimizing routes, reducing packaging waste, improving warehouse layouts and other functions presented in the paper. At the same time, they can also consider social, economic and governance goals. Research limitations/implications Artificial intelligence algorithms present challenges such as high initial investment, regulatory compliance and technological integration. Practical implications The paper contains implications for developing environmentally sustainable logistics, which is currently one of the most significant challenges. The framework presented can apply to logistics companies. Originality/value This paper fulfills an identified need to study sustainability in logistics. The framework is entirely original and not present in the literature. It is essential to help design and implement innovative logistics approaches.",
+      "venue": "European Journal of Innovation Management",
+      "doi": "10.1108/ejim-07-2024-0787",
+      "url": "https://doi.org/10.1108/ejim-07-2024-0787",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 41,
+        "oa_pdf_url": "https://www.emerald.com/ejim/article-pdf/27/9/542/9604972/ejim-07-2024-0787.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4403878419"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/fi17010040",
+      "title": "A Survey of Blockchain Applications for Management in Agriculture and Livestock Internet of Things",
+      "authors": [
+        "Yang Yang",
+        "Min Lin",
+        "Yangfei Lin",
+        "Chen Zhang",
+        "Celimuge Wu"
+      ],
+      "year": 2025,
+      "abstract": "In the area of agriculture and livestock management, the integration of the Internet of Things (IoT) has emerged as a groundbreaking strategy to enhance operational efficiency and advance intelligent process management. However, this sector faces significant challenges, including ambiguity in product origins and limited regulatory oversight of IoT devices. This paper explores the innovative integration of blockchain technology within the agricultural and livestock IoT, highlighting how this convergence significantly enhances operational security and transparency. We provide an in-depth review of the latest applications and advancements of blockchain in these domains, offering a comprehensive analysis of the current state of technology and its implications. Furthermore, this paper discusses the potential future development trajectories in agricultural and livestock IoT, emphasizing blockchain’s role in addressing current challenges and shaping future innovations. The findings suggest that blockchain technology not only improves data security and trustworthiness but also opens new avenues for efficient and transparent management in agriculture and animal husbandry.",
+      "venue": "Future Internet",
+      "doi": "10.3390/fi17010040",
+      "url": "https://doi.org/10.3390/fi17010040",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 31,
+        "oa_pdf_url": "https://www.mdpi.com/1999-5903/17/1/40/pdf?version=1737105034",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4406526139"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/su16166986",
+      "title": "Two Decades of Advancements in Cold Supply Chain Logistics for Reducing Food Waste: A Review with Focus on the Meat Industry",
+      "authors": [
+        "Sina Davoudi",
+        "Peter Stasinopoulos",
+        "Nirajan Shiwakoti"
+      ],
+      "year": 2024,
+      "abstract": "The current study focuses on the critical role of efficient cold supply chain logistics (CSCL) within the beef meat supply chain (SC), ensuring the timely delivery of premium products. Despite its significance, substantial food loss and waste (FLW) in CSCL pose multifaceted challenges across economic, social, and environmental dimensions. This comprehensive literature review aims to identify state-of-the-art CSCL for reducing food waste, key research themes, and their potential roles in red meat waste reduction, as well as identify future research directions. It explores four pivotal themes—management, sustainability, network design (ND), and new information technologies (IT)—each contributing uniquely to mitigating FLW. A review of papers published in the last two decades reveals management as the predominant theme, followed by sustainability, ND, and IT. The study underscores the interconnectedness of these themes and highlights gaps in current research, particularly the need for multi-objective optimisation models. These models should integrate uncertainties, sustainability dimensions, and technological advancements, while aligning strategic, tactical, and operational decisions to enhance CSCL sustainability and reduce FLW in the beef meat industry. This review informs stakeholders—researchers, policymakers, practitioners, the government, and the public—about emerging trends and opportunities in addressing food waste, thereby fostering more efficient and sustainable CSCL practices.",
+      "venue": "Sustainability",
+      "doi": "10.3390/su16166986",
+      "url": "https://doi.org/10.3390/su16166986",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 22,
+        "oa_pdf_url": "https://www.mdpi.com/2071-1050/16/16/6986/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4401616664"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.jik.2024.100611",
+      "title": "The implications of blockchain for logistics operations and sustainability",
+      "authors": [
+        "Javed Aslam",
+        "Kee‐hung Lai",
+        "Yun Bae Kim",
+        "Horst Treiblmaier"
+      ],
+      "year": 2024,
+      "abstract": "Empirical studies based on detailed, theory-based analyses are essential for a deep understanding of technology adoption. This study provides an overview of blockchain applications in logistics management, employing a comprehensive theoretical framework. Blockchain is considered a critical digital infrastructure for logistics operations due to its distinctive characteristics, including decentralization, transparency, immutability, real-time information sharing, reliability, and end-to-end visibility. These characteristics address many contemporary logistics challenges. The study introduces a research model that integrates the fit-viability model (FVM) and task technology fit theory (TTF), demonstrating blockchain's suitability for enhancing logistics operational functions and sustainability performance. To validate the model, data were collected from logistics managers of 576 companies and analyzed using partial least squares (PLS) regression. This research offers valuable insights for managers, policymakers, and decision-makers on practical challenges and potential solutions in logistics through the application of blockchain. Furthermore, the study demonstrates that the implementation of blockchain can improve the alignment, resilience, transparency, integration, and sustainability of logistics tasks.",
+      "venue": "Journal of Innovation & Knowledge",
+      "doi": "10.1016/j.jik.2024.100611",
+      "url": "https://doi.org/10.1016/j.jik.2024.100611",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 21,
+        "oa_pdf_url": null,
+        "source_ids": {
+          "openalex": "https://openalex.org/w4403947354"
+        }
+      }
+    },
+    {
+      "paper_id": "10.2478/pomr-2023-0052",
+      "title": "Role of Green Logistics in the Construction of Sustainable Supply Chains",
+      "authors": [
+        "Nguyen Dang Khoa Pham",
+        "Gia Huy Dinh",
+        "Hoang Thai Pham",
+        "Janusz Kozak",
+        "Hong Anh Thi Nguyen"
+      ],
+      "year": 2023,
+      "abstract": "Abstract The global supply chain has been growing strongly in recent years. This development brings many benefits to the economy, society, and human resources in each country but also causes a large number of concerns related to the environment since traditional logistics activities in the supply chain have been releasing a significant amount of emissions. For that reason, many solutions have been proposed to deal with these environmental pollution problems. Among these, three promising solutions are expected to completely solve environmental problems in every supply chain: (i) Application of blockchain in the supply chain, (ii) Use of renewable energy and alternative fuels, and (iii) Design of a closed supply chain. However, it seems to lack a comprehensive study of these solutions aiming to overcome the drawbacks of traditional logistics. Indeed, this work focuses on analyzing and evaluating the three above-mentioned solutions and the impacts of each solution on solving problems related to traditional logistics. More importantly, this work also identifies critical factors and challenges such as policies, laws, awareness, and risks that are found to be remarkable difficulties in the shifting progress of traditional logistics to green logistics. Finally, directions for developing and deploying green solutions to the logistics, supply chain, and shipping sectors toward decarbonization strategies and net-zero goals are discussed in detail.",
+      "venue": "Polish Maritime Research",
+      "doi": "10.2478/pomr-2023-0052",
+      "url": "https://doi.org/10.2478/pomr-2023-0052",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 21,
+        "oa_pdf_url": "https://sciendo.com/pdf/10.2478/pomr-2023-0052",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4387584081"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/jtaer19030122",
+      "title": "Empirical Research of Cold-Chain Logistics Service Quality in Fresh Product E-Commerce",
+      "authors": [
+        "Ling Wang",
+        "Yuk Ming Tang",
+        "Ka Yin Chau",
+        "Xiaoxuan Zheng"
+      ],
+      "year": 2024,
+      "abstract": "Logistics service quality (LSQ) plays a vital role in providing excellent customer experience, particularly in e-commerce. Using mobile devices for food and fresh product orders is very common, but delivering these products is very challenging. In this study, we aim to evaluate the factors influencing logistics service quality (LSQ) in the context of fresh product e-commerce. The relevant literature was reviewed and a preliminary survey among field experts was conducted to establish the proposed LSQ scale. A qualitative study was carried out on fresh product e-commerce customers. A survey involving 222 participants was analyzed, and an LSQ evaluation scale was formed and evaluated scientifically and empirically. Research results showed that reliability, convenience, freshness, and personnel contact quality are the four key dimensions of the LSQ scale in the e-commerce platform for fresh and perishable items. The results of the study can help the managers of e-commerce companies to understand the LSQ criteria that determine customer satisfaction and consequently make the appropriate LSQ improvements.",
+      "venue": "Journal of theoretical and applied electronic commerce research",
+      "doi": "10.3390/jtaer19030122",
+      "url": "https://doi.org/10.3390/jtaer19030122",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 18,
+        "oa_pdf_url": "https://www.mdpi.com/0718-1876/19/3/122/pdf?version=1727100386",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4402922449"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1080/23311975.2024.2353222",
+      "title": "The effects of sustainability innovation and supply chain resilience on sustainability performance: Evidence from China’s cold chain logistics industry",
+      "authors": [
+        "BingKun Zhang",
+        "Jihad Mohammad"
+      ],
+      "year": 2024,
+      "abstract": "the purpose of this paper is to investigate the impact of sustainability innovation and supply chain resilience on sustainability performance and to predict the interrelationship between economic, environmental, and social performances.Using a cross-sectional quantitative study, an online survey was conducted among the chinese cold chain logistics companies, and 204 valid responses were collected.Data analysis was conducted using the partial least squares structural equation modelling approach.the results indicated that sustainability innovation and supply chain resilience positively affect three pillars of sustainability performance.Within sustainability performance, economic performance has a significant positive correlation with environmental and social performances, while environmental performance has no effect on social performance.the findings made constructive contributions.theoretically, this study contributes to dynamic capability theory by predicting the direct impact of sustainability innovation and supply chain resilience on sustainability performance in a model that is relatively new in the literature. in addition, this study examines the relationship between economic, environmental, and social performances in a unique context (i.e. the cold chain logistics industry).practically, this study will guide practitioners in developing innovative and resilient strategies committed to business sustainability and urge policymakers to develop policies such as subsidies, regulation, and training programmes to promote innovation and collaboration in this industry.",
+      "venue": "Cogent Business & Management",
+      "doi": "10.1080/23311975.2024.2353222",
+      "url": "https://doi.org/10.1080/23311975.2024.2353222",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 16,
+        "oa_pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/23311975.2024.2353222?download=true",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4396889689"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/futuretransp5010001",
+      "title": "Optimizing Cold Chain Logistics with Artificial Intelligence of Things (AIoT): A Model for Reducing Operational and Transportation Costs",
+      "authors": [
+        "Hamed Nozari",
+        "Maryam Rahmaty",
+        "Parvaneh Zeraati Foukolaei",
+        "Hossien Movahed",
+        "Mahmonir Bayanati"
+      ],
+      "year": 2025,
+      "abstract": "This paper discusses the modeling and solution of a cold chain logistics (CCL) problem using artificial intelligence of things (AIoT). The presented model aims to reduce the costs of the entire CCL network by maintaining the minimum quality of cold products distributed to customers. This study considers equipping distribution centers and trucks with IoT tools and examines the advantages of using these tools to reduce logistics costs. Also, four algorithms based on artificial intelligence (AI), including Genetic Algorithm (GA), Particle Swarm Optimization (PSO), Gray Wolf Optimizer (GWO), and Emperor Penguin Optimizer (EPO), have been used in solving the mathematical model. The analysis results show that equipping trucks and distribution centers with the Internet of Things has increased the total costs by 15% compared to before. This approach resulted in a 26% reduction in operating costs and a 60% reduction in transportation costs. As a result of using the Internet of Things, total costs have been reduced by 2.78%. Furthermore, the performance of AI algorithms showed that the high speed of these algorithms is guaranteed against the high accuracy of the obtained results. So, EPO has achieved the optimal value of the objective function compared to a 70% reduction in the solution time. Further analyses show the effectiveness of EPO in the indicators of average objective function, average RPD error, and solution time. The results of this paper help managers understand the need to create IoT infrastructure in the distribution of cold products to customers. Because implementing IoT devices can offset a large portion of transportation and energy costs, this paper provides management solutions and insights at the end. As a result, there is a need to deploy IoT tools in other parts of the mathematical model and its application.",
+      "venue": "Future Transportation",
+      "doi": "10.3390/futuretransp5010001",
+      "url": "https://doi.org/10.3390/futuretransp5010001",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 14,
+        "oa_pdf_url": "https://www.mdpi.com/2673-7590/5/1/1/pdf?version=1735720038",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4405966689"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/foods14173004",
+      "title": "Generative AI and Blockchain-Integrated Multi-Agent Framework for Resilient and Sustainable Fruit Cold-Chain Logistics",
+      "authors": [
+        "Abhirup Khanna",
+        "Sapna Jain",
+        "Anushree Sah",
+        "Sarishma Dangi",
+        "Abhishek Sharma",
+        "Sew Sun Tiang",
+        "Chin Hong Wong",
+        "Wei Hong Lim"
+      ],
+      "year": 2025,
+      "abstract": "The cold-chain supply of perishable fruits continues to face challenges such as fuel wastage, fragmented stakeholder coordination, and limited real-time adaptability. Traditional solutions, based on static routing and centralized control, fall short in addressing the dynamic, distributed, and secure demands of modern food supply chains. This study presents a novel end-to-end architecture that integrates multi-agent reinforcement learning (MARL), blockchain technology, and generative artificial intelligence. The system features large language model (LLM)-mediated negotiation for inter-enterprise coordination, Pareto-based reward optimization balancing spoilage, energy consumption, delivery time, and climate and emission impact. Smart contracts and Non-Fungible Token (NFT)-based traceability are deployed over a private Ethereum blockchain to ensure compliance, trust, and decentralized governance. Modular agents-trained using centralized training with decentralized execution (CTDE)-handle routing, temperature regulation, spoilage prediction, inventory, and delivery scheduling. Generative AI simulates demand variability and disruption scenarios to strengthen resilient infrastructure. Experiments demonstrate up to 50% reduction in spoilage, 35% energy savings, and 25% lower emissions. The system also cuts travel time by 30% and improves delivery reliability and fruit quality. This work offers a scalable, intelligent, and sustainable supply chain framework, especially suitable for resource-constrained or intermittently connected environments, laying the foundation for future-ready food logistics systems.",
+      "venue": "Foods",
+      "doi": "10.3390/foods14173004",
+      "url": "https://doi.org/10.3390/foods14173004",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 14,
+        "oa_pdf_url": "https://www.mdpi.com/2304-8158/14/17/3004/pdf?version=1756308227",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4413795948"
+        }
+      }
+    }
+  ]
+}

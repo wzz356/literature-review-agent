@@ -1,0 +1,1069 @@
+[
+  {
+    "paper_id": "10.1016/j.adhoc.2012.02.016",
+    "title": "Internet of things: Vision, applications and research challenges",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [],
+    "limitations": [],
+    "topic_relation": "Title scope: Internet of things: Vision, applications and research challenges",
+    "evidence_source": "unavailable",
+    "supporting_spans": [
+      {
+        "field": "topic_relation",
+        "text": "Internet of things: Vision, applications and research challenges",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "main_findings",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1093/jamia/ocae045",
+    "title": "PMC-LLaMA: toward building open-source language models for medicine",
+    "research_question": "OBJECTIVE: Recently, large language models (LLMs) have showcased remarkable capabilities in natural language understanding.",
+    "method": "In this article, we describe the procedure for building a powerful, open-source language model specifically designed for medicine applications, termed as PMC-LLaMA.",
+    "data_or_sample": "MATERIALS AND METHODS: We adapt a general-purpose LLM toward the medical domain, involving data-centric knowledge injection through the integration of 4.8M biomedical academic papers and 30K medical textbooks, as well as comprehensive domain-specific instruction fine-tuning, encompassing medical QA, rationale for reasoning, and conversational dialogues with 202M tokens.",
+    "main_findings": [
+      "We believe the proposed PMC-LLaMA model can promote further development of foundation models in medicine, serving as a medical trainable basic generative language backbone; (2) we conduct thorough ablation studies to demonstrate the effectiveness of each proposed component, demonstrating how different training data and model scales affect medical LLMs; (3) we contribute a large-scale, comprehensive dataset for instruction tuning."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: PMC-LLaMA: toward building open-source language models for medicine",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "OBJECTIVE: Recently, large language models (LLMs) have showcased remarkable capabilities in natural language understanding.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1093/jamia/ocae045:abstract"
+      },
+      {
+        "field": "method",
+        "text": "In this article, we describe the procedure for building a powerful, open-source language model specifically designed for medicine applications, termed as PMC-LLaMA.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1093/jamia/ocae045:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "MATERIALS AND METHODS: We adapt a general-purpose LLM toward the medical domain, involving data-centric knowledge injection through the integration of 4.8M biomedical academic papers and 30K medical textbooks, as well as comprehensive domain-specific instruction fine-tuning, encompassing medical QA, rationale for reasoning, and conversational dialogues with 202M tokens.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1093/jamia/ocae045:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "We believe the proposed PMC-LLaMA model can promote further development of foundation models in medicine, serving as a medical trainable basic generative language backbone; (2) we conduct thorough ablation studies to demonstrate the effectiveness of each proposed component, demonstrating how different training data and model scales affect medical LLMs; (3) we contribute a large-scale, comprehensive dataset for instruction tuning.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1093/jamia/ocae045:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "PMC-LLaMA: toward building open-source language models for medicine",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.tele.2018.11.006",
+    "title": "A systematic literature review of blockchain-based applications: Current status, classification and open issues",
+    "research_question": "The aim is to investigate the current state of blockchain technology and its applications and to highlight how specific characteristics of this disruptive technology can revolutionise “business-as-usual” practices.",
+    "method": null,
+    "data_or_sample": "Based on a structured, systematic review and thematic content analysis of the discovered literature, we present a comprehensive classification of blockchain-enabled applications across diverse sectors such as supply chain, business, healthcare, IoT, privacy, and data management, and we establish key themes, trends and emerging areas for research.",
+    "main_findings": [
+      "Building on these findings, we identify various research gaps and future exploratory directions that are anticipated to be of significant value both for academics and practitioners."
+    ],
+    "limitations": [
+      "We also point to the shortcomings identified in the relevant literature, particularly limitations the blockchain technology presents and how these limitations spawn across different sectors and industries."
+    ],
+    "topic_relation": "Title scope: A systematic literature review of blockchain-based applications: Current status, classification and open issues",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The aim is to investigate the current state of blockchain technology and its applications and to highlight how specific characteristics of this disruptive technology can revolutionise “business-as-usual” practices.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.tele.2018.11.006:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Based on a structured, systematic review and thematic content analysis of the discovered literature, we present a comprehensive classification of blockchain-enabled applications across diverse sectors such as supply chain, business, healthcare, IoT, privacy, and data management, and we establish key themes, trends and emerging areas for research.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.tele.2018.11.006:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Building on these findings, we identify various research gaps and future exploratory directions that are anticipated to be of significant value both for academics and practitioners.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.tele.2018.11.006:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "We also point to the shortcomings identified in the relevant literature, particularly limitations the blockchain technology presents and how these limitations spawn across different sectors and industries.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.tele.2018.11.006:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A systematic literature review of blockchain-based applications: Current status, classification and open issues",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1109/access.2014.2332453",
+    "title": "Toward Scalable Systems for Big Data Analytics: A Technology Tutorial",
+    "research_question": null,
+    "method": "In this paper, we present a literature survey and system tutorial for big data analytics platforms, aiming to provide an overall picture for nonexpert readers and instill a do-it-yourself spirit for advanced audiences to customize their own big-data solutions.",
+    "data_or_sample": "Recent technological advancements have led to a deluge of data from distinctive domains (e.g., health care and scientific sensors, user-generated data, Internet and financial companies, and supply chain systems) over the past two decades.",
+    "main_findings": [
+      "Finally, we outline several evaluation benchmarks and potential research directions for big data systems."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Toward Scalable Systems for Big Data Analytics: A Technology Tutorial",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "In this paper, we present a literature survey and system tutorial for big data analytics platforms, aiming to provide an overall picture for nonexpert readers and instill a do-it-yourself spirit for advanced audiences to customize their own big-data solutions.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/access.2014.2332453:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Recent technological advancements have led to a deluge of data from distinctive domains (e.g., health care and scientific sensors, user-generated data, Internet and financial companies, and supply chain systems) over the past two decades.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/access.2014.2332453:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Finally, we outline several evaluation benchmarks and potential research directions for big data systems.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/access.2014.2332453:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Toward Scalable Systems for Big Data Analytics: A Technology Tutorial",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1093/nar/gkv1290",
+    "title": "Database resources of the National Center for Biotechnology Information",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "The National Center for Biotechnology Information (NCBI) provides a large suite of online resources for biological information and data, including the GenBank(®) nucleic acid sequence database and the PubMed database of citations and abstracts for published life science journals.",
+    "main_findings": [
+      "All of these resources can be accessed through the NCBI home page at www.ncbi.nlm.nih.gov."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Database resources of the National Center for Biotechnology Information",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "The National Center for Biotechnology Information (NCBI) provides a large suite of online resources for biological information and data, including the GenBank(®) nucleic acid sequence database and the PubMed database of citations and abstracts for published life science journals.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1093/nar/gkv1290:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "All of these resources can be accessed through the NCBI home page at www.ncbi.nlm.nih.gov.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1093/nar/gkv1290:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Database resources of the National Center for Biotechnology Information",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.aei.2025.103212",
+    "title": "Empowering LLMs by hybrid retrieval-augmented generation for domain-centric Q&amp;A in smart manufacturing",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "To address these challenges, a hybrid KG-Vector RAG framework that systematically integrates structured KG metadata with unstructured vector retrieval is proposed.",
+      "Secondly, semantic alignment was achieved by injecting domain-specific constraints to refine and enhance the contextual relevance of the knowledge representations.",
+      "Evaluated on design for additive manufacturing (DfAM) tasks, the proposed approach achieved 77.8% exact match accuracy and 76.5% context precision."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Empowering LLMs by hybrid retrieval-augmented generation for domain-centric Q&amp;A in smart manufacturing",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "main_finding",
+        "text": "To address these challenges, a hybrid KG-Vector RAG framework that systematically integrates structured KG metadata with unstructured vector retrieval is proposed.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.aei.2025.103212:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Secondly, semantic alignment was achieved by injecting domain-specific constraints to refine and enhance the contextual relevance of the knowledge representations.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.aei.2025.103212:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Evaluated on design for additive manufacturing (DfAM) tasks, the proposed approach achieved 77.8% exact match accuracy and 76.5% context precision.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.aei.2025.103212:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Empowering LLMs by hybrid retrieval-augmented generation for domain-centric Q&amp;A in smart manufacturing",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1186/1472-6947-12-67",
+    "title": "A Systematic Review of Healthcare Applications for Smartphones",
+    "research_question": "The purpose of this study was to classify smartphone-based healthcare technologies as discussed in academic literature according to their functionalities, and summarize articles in each category.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "CONCLUSIONS: Many medical applications for smartphones have been developed and widely used by health professionals and patients."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: A Systematic Review of Healthcare Applications for Smartphones",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The purpose of this study was to classify smartphone-based healthcare technologies as discussed in academic literature according to their functionalities, and summarize articles in each category.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1186/1472-6947-12-67:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "CONCLUSIONS: Many medical applications for smartphones have been developed and widely used by health professionals and patients.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1186/1472-6947-12-67:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A Systematic Review of Healthcare Applications for Smartphones",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3389/fmed.2024.1392555",
+    "title": "GastroBot: a Chinese gastrointestinal disease chatbot based on the retrieval-augmented generation",
+    "research_question": "Subsequent research plans should aim to alleviate these challenges to bolster the model’s resilience and adaptability.",
+    "method": "The Retrieval-Augmented Generation (RAG) model addresses these issues by providing sources for answer generation, thereby reducing errors.",
+    "data_or_sample": "Stool antigen testing: The patient’s stool sample is tested for the presence of Helicobacter pylori antigen, which is a simple and non-invasive method.",
+    "main_findings": [
+      "Employing the RAG framework with the llama-index, we developed a Chinese gastroenterology chatbot named \"GastroBot,\" which significantly improves answer accuracy and contextual relevance, minimizing errors and the risk of disseminating misleading information.",
+      "Employing the RAG framework with the llama-index, we developed a Chinese gastroenterology chatbot named “GastroBot,” which significantly improves answer accuracy and contextual relevance, minimizing errors and the risk of disseminating misleading information.",
+      "pylori), the best option for patients to be followed up is to determine the effect of treatment by non-invasive testing."
+    ],
+    "limitations": [
+      "4.3 Explanation of potential drawbacks and limitations Although RAG technology has shown significant improvements in accuracy and relevance, it still faces inherent limitations."
+    ],
+    "topic_relation": "Title scope: GastroBot: a Chinese gastrointestinal disease chatbot based on the retrieval-augmented generation",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Subsequent research plans should aim to alleviate these challenges to bolster the model’s resilience and adaptability.",
+        "section": "introduction",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.3389/fmed.2024.1392555:p12:c38"
+      },
+      {
+        "field": "method",
+        "text": "The Retrieval-Augmented Generation (RAG) model addresses these issues by providing sources for answer generation, thereby reducing errors.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3389/fmed.2024.1392555:metadata_abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Stool antigen testing: The patient’s stool sample is tested for the presence of Helicobacter pylori antigen, which is a simple and non-invasive method.",
+        "section": "introduction",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.3389/fmed.2024.1392555:p10:c34"
+      },
+      {
+        "field": "main_finding",
+        "text": "Employing the RAG framework with the llama-index, we developed a Chinese gastroenterology chatbot named \"GastroBot,\" which significantly improves answer accuracy and contextual relevance, minimizing errors and the risk of disseminating misleading information.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3389/fmed.2024.1392555:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Employing the RAG framework with the llama-index, we developed a Chinese gastroenterology chatbot named “GastroBot,” which significantly improves answer accuracy and contextual relevance, minimizing errors and the risk of disseminating misleading information.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.3389/fmed.2024.1392555:p1:c1"
+      },
+      {
+        "field": "main_finding",
+        "text": "pylori), the best option for patients to be followed up is to determine the effect of treatment by non-invasive testing.",
+        "section": "introduction",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.3389/fmed.2024.1392555:p10:c34"
+      },
+      {
+        "field": "limitation",
+        "text": "4.3 Explanation of potential drawbacks and limitations Although RAG technology has shown significant improvements in accuracy and relevance, it still faces inherent limitations.",
+        "section": "introduction",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.3389/fmed.2024.1392555:p12:c37"
+      },
+      {
+        "field": "topic_relation",
+        "text": "GastroBot: a Chinese gastrointestinal disease chatbot based on the retrieval-augmented generation",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.inffus.2021.05.008",
+    "title": "A review of uncertainty quantification in deep learning: Techniques, applications and challenges",
+    "research_question": null,
+    "method": "This study reviews recent advances in UQ methods used in deep learning, investigates the application of these methods in reinforcement learning, and highlights fundamental research challenges and directions associated with UQ.",
+    "data_or_sample": null,
+    "main_findings": [
+      "Uncertainty quantification (UQ) methods play a pivotal role in reducing the impact of uncertainties during both optimization and decision making processes.",
+      "In this regard, researchers have proposed different UQ methods and examined their performance in a variety of applications such as computer vision (e.g., self-driving cars and object detection), image processing (e.g., image restoration), medical image analysis (e.g., medical image classification and segmentation), natural language processing (e.g., text classification, social media texts and recidivism risk-scoring), bioinformatics, etc."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: A review of uncertainty quantification in deep learning: Techniques, applications and challenges",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "This study reviews recent advances in UQ methods used in deep learning, investigates the application of these methods in reinforcement learning, and highlights fundamental research challenges and directions associated with UQ.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.inffus.2021.05.008:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Uncertainty quantification (UQ) methods play a pivotal role in reducing the impact of uncertainties during both optimization and decision making processes.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.inffus.2021.05.008:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "In this regard, researchers have proposed different UQ methods and examined their performance in a variety of applications such as computer vision (e.g., self-driving cars and object detection), image processing (e.g., image restoration), medical image analysis (e.g., medical image classification and segmentation), natural language processing (e.g., text classification, social media texts and recidivism risk-scoring), bioinformatics, etc.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.inffus.2021.05.008:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A review of uncertainty quantification in deep learning: Techniques, applications and challenges",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s10462-022-10144-1",
+    "title": "A survey on sentiment analysis methods, applications, and challenges",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [],
+    "limitations": [],
+    "topic_relation": "Title scope: A survey on sentiment analysis methods, applications, and challenges",
+    "evidence_source": "unavailable",
+    "supporting_spans": [
+      {
+        "field": "topic_relation",
+        "text": "A survey on sentiment analysis methods, applications, and challenges",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "main_findings",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s11042-022-13428-4",
+    "title": "Natural language processing: state of the art, current trends and challenges",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [],
+    "limitations": [],
+    "topic_relation": "Title scope: Natural language processing: state of the art, current trends and challenges",
+    "evidence_source": "unavailable",
+    "supporting_spans": [
+      {
+        "field": "topic_relation",
+        "text": "Natural language processing: state of the art, current trends and challenges",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "main_findings",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.ijinfomgt.2023.102642",
+    "title": "Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "The avenues for further research include: identifying skills, resources, and capabilities needed to handle generative AI; examining biases of generative AI attributable to training datasets and processes; exploring business and societal contexts best suited for generative AI implementation; determining optimal combinations of human and generative AI for various tasks; identifying ways to assess accuracy of text produced by generative AI; and uncovering the ethical and legal issues in using generative AI across different contexts."
+    ],
+    "limitations": [
+      "Nevertheless, they also consider its limitations, disruptions to practices, threats to privacy and security, and consequences of biases, misuse, and misinformation."
+    ],
+    "topic_relation": "Title scope: Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "main_finding",
+        "text": "The avenues for further research include: identifying skills, resources, and capabilities needed to handle generative AI; examining biases of generative AI attributable to training datasets and processes; exploring business and societal contexts best suited for generative AI implementation; determining optimal combinations of human and generative AI for various tasks; identifying ways to assess accuracy of text produced by generative AI; and uncovering the ethical and legal issues in using generative AI across different contexts.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.ijinfomgt.2023.102642:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "Nevertheless, they also consider its limitations, disruptions to practices, threats to privacy and security, and consequences of biases, misuse, and misinformation.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.ijinfomgt.2023.102642:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s12525-021-00475-2",
+    "title": "Machine learning and deep learning",
+    "research_question": null,
+    "method": "Machine learning describes the capacity of systems to learn from problem-specific training data to automate the process of analytical model building and solve associated tasks.",
+    "data_or_sample": "Machine learning describes the capacity of systems to learn from problem-specific training data to automate the process of analytical model building and solve associated tasks.",
+    "main_findings": [
+      "These naturally go beyond technological aspects and highlight issues in human-machine interaction and artificial intelligence servitization."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Machine learning and deep learning",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "Machine learning describes the capacity of systems to learn from problem-specific training data to automate the process of analytical model building and solve associated tasks.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s12525-021-00475-2:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Machine learning describes the capacity of systems to learn from problem-specific training data to automate the process of analytical model building and solve associated tasks.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s12525-021-00475-2:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "These naturally go beyond technological aspects and highlight issues in human-machine interaction and artificial intelligence servitization.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s12525-021-00475-2:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Machine learning and deep learning",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.caeai.2020.100002",
+    "title": "Application and theory gaps during the rise of Artificial Intelligence in Education",
+    "research_question": "Considering the increasing importance of Artificial Intelligence in Education (AIEd) and the absence of a comprehensive review on it, this research aims to conduct a comprehensive and systematic review of influential AIEd studies.",
+    "method": "Results indicated that: 1) there was a continuingly increasing interest in and impact of AIEd research; 2) little work had been conducted to bring deep learning technologies into educational contexts; 3) traditional AI technologies, such as natural language processing were commonly adopted in educational contexts, while more advanced techniques were rarely adopted, 4) there was a lack of studies that both employ AI technologies and engage deeply with educational theories.",
+    "data_or_sample": "We also evaluated definitions of AIEd from broad and narrow perspectives and clarified the relationship among AIEd, Educational Data Mining, Computer-Based Education, and Learning Analytics.",
+    "main_findings": [
+      "Results indicated that: 1) there was a continuingly increasing interest in and impact of AIEd research; 2) little work had been conducted to bring deep learning technologies into educational contexts; 3) traditional AI technologies, such as natural language processing were commonly adopted in educational contexts, while more advanced techniques were rarely adopted, 4) there was a lack of studies that both employ AI technologies and engage deeply with educational theories."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Application and theory gaps during the rise of Artificial Intelligence in Education",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Considering the increasing importance of Artificial Intelligence in Education (AIEd) and the absence of a comprehensive review on it, this research aims to conduct a comprehensive and systematic review of influential AIEd studies.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.caeai.2020.100002:abstract"
+      },
+      {
+        "field": "method",
+        "text": "Results indicated that: 1) there was a continuingly increasing interest in and impact of AIEd research; 2) little work had been conducted to bring deep learning technologies into educational contexts; 3) traditional AI technologies, such as natural language processing were commonly adopted in educational contexts, while more advanced techniques were rarely adopted, 4) there was a lack of studies that both employ AI technologies and engage deeply with educational theories.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.caeai.2020.100002:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "We also evaluated definitions of AIEd from broad and narrow perspectives and clarified the relationship among AIEd, Educational Data Mining, Computer-Based Education, and Learning Analytics.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.caeai.2020.100002:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Results indicated that: 1) there was a continuingly increasing interest in and impact of AIEd research; 2) little work had been conducted to bring deep learning technologies into educational contexts; 3) traditional AI technologies, such as natural language processing were commonly adopted in educational contexts, while more advanced techniques were rarely adopted, 4) there was a lack of studies that both employ AI technologies and engage deeply with educational theories.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.caeai.2020.100002:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Application and theory gaps during the rise of Artificial Intelligence in Education",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1038/s42254-021-00314-5",
+    "title": "Physics-informed machine learning",
+    "research_question": "The objective was to discover the nonlinear correlation function between the low- and high-​fidelity data, and subsequently predict the modulus of elasticity and yield stress at high fidelity.",
+    "method": "0123456789();: Physics-​informed deep learning for 4D-​flow MRI.",
+    "data_or_sample": "Next, we discuss the use of PINNs in biophysics using real magnetic resonance imaging (MRI) data.",
+    "main_findings": [
+      "In ref.142, the authors proposed to use physics-​ informed learning to study transitions between two metastable states of a high-​dimensional probability distribution.",
+      "Moreover, adaptive impor- tance sampling was used to sample rare events that dominate the loss function, which reduces the asymp- totic variance of the solution and improves gener- alization.",
+      "Although these computational results suggest that this approach is effective for high-​dimensional problems, the application of the method to more com- plicated systems and the selection of the NN architecture in adapting it to a given system remain challenging."
+    ],
+    "limitations": [
+      "Current limitations Multiscale and multiphysics problems Despite the recent success of physics-​informed learning across a range of applications, multiscale and multi­ physics problems require further developments."
+    ],
+    "topic_relation": "Title scope: Physics-informed machine learning",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The objective was to discover the nonlinear correlation function between the low- and high-​fidelity data, and subsequently predict the modulus of elasticity and yield stress at high fidelity.",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.1038/s42254-021-00314-5:p12:c34"
+      },
+      {
+        "field": "method",
+        "text": "0123456789();: Physics-​informed deep learning for 4D-​flow MRI.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1038/s42254-021-00314-5:p10:c29"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Next, we discuss the use of PINNs in biophysics using real magnetic resonance imaging (MRI) data.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1038/s42254-021-00314-5:p10:c29"
+      },
+      {
+        "field": "main_finding",
+        "text": "In ref.142, the authors proposed to use physics-​ informed learning to study transitions between two metastable states of a high-​dimensional probability distribution.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1038/s42254-021-00314-5:p11:c31"
+      },
+      {
+        "field": "main_finding",
+        "text": "Moreover, adaptive impor- tance sampling was used to sample rare events that dominate the loss function, which reduces the asymp- totic variance of the solution and improves gener- alization.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1038/s42254-021-00314-5:p11:c31"
+      },
+      {
+        "field": "main_finding",
+        "text": "Although these computational results suggest that this approach is effective for high-​dimensional problems, the application of the method to more com- plicated systems and the selection of the NN architecture in adapting it to a given system remain challenging.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1038/s42254-021-00314-5:p11:c31"
+      },
+      {
+        "field": "limitation",
+        "text": "Current limitations Multiscale and multiphysics problems Despite the recent success of physics-​informed learning across a range of applications, multiscale and multi­ physics problems require further developments.",
+        "section": "unknown",
+        "page_start": 14,
+        "page_end": 14,
+        "chunk_id": "10.1038/s42254-021-00314-5:p14:c40"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Physics-informed machine learning",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.48550/arxiv.2303.13375",
+    "title": "Capabilities of GPT-4 on Medical Challenge Problems",
+    "research_question": "GPT-4 is a general-purpose model that is not specialized for medical problems through training or engineered to solve clinical tasks.",
+    "method": "GPT-4 is a general-purpose model that is not specialized for medical problems through training or engineered to solve clinical tasks.",
+    "data_or_sample": "GPT-4 outperforms GPT-3.5 and Flan-PaLM 540B on every dataset except Pub- MedQA.",
+    "main_findings": [
+      "Histor- ically, more sophisticated prompting methods like chain of thought prompting [WWS+22b, KGR+22], ensemble approaches like self-consistency prompting [WWS+22a], or giving models access to informa- tion retrieval tools [NHB+21] have all proven to signiﬁcantly improve performance.",
+      "It is very likely that careful exploration of prompting techniques and ﬁne tuning can achieve signiﬁcantly higher performance numbers.",
+      "This ﬁnding suggests that expert exemplar curation may not be necessary to achieve strong performance in the latest generation of LLMs."
+    ],
+    "limitations": [
+      "We particularly reﬂect on the limitations of benchmark-based performance evaluations, and discuss the precautions and advances needed to make use of models like GPT-4 in real world settings."
+    ],
+    "topic_relation": "Title scope: Capabilities of GPT-4 on Medical Challenge Problems",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "GPT-4 is a general-purpose model that is not specialized for medical problems through training or engineered to solve clinical tasks.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.48550/arxiv.2303.13375:metadata_abstract"
+      },
+      {
+        "field": "method",
+        "text": "GPT-4 is a general-purpose model that is not specialized for medical problems through training or engineered to solve clinical tasks.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.48550/arxiv.2303.13375:metadata_abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "GPT-4 outperforms GPT-3.5 and Flan-PaLM 540B on every dataset except Pub- MedQA.",
+        "section": "results",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2303.13375:p10:c17"
+      },
+      {
+        "field": "main_finding",
+        "text": "Histor- ically, more sophisticated prompting methods like chain of thought prompting [WWS+22b, KGR+22], ensemble approaches like self-consistency prompting [WWS+22a], or giving models access to informa- tion retrieval tools [NHB+21] have all proven to signiﬁcantly improve performance.",
+        "section": "results",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.48550/arxiv.2303.13375:p12:c20"
+      },
+      {
+        "field": "main_finding",
+        "text": "It is very likely that careful exploration of prompting techniques and ﬁne tuning can achieve signiﬁcantly higher performance numbers.",
+        "section": "results",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.48550/arxiv.2303.13375:p12:c20"
+      },
+      {
+        "field": "main_finding",
+        "text": "This ﬁnding suggests that expert exemplar curation may not be necessary to achieve strong performance in the latest generation of LLMs.",
+        "section": "results",
+        "page_start": 13,
+        "page_end": 13,
+        "chunk_id": "10.48550/arxiv.2303.13375:p13:c22"
+      },
+      {
+        "field": "limitation",
+        "text": "We particularly reﬂect on the limitations of benchmark-based performance evaluations, and discuss the precautions and advances needed to make use of models like GPT-4 in real world settings.",
+        "section": "abstract",
+        "page_start": 3,
+        "page_end": 3,
+        "chunk_id": "10.48550/arxiv.2303.13375:p3:c5"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Capabilities of GPT-4 on Medical Challenge Problems",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.artmed.2024.102938",
+    "title": "MedExpQA: Multilingual benchmarking of Large Language Models for Medical Question Answering",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "Data, code, and fine-tuned models will be made publicly available.1",
+    "main_findings": [
+      "However, while impressive, the required quality bar for medical applications remains far from being achieved.",
+      "Therefore, despite using state-of-the-art RAG methods, our results also demonstrate the difficulty of obtaining and integrating readily available medical knowledge that may positively impact results on downstream evaluations for Medical Question Answering."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: MedExpQA: Multilingual benchmarking of Large Language Models for Medical Question Answering",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "Data, code, and fine-tuned models will be made publicly available.1",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.artmed.2024.102938:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "However, while impressive, the required quality bar for medical applications remains far from being achieved.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.artmed.2024.102938:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Therefore, despite using state-of-the-art RAG methods, our results also demonstrate the difficulty of obtaining and integrating readily available medical knowledge that may positively impact results on downstream evaluations for Medical Question Answering.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.artmed.2024.102938:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "MedExpQA: Multilingual benchmarking of Large Language Models for Medical Question Answering",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/informatics11030057",
+    "title": "Large Language Models in Healthcare and Medical Domain: A Review",
+    "research_question": "First, we explore the potential of LLMs to amplify the efficiency and effectiveness of diverse healthcare applications, particularly focusing on clinical language understanding tasks.",
+    "method": "This comprehensive survey delves into the functionalities of existing LLMs designed for healthcare applications and elucidates the trajectory of their development, starting with traditional Pretrained Language Models (PLMs) and then moving to the present state of LLMs in the healthcare sector.",
+    "data_or_sample": null,
+    "main_findings": [
+      "This review provides a comprehensive exploration of the current landscape of LLMs in healthcare, addressing their role in transforming medical applications and the areas that warrant further research and development."
+    ],
+    "limitations": [
+      "Furthermore, we present the essential performance metrics employed to evaluate LLMs in the biomedical domain, shedding light on their effectiveness and limitations."
+    ],
+    "topic_relation": "Title scope: Large Language Models in Healthcare and Medical Domain: A Review",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "First, we explore the potential of LLMs to amplify the efficiency and effectiveness of diverse healthcare applications, particularly focusing on clinical language understanding tasks.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/informatics11030057:abstract"
+      },
+      {
+        "field": "method",
+        "text": "This comprehensive survey delves into the functionalities of existing LLMs designed for healthcare applications and elucidates the trajectory of their development, starting with traditional Pretrained Language Models (PLMs) and then moving to the present state of LLMs in the healthcare sector.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/informatics11030057:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "This review provides a comprehensive exploration of the current landscape of LLMs in healthcare, addressing their role in transforming medical applications and the areas that warrant further research and development.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/informatics11030057:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "Furthermore, we present the essential performance metrics employed to evaluate LLMs in the biomedical domain, shedding light on their effectiveness and limitations.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/informatics11030057:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Large Language Models in Healthcare and Medical Domain: A Review",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "data_or_sample"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s44163-024-00175-8",
+    "title": "A survey on augmenting knowledge graphs (KGs) with large language models (LLMs): models, evaluation metrics, benchmarks, and challenges",
+    "research_question": null,
+    "method": "The evaluation examines each paradigm’s methodology, strengths, drawbacks, and practical applications in real-life scenarios.",
+    "data_or_sample": "The findings highlight the substantial impact of these integrations in fundamentally improving real-time data analysis, efficient decision-making, and promoting innovation across various domains.",
+    "main_findings": [
+      "The findings highlight the substantial impact of these integrations in fundamentally improving real-time data analysis, efficient decision-making, and promoting innovation across various domains.",
+      "This comprehensive analysis underscores the profound impact of these integrations on improving real-time data analysis, enhancing decision-making efficiency, and fostering innovation across various domains."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: A survey on augmenting knowledge graphs (KGs) with large language models (LLMs): models, evaluation metrics, benchmarks, and challenges",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "The evaluation examines each paradigm’s methodology, strengths, drawbacks, and practical applications in real-life scenarios.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s44163-024-00175-8:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "The findings highlight the substantial impact of these integrations in fundamentally improving real-time data analysis, efficient decision-making, and promoting innovation across various domains.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s44163-024-00175-8:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The findings highlight the substantial impact of these integrations in fundamentally improving real-time data analysis, efficient decision-making, and promoting innovation across various domains.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s44163-024-00175-8:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "This comprehensive analysis underscores the profound impact of these integrations on improving real-time data analysis, enhancing decision-making efficiency, and fostering innovation across various domains.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s44163-024-00175-8:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A survey on augmenting knowledge graphs (KGs) with large language models (LLMs): models, evaluation metrics, benchmarks, and challenges",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  }
+]

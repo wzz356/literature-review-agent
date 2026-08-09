@@ -1,0 +1,26 @@
+[
+  {
+    "query_id": "SQ01",
+    "query": "open access PDF digital twin applications in supply chain resilience Safety, privacy, and governance",
+    "parent_gap_id": "gap:evidence:theme_governance",
+    "purpose": "Address missing_evidence: 1/1 papers in 'Safety, privacy, and governance' lack parsed full text."
+  },
+  {
+    "query_id": "SQ02",
+    "query": "digital twin applications in supply chain resilience Safety, privacy, and governance empirical or analytical study",
+    "parent_gap_id": "gap:thin:theme_governance",
+    "purpose": "Address thin_theme: Theme 'Safety, privacy, and governance' has 1 primary paper(s); the plan requires at least three for reliable synthesis."
+  },
+  {
+    "query_id": "SQ03",
+    "query": "digital twin applications in supply chain resilience Safety, privacy, and governance method model survey case study",
+    "parent_gap_id": "gap:methods:theme_governance",
+    "purpose": "Address limited_methods: Theme 'Safety, privacy, and governance' has at most one extractable method statement."
+  },
+  {
+    "query_id": "SQ04",
+    "query": "digital twin applications in supply chain resilience Application contexts and task adaptation empirical or analytical study",
+    "parent_gap_id": "gap:thin:theme_application",
+    "purpose": "Address thin_theme: Theme 'Application contexts and task adaptation' has 2 primary paper(s); the plan requires at least three for reliable synthesis."
+  }
+]

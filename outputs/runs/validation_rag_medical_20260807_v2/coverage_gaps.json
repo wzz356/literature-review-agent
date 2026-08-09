@@ -1,0 +1,82 @@
+[
+  {
+    "gap_id": "gap:evidence:theme_and",
+    "gap_type": "missing_evidence",
+    "description": "8/15 papers in 'And: research mechanisms and evidence' lack parsed full text.",
+    "affected_theme_ids": [
+      "theme_and"
+    ],
+    "severity": "high",
+    "recommended_search_direction": "open access PDF retrieval-augmented generation for medical question answering And: research mechanisms and evidence"
+  },
+  {
+    "gap_id": "gap:evidence:theme_rag",
+    "gap_type": "missing_evidence",
+    "description": "3/6 papers in 'Rag: research mechanisms and evidence' lack parsed full text.",
+    "affected_theme_ids": [
+      "theme_rag"
+    ],
+    "severity": "high",
+    "recommended_search_direction": "open access PDF retrieval-augmented generation for medical question answering Rag: research mechanisms and evidence"
+  },
+  {
+    "gap_id": "gap:evidence:theme_models",
+    "gap_type": "missing_evidence",
+    "description": "2/4 papers in 'Models: research mechanisms and evidence' lack parsed full text.",
+    "affected_theme_ids": [
+      "theme_models"
+    ],
+    "severity": "high",
+    "recommended_search_direction": "open access PDF retrieval-augmented generation for medical question answering Models: research mechanisms and evidence"
+  },
+  {
+    "gap_id": "gap:thin:theme_language",
+    "gap_type": "thin_theme",
+    "description": "Theme 'Language: research mechanisms and evidence' has 2 primary paper(s); the plan requires at least three for reliable synthesis.",
+    "affected_theme_ids": [
+      "theme_language"
+    ],
+    "severity": "medium",
+    "recommended_search_direction": "retrieval-augmented generation for medical question answering Language: research mechanisms and evidence empirical or analytical study"
+  },
+  {
+    "gap_id": "gap:evidence:theme_language",
+    "gap_type": "missing_evidence",
+    "description": "2/2 papers in 'Language: research mechanisms and evidence' lack parsed full text.",
+    "affected_theme_ids": [
+      "theme_language"
+    ],
+    "severity": "high",
+    "recommended_search_direction": "open access PDF retrieval-augmented generation for medical question answering Language: research mechanisms and evidence"
+  },
+  {
+    "gap_id": "gap:methods:theme_language",
+    "gap_type": "limited_methods",
+    "description": "Theme 'Language: research mechanisms and evidence' has at most one extractable method statement.",
+    "affected_theme_ids": [
+      "theme_language"
+    ],
+    "severity": "medium",
+    "recommended_search_direction": "retrieval-augmented generation for medical question answering Language: research mechanisms and evidence method model survey case study"
+  },
+  {
+    "gap_id": "gap:thin:theme_large",
+    "gap_type": "thin_theme",
+    "description": "Theme 'Large: research mechanisms and evidence' has 1 primary paper(s); the plan requires at least three for reliable synthesis.",
+    "affected_theme_ids": [
+      "theme_large"
+    ],
+    "severity": "high",
+    "recommended_search_direction": "retrieval-augmented generation for medical question answering Large: research mechanisms and evidence empirical or analytical study"
+  },
+  {
+    "gap_id": "gap:methods:theme_large",
+    "gap_type": "limited_methods",
+    "description": "Theme 'Large: research mechanisms and evidence' has at most one extractable method statement.",
+    "affected_theme_ids": [
+      "theme_large"
+    ],
+    "severity": "medium",
+    "recommended_search_direction": "retrieval-augmented generation for medical question answering Large: research mechanisms and evidence method model survey case study"
+  }
+]

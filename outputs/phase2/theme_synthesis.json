@@ -1,0 +1,185 @@
+[
+  {
+    "theme_id": "analytics_demand",
+    "consensus": [
+      {
+        "text": "Evidence cards in this theme address a shared research mechanism; compare the cited source fragments before treating it as a substantive consensus.",
+        "supporting_paper_ids": [
+          "10.1038/s41598-024-71379-2",
+          "10.54394/qiqe7255",
+          "10.2478/minib-2022-0019",
+          "10.36501/0197-9191/20-021"
+        ]
+      }
+    ],
+    "disagreements": [],
+    "method_differences": [
+      {
+        "text": "The following extracted method statements show the methods represented in this theme.",
+        "supporting_paper_ids": [
+          "10.1038/s41598-024-71379-2",
+          "10.54394/qiqe7255",
+          "10.2478/minib-2022-0019",
+          "10.36501/0197-9191/20-021"
+        ]
+      }
+    ],
+    "evolution": [],
+    "limitations": [
+      {
+        "text": "Some cards have explicitly missing or incomplete reported fields, limiting cross-paper comparison.",
+        "supporting_paper_ids": [
+          "10.1038/s41598-024-71379-2"
+        ]
+      }
+    ],
+    "research_gaps": []
+  },
+  {
+    "theme_id": "contract_channel",
+    "consensus": [
+      {
+        "text": "Evidence cards in this theme address a shared research mechanism; compare the cited source fragments before treating it as a substantive consensus.",
+        "supporting_paper_ids": [
+          "10.1002/mde.4299",
+          "10.1002/mde.4102",
+          "10.3390/systems13050397",
+          "10.1002/mde.70055",
+          "10.54254/2754-1169/122/20242368",
+          "10.1007/s10660-023-09718-0",
+          "10.1007/s10660-022-09591-3",
+          "10.1007/s10660-022-09587-z",
+          "10.1007/s10660-022-09581-5",
+          "10.1016/j.jbusres.2021.09.062",
+          "10.2478/ijmbr-2023-0005",
+          "10.31387/oscm0630502"
+        ]
+      }
+    ],
+    "disagreements": [],
+    "method_differences": [
+      {
+        "text": "The following extracted method statements show the methods represented in this theme.",
+        "supporting_paper_ids": [
+          "10.1002/mde.4299",
+          "10.1002/mde.4102",
+          "10.1002/mde.70055",
+          "10.54254/2754-1169/122/20242368",
+          "10.1007/s10660-023-09718-0",
+          "10.1007/s10660-022-09591-3",
+          "10.1007/s10660-022-09587-z",
+          "10.1007/s10660-022-09581-5",
+          "10.1016/j.jbusres.2021.09.062",
+          "10.2478/ijmbr-2023-0005",
+          "10.31387/oscm0630502"
+        ]
+      }
+    ],
+    "evolution": [],
+    "limitations": [
+      {
+        "text": "Some cards have explicitly missing or incomplete reported fields, limiting cross-paper comparison.",
+        "supporting_paper_ids": [
+          "10.1002/mde.4299",
+          "10.1002/mde.4102",
+          "10.3390/systems13050397",
+          "10.1002/mde.70055",
+          "10.54254/2754-1169/122/20242368",
+          "10.1007/s10660-023-09718-0",
+          "10.1007/s10660-022-09591-3",
+          "10.1007/s10660-022-09587-z",
+          "10.1007/s10660-022-09581-5"
+        ]
+      }
+    ],
+    "research_gaps": []
+  },
+  {
+    "theme_id": "coordination_operations",
+    "consensus": [
+      {
+        "text": "Evidence cards in this theme address a shared research mechanism; compare the cited source fragments before treating it as a substantive consensus.",
+        "supporting_paper_ids": [
+          "10.5267/j.uscm.2024.4.003",
+          "10.1002/mde.4339",
+          "10.1371/journal.pone.0309371",
+          "10.1057/s41599-026-07251-7",
+          "10.1007/s10479-023-05201-z",
+          "10.33096/jmb.v10i1.485",
+          "10.1007/s11747-024-01073-2",
+          "10.3389/fbloc.2023.1204090",
+          "10.1108/jfmm-08-2025-0462",
+          "10.3934/jimo.2026113"
+        ]
+      }
+    ],
+    "disagreements": [],
+    "method_differences": [
+      {
+        "text": "The following extracted method statements show the methods represented in this theme.",
+        "supporting_paper_ids": [
+          "10.5267/j.uscm.2024.4.003",
+          "10.1002/mde.4339",
+          "10.1057/s41599-026-07251-7",
+          "10.33096/jmb.v10i1.485",
+          "10.3389/fbloc.2023.1204090",
+          "10.1108/jfmm-08-2025-0462",
+          "10.3934/jimo.2026113"
+        ]
+      }
+    ],
+    "evolution": [],
+    "limitations": [
+      {
+        "text": "Some cards have explicitly missing or incomplete reported fields, limiting cross-paper comparison.",
+        "supporting_paper_ids": [
+          "10.1002/mde.4339",
+          "10.1371/journal.pone.0309371",
+          "10.1057/s41599-026-07251-7",
+          "10.1007/s10479-023-05201-z",
+          "10.1007/s11747-024-01073-2",
+          "10.1108/jfmm-08-2025-0462"
+        ]
+      }
+    ],
+    "research_gaps": []
+  },
+  {
+    "theme_id": "ecosystem_sustainability",
+    "consensus": [
+      {
+        "text": "Evidence cards in this theme address a shared research mechanism; compare the cited source fragments before treating it as a substantive consensus.",
+        "supporting_paper_ids": [
+          "10.3390/foods12173323",
+          "10.54254/2754-1169/2025.ld29513",
+          "10.5817/cz.muni.p280-0231-2022",
+          "10.63781/xmzu5667",
+          "10.58837/chula.is.2022.65"
+        ]
+      }
+    ],
+    "disagreements": [],
+    "method_differences": [
+      {
+        "text": "The following extracted method statements show the methods represented in this theme.",
+        "supporting_paper_ids": [
+          "10.3390/foods12173323",
+          "10.54254/2754-1169/2025.ld29513",
+          "10.5817/cz.muni.p280-0231-2022",
+          "10.63781/xmzu5667",
+          "10.58837/chula.is.2022.65"
+        ]
+      }
+    ],
+    "evolution": [],
+    "limitations": [
+      {
+        "text": "Some cards have explicitly missing or incomplete reported fields, limiting cross-paper comparison.",
+        "supporting_paper_ids": [
+          "10.3390/foods12173323"
+        ]
+      }
+    ],
+    "research_gaps": []
+  }
+]

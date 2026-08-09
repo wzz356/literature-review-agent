@@ -1,0 +1,30 @@
+{
+  "round": 2,
+  "queries": [
+    {
+      "query_id": "SQ01",
+      "query": "open access PDF artificial intelligence in logistics and supply chain management Application contexts and task adaptation",
+      "parent_gap_id": "gap:evidence:theme_application",
+      "purpose": "Address missing_evidence: 4/4 papers in 'Application contexts and task adaptation' lack parsed full text."
+    },
+    {
+      "query_id": "SQ02",
+      "query": "open access PDF artificial intelligence in logistics and supply chain management System design and core mechanisms",
+      "parent_gap_id": "gap:evidence:theme_system_design",
+      "purpose": "Address missing_evidence: 3/3 papers in 'System design and core mechanisms' lack parsed full text."
+    },
+    {
+      "query_id": "SQ03",
+      "query": "artificial intelligence in logistics and supply chain management Application contexts and task adaptation method model survey case study",
+      "parent_gap_id": "gap:methods:theme_application",
+      "purpose": "Address limited_methods: Theme 'Application contexts and task adaptation' has at most one extractable method statement."
+    }
+  ],
+  "candidate_count_before": 54,
+  "retrieved_unique_count": 21,
+  "candidate_count_after": 54,
+  "new_paper_count": 0,
+  "new_papers": [],
+  "selected_paper_count_before_rescreen": 15,
+  "query_errors": []
+}

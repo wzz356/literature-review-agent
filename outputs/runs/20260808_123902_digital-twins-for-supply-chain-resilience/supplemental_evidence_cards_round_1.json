@@ -1,0 +1,1203 @@
+[
+  {
+    "paper_id": "10.1016/j.techfore.2020.120447",
+    "title": "Manufacturing and service supply chain resilience to the COVID-19 outbreak: Lessons learned from the automobile and airline industries",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [],
+    "limitations": [],
+    "topic_relation": "Title scope: Manufacturing and service supply chain resilience to the COVID-19 outbreak: Lessons learned from the automobile and airline industries",
+    "evidence_source": "unavailable",
+    "supporting_spans": [
+      {
+        "field": "topic_relation",
+        "text": "Manufacturing and service supply chain resilience to the COVID-19 outbreak: Lessons learned from the automobile and airline industries",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "main_findings",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.tele.2018.11.006",
+    "title": "A systematic literature review of blockchain-based applications: Current status, classification and open issues",
+    "research_question": "The aim is to investigate the current state of blockchain technology and its applications and to highlight how specific characteristics of this disruptive technology can revolutionise “business-as-usual” practices.",
+    "method": null,
+    "data_or_sample": "Based on a structured, systematic review and thematic content analysis of the discovered literature, we present a comprehensive classification of blockchain-enabled applications across diverse sectors such as supply chain, business, healthcare, IoT, privacy, and data management, and we establish key themes, trends and emerging areas for research.",
+    "main_findings": [
+      "Building on these findings, we identify various research gaps and future exploratory directions that are anticipated to be of significant value both for academics and practitioners."
+    ],
+    "limitations": [
+      "We also point to the shortcomings identified in the relevant literature, particularly limitations the blockchain technology presents and how these limitations spawn across different sectors and industries."
+    ],
+    "topic_relation": "Title scope: A systematic literature review of blockchain-based applications: Current status, classification and open issues",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The aim is to investigate the current state of blockchain technology and its applications and to highlight how specific characteristics of this disruptive technology can revolutionise “business-as-usual” practices.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.tele.2018.11.006:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Based on a structured, systematic review and thematic content analysis of the discovered literature, we present a comprehensive classification of blockchain-enabled applications across diverse sectors such as supply chain, business, healthcare, IoT, privacy, and data management, and we establish key themes, trends and emerging areas for research.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.tele.2018.11.006:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Building on these findings, we identify various research gaps and future exploratory directions that are anticipated to be of significant value both for academics and practitioners.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.tele.2018.11.006:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "We also point to the shortcomings identified in the relevant literature, particularly limitations the blockchain technology presents and how these limitations spawn across different sectors and industries.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.tele.2018.11.006:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A systematic literature review of blockchain-based applications: Current status, classification and open issues",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/app10134482",
+    "title": "A New Concept of Digital Twin Supporting Optimization and Resilience of Factories of the Future",
+    "research_question": null,
+    "method": "In the context of Industry 4.0, a growing use is being made of simulation-based decision-support tools commonly named Digital Twins.",
+    "data_or_sample": null,
+    "main_findings": [
+      "In this paper, we address those limitations and propose innovations for cognitive modeling and co-simulation which may unleash novel uses of Digital Twins in Factories of the Future."
+    ],
+    "limitations": [
+      "In this paper, we address those limitations and propose innovations for cognitive modeling and co-simulation which may unleash novel uses of Digital Twins in Factories of the Future."
+    ],
+    "topic_relation": "Title scope: A New Concept of Digital Twin Supporting Optimization and Resilience of Factories of the Future",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "In the context of Industry 4.0, a growing use is being made of simulation-based decision-support tools commonly named Digital Twins.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app10134482:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "In this paper, we address those limitations and propose innovations for cognitive modeling and co-simulation which may unleash novel uses of Digital Twins in Factories of the Future.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app10134482:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "In this paper, we address those limitations and propose innovations for cognitive modeling and co-simulation which may unleash novel uses of Digital Twins in Factories of the Future.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app10134482:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A New Concept of Digital Twin Supporting Optimization and Resilience of Factories of the Future",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "data_or_sample"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1002/bse.3040",
+    "title": "Dynamic capabilities for circular manufacturing supply chains—Exploring the role of Industry 4.0 and resilience",
+    "research_question": "Therefore, this study aims to identify how dynamic capabilities theory can enable circular and resilient supply chains.",
+    "method": "The main contributions include a dynamic capabilities model, a causal relationship model and five research propositions for circular economy implementation.",
+    "data_or_sample": "A qualitative research process was deployed in three stages: literature review, European project and nine expert interviews.",
+    "main_findings": [
+      "Key investigative variables were used to identify capabilities used in manufacturing, and five research propositions were developed to address the gaps found in literature."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Dynamic capabilities for circular manufacturing supply chains—Exploring the role of Industry 4.0 and resilience",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Therefore, this study aims to identify how dynamic capabilities theory can enable circular and resilient supply chains.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/bse.3040:abstract"
+      },
+      {
+        "field": "method",
+        "text": "The main contributions include a dynamic capabilities model, a causal relationship model and five research propositions for circular economy implementation.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/bse.3040:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "A qualitative research process was deployed in three stages: literature review, European project and nine expert interviews.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/bse.3040:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Key investigative variables were used to identify capabilities used in manufacturing, and five research propositions were developed to address the gaps found in literature.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/bse.3040:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Dynamic capabilities for circular manufacturing supply chains—Exploring the role of Industry 4.0 and resilience",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1080/09537287.2023.2252376",
+    "title": "Industry 4.0 digital transformation and opportunities for supply chain resilience: a comprehensive review and a strategic roadmap",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "Industry 4.0 contribution to SCR first involves delivering data-centric functions such as supply chain automation, information and communication quality, process monitoring, and visibility.",
+    "main_findings": [
+      "The study develops a roadmap that explains how supply chains can capitalize on Industry 4.0 SCR functions.",
+      "Results reveal that the Industry 4.0 SCR functions identified are highly interrelated, and supply chain members should align their digitalization strategies with the sequence in which Industry 4.0 delivers these functions."
+    ],
+    "limitations": [
+      "The study discusses possible implications and outlines important avenues for future research."
+    ],
+    "topic_relation": "Title scope: Industry 4.0 digital transformation and opportunities for supply chain resilience: a comprehensive review and a strategic roadmap",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "Industry 4.0 contribution to SCR first involves delivering data-centric functions such as supply chain automation, information and communication quality, process monitoring, and visibility.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/09537287.2023.2252376:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The study develops a roadmap that explains how supply chains can capitalize on Industry 4.0 SCR functions.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/09537287.2023.2252376:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Results reveal that the Industry 4.0 SCR functions identified are highly interrelated, and supply chain members should align their digitalization strategies with the sequence in which Industry 4.0 delivers these functions.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/09537287.2023.2252376:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "The study discusses possible implications and outlines important avenues for future research.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/09537287.2023.2252376:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Industry 4.0 digital transformation and opportunities for supply chain resilience: a comprehensive review and a strategic roadmap",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1080/00207543.2024.2309309",
+    "title": "Generative artificial intelligence in supply chain and operations management: a capability-based framework for analysis and implementation",
+    "research_question": "This research examines the transformative potential of artificial intelligence (AI) in general and Generative AI (GAI) in particular in supply chain and operations management (SCOM).Through the lens of the resource-based view and based on key AI capabilities such as learning, perception, prediction, interaction, adaptation, and reasoning, we explore how AI and GAI can impact 13 distinct SCOM decision-making areas.These areas include but are not limited to demand forecasting, inventory management, supply chain design, and risk management.With its outcomes, this study provides a comprehensive understanding of AI and GAI's functionality and applications in the SCOM context, offering a practical framework for both practitioners and researchers.The proposed framework systematically identifies where and how AI and GAI can be applied in SCOM, focussing on decision-making enhancement, process optimisation, investment prioritisation, and skills development.Managers can use it as a guidance to evaluate their operational processes and identify areas where AI and GAI can deliver improved efficiency, accuracy, resilience, and overall effectiveness.The research underscores that AI and GAI, with their multifaceted capabilities and applications, open a revolutionary potential and substantial implications for future SCOM practices, innovations, and research.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "This research examines the transformative potential of artificial intelligence (AI) in general and Generative AI (GAI) in particular in supply chain and operations management (SCOM).Through the lens of the resource-based view and based on key AI capabilities such as learning, perception, prediction, interaction, adaptation, and reasoning, we explore how AI and GAI can impact 13 distinct SCOM decision-making areas.These areas include but are not limited to demand forecasting, inventory management, supply chain design, and risk management.With its outcomes, this study provides a comprehensive understanding of AI and GAI's functionality and applications in the SCOM context, offering a practical framework for both practitioners and researchers.The proposed framework systematically identifies where and how AI and GAI can be applied in SCOM, focussing on decision-making enhancement, process optimisation, investment prioritisation, and skills development.Managers can use it as a guidance to evaluate their operational processes and identify areas where AI and GAI can deliver improved efficiency, accuracy, resilience, and overall effectiveness.The research underscores that AI and GAI, with their multifaceted capabilities and applications, open a revolutionary potential and substantial implications for future SCOM practices, innovations, and research."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Generative artificial intelligence in supply chain and operations management: a capability-based framework for analysis and implementation",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This research examines the transformative potential of artificial intelligence (AI) in general and Generative AI (GAI) in particular in supply chain and operations management (SCOM).Through the lens of the resource-based view and based on key AI capabilities such as learning, perception, prediction, interaction, adaptation, and reasoning, we explore how AI and GAI can impact 13 distinct SCOM decision-making areas.These areas include but are not limited to demand forecasting, inventory management, supply chain design, and risk management.With its outcomes, this study provides a comprehensive understanding of AI and GAI's functionality and applications in the SCOM context, offering a practical framework for both practitioners and researchers.The proposed framework systematically identifies where and how AI and GAI can be applied in SCOM, focussing on decision-making enhancement, process optimisation, investment prioritisation, and skills development.Managers can use it as a guidance to evaluate their operational processes and identify areas where AI and GAI can deliver improved efficiency, accuracy, resilience, and overall effectiveness.The research underscores that AI and GAI, with their multifaceted capabilities and applications, open a revolutionary potential and substantial implications for future SCOM practices, innovations, and research.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/00207543.2024.2309309:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "This research examines the transformative potential of artificial intelligence (AI) in general and Generative AI (GAI) in particular in supply chain and operations management (SCOM).Through the lens of the resource-based view and based on key AI capabilities such as learning, perception, prediction, interaction, adaptation, and reasoning, we explore how AI and GAI can impact 13 distinct SCOM decision-making areas.These areas include but are not limited to demand forecasting, inventory management, supply chain design, and risk management.With its outcomes, this study provides a comprehensive understanding of AI and GAI's functionality and applications in the SCOM context, offering a practical framework for both practitioners and researchers.The proposed framework systematically identifies where and how AI and GAI can be applied in SCOM, focussing on decision-making enhancement, process optimisation, investment prioritisation, and skills development.Managers can use it as a guidance to evaluate their operational processes and identify areas where AI and GAI can deliver improved efficiency, accuracy, resilience, and overall effectiveness.The research underscores that AI and GAI, with their multifaceted capabilities and applications, open a revolutionary potential and substantial implications for future SCOM practices, innovations, and research.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/00207543.2024.2309309:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Generative artificial intelligence in supply chain and operations management: a capability-based framework for analysis and implementation",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1109/access.2019.2896108",
+    "title": "A Survey on Consensus Mechanisms and Mining Strategy Management in Blockchain Networks",
+    "research_question": null,
+    "method": "This survey is motivated by the lack of a comprehensive literature review on the development of decentralized consensus mechanisms in blockchain networks.",
+    "data_or_sample": "The blockchain network was originated from the Internet financial sector as a decentralized, immutable ledger system for transactional data ordering.",
+    "main_findings": [
+      "We highlight our special interest in how the consensus mechanisms impact these applications."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: A Survey on Consensus Mechanisms and Mining Strategy Management in Blockchain Networks",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "This survey is motivated by the lack of a comprehensive literature review on the development of decentralized consensus mechanisms in blockchain networks.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/access.2019.2896108:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "The blockchain network was originated from the Internet financial sector as a decentralized, immutable ledger system for transactional data ordering.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/access.2019.2896108:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "We highlight our special interest in how the consensus mechanisms impact these applications.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/access.2019.2896108:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A Survey on Consensus Mechanisms and Mining Strategy Management in Blockchain Networks",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s10479-020-03912-1",
+    "title": "Supply chain disruptions and resilience: a major review and future research agenda",
+    "research_question": "On the other hand, stochastic programming modeling allows for the insertion of some uncertainty through probability distributions depicting disruption event scenarios and leads to optimal solutions by taking into account multiple objective functions (Sawik 2014).",
+    "method": "2019) Interviews-case study-observations Environmental directives for greening a SC and the ripple effect these enforcements may have on the SC, acknowledging the importance of SC partners collaboration at the planning stage (Koh et al.",
+    "data_or_sample": "Viewpoint A conceptual framework for researching the relationships between dig- italization (big data analytics, Industry 4.0, additive manufacturing, trace & tracking systems) and SC disruptions and how IT applica- tions can control the ripple effect (Ivanov et al.",
+    "main_findings": [
+      "The content analysis of these studies synthesized existing information about the types of disruptions, their impact on supply chains, resilience methods in supply chain design and recovery strategies proposed by the studies supported by cost–benefit analy- sis.",
+      "The aim of this study is to amalgamate knowledge on supply chain disruptions which constitutes an important and timely as the frequency and impact of disruptions increase.",
+      "Keywords Supply chain · Disruptions · Review · Resilience · Ripple effect · Modeling techniques · IT tools * S."
+    ],
+    "limitations": [
+      ": DESIGN AND MANAGEMENT OF HUMANITARIAN SUPPLY CHAINS Supply chain disruptions and resilience: a major review and future research agenda K."
+    ],
+    "topic_relation": "Title scope: Supply chain disruptions and resilience: a major review and future research agenda",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "On the other hand, stochastic programming modeling allows for the insertion of some uncertainty through probability distributions depicting disruption event scenarios and leads to optimal solutions by taking into account multiple objective functions (Sawik 2014).",
+        "section": "introduction",
+        "page_start": 14,
+        "page_end": 14,
+        "chunk_id": "10.1007/s10479-020-03912-1:p14:c39"
+      },
+      {
+        "field": "method",
+        "text": "2019) Interviews-case study-observations Environmental directives for greening a SC and the ripple effect these enforcements may have on the SC, acknowledging the importance of SC partners collaboration at the planning stage (Koh et al.",
+        "section": "method",
+        "page_start": 31,
+        "page_end": 31,
+        "chunk_id": "10.1007/s10479-020-03912-1:p31:c81"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Viewpoint A conceptual framework for researching the relationships between dig- italization (big data analytics, Industry 4.0, additive manufacturing, trace & tracking systems) and SC disruptions and how IT applica- tions can control the ripple effect (Ivanov et al.",
+        "section": "method",
+        "page_start": 31,
+        "page_end": 31,
+        "chunk_id": "10.1007/s10479-020-03912-1:p31:c81"
+      },
+      {
+        "field": "main_finding",
+        "text": "The content analysis of these studies synthesized existing information about the types of disruptions, their impact on supply chains, resilience methods in supply chain design and recovery strategies proposed by the studies supported by cost–benefit analy- sis.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.1007/s10479-020-03912-1:p1:c1"
+      },
+      {
+        "field": "main_finding",
+        "text": "The aim of this study is to amalgamate knowledge on supply chain disruptions which constitutes an important and timely as the frequency and impact of disruptions increase.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.1007/s10479-020-03912-1:p1:c1"
+      },
+      {
+        "field": "main_finding",
+        "text": "Keywords Supply chain · Disruptions · Review · Resilience · Ripple effect · Modeling techniques · IT tools * S.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.1007/s10479-020-03912-1:p1:c1"
+      },
+      {
+        "field": "limitation",
+        "text": ": DESIGN AND MANAGEMENT OF HUMANITARIAN SUPPLY CHAINS Supply chain disruptions and resilience: a major review and future research agenda K.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.1007/s10479-020-03912-1:p1:c1"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Supply chain disruptions and resilience: a major review and future research agenda",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s10479-021-03956-x",
+    "title": "Artificial intelligence-driven innovation for enhancing supply chain resilience and performance under the effect of supply chain dynamism: an empirical investigation",
+    "research_question": "A question- naire along with a covering letter explaining the aim of the study and future use of data col- lected and a strict guarantee of data confidentiality.",
+    "method": "4 \u0007Research methodology 4.1 \u0007Instrument development A cross-sectional study design was used to collect the data through a survey-based instru- ment.",
+    "data_or_sample": "4 \u0007Research methodology 4.1 \u0007Instrument development A cross-sectional study design was used to collect the data through a survey-based instru- ment.",
+    "main_findings": [
+      "Hence, we propose that: H3a AI has a significant and positive effect on AC.",
+      "(2017) argued that SCRes relies heavily on AC, which mitigates the impact of unexpected events through the proactive identification of strategies enabling the supply chain to adapt aftershock, regaining or even enhancing its initial situation.",
+      "Further, Kochan and Nowicki (2018) supported the positive impact of AC on building SCRes through minimizing the likelihood of con- fronting non-routine events, withstand the propagation of shocks through holding con- trol over organization and processes, and responding by proactive plans to absorb the shock and rebuild the robust state of the operations in the supply chain."
+    ],
+    "limitations": [
+      "6 \u0007Conclusions, limitations, and future research possibilities The purpose of this study was to investigate the effect of AI-based systems in enhancing, directly and indirectly, SCP during the influence of dynamism and uncertainty."
+    ],
+    "topic_relation": "Title scope: Artificial intelligence-driven innovation for enhancing supply chain resilience and performance under the effect of supply chain dynamism: an empirical investigation",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "A question- naire along with a covering letter explaining the aim of the study and future use of data col- lected and a strict guarantee of data confidentiality.",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.1007/s10479-021-03956-x:p12:c28"
+      },
+      {
+        "field": "method",
+        "text": "4 \u0007Research methodology 4.1 \u0007Instrument development A cross-sectional study design was used to collect the data through a survey-based instru- ment.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1007/s10479-021-03956-x:p11:c26"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "4 \u0007Research methodology 4.1 \u0007Instrument development A cross-sectional study design was used to collect the data through a survey-based instru- ment.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1007/s10479-021-03956-x:p11:c26"
+      },
+      {
+        "field": "main_finding",
+        "text": "Hence, we propose that: H3a AI has a significant and positive effect on AC.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s10479-021-03956-x:p10:c23"
+      },
+      {
+        "field": "main_finding",
+        "text": "(2017) argued that SCRes relies heavily on AC, which mitigates the impact of unexpected events through the proactive identification of strategies enabling the supply chain to adapt aftershock, regaining or even enhancing its initial situation.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s10479-021-03956-x:p10:c23"
+      },
+      {
+        "field": "main_finding",
+        "text": "Further, Kochan and Nowicki (2018) supported the positive impact of AC on building SCRes through minimizing the likelihood of con- fronting non-routine events, withstand the propagation of shocks through holding con- trol over organization and processes, and responding by proactive plans to absorb the shock and rebuild the robust state of the operations in the supply chain.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s10479-021-03956-x:p10:c23"
+      },
+      {
+        "field": "limitation",
+        "text": "6 \u0007Conclusions, limitations, and future research possibilities The purpose of this study was to investigate the effect of AI-based systems in enhancing, directly and indirectly, SCP during the influence of dynamism and uncertainty.",
+        "section": "unknown",
+        "page_start": 19,
+        "page_end": 19,
+        "chunk_id": "10.1007/s10479-021-03956-x:p19:c44"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Artificial intelligence-driven innovation for enhancing supply chain resilience and performance under the effect of supply chain dynamism: an empirical investigation",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/su17104495",
+    "title": "Digital Transformation, Supply Chain Resilience, and Sustainability: A Comprehensive Review with Implications for Saudi Arabian Manufacturing",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "Through a comprehensive analysis of 124 peer-reviewed articles published between 2018 and 2024, we identify how emerging technologies—including Internet of Things (IoT), artificial intelligence, blockchain, and big data analytics—transform traditional supply chains into dynamic ecosystems capable of withstanding disruptions while advancing sustainability goals.",
+    "main_findings": [
+      "By addressing the identified research gaps—particularly the lack of industry-specific investigations in emerging economies—this review offers valuable insights for researchers and practitioners seeking to leverage digital transformation for simultaneously efficient, resilient, and sustainable supply chain operations in rapidly evolving business environments."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Digital Transformation, Supply Chain Resilience, and Sustainability: A Comprehensive Review with Implications for Saudi Arabian Manufacturing",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "Through a comprehensive analysis of 124 peer-reviewed articles published between 2018 and 2024, we identify how emerging technologies—including Internet of Things (IoT), artificial intelligence, blockchain, and big data analytics—transform traditional supply chains into dynamic ecosystems capable of withstanding disruptions while advancing sustainability goals.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su17104495:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "By addressing the identified research gaps—particularly the lack of industry-specific investigations in emerging economies—this review offers valuable insights for researchers and practitioners seeking to leverage digital transformation for simultaneously efficient, resilient, and sustainable supply chain operations in rapidly evolving business environments.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su17104495:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Digital Transformation, Supply Chain Resilience, and Sustainability: A Comprehensive Review with Implications for Saudi Arabian Manufacturing",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/app142412056",
+    "title": "AI-Powered Digital Twins and Internet of Things for Smart Cities and Sustainable Building Environment",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "The study underscores the role of data-driven approaches in flood resilience and urban digital ecosystems.",
+    "main_findings": [
+      "This review contributes to sustainability by identifying how digital technologies and AI can optimize energy use and enhance resilience in both urban and industrial contexts."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: AI-Powered Digital Twins and Internet of Things for Smart Cities and Sustainable Building Environment",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "The study underscores the role of data-driven approaches in flood resilience and urban digital ecosystems.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app142412056:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "This review contributes to sustainability by identifying how digital technologies and AI can optimize energy use and enhance resilience in both urban and industrial contexts.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app142412056:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "AI-Powered Digital Twins and Internet of Things for Smart Cities and Sustainable Building Environment",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/su17093873",
+    "title": "The Impact of Digital Transformation on Supply Chain Resilience in Manufacturing: The Mediating Role of Supply Chain Integration",
+    "research_question": "This study examines whether business digital transformation affects supply chain resilience using the panel data of Chinese listed manufacturing companies from 2012 to 2022.",
+    "method": null,
+    "data_or_sample": "This study examines whether business digital transformation affects supply chain resilience using the panel data of Chinese listed manufacturing companies from 2012 to 2022.",
+    "main_findings": [
+      "The mediation mechanism test results show that supply chain integration plays a partial mediating role in the positive impact of enterprise digital transformation on supply chain resilience, and enterprises can promote digital transformation and enhance supply chain resilience through this mechanism of supply chain integration.",
+      "The moderating effect test results show that both environmental uncertainty and enterprise risk-taking level play a positive moderating role in the relationship between digital transformation and supply chain resilience."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: The Impact of Digital Transformation on Supply Chain Resilience in Manufacturing: The Mediating Role of Supply Chain Integration",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This study examines whether business digital transformation affects supply chain resilience using the panel data of Chinese listed manufacturing companies from 2012 to 2022.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su17093873:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "This study examines whether business digital transformation affects supply chain resilience using the panel data of Chinese listed manufacturing companies from 2012 to 2022.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su17093873:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The mediation mechanism test results show that supply chain integration plays a partial mediating role in the positive impact of enterprise digital transformation on supply chain resilience, and enterprises can promote digital transformation and enhance supply chain resilience through this mechanism of supply chain integration.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su17093873:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The moderating effect test results show that both environmental uncertainty and enterprise risk-taking level play a positive moderating role in the relationship between digital transformation and supply chain resilience.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su17093873:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The Impact of Digital Transformation on Supply Chain Resilience in Manufacturing: The Mediating Role of Supply Chain Integration",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/su16177398",
+    "title": "Enhancing Urban Sustainability and Resilience: Employing Digital Twin Technologies for Integrated WEFE Nexus Management to Achieve SDGs",
+    "research_question": null,
+    "method": "The study in Irbid Camp utilizes a detailed 3D Revit model combined with real-time data and community insights processed through advanced machine learning algorithms.",
+    "data_or_sample": "The study in Irbid Camp utilizes a detailed 3D Revit model combined with real-time data and community insights processed through advanced machine learning algorithms.",
+    "main_findings": [
+      "This investigation highlights the capacity of digital twin technology to improve resource management, increase community resilience, and support sustainable urban growth, suggesting its wider implementation in comparable environments."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Enhancing Urban Sustainability and Resilience: Employing Digital Twin Technologies for Integrated WEFE Nexus Management to Achieve SDGs",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "The study in Irbid Camp utilizes a detailed 3D Revit model combined with real-time data and community insights processed through advanced machine learning algorithms.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su16177398:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "The study in Irbid Camp utilizes a detailed 3D Revit model combined with real-time data and community insights processed through advanced machine learning algorithms.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su16177398:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "This investigation highlights the capacity of digital twin technology to improve resource management, increase community resilience, and support sustainable urban growth, suggesting its wider implementation in comparable environments.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su16177398:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Enhancing Urban Sustainability and Resilience: Employing Digital Twin Technologies for Integrated WEFE Nexus Management to Achieve SDGs",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s40171-025-00458-8",
+    "title": "Supply Chain Resilience: A Critical Review of Risk Mitigation, Robust Optimisation, and Technological Solutions and Future Research Directions",
+    "research_question": "Because we aim to highlight not just how many times something is studied but also how different concepts integrate or remain isolated, combining RFPN and KCON is a ﬁt.",
+    "method": "Furthermore, this study identifies significant research gaps, including an exploration of micro‐level dynamics within organisations, and the development of advanced simulation techniques and robust approaches to manage uncertainties.",
+    "data_or_sample": "Choose databases: Web of Science, Scopus Search Formula/Strategy: Title, Abstract, and Keywords: (\"Sustainability\" OR \"Sustainable\") AND (\"Optimisation\" OR \"Optimization\") AND (\"Resilience\" OR \"Resilient supply chain\") AND (\"Uncertainty\" AND \"Disruption\" OR \"Shock\") AND (\"COVID\" OR \"Pandemic\") Records retrieved through database searching; [n = 1,477] Scopus [n = 900], WoS [n = 577] Records after applying exclusion: criteria: [n = 1176] Exclusion Criteria: • Not in English • Not a journal research paper 301 records were excluded Records after removing duplicates: [n = 1071] 105 records were excluded Records after screening title and abstract: [n = 403] 668 records were excluded Records after evaluating full-text for eligibility: [n = 291] 112 records were excluded Are there new citing or cited articles from the new sample?",
+    "main_findings": [
+      "By hedging against uncertainty (#41), supply chain resilience (#128) can facilitate the formulation of effective strategies and enable the implementation of robust opti- misation techniques (#33) to achieve optimal decisions even in worst-case scenarios (Nayeri et al., 2020).",
+      "Furthermore, 200 of these publications (about 65%) appeared after the onset of COVID-19, underscoring the pandemic’s profound impact on driving research into supply chain resilience (see Fig.",
+      "8, three distinct clusters formed, and the nodes with the most impact within each cluster may be identiﬁed by calculating their EIC."
+    ],
+    "limitations": [
+      "There are different types of uncertainty in optimisation, including parameter, model, environment, objective, and constraint uncertainties."
+    ],
+    "topic_relation": "Title scope: Supply Chain Resilience: A Critical Review of Risk Mitigation, Robust Optimisation, and Technological Solutions and Future Research Directions",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Because we aim to highlight not just how many times something is studied but also how different concepts integrate or remain isolated, combining RFPN and KCON is a ﬁt.",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.1007/s40171-025-00458-8:p12:c29"
+      },
+      {
+        "field": "method",
+        "text": "Furthermore, this study identifies significant research gaps, including an exploration of micro‐level dynamics within organisations, and the development of advanced simulation techniques and robust approaches to manage uncertainties.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s40171-025-00458-8:metadata_abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Choose databases: Web of Science, Scopus Search Formula/Strategy: Title, Abstract, and Keywords: (\"Sustainability\" OR \"Sustainable\") AND (\"Optimisation\" OR \"Optimization\") AND (\"Resilience\" OR \"Resilient supply chain\") AND (\"Uncertainty\" AND \"Disruption\" OR \"Shock\") AND (\"COVID\" OR \"Pandemic\") Records retrieved through database searching; [n = 1,477] Scopus [n = 900], WoS [n = 577] Records after applying exclusion: criteria: [n = 1176] Exclusion Criteria: • Not in English • Not a journal research paper 301 records were excluded Records after removing duplicates: [n = 1071] 105 records were excluded Records after screening title and abstract: [n = 403] 668 records were excluded Records after evaluating full-text for eligibility: [n = 291] 112 records were excluded Are there new citing or cited articles from the new sample?",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1007/s40171-025-00458-8:p11:c27"
+      },
+      {
+        "field": "main_finding",
+        "text": "By hedging against uncertainty (#41), supply chain resilience (#128) can facilitate the formulation of effective strategies and enable the implementation of robust opti- misation techniques (#33) to achieve optimal decisions even in worst-case scenarios (Nayeri et al., 2020).",
+        "section": "unknown",
+        "page_start": 14,
+        "page_end": 14,
+        "chunk_id": "10.1007/s40171-025-00458-8:p14:c35"
+      },
+      {
+        "field": "main_finding",
+        "text": "Furthermore, 200 of these publications (about 65%) appeared after the onset of COVID-19, underscoring the pandemic’s profound impact on driving research into supply chain resilience (see Fig.",
+        "section": "unknown",
+        "page_start": 15,
+        "page_end": 15,
+        "chunk_id": "10.1007/s40171-025-00458-8:p15:c37"
+      },
+      {
+        "field": "main_finding",
+        "text": "8, three distinct clusters formed, and the nodes with the most impact within each cluster may be identiﬁed by calculating their EIC.",
+        "section": "unknown",
+        "page_start": 17,
+        "page_end": 17,
+        "chunk_id": "10.1007/s40171-025-00458-8:p17:c40"
+      },
+      {
+        "field": "limitation",
+        "text": "There are different types of uncertainty in optimisation, including parameter, model, environment, objective, and constraint uncertainties.",
+        "section": "unknown",
+        "page_start": 19,
+        "page_end": 19,
+        "chunk_id": "10.1007/s40171-025-00458-8:p19:c43"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Supply Chain Resilience: A Critical Review of Risk Mitigation, Robust Optimisation, and Technological Solutions and Future Research Directions",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/app15010265",
+    "title": "A Review of Supply Chain Resilience: A Network Modeling Perspective",
+    "research_question": null,
+    "method": "These include enhancing the description of individual firm behavior, analyzing the dynamics of information networks, and emphasizing task-oriented model design, thereby offering new perspectives and pathways for managing supply chain resilience in a way that can generate significant positive externalities for global economies.",
+    "data_or_sample": null,
+    "main_findings": [
+      "This research also indicates that the enhanced resilience of supply chains can produce a multiplier effect, benefiting not only individual firms but also promoting economic stability and growth across multiple countries."
+    ],
+    "limitations": [
+      "Subsequently, it explores supply chain network modeling based on complex networks and agent-based modeling, analyzing their strengths and limitations in simulating the overall evolution of supply chains and the dynamic behavior of individual entities."
+    ],
+    "topic_relation": "Title scope: A Review of Supply Chain Resilience: A Network Modeling Perspective",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "These include enhancing the description of individual firm behavior, analyzing the dynamics of information networks, and emphasizing task-oriented model design, thereby offering new perspectives and pathways for managing supply chain resilience in a way that can generate significant positive externalities for global economies.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app15010265:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "This research also indicates that the enhanced resilience of supply chains can produce a multiplier effect, benefiting not only individual firms but also promoting economic stability and growth across multiple countries.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app15010265:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "Subsequently, it explores supply chain network modeling based on complex networks and agent-based modeling, analyzing their strengths and limitations in simulating the overall evolution of supply chains and the dynamic behavior of individual entities.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app15010265:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A Review of Supply Chain Resilience: A Network Modeling Perspective",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "data_or_sample"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.heliyon.2025.e42137",
+    "title": "Digital twin-based applications in crop monitoring",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "The review identifies various modeling methods for digital twin development in crop monitoring, including physics-based, agent-based, data-driven, hybrid, and spatial models.",
+    "main_findings": [
+      "Technological advances in agriculture, particularly the use of digital twins, are having a significant impact on crop management."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Digital twin-based applications in crop monitoring",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "The review identifies various modeling methods for digital twin development in crop monitoring, including physics-based, agent-based, data-driven, hybrid, and spatial models.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.heliyon.2025.e42137:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Technological advances in agriculture, particularly the use of digital twins, are having a significant impact on crop management.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.heliyon.2025.e42137:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Digital twin-based applications in crop monitoring",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s40684-025-00750-z",
+    "title": "From Simulation to Autonomy: Reviews of the Integration of Artificial Intelligence and Digital Twins",
+    "research_question": "This study investigates the foundational concepts, archi- tectures, and enabling technologies of DTs, explores the challenges and maturity models relevant to their devel- opment, and examines how AI integration advances DTs toward full autonomy and resilience.",
+    "method": "AI plays a central role by introducing advanced techniques for data pre-processing, feature engineering, and model creation.",
+    "data_or_sample": "By employing advanced techniques, such as generative design, predictive analytics, and scenario simulations, this framework enhances DT autonomy and resilience while addressing critical challenges such as interoperability, scalability, and data security.",
+    "main_findings": [
+      "Case studies have demonstrated the transformative impact of AI on DT functionality, including self-optimisation, adaptive scheduling, and risk mitigation.",
+      "[127] emphasised role of AI in virtual prototyping, predic- tive analytics, and simulation-driven insights to improve initial model configurations.",
+      "Industries such as manufacturing, energy, and healthcare have leveraged AI-powered DTs to optimize effi- ciency, reduce operational costs, and improve system resil- ience."
+    ],
+    "limitations": [
+      "For instance, gen- erative adversarial networks (GANs) can generate synthetic datasets for training DT models, improving their generaliz- ability."
+    ],
+    "topic_relation": "Title scope: From Simulation to Autonomy: Reviews of the Integration of Artificial Intelligence and Digital Twins",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This study investigates the foundational concepts, archi- tectures, and enabling technologies of DTs, explores the challenges and maturity models relevant to their devel- opment, and examines how AI integration advances DTs toward full autonomy and resilience.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.1007/s40684-025-00750-z:p1:c2"
+      },
+      {
+        "field": "method",
+        "text": "AI plays a central role by introducing advanced techniques for data pre-processing, feature engineering, and model creation.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s40684-025-00750-z:p10:c34"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "By employing advanced techniques, such as generative design, predictive analytics, and scenario simulations, this framework enhances DT autonomy and resilience while addressing critical challenges such as interoperability, scalability, and data security.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s40684-025-00750-z:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Case studies have demonstrated the transformative impact of AI on DT functionality, including self-optimisation, adaptive scheduling, and risk mitigation.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s40684-025-00750-z:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "[127] emphasised role of AI in virtual prototyping, predic- tive analytics, and simulation-driven insights to improve initial model configurations.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s40684-025-00750-z:p10:c34"
+      },
+      {
+        "field": "main_finding",
+        "text": "Industries such as manufacturing, energy, and healthcare have leveraged AI-powered DTs to optimize effi- ciency, reduce operational costs, and improve system resil- ience.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1007/s40684-025-00750-z:p11:c37"
+      },
+      {
+        "field": "limitation",
+        "text": "For instance, gen- erative adversarial networks (GANs) can generate synthetic datasets for training DT models, improving their generaliz- ability.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1007/s40684-025-00750-z:p11:c37"
+      },
+      {
+        "field": "topic_relation",
+        "text": "From Simulation to Autonomy: Reviews of the Integration of Artificial Intelligence and Digital Twins",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/su17083560",
+    "title": "Analysis of Digital Twin Applications in Energy Efficiency: A Systematic Review",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "Their impact is particularly notable in smart buildings, manufacturing, and industrial processes, where real-time data analytics contribute to better energy management.",
+    "main_findings": [
+      "The findings highlight that DT implementation can lead to energy savings of up to 30%, reduce operational costs, and improve predictive maintenance strategies.",
+      "Their impact is particularly notable in smart buildings, manufacturing, and industrial processes, where real-time data analytics contribute to better energy management."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Analysis of Digital Twin Applications in Energy Efficiency: A Systematic Review",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "Their impact is particularly notable in smart buildings, manufacturing, and industrial processes, where real-time data analytics contribute to better energy management.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su17083560:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The findings highlight that DT implementation can lead to energy savings of up to 30%, reduce operational costs, and improve predictive maintenance strategies.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su17083560:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Their impact is particularly notable in smart buildings, manufacturing, and industrial processes, where real-time data analytics contribute to better energy management.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su17083560:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Analysis of Digital Twin Applications in Energy Efficiency: A Systematic Review",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1002/bse.70038",
+    "title": "A Systematic Literature Review on Digital Twins in Circular Supply Chain Management",
+    "research_question": null,
+    "method": "Employing a structured methodology based on the PRISMA protocol and analyzed through the Theory, Context, Characteristics, and Method (TCCM) framework, the review synthesizes 109 peer‐reviewed articles published between 2000 and 2024.",
+    "data_or_sample": "Using bibliographic coupling, the research identifies six thematic clusters: (1) Integration of DT in Supply Chain; (2) DT and Industry 4.0; (3) Big Data, AI, and Circular Economy; (4) Risk Management and Supply Chain Resilience; (5) Additive Manufacturing and Spare Parts Logistics; and (6) Metaverse and Smart Factory Operations.",
+    "main_findings": [
+      "These deeply meaningful findings considerably improve our comprehension of the rapid pace of technological improvement in DT and its significant implications for the development of resilient, sustainable supply chains."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: A Systematic Literature Review on Digital Twins in Circular Supply Chain Management",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "Employing a structured methodology based on the PRISMA protocol and analyzed through the Theory, Context, Characteristics, and Method (TCCM) framework, the review synthesizes 109 peer‐reviewed articles published between 2000 and 2024.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/bse.70038:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Using bibliographic coupling, the research identifies six thematic clusters: (1) Integration of DT in Supply Chain; (2) DT and Industry 4.0; (3) Big Data, AI, and Circular Economy; (4) Risk Management and Supply Chain Resilience; (5) Additive Manufacturing and Spare Parts Logistics; and (6) Metaverse and Smart Factory Operations.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/bse.70038:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "These deeply meaningful findings considerably improve our comprehension of the rapid pace of technological improvement in DT and its significant implications for the development of resilient, sustainable supply chains.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/bse.70038:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A Systematic Literature Review on Digital Twins in Circular Supply Chain Management",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.ijpe.2022.108618",
+    "title": "Impact of artificial intelligence-driven big data analytics culture on agility and resilience in humanitarian supply chain: A practice-based view",
+    "research_question": null,
+    "method": "To address these potential gaps, we grounded our theoretical model in the practice-based view which is proposed as an appropriate lens to examine the role of practices that are not rare and are easy to imitate in performance.",
+    "data_or_sample": "This study attempts to understand the role of artificial intelligence-driven big data analytics capability in humanitarian relief operations.",
+    "main_findings": [
+      "These disasters play an important role in mobilizing several organizations to counteract them, but the organizations often find it hard to strike a fine balance between agility and resilience.",
+      "To address these potential gaps, we grounded our theoretical model in the practice-based view which is proposed as an appropriate lens to examine the role of practices that are not rare and are easy to imitate in performance."
+    ],
+    "limitations": [
+      "We have further outlined the limitations and the future research directions of the study."
+    ],
+    "topic_relation": "Title scope: Impact of artificial intelligence-driven big data analytics culture on agility and resilience in humanitarian supply chain: A practice-based view",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "To address these potential gaps, we grounded our theoretical model in the practice-based view which is proposed as an appropriate lens to examine the role of practices that are not rare and are easy to imitate in performance.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.ijpe.2022.108618:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "This study attempts to understand the role of artificial intelligence-driven big data analytics capability in humanitarian relief operations.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.ijpe.2022.108618:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "These disasters play an important role in mobilizing several organizations to counteract them, but the organizations often find it hard to strike a fine balance between agility and resilience.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.ijpe.2022.108618:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "To address these potential gaps, we grounded our theoretical model in the practice-based view which is proposed as an appropriate lens to examine the role of practices that are not rare and are easy to imitate in performance.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.ijpe.2022.108618:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "We have further outlined the limitations and the future research directions of the study.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.ijpe.2022.108618:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Impact of artificial intelligence-driven big data analytics culture on agility and resilience in humanitarian supply chain: A practice-based view",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  }
+]

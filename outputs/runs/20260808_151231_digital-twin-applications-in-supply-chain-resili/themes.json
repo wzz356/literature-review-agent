@@ -1,0 +1,64 @@
+[
+  {
+    "theme_id": "theme_methodology",
+    "name": "Research methods and evidence bases",
+    "description": "Studies grouped by a shared analytical role in the corpus. Signals: case study, dataset, experiment, interview, review, sample, survey.",
+    "inclusion_rule": "Assign when the evidence card directly addresses one or more of: case study, dataset, experiment, interview, review, sample, survey.",
+    "exclusion_rule": "Do not assign solely because the paper shares a broad topic word or appears in the same search result.",
+    "representative_paper_ids": [
+      "10.1007/s40436-020-00302-5",
+      "10.1016/j.ijpe.2023.108790",
+      "10.3390/asi4020029"
+    ],
+    "distinction": "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+  },
+  {
+    "theme_id": "theme_system_design",
+    "name": "System design and core mechanisms",
+    "description": "Studies grouped by a shared analytical role in the corpus. Signals: architecture, component, framework, mechanism, pipeline, retrieval, rag, workflow.",
+    "inclusion_rule": "Assign when the evidence card directly addresses one or more of: architecture, component, framework, mechanism, pipeline, retrieval, rag, workflow.",
+    "exclusion_rule": "Do not assign solely because the paper shares a broad topic word or appears in the same search result.",
+    "representative_paper_ids": [
+      "10.1007/s10479-020-03640-6",
+      "10.1007/s10479-020-03685-7",
+      "10.1080/00207543.2023.2179859"
+    ],
+    "distinction": "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+  },
+  {
+    "theme_id": "theme_application",
+    "name": "Application contexts and task adaptation",
+    "description": "Studies grouped by a shared analytical role in the corpus. Signals: application, clinical, deployment, healthcare, patient, practice, setting, task.",
+    "inclusion_rule": "Assign when the evidence card directly addresses one or more of: application, clinical, deployment, healthcare, patient, practice, setting, task.",
+    "exclusion_rule": "Do not assign solely because the paper shares a broad topic word or appears in the same search result.",
+    "representative_paper_ids": [
+      "10.1038/s41746-022-00640-7",
+      "10.1108/scm-01-2021-0053"
+    ],
+    "distinction": "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+  },
+  {
+    "theme_id": "theme_evaluation",
+    "name": "Evaluation, benchmarking, and performance",
+    "description": "Studies grouped by a shared analytical role in the corpus. Signals: accuracy, benchmark, evaluation, metric, performance, test, validation.",
+    "inclusion_rule": "Assign when the evidence card directly addresses one or more of: accuracy, benchmark, evaluation, metric, performance, test, validation.",
+    "exclusion_rule": "Do not assign solely because the paper shares a broad topic word or appears in the same search result.",
+    "representative_paper_ids": [
+      "10.1007/s42524-021-0186-9",
+      "10.1007/s10669-020-09777-w"
+    ],
+    "distinction": "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+  },
+  {
+    "theme_id": "theme_governance",
+    "name": "Safety, privacy, and governance",
+    "description": "Studies grouped by a shared analytical role in the corpus. Signals: bias, ethics, governance, harm, privacy, regulation, risk, safety, trust.",
+    "inclusion_rule": "Assign when the evidence card directly addresses one or more of: bias, ethics, governance, harm, privacy, regulation, risk, safety, trust.",
+    "exclusion_rule": "Do not assign solely because the paper shares a broad topic word or appears in the same search result.",
+    "representative_paper_ids": [
+      "10.1109/access.2023.3295495",
+      "10.3390/su151410908"
+    ],
+    "distinction": "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+  }
+]

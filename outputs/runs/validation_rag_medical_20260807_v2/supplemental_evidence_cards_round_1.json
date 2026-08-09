@@ -1,0 +1,684 @@
+[
+  {
+    "paper_id": "10.1016/j.tele.2018.11.006",
+    "title": "A systematic literature review of blockchain-based applications: Current status, classification and open issues",
+    "research_question": "The aim is to investigate the current state of blockchain technology and its applications and to highlight how specific characteristics of this disruptive technology can revolutionise “business-as-usual” practices.",
+    "method": null,
+    "data_or_sample": "Based on a structured, systematic review and thematic content analysis of the discovered literature, we present a comprehensive classification of blockchain-enabled applications across diverse sectors such as supply chain, business, healthcare, IoT, privacy, and data management, and we establish key themes, trends and emerging areas for research.",
+    "main_findings": [
+      "Building on these findings, we identify various research gaps and future exploratory directions that are anticipated to be of significant value both for academics and practitioners."
+    ],
+    "limitations": [
+      "We also point to the shortcomings identified in the relevant literature, particularly limitations the blockchain technology presents and how these limitations spawn across different sectors and industries."
+    ],
+    "topic_relation": "Title scope: A systematic literature review of blockchain-based applications: Current status, classification and open issues",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The aim is to investigate the current state of blockchain technology and its applications and to highlight how specific characteristics of this disruptive technology can revolutionise “business-as-usual” practices.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.tele.2018.11.006:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Based on a structured, systematic review and thematic content analysis of the discovered literature, we present a comprehensive classification of blockchain-enabled applications across diverse sectors such as supply chain, business, healthcare, IoT, privacy, and data management, and we establish key themes, trends and emerging areas for research.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.tele.2018.11.006:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Building on these findings, we identify various research gaps and future exploratory directions that are anticipated to be of significant value both for academics and practitioners.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.tele.2018.11.006:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "We also point to the shortcomings identified in the relevant literature, particularly limitations the blockchain technology presents and how these limitations spawn across different sectors and industries.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.tele.2018.11.006:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A systematic literature review of blockchain-based applications: Current status, classification and open issues",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s40593-019-00186-y",
+    "title": "A Systematic Review of Automatic Question Generation for Educational Purposes",
+    "research_question": "The aims of this review are to: provide an overview of the AQG community and its activities, summarise the current trends and advances in AQG, highlight the changes that the area has undergone in the recent years, and suggest areas for improvement and future opportunities for AQG.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "Our findings also suggest the need to further improve experimental reporting, harmonise evaluation metrics, and investigate other evaluation methods that are more feasible."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: A Systematic Review of Automatic Question Generation for Educational Purposes",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The aims of this review are to: provide an overview of the AQG community and its activities, summarise the current trends and advances in AQG, highlight the changes that the area has undergone in the recent years, and suggest areas for improvement and future opportunities for AQG.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s40593-019-00186-y:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Our findings also suggest the need to further improve experimental reporting, harmonise evaluation metrics, and investigate other evaluation methods that are more feasible.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s40593-019-00186-y:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A Systematic Review of Automatic Question Generation for Educational Purposes",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1109/comst.2019.2962586",
+    "title": "A Survey on the Internet of Things (IoT) Forensics: Challenges, Approaches, and Open Issues",
+    "research_question": "Therefore, the purpose of this paper is to identify and discuss the main issues involved in the complex process of IoT-based investigations, particularly all legal, privacy and cloud security challenges.",
+    "method": null,
+    "data_or_sample": "Transferring data over a network without requiring any kind of human-to-computer or human-to-human interaction, brings reliability and convenience to consumers, but also opens a new world of opportunity for intruders, and introduces a whole set of unique and complicated questions to the field of Digital Forensics.",
+    "main_findings": [
+      "Finally, several other research trends and open issues are presented, with emphasis on the need for proactive Forensics Readiness strategies and generally agreed-upon standards."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: A Survey on the Internet of Things (IoT) Forensics: Challenges, Approaches, and Open Issues",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Therefore, the purpose of this paper is to identify and discuss the main issues involved in the complex process of IoT-based investigations, particularly all legal, privacy and cloud security challenges.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/comst.2019.2962586:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Transferring data over a network without requiring any kind of human-to-computer or human-to-human interaction, brings reliability and convenience to consumers, but also opens a new world of opportunity for intruders, and introduces a whole set of unique and complicated questions to the field of Digital Forensics.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/comst.2019.2962586:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Finally, several other research trends and open issues are presented, with emphasis on the need for proactive Forensics Readiness strategies and generally agreed-upon standards.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/comst.2019.2962586:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A Survey on the Internet of Things (IoT) Forensics: Challenges, Approaches, and Open Issues",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/s1474-4422(22)00309-x",
+    "title": "Traumatic brain injury: progress and challenges in prevention, clinical care, and research",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [],
+    "limitations": [],
+    "topic_relation": "Title scope: Traumatic brain injury: progress and challenges in prevention, clinical care, and research",
+    "evidence_source": "unavailable",
+    "supporting_spans": [
+      {
+        "field": "topic_relation",
+        "text": "Traumatic brain injury: progress and challenges in prevention, clinical care, and research",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "main_findings",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1186/s13643-016-0249-x",
+    "title": "Searching for qualitative research for inclusion in systematic reviews: a structured methodological review",
+    "research_question": null,
+    "method": "METHODS: This structured methodological overview examines papers on searching for qualitative research identified from the Cochrane Qualitative and Implementation Methods Group Methodology Register and from citation searches of 15 key papers.",
+    "data_or_sample": null,
+    "main_findings": [
+      "They can explain the mechanisms by which interventions, evaluated within trials, might achieve their effect.",
+      "QES can explore the impact of acceptance, feasibility, meaningfulness and implementation-related factors within a real world setting and thus contribute to the design and further refinement of future interventions.",
+      "A trend towards improved transparency of search methods and further evaluation of key search procedures offers the prospect of rapid development of search methods."
+    ],
+    "limitations": [
+      "CONCLUSIONS: This structured overview presents a contemporaneous view of information retrieval for qualitative research and identifies a future research agenda."
+    ],
+    "topic_relation": "Title scope: Searching for qualitative research for inclusion in systematic reviews: a structured methodological review",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "METHODS: This structured methodological overview examines papers on searching for qualitative research identified from the Cochrane Qualitative and Implementation Methods Group Methodology Register and from citation searches of 15 key papers.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1186/s13643-016-0249-x:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "They can explain the mechanisms by which interventions, evaluated within trials, might achieve their effect.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1186/s13643-016-0249-x:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "QES can explore the impact of acceptance, feasibility, meaningfulness and implementation-related factors within a real world setting and thus contribute to the design and further refinement of future interventions.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1186/s13643-016-0249-x:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "A trend towards improved transparency of search methods and further evaluation of key search procedures offers the prospect of rapid development of search methods.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1186/s13643-016-0249-x:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "CONCLUSIONS: This structured overview presents a contemporaneous view of information retrieval for qualitative research and identifies a future research agenda.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1186/s13643-016-0249-x:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Searching for qualitative research for inclusion in systematic reviews: a structured methodological review",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "data_or_sample"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.48550/arxiv.2311.05232",
+    "title": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",
+    "research_question": "3.2 Hallucination from Training As detailed in Section 2.2, the distinct stages of training impart various capabilities to LLMs, with pre-training focusing on acquiring general-purpose representations and world knowledge, and alignment enables LLMs to better align with user instructions and preferences.",
+    "method": "1 A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions LEI HUANG, Harbin Institute of Technology, China WEIJIANG YU, Huawei Inc., China WEITAO MA and WEIHONG ZHONG, Harbin Institute of Technology, China ZHANGYIN FENG and HAOTIAN WANG, Harbin Institute of Technology, China QIANGLONG CHEN and WEIHUA PENG, Huawei Inc., China XIAOCHENG FENG∗, BING QIN, and TING LIU, Harbin Institute of Technology, China The emergence of large language models (LLMs) has marked a significant breakthrough in natural language processing (NLP), fueling a paradigm shift in information acquisition.",
+    "data_or_sample": "A significant portion of valuable knowledge, encapsulated in copyrighted materials such as recent scientific research, proprietary data, and copyrighted literary works, remains inaccessible to LLMs.",
+    "main_findings": [
+      "[168] conducted extensive analysis on the effect of instructions in producing hallucinations.",
+      "Pre-training constitutes the foundational stage for LLMs, predominantly utilizing a transformer-based architecture following the paradigm established by GPT [29, 251, 252], and further developed by OPT[372], Falcon [243], and Llama-2 [300].",
+      "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions 1:11 when an erroneous token generated by the model cascades errors throughout the subsequent sequence, akin to a snowball effect [368]."
+    ],
+    "limitations": [
+      "Additionally, we delve into the current limitations faced by retrieval-augmented LLMs in combating hallucinations, offering insights for developing more robust IR systems."
+    ],
+    "topic_relation": "Title scope: A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "3.2 Hallucination from Training As detailed in Section 2.2, the distinct stages of training impart various capabilities to LLMs, with pre-training focusing on acquiring general-purpose representations and world knowledge, and alignment enables LLMs to better align with user instructions and preferences.",
+        "section": "introduction",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2311.05232:p10:c21"
+      },
+      {
+        "field": "method",
+        "text": "1 A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions LEI HUANG, Harbin Institute of Technology, China WEIJIANG YU, Huawei Inc., China WEITAO MA and WEIHONG ZHONG, Harbin Institute of Technology, China ZHANGYIN FENG and HAOTIAN WANG, Harbin Institute of Technology, China QIANGLONG CHEN and WEIHUA PENG, Huawei Inc., China XIAOCHENG FENG∗, BING QIN, and TING LIU, Harbin Institute of Technology, China The emergence of large language models (LLMs) has marked a significant breakthrough in natural language processing (NLP), fueling a paradigm shift in information acquisition.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.48550/arxiv.2311.05232:p1:c1"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "A significant portion of valuable knowledge, encapsulated in copyrighted materials such as recent scientific research, proprietary data, and copyrighted literary works, remains inaccessible to LLMs.",
+        "section": "introduction",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2311.05232:p10:c20"
+      },
+      {
+        "field": "main_finding",
+        "text": "[168] conducted extensive analysis on the effect of instructions in producing hallucinations.",
+        "section": "introduction",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2311.05232:p10:c20"
+      },
+      {
+        "field": "main_finding",
+        "text": "Pre-training constitutes the foundational stage for LLMs, predominantly utilizing a transformer-based architecture following the paradigm established by GPT [29, 251, 252], and further developed by OPT[372], Falcon [243], and Llama-2 [300].",
+        "section": "introduction",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2311.05232:p10:c21"
+      },
+      {
+        "field": "main_finding",
+        "text": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions 1:11 when an erroneous token generated by the model cascades errors throughout the subsequent sequence, akin to a snowball effect [368].",
+        "section": "introduction",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.48550/arxiv.2311.05232:p11:c22"
+      },
+      {
+        "field": "limitation",
+        "text": "Additionally, we delve into the current limitations faced by retrieval-augmented LLMs in combating hallucinations, offering insights for developing more robust IR systems.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.48550/arxiv.2311.05232:p1:c1"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1093/jamia/ocae045",
+    "title": "PMC-LLaMA: toward building open-source language models for medicine",
+    "research_question": "OBJECTIVE: Recently, large language models (LLMs) have showcased remarkable capabilities in natural language understanding.",
+    "method": "In this article, we describe the procedure for building a powerful, open-source language model specifically designed for medicine applications, termed as PMC-LLaMA.",
+    "data_or_sample": "MATERIALS AND METHODS: We adapt a general-purpose LLM toward the medical domain, involving data-centric knowledge injection through the integration of 4.8M biomedical academic papers and 30K medical textbooks, as well as comprehensive domain-specific instruction fine-tuning, encompassing medical QA, rationale for reasoning, and conversational dialogues with 202M tokens.",
+    "main_findings": [
+      "We believe the proposed PMC-LLaMA model can promote further development of foundation models in medicine, serving as a medical trainable basic generative language backbone; (2) we conduct thorough ablation studies to demonstrate the effectiveness of each proposed component, demonstrating how different training data and model scales affect medical LLMs; (3) we contribute a large-scale, comprehensive dataset for instruction tuning."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: PMC-LLaMA: toward building open-source language models for medicine",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "OBJECTIVE: Recently, large language models (LLMs) have showcased remarkable capabilities in natural language understanding.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1093/jamia/ocae045:abstract"
+      },
+      {
+        "field": "method",
+        "text": "In this article, we describe the procedure for building a powerful, open-source language model specifically designed for medicine applications, termed as PMC-LLaMA.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1093/jamia/ocae045:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "MATERIALS AND METHODS: We adapt a general-purpose LLM toward the medical domain, involving data-centric knowledge injection through the integration of 4.8M biomedical academic papers and 30K medical textbooks, as well as comprehensive domain-specific instruction fine-tuning, encompassing medical QA, rationale for reasoning, and conversational dialogues with 202M tokens.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1093/jamia/ocae045:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "We believe the proposed PMC-LLaMA model can promote further development of foundation models in medicine, serving as a medical trainable basic generative language backbone; (2) we conduct thorough ablation studies to demonstrate the effectiveness of each proposed component, demonstrating how different training data and model scales affect medical LLMs; (3) we contribute a large-scale, comprehensive dataset for instruction tuning.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1093/jamia/ocae045:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "PMC-LLaMA: toward building open-source language models for medicine",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.jbi.2009.08.007",
+    "title": "What can natural language processing do for clinical decision support?",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [],
+    "limitations": [],
+    "topic_relation": "Title scope: What can natural language processing do for clinical decision support?",
+    "evidence_source": "unavailable",
+    "supporting_spans": [
+      {
+        "field": "topic_relation",
+        "text": "What can natural language processing do for clinical decision support?",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "main_findings",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s12559-023-10179-8",
+    "title": "Interpreting Black-Box Models: A Review on Explainable Artificial Intelligence",
+    "research_question": null,
+    "method": "In this rapidly evolving field, large number of methods are being reported using machine learning (ML) and Deep Learning (DL) models.",
+    "data_or_sample": null,
+    "main_findings": [
+      "To reduce false negative and false positive outcomes of these back-box models, finding flaws in them is still difficult and inefficient.",
+      "Towards the end, it highlights emerging and critical issues pertaining to XAI research to showcase major, model-specific trends for better explanation, enhanced transparency, and improved prediction accuracy."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Interpreting Black-Box Models: A Review on Explainable Artificial Intelligence",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "In this rapidly evolving field, large number of methods are being reported using machine learning (ML) and Deep Learning (DL) models.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s12559-023-10179-8:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "To reduce false negative and false positive outcomes of these back-box models, finding flaws in them is still difficult and inefficient.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s12559-023-10179-8:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Towards the end, it highlights emerging and critical issues pertaining to XAI research to showcase major, model-specific trends for better explanation, enhanced transparency, and improved prediction accuracy.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s12559-023-10179-8:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Interpreting Black-Box Models: A Review on Explainable Artificial Intelligence",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1093/nar/gkv1290",
+    "title": "Database resources of the National Center for Biotechnology Information",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "The National Center for Biotechnology Information (NCBI) provides a large suite of online resources for biological information and data, including the GenBank(®) nucleic acid sequence database and the PubMed database of citations and abstracts for published life science journals.",
+    "main_findings": [
+      "All of these resources can be accessed through the NCBI home page at www.ncbi.nlm.nih.gov."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Database resources of the National Center for Biotechnology Information",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "The National Center for Biotechnology Information (NCBI) provides a large suite of online resources for biological information and data, including the GenBank(®) nucleic acid sequence database and the PubMed database of citations and abstracts for published life science journals.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1093/nar/gkv1290:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "All of these resources can be accessed through the NCBI home page at www.ncbi.nlm.nih.gov.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1093/nar/gkv1290:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Database resources of the National Center for Biotechnology Information",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.48550/arxiv.2501.00309",
+    "title": "Retrieval-Augmented Generation with Graphs (GraphRAG)",
+    "research_question": "The aim is to post-process and refine the retrieved content to better adapt it for generator consumption, thereby further improving the quality of the downstream content generation.",
+    "method": "More recently, LLMs have been used as knowledgeable context augmenters to generate mention-centered descriptions as additional input to augment the long-tail entities where their limited training data usually cause the entity linking model to struggle to disambiguate [464].",
+    "data_or_sample": "More recently, LLMs have been used as knowledgeable context augmenters to generate mention-centered descriptions as additional input to augment the long-tail entities where their limited training data usually cause the entity linking model to struggle to disambiguate [464].",
+    "main_findings": [
+      "[434] develop a hybrid retrieval system that integrates heuristic-based and learning-based retrieval to retrieve exemplar molecules that partially meet the target design criteria.",
+      "To overcome this limitation, learning-based retrievers have been proposed to capture deeper, more abstract, and task-relevant relations between the query and objects in data sources, which avoid relying solely on hard-coded rules.",
+      "To address these limitations, deep embedding methods have been proposed, which not only jointly fuse features and graph structures to obtain embeddings for retrieval but"
+    ],
+    "limitations": [
+      "2.4.2 Learning-based Retriever One significant limitation of heuristic-based retrievers is their over-reliance on pre-defined rules, which limits their generalizability to data that does not strictly adhere to these rules."
+    ],
+    "topic_relation": "Title scope: Retrieval-Augmented Generation with Graphs (GraphRAG)",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The aim is to post-process and refine the retrieved content to better adapt it for generator consumption, thereby further improving the quality of the downstream content generation.",
+        "section": "unknown",
+        "page_start": 13,
+        "page_end": 13,
+        "chunk_id": "10.48550/arxiv.2501.00309:p13:c33"
+      },
+      {
+        "field": "method",
+        "text": "More recently, LLMs have been used as knowledgeable context augmenters to generate mention-centered descriptions as additional input to augment the long-tail entities where their limited training data usually cause the entity linking model to struggle to disambiguate [464].",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2501.00309:p10:c23"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "More recently, LLMs have been used as knowledgeable context augmenters to generate mention-centered descriptions as additional input to augment the long-tail entities where their limited training data usually cause the entity linking model to struggle to disambiguate [464].",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2501.00309:p10:c23"
+      },
+      {
+        "field": "main_finding",
+        "text": "[434] develop a hybrid retrieval system that integrates heuristic-based and learning-based retrieval to retrieve exemplar molecules that partially meet the target design criteria.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2501.00309:p10:c25"
+      },
+      {
+        "field": "main_finding",
+        "text": "To overcome this limitation, learning-based retrievers have been proposed to capture deeper, more abstract, and task-relevant relations between the query and objects in data sources, which avoid relying solely on hard-coded rules.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.48550/arxiv.2501.00309:p11:c26"
+      },
+      {
+        "field": "main_finding",
+        "text": "To address these limitations, deep embedding methods have been proposed, which not only jointly fuse features and graph structures to obtain embeddings for retrieval but",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.48550/arxiv.2501.00309:p11:c27"
+      },
+      {
+        "field": "limitation",
+        "text": "2.4.2 Learning-based Retriever One significant limitation of heuristic-based retrievers is their over-reliance on pre-defined rules, which limits their generalizability to data that does not strictly adhere to these rules.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.48550/arxiv.2501.00309:p11:c26"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Retrieval-Augmented Generation with Graphs (GraphRAG)",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/bdcc9120320",
+    "title": "A Systematic Literature Review of Retrieval-Augmented Generation: Techniques, Metrics, and Challenges",
+    "research_question": "Background: Retrieval-augmented generation (RAG) aims to reduce hallucinations and outdated knowledge by grounding LLM outputs in retrieved evidence, but empirical results are scattered across tasks, systems, and metrics, limiting cumulative insight.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "Discussion: Evidence supports a shift to modular, policy-driven RAG, combining hybrid/structure-aware retrieval, uncertainty-aware control, memory, and multimodality, to improve grounding and efficiency."
+    ],
+    "limitations": [
+      "Objective: We aimed to synthesise empirical evidence on RAG effectiveness versus parametric-only baselines, map datasets/architectures/evaluation practices, and surface limitations and research gaps."
+    ],
+    "topic_relation": "Title scope: A Systematic Literature Review of Retrieval-Augmented Generation: Techniques, Metrics, and Challenges",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Background: Retrieval-augmented generation (RAG) aims to reduce hallucinations and outdated knowledge by grounding LLM outputs in retrieved evidence, but empirical results are scattered across tasks, systems, and metrics, limiting cumulative insight.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/bdcc9120320:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Discussion: Evidence supports a shift to modular, policy-driven RAG, combining hybrid/structure-aware retrieval, uncertainty-aware control, memory, and multimodality, to improve grounding and efficiency.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/bdcc9120320:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "Objective: We aimed to synthesise empirical evidence on RAG effectiveness versus parametric-only baselines, map datasets/architectures/evaluation practices, and surface limitations and research gaps.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/bdcc9120320:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A Systematic Literature Review of Retrieval-Augmented Generation: Techniques, Metrics, and Challenges",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  }
+]

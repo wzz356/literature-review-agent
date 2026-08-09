@@ -1,0 +1,27 @@
+[
+  {
+    "theme_id": "theme_methodology",
+    "name": "Research methods and evidence bases",
+    "description": "Studies grouped by a shared analytical role in the corpus. Signals: case study, dataset, experiment, interview, review, sample, survey.",
+    "inclusion_rule": "Assign when the evidence card directly addresses one or more of: case study, dataset, experiment, interview, review, sample, survey.",
+    "exclusion_rule": "Do not assign solely because the paper shares a broad topic word or appears in the same search result.",
+    "representative_paper_ids": [
+      "10.1016/j.eng.2019.01.014",
+      "10.3390/asi4020029",
+      "10.1108/bij-04-2024-0286"
+    ],
+    "distinction": "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+  },
+  {
+    "theme_id": "theme_system_design",
+    "name": "System design and core mechanisms",
+    "description": "Studies grouped by a shared analytical role in the corpus. Signals: architecture, component, framework, mechanism, pipeline, retrieval, rag, workflow.",
+    "inclusion_rule": "Assign when the evidence card directly addresses one or more of: architecture, component, framework, mechanism, pipeline, retrieval, rag, workflow.",
+    "exclusion_rule": "Do not assign solely because the paper shares a broad topic word or appears in the same search result.",
+    "representative_paper_ids": [
+      "10.51137/wrp.ijarbm.2025.mmtt.45812",
+      "10.62643/ijerst.2025.v21.n4.3595"
+    ],
+    "distinction": "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "topic": "retrieval-augmented generation for medical question answering",
+  "queries": [
+    {
+      "query_id": "IQ01",
+      "query": "retrieval-augmented generation for medical question answering",
+      "query_type": "broad",
+      "facet": "core concept",
+      "purpose": "Define the fundamental scope and definition of retrieval-augmented generation in medical Q&A",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ02",
+      "query": "how retrieval-augmented generation improves accuracy in medical question answering systems",
+      "query_type": "focused",
+      "facet": "mechanisms or determinants",
+      "purpose": "Identify specific mechanisms that enhance accuracy in medical Q&A applications",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ03",
+      "query": "evaluation metrics for retrieval-augmented generation in medical contexts",
+      "query_type": "focused",
+      "facet": "methods",
+      "purpose": "Determine standard evaluation metrics used in medical RAG systems",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ04",
+      "query": "clinical implementation challenges of retrieval-augmented generation for medical question answering",
+      "query_type": "targeted",
+      "facet": "contexts",
+      "purpose": "Identify practical challenges in real-world clinical deployment of medical RAG",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ05",
+      "query": "impact of medical knowledge retrieval on diagnostic accuracy using retrieval-augmented generation",
+      "query_type": "focused",
+      "facet": "outcomes",
+      "purpose": "Assess how medical knowledge retrieval affects diagnostic accuracy in RAG systems",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ06",
+      "query": "ethical considerations in retrieval-augmented generation for medical question answering",
+      "query_type": "targeted",
+      "facet": "limitations/governance",
+      "purpose": "Explore ethical and regulatory constraints in medical RAG applications",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ07",
+      "query": "recent advancements in retrieval-augmented generation for medical question answering",
+      "query_type": "broad",
+      "facet": "recent developments",
+      "purpose": "Capture the latest innovations in medical RAG technology",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ08",
+      "query": "integration of retrieval-augmented generation with electronic health records for medical question answering",
+      "query_type": "focused",
+      "facet": "methods",
+      "purpose": "Examine integration techniques with EHR data in medical RAG systems",
+      "generator": "llm_structured"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+﻿paper_id,primary_theme_id,secondary_theme_ids,reason,confidence
+10.1056/aioa2300068,theme_application,theme_system_design,"Assigned through title/question/finding around the analytical signals: clinical, task.",medium
+10.18653/v1/2024.findings-acl.372,theme_evaluation,theme_system_design; theme_methodology; theme_application,"Assigned through title/question/finding around the analytical signals: benchmark, evaluation, performance, test.",high
+10.48550/arxiv.2009.13081,theme_system_design,theme_methodology; theme_evaluation,"Assigned through title/question/finding around the analytical signals: retrieval, rag.",high
+10.3390/make6040116,theme_system_design,theme_evaluation; theme_application,"Assigned through title/question/finding around the analytical signals: retrieval, rag.",medium
+10.3390/ai6090226,theme_system_design,theme_methodology; theme_evaluation; theme_application,"Assigned through title/question/finding around the analytical signals: retrieval, rag.",medium
+10.1007/s00521-025-11666-9,theme_system_design,theme_application; theme_methodology,"Assigned through title/question/finding around the analytical signals: framework, retrieval, rag.",medium
+10.1101/2024.03.14.24304293,theme_system_design,theme_evaluation; theme_application,"Assigned through title/question/finding around the analytical signals: framework, rag, workflow.",high
+10.48550/arxiv.2411.00300,theme_system_design,theme_methodology; theme_evaluation,"Assigned through title/question/finding around the analytical signals: retrieval, rag.",high

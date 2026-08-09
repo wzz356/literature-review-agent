@@ -1,0 +1,73 @@
+[
+  {
+    "theme_id": "theme_integration",
+    "consensus": [],
+    "disagreements": [],
+    "method_differences": [
+      {
+        "text": "Method statements are retained to support comparison of how this mechanism has been investigated.",
+        "supporting_paper_ids": [
+          "10.1007/s40684-025-00750-z"
+        ]
+      }
+    ],
+    "evolution": [],
+    "limitations": [],
+    "research_gaps": [
+      {
+        "text": "This theme has fewer than three primary studies and needs targeted supplementary retrieval before strong generalisation.",
+        "supporting_paper_ids": [
+          "10.1007/s40684-025-00750-z"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "theme_twin",
+    "consensus": [
+      {
+        "text": "The grouped studies address a shared mechanism, but substantive consensus must be read from the cited findings rather than inferred from retrieval membership.",
+        "supporting_paper_ids": [
+          "10.1080/09537287.2020.1768450",
+          "10.3390/s22145396",
+          "10.3390/app10134482",
+          "10.1002/bse.70038"
+        ]
+      }
+    ],
+    "disagreements": [
+      {
+        "text": "The available findings should be compared for differences in focal setting, outcome, and stated boundary conditions; the corpus does not justify collapsing them into a single effect.",
+        "supporting_paper_ids": [
+          "10.1080/09537287.2020.1768450",
+          "10.3390/s22145396",
+          "10.3390/app10134482",
+          "10.1002/bse.70038"
+        ]
+      }
+    ],
+    "method_differences": [
+      {
+        "text": "Method statements are retained to support comparison of how this mechanism has been investigated.",
+        "supporting_paper_ids": [
+          "10.1080/09537287.2020.1768450",
+          "10.3390/app10134482",
+          "10.1002/bse.70038"
+        ]
+      }
+    ],
+    "evolution": [],
+    "limitations": [
+      {
+        "text": "Some records have abstract-only or incomplete evidence fields, which limits confident cross-study comparison.",
+        "supporting_paper_ids": [
+          "10.1080/09537287.2020.1768450",
+          "10.3390/s22145396",
+          "10.3390/app10134482",
+          "10.1002/bse.70038"
+        ]
+      }
+    ],
+    "research_gaps": []
+  }
+]

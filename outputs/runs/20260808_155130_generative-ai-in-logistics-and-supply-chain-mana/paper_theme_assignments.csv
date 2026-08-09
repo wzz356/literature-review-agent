@@ -1,0 +1,13 @@
+﻿paper_id,primary_theme_id,secondary_theme_ids,reason,confidence
+10.1016/j.ijpe.2023.108790,theme_methodology,,Assigned through title/question/finding around the analytical signals: interview.,medium
+10.1111/jbl.12364,theme_system_design,,Assigned through title/question/finding around the analytical signals: framework.,medium
+10.1080/00207543.2024.2309309,theme_application,theme_system_design,"Assigned through title/question/finding around the analytical signals: application, practice.",medium
+10.3390/su16219145,theme_system_design,theme_methodology,Assigned through title/question/finding around the analytical signals: framework.,medium
+10.1111/jscm.12304,theme_system_design,,Assigned through corpus-level contextual fit around the analytical signals: architecture.,low
+10.53022/oarjms.2024.7.2.0044,theme_methodology,theme_system_design,Assigned through title/question/finding around the analytical signals: review.,high
+10.3390/app15052775,theme_methodology,theme_application,Assigned through title/question/finding around the analytical signals: survey.,medium
+10.24294/jipd.v8i10.6637,theme_system_design,,Assigned through corpus-level contextual fit around the analytical signals: architecture.,low
+10.1016/j.compind.2024.104132,theme_application,theme_methodology,"Assigned through title/question/finding around the analytical signals: application, deployment.",medium
+10.3390/logistics5010002,theme_system_design,,Assigned through corpus-level contextual fit around the analytical signals: architecture.,low
+10.3390/app15179402,theme_system_design,,"Assigned through title/question/finding around the analytical signals: architecture, workflow.",medium
+10.1016/j.dcan.2022.03.020,theme_system_design,,Assigned through title/question/finding around the analytical signals: framework.,medium

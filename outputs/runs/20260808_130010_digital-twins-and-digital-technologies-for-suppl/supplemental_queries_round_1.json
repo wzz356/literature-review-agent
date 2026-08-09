@@ -1,0 +1,26 @@
+[
+  {
+    "query_id": "SQ01",
+    "query": "open access PDF digital twins and digital technologies for supply chain resilience Twin: research mechanisms and evidence",
+    "parent_gap_id": "gap:evidence:theme_twin",
+    "purpose": "Address missing_evidence: 2/3 papers in 'Twin: research mechanisms and evidence' lack parsed full text."
+  },
+  {
+    "query_id": "SQ02",
+    "query": "digital twins and digital technologies for supply chain resilience Physical: research mechanisms and evidence empirical or analytical study",
+    "parent_gap_id": "gap:thin:theme_physical",
+    "purpose": "Address thin_theme: Theme 'Physical: research mechanisms and evidence' has 0 primary paper(s); the plan requires at least three for reliable synthesis."
+  },
+  {
+    "query_id": "SQ03",
+    "query": "digital twins and digital technologies for supply chain resilience Twin: research mechanisms and evidence method model survey case study",
+    "parent_gap_id": "gap:methods:theme_twin",
+    "purpose": "Address limited_methods: Theme 'Twin: research mechanisms and evidence' has at most one extractable method statement."
+  },
+  {
+    "query_id": "SQ04",
+    "query": "digital twins and digital technologies for supply chain resilience 2023 2024 2025",
+    "parent_gap_id": "gap:recent",
+    "purpose": "Address insufficient_recent_work: Only 1 retained papers are dated 2023 or later."
+  }
+]

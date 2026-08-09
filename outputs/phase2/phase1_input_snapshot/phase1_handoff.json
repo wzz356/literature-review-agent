@@ -1,0 +1,1010 @@
+{
+  "research_topic": "livestream e-commerce supply chain management",
+  "phase1_summary": {
+    "exploration_papers": 20,
+    "followup_queries": 5,
+    "followup_raw_records": 50,
+    "final_candidates": 46,
+    "confirmed_include": 11,
+    "borderline": 13,
+    "exclude": 22,
+    "successfully_screened": 46,
+    "failed_or_missing": 0
+  },
+  "source_artifacts": [
+    "outputs/screening_results_v1.json",
+    "outputs/screening_included_v1.json",
+    "outputs/screening_borderline_v1.json",
+    "outputs/screening_excluded_v1.json",
+    "outputs/candidates_evidence_grounded_v1.json",
+    "outputs/search_facets_v1.json",
+    "outputs/search_facets_aligned_v1.json",
+    "outputs/followup_queries_v1.json",
+    "outputs/followup_query_stats_v1.json"
+  ],
+  "screening_configuration_record": {
+    "model": "gpt-5.6-luna",
+    "reasoning_effort": "medium",
+    "prompt": "screening_v1.md",
+    "statistics": {
+      "include_count": 11,
+      "borderline_count": 13,
+      "exclude_count": 22,
+      "evidence_available": {
+        "title_and_abstract": 39,
+        "title_only": 7
+      },
+      "uncertainty": {
+        "low": 39,
+        "medium": 2,
+        "high": 5
+      },
+      "total_score_counts": {
+        "0": 1,
+        "1": 1,
+        "2": 10,
+        "3": 7,
+        "4": 3,
+        "5": 6,
+        "6": 1,
+        "7": 2,
+        "8": 3,
+        "9": 3,
+        "10": 9
+      }
+    }
+  },
+  "retrieval_record": {
+    "facet_discovery_count": 6,
+    "aligned_facets": [
+      {
+        "facet_id": "F1",
+        "label": "Supply chain contracts, pricing, and channel-format decisions",
+        "relevance": "core",
+        "alignment_score": 3
+      },
+      {
+        "facet_id": "F2",
+        "label": "Platform-based and sustainable cross-border supply chain ecosystems",
+        "relevance": "core",
+        "alignment_score": 3
+      },
+      {
+        "facet_id": "F3",
+        "label": "Consumer impulse purchasing, purchase intention, and demand-side drivers",
+        "relevance": "adjacent",
+        "alignment_score": 2
+      },
+      {
+        "facet_id": "F4",
+        "label": "Streamer, influencer, and consumer engagement roles in value creation",
+        "relevance": "adjacent",
+        "alignment_score": 2
+      },
+      {
+        "facet_id": "F5",
+        "label": "Livestream session and product-presentation design",
+        "relevance": "adjacent",
+        "alignment_score": 2
+      },
+      {
+        "facet_id": "F6",
+        "label": "Platform adoption, algorithmic visibility, and business performance",
+        "relevance": "adjacent",
+        "alignment_score": 2
+      }
+    ],
+    "selected_facet_ids": [
+      "F1",
+      "F2"
+    ],
+    "followup_queries": [
+      {
+        "query_id": "Q1",
+        "query": "livestream e-commerce supply chain management",
+        "query_type": "broad",
+        "source_facet_ids": [],
+        "source_terms_used": [
+          "supply chain decisions",
+          "digital platforms"
+        ],
+        "purpose": "Retain the original research scope while covering core supply chain management and platform contexts."
+      },
+      {
+        "query_id": "Q2",
+        "query": "pricing and contract design in manufacturer\u2013retailer\u2013streamer supply chains",
+        "query_type": "facet_focused",
+        "source_facet_ids": [
+          "F1"
+        ],
+        "source_terms_used": [
+          "pricing",
+          "optimal contract design",
+          "manufacturer\u2013retailer\u2013streamer supply chain"
+        ],
+        "purpose": "Examine pricing and contractual relationships across livestream e-commerce supply chains."
+      },
+      {
+        "query_id": "Q3",
+        "query": "agency selling, reselling formats, and channel selection strategy in livestream e-commerce",
+        "query_type": "facet_focused",
+        "source_facet_ids": [
+          "F1"
+        ],
+        "source_terms_used": [
+          "agency selling",
+          "reselling formats",
+          "channel selection strategy"
+        ],
+        "purpose": "Study channel-format and selling-model decisions in livestream e-commerce."
+      },
+      {
+        "query_id": "Q4",
+        "query": "digital platforms and ecosystem coordination in sustainable cross-border livestream e-commerce supply chains",
+        "query_type": "facet_focused",
+        "source_facet_ids": [
+          "F2"
+        ],
+        "source_terms_used": [
+          "digital platforms",
+          "ecosystem",
+          "sustainable supply chain development",
+          "cross-border live-streaming e-commerce"
+        ],
+        "purpose": "Investigate platform-based coordination in sustainable and cross-border supply chain ecosystems."
+      },
+      {
+        "query_id": "Q5",
+        "query": "platform risks and risk assessment in agricultural product livestream e-commerce supply chains",
+        "query_type": "facet_focused",
+        "source_facet_ids": [
+          "F2"
+        ],
+        "source_terms_used": [
+          "platform risks",
+          "risk assessment",
+          "agricultural product supply chains"
+        ],
+        "purpose": "Examine risks and assessment approaches in platform-based agricultural-product supply chains."
+      }
+    ],
+    "followup_query_statistics": [
+      {
+        "query_id": "Q1",
+        "query": "livestream e-commerce supply chain management",
+        "returned_count": 10,
+        "overlap_with_exploration": 10,
+        "duplicate_with_previous_followup": 0,
+
+        "duplicate_within_query": 0,
+        "new_unique_papers": 0
+      },
+      {
+        "query_id": "Q2",
+        "query": "pricing and contract design in manufacturer\u2013retailer\u2013streamer supply chains",
+        "returned_count": 10,
+        "overlap_with_exploration": 3,
+        "duplicate_with_previous_followup": 0,
+        "duplicate_within_query": 0,
+        "new_unique_papers": 7
+      },
+      {
+        "query_id": "Q3",
+        "query": "agency selling, reselling formats, and channel selection strategy in livestream e-commerce",
+        "returned_count": 10,
+        "overlap_with_exploration": 2,
+        "duplicate_with_previous_followup": 2,
+        "duplicate_within_query": 0,
+        "new_unique_papers": 6
+      },
+      {
+        "query_id": "Q4",
+        "query": "digital platforms and ecosystem coordination in sustainable cross-border livestream e-commerce supply chains",
+        "returned_count": 10,
+        "overlap_with_exploration": 2,
+        "duplicate_with_previous_followup": 1,
+        "duplicate_within_query": 0,
+        "new_unique_papers": 7
+      },
+      {
+        "query_id": "Q5",
+        "query": "platform risks and risk assessment in agricultural product livestream e-commerce supply chains",
+        "returned_count": 10,
+        "overlap_with_exploration": 3,
+        "duplicate_with_previous_followup": 1,
+        "duplicate_within_query": 0,
+        "new_unique_papers": 6
+      }
+    ],
+    "duplicate_count": 24
+  },
+  "confirmed_include": [
+    {
+      "paper_id": "10.3390/foods12173323",
+      "title": "Research on the Influencing Factors of Sustainable Supply Chain Development of Agri-Food Products Based on Cross-Border Live-Streaming E-Commerce in China",
+      "authors": [
+        "Gaofeng Wang",
+        "Zihao Zhang",
+        "Shuai Li",
+        "Chang-Hoon Shin"
+      ],
+      "year": 2023,
+      "venue": "Foods",
+      "doi": "10.3390/foods12173323",
+      "url": "https://doi.org/10.3390/foods12173323",
+      "abstract": "The organization and coordination of cross-border e-commerce platforms in agricultural product trading are continuously increasing, and the involvement of digital platforms has driven the integration and development of cross-border agricultural product supply chains with live-streaming e-commerce, effectively facilitating the comprehensive development of producers, sellers, and professional service providers within the ecosystem. However, despite the growing importance of this integration model in the market, there are still numerous unresolved issues from a supply chain perspective, and existing research provides relatively limited guidance on the effective operation of this integrated supply chain model. To address this gap in theoretical research, this study first delves into the essence and fundamental characteristics of sustainable cross-border agricultural product supply chains in the context of live streaming. Secondly, employing grounded theory as the primary research method and combining platform theory and ecosystem theory, an influencing factor system and an impact model for the development of sustainable cross-border agricultural product supply chains in the context of live streaming are constructed to gain a more comprehensive understanding of the complexity of this integrated supply chain model. Finally, from the perspectives of government agencies and practitioners, development pathways for sustainable cross-border agricultural product supply chains in the context of live-streaming e-commerce are proposed, aiming to enhance existing research and provide decision-making support for relevant stakeholders in formulating development strategies. The findings of this study contribute to expanding the research perspective on the ecosystem of live-streaming e-commerce and sustainable cross-border agricultural product supply chains, providing theoretical support for the establishment and operation of sustainable cross-border agricultural product supply chains in the context of live streaming. Additionally, it offers important references for promoting the sustainable development of live-streaming e-commerce and cross-border agricultural product supply chains, facilitating industry upgrading, global agricultural trade, and achieving mutually beneficial outcomes.",
+      "direct_topic_relevance": 4,
+      "scope_match": 3,
+      "review_usefulness": 3,
+      "total_score": 10,
+      "reason": "The paper directly examines supply chain development and operation in livestream e-commerce, including influencing factors, ecosystem coordination, sustainability, and development pathways. Its focus is specifically on sustainable cross-border agri-food supply chains in China, so it does not cover all livestream e-commerce supply chains.",
+      "evidence_available": "title_and_abstract",
+      "uncertainty": "low",
+      "matched_queries": [
+        "Q1",
+        "Q4"
+      ],
+      "retrieval_stages": [
+        "exploration",
+        "followup"
+      ]
+    },
+    {
+      "paper_id": "10.5267/j.uscm.2024.4.003",
+      "title": "Drivers and performance impacts of live streaming commerce adoption: Revolutionizing the e-commerce supply chain",
+      "authors": [
+        "Piyapat Wimolsophonkitti",
+        "Aree Naipinit"
+      ],
+      "year": 2024,
+      "venue": "Uncertain Supply Chain Management",
+      "doi": "10.5267/j.uscm.2024.4.003",
+      "url": "https://doi.org/10.5267/j.uscm.2024.4.003",
+
+      "abstract": "This study explores the factors that drive the adoption of live streaming commerce and its effects on business performance. The research finds that relative advantage, streamer expertise, interactivity, consumer pressure, and competitive pressure are key drivers of live streaming commerce adoption, while compatibility and cost-effectiveness are less significant. The study also reveals that live streaming commerce positively impacts both non-financial aspects, such as customer engagement and loyalty, and financial metrics, including sales volume and profitability. The findings offer valuable insights for businesses considering the implementation of live streaming commerce to enhance customer relationships and drive financial success.",
+      "direct_topic_relevance": 3,
+      "scope_match": 2,
+      "review_usefulness": 3,
+      "total_score": 8,
+      "reason": "The paper directly examines live streaming commerce and its effects on business performance, with explicit reference to the e-commerce supply chain. However, its main focus is adoption drivers and performance outcomes rather than broader supply chain management activities such as coordination, logistics, inventory, or fulfillment.",
+      "evidence_available": "title_and_abstract",
+      "uncertainty": "low",
+      "matched_queries": [],
+      "retrieval_stages": [
+        "exploration"
+      ]
+    },
+    {
+      "paper_id": "10.1002/mde.4339",
+      "title": "Information disclosure strategies of live\u2010streaming supply chains in the digi\u2010economy era",
+      "authors": [
+        "Xiaoyong Ma",
+        "Shuai Liu"
+      ],
+      "year": 2024,
+      "venue": "Managerial and Decision Economics",
+      "doi": "10.1002/mde.4339",
+      "url": "https://doi.org/10.1002/mde.4339",
+      "abstract": "Abstract Live e\u2010commerce is one of the important forms of digital transformation of supply chain, which has become increasingly popular in recent years as a powerful tool for internet advertising, interaction, and merchandising. We propose two pricing models to examine the strategies of information disclosure and pricing within the live\u2010streaming supply chain. One model revolves around the agency framework, wherein the manufacturer determines the price while the streamer decides the level of information disclosure. The other model pertains to a self\u2010implementing framework, wherein the manufacturer determines both the level of information disclosure and the price. To evaluate the robustness of our findings, we extend our models to encompass three significant scenarios: (i) the platform involvement model, where a live\u2010streaming support platform becomes part of the supply chain; (ii) the fixed price model, which externalizes the manufacturer's pricing decision; and (iii) the dual\u2010channel operations model. Our analysis reveals that the cost associated with information disclosure impacts the streamer's profits in a nonlinear manner within the agency model. Interestingly, expanding the revenue\u2010sharing parameter does not invariably favor the manufacturer. Moreover, we observe that none of the live\u2010streaming sales models exhibits a clear advantage over the others. Additionally, we demonstrate that the platform's involvement limits the manufacturer's ability to utilize the agency model for live\u2010streaming sales. In situations with fixed pricing, the manufacturer is advised to disclose more production information during live\u2010streaming sales.",
+      "direct_topic_relevance": 4,
+      "scope_match": 3,
+      "review_usefulness": 3,
+      "total_score": 10,
+      "reason": "The paper directly studies live-streaming e-commerce supply chains through pricing, information disclosure, revenue sharing, platform involvement, and dual-channel operations. Its analytical models and findings provide substantive material for reviewing supply chain coordination and decision-making in this context.",
+      "evidence_available": "title_and_abstract",
+      "uncertainty": "low",
+      "matched_queries": [
+        "Q2",
+        "Q3"
+      ],
+      "retrieval_stages": [
+        "exploration",
+        "followup"
+      ]
+    },
+    {
+      "paper_id": "10.1002/mde.4299",
+      "title": "Channel selection strategy with consumer impulse purchase in livestream selling",
+      "authors": [
+        "Lidong Chen",
+        "Qingyun Xu",
+        "Yi He"
+      ],
+      "year": 2024,
+      "venue": "Managerial and Decision Economics",
+      "doi": "10.1002/mde.4299",
+      "url": "https://doi.org/10.1002/mde.4299",
+
+      "abstract": "Abstract Consumer impulsive purchasing is very common, especially in the livestream selling where they are influenced by policies such as low prices, limited time, and limited quantity. This behavior can increase a firm's sales, but it also leads to higher return rates. Considering consumer impulse purchase, this paper conducts an analytical model to investigate the conditions for a firm to introduce a livestream channel and whether the firm should adopt a low or moderate livestream price strategy when introducing a livestream channel. Our results show that, when return processing cost is small enough, the firm benefits from the livestream strategies as long as the streamer's fan effect is larger than a threshold. Specifically, a firm prefers to adopt the low livestream price strategy when cooperating with a large fan effect streamer and a moderate livestream price strategy with a small fan effect streamer. However, when return processing cost is large, the low livestream price strategy cannot be the dominant strategy. Furthermore, we make several extensions (i.e., different impulse utility on different livestream price, impact of positive impulse utility of low impulsive consumers, different online return rates of different types of consumers, the costs of introducing the livestream channel, and consumer return processing cost) to verify the robustness of the model, and the main conclusions remain unchanged. These results provide guidance for firms on the introduction of livestream channel and pricing decisions of different channels.",
+      "direct_topic_relevance": 4,
+      "scope_match": 2,
+      "review_usefulness": 3,
+      "total_score": 9,
+      "reason": "The paper directly studies livestream selling as an e-commerce channel, using an analytical model to examine channel introduction, livestream pricing, consumer impulse purchases, returns, and streamer effects. It is highly relevant to livestream e-commerce management, but its supply-chain scope is focused mainly on channel and pricing decisions rather than broader supply-chain coordination or operations.",
+      "evidence_available": "title_and_abstract",
+      "uncertainty": "low",
+      "matched_queries": [],
+      "retrieval_stages": [
+        "exploration"
+      ]
+    },
+    {
+      "paper_id": "10.1002/mde.4102",
+      "title": "Manufacturer's channel strategy in live streaming E\u2010commerce supply chain",
+      "authors": [
+        "Rong Ma",
+        "Tianjian Yang"
+      ],
+      "year": 2024,
+      "venue": "Managerial and Decision Economics",
+      "doi": "10.1002/mde.4102",
+      "url": "https://doi.org/10.1002/mde.4102",
+      "abstract": "Abstract This study investigates the manufacturer's live streaming sales strategy. Considering the vertical differences in products, we build a live streaming sales model for an e\u2010commerce supply chain. We examined different live streaming channel strategies for the manufacturer, with the base strategy being no live streaming sales and the manufacturer only reselling a high\u2010quality product on the e\u2010commerce platform. The manufacturer's strategies for choosing live streaming include selling a high\u2010 or low\u2010quality product on independent and e\u2010commerce platform channels. We solve the solutions under different scenarios, comparing the equilibrium solutions and discussing the impact of live streaming under different channel models. We find that live streaming channel encroachment by the manufacturer can achieve a win\u2013win situation for both the manufacturer and e\u2010commerce platform, and the encroachment of a low\u2010quality product can achieve a larger win\u2013win situation. In the independent live streaming channel, the manufacturer chooses to sell a high\u2010quality product under the quality and cost advantages. In the e\u2010commerce platform's live streaming channel, the presence of commissions further influences the manufacturer's strategy. In the extended model, we analyze the spillover effect of live streaming sales. A multi\u2010agent\u2010based simulation model is developed to validate the conclusions of the main model.",
+      "direct_topic_relevance": 4,
+      "scope_match": 3,
+      "review_usefulness": 3,
+      "total_score": 10,
+      "reason": "The paper directly studies livestream sales and channel strategy within an e-commerce supply chain, modeling manufacturer, platform, product-quality, commission, and spillover effects. It provides substantive supply-chain decision and equilibrium analysis, supported by agent-based simulation. The scope is highly aligned, though it focuses primarily on the manufacturer's channel strategy rather than supply-chain management broadly.",
+      "evidence_available": "title_and_abstract",
+      "uncertainty": "low",
+      "matched_queries": [
+        "Q2"
+      ],
+      "retrieval_stages": [
+        "followup"
+      ]
+    },
+    {
+      "paper_id": "10.3390/systems13050397",
+      "title": "Livestream Scheme Selection in the E-Commerce Supply Chain: Under Agency and Resale Sales Modes",
+      "authors": [
+        "Tao Li",
+        "S Xu",
+        "Qi Tan",
+        "Wenbo Teng"
+      ],
+      "year": 2025,
+      "venue": "Systems",
+      "doi": "10.3390/systems13050397",
+      "url": "https://doi.org/10.3390/systems13050397",
+
+      "abstract": "As digital platforms reshape the commercial landscape, brands increasingly collaborate with these platforms to enhance product sales. Many adopt livestream as a strategic tool to attract more traffic, typically choosing between Artificial Intelligence (AI) or Key Opinion Leader (KOL) approaches. Meanwhile, platforms operate under either an agency or a resale mode. However, the relative effectiveness of these strategies remains unclear. This study investigates an e-commerce supply chain comprising a single brand and platform, examining how AI and KOL livestream influence supply chain decisions across different sales modes and identifying optimal strategies for the brand and platform. Results show that when the platform\u2019s revenue sharing rate is low, the agency mode consistently yields a Pareto improvement over resale, regardless of the livestream scheme. Moreover, when the KOL promotion fee rate is low, KOL livestream outperforms AI livestream under both sales modes. When the revenue sharing rate is high, the brand\u2019s optimal strategy is \u201cresale mode and KOL livestream\u201d, while the platform prefers \u201cagency mode and KOL livestream\u201d. Conversely, when the revenue sharing rate is low, the platform\u2019s best strategy is \u201cresale mode and KOL livestream\u201d, while the brand favors the agency mode, with livestream preferences shaped by KOL promotion fee rate.",
+      "direct_topic_relevance": 4,
+      "scope_match": 3,
+      "review_usefulness": 3,
+      "total_score": 10,
+      "reason": "The paper directly examines livestream strategies within an e-commerce supply chain, focusing on supply chain decisions, sales modes, platform-brand relationships, revenue sharing, and optimal strategy selection.",
+      "evidence_available": "title_and_abstract",
+      "uncertainty": "low",
+      "matched_queries": [
+        "Q3"
+      ],
+      "retrieval_stages": [
+        "followup"
+      ]
+    },
+    {
+      "paper_id": "10.1002/mde.70055",
+      "title": "Manufacturer's Channel Strategy in Live Streaming Commerce: Two Business Models",
+      "authors": [
+        "Zhen Liu",
+        "Qiang Guo",
+        "Jiajia Nie",
+        "Wu Lu"
+      ],
+      "year": 2025,
+      "venue": "Managerial and Decision Economics",
+      "doi": "10.1002/mde.70055",
+      "url": "https://doi.org/10.1002/mde.70055",
+      "abstract": "ABSTRACT Live commerce allows manufacturers to sell products directly to a broad online audience while engaging multichannel networks (MCNs) in promotions. This study investigates two strategic models for manufacturers: vertically integrating an MCN or collaborating with one. Considering the herd effect and the risk of consumer\u2013product mismatch in livestream shopping, we formulate a Stackelberg game model that includes a manufacturer, a retailer, and an MCN. The results show that the effect of the return rate and commission rate on the manufacturer's profit is nonmonotonic. Under the integration model, livestream selling favors the manufacturer when the associated costs are low. In the collaboration model, the manufacturer is incentivized to introduce a less efficient livestream channel. This strategy serves a dual purpose: it constrains the revenue captured by the MCN and leverages inter\u2010channel competition to strengthen the manufacturer's control over the retail channel. Our analysis establishes that the two livestreaming models have distinct applicability conditions. A key finding is that the manufacturer may lack the incentive to integrate the MCN, even when it incurs no cost. This analysis provides valuable insights for manufacturers devising their entry strategy into the livestreaming e\u2010commerce sector.",
+      "direct_topic_relevance": 4,
+      "scope_match": 3,
+      "review_usefulness": 3,
+      "total_score": 10,
+      "reason": "The paper directly examines supply-chain channel strategy in livestream e-commerce, modeling interactions among a manufacturer, retailer, and MCN. It provides substantive analysis of channel integration versus collaboration, competition, commissions, returns, and strategic incentives, although it focuses on channel governance rather than the full range of supply-chain management functions.",
+      "evidence_available": "title_and_abstract",
+      "uncertainty": "low",
+      "matched_queries": [
+        "Q3"
+      ],
+      "retrieval_stages": [
+        "followup"
+      ]
+    },
+    {
+      "paper_id": "10.1371/journal.pone.0309371",
+      "title": "Pricing and service effort strategy in live streaming commerce supply chain under the equal proportion settlement mode",
+      "authors": [
+        "Jinrong Liu",
+        "Y. Zhang",
+        "Zhongmiao Sun"
+      ],
+      "year": 2024,
+      "venue": "PLoS ONE",
+      "doi": "10.1371/journal.pone.0309371",
+      "url": "https://doi.org/10.1371/journal.pone.0309371",
+
+      "abstract": "Investigating novel collaboration modes is imperative for enhancing the cooperative ties between brand retailers and anchors as live streaming commerce moves progressively towards standardization. In this paper, we study a live streaming commerce supply chain system composed of a brand retailer and an Internet celebrity anchor. We also develop the pricing and live streaming service effort decision models under the equal proportion settlement mode of pit fee for the brand retailer and anchor. The research results show that under certain conditions, there is an optimal joint decision on price discount and live streaming service effort. In addition, the equal proportion settlement mode provides security for brand retailers but tends to expose the anchor's capabilities of live streaming sales. Consequently, anchors can only obtain a higher proportion of the pit fee by putting in more effort. Finally, through numerical analysis, we presented the impact of key parameters on the optimal decisions, demand, and profits of brand retailers and anchors. Based on these findings, we provided relevant managerial insights, offering valuable guidance and reference for the live streaming commerce industry.",
+      "direct_topic_relevance": 4,
+      "scope_match": 3,
+      "review_usefulness": 3,
+      "total_score": 10,
+      "reason": "The paper directly studies a livestream commerce supply chain involving a brand retailer and an anchor, focusing on pricing, service effort, settlement coordination, demand, profits, and managerial decisions. It closely matches livestream e-commerce supply chain management, although its scope is centered on the equal proportion settlement mode and a specific retailer\u2013anchor relationship.",
+      "evidence_available": "title_and_abstract",
+      "uncertainty": "low",
+      "matched_queries": [
+        "Q3"
+      ],
+      "retrieval_stages": [
+        "followup"
+      ]
+    },
+    {
+      "paper_id": "10.1057/s41599-026-07251-7",
+      "title": "Cooperation mode selection of competitive brands in the live streaming E-commerce supply chain with information sharing and traffic investment",
+      "authors": [
+        "Huan Wang",
+        "Aimin Zhu",
+        "Lijuan Yu",
+        "Dai Mu"
+      ],
+      "year": 2026,
+      "venue": "Humanities and Social Sciences Communications",
+      "doi": "10.1057/s41599-026-07251-7",
+      "url": "https://doi.org/10.1057/s41599-026-07251-7",
+      "abstract": "Brand self-live streaming and influential streamer live streaming are two typical cooperation modes in the live streaming e-commerce supply chain. When an incumbent brand dominates the market, a competitive brand merchant that seeks to enter new markets through a live streaming e-commerce platform must carefully choose its cooperation mode. To address this challenge, this study develops a three-party Stackelberg game model involving a competitive brand merchant, an incumbent brand merchant, and a platform with an advantage in demand information. The model examines how information sharing and traffic investment affect cooperation mode selection. The results show that: (1) Traffic cost and commission rate are the core constraints of cooperation mode choice. Influential streamer live streaming dominates under low traffic cost, while brand self-live streaming provides stronger control under high commission rates. (2) Platform information sharing exhibits mode dependence. Under brand self-live streaming, the platform has a persistent incentive to share demand information. (3) Supply chain members achieve win\u2013win outcomes under different conditions. At low (high) traffic cost, influential streamer live streaming (brand self-live streaming) is superior. (4) Overall supply chain efficiency varies across contexts. At moderate traffic cost, brand self-live streaming performs better, whereas low traffic cost with an appropriate commission rate favors influential streamer live streaming.",
+      "direct_topic_relevance": 4,
+      "scope_match": 3,
+      "review_usefulness": 3,
+      "total_score": 10,
+      "reason": "The paper directly studies supply chain management in livestream e-commerce, modeling cooperation-mode selection among brands, a platform, and streamers. It provides substantive analysis of information sharing, traffic investment, commission rates, cooperation decisions, and supply chain efficiency.",
+      "evidence_available": "title_and_abstract",
+      "uncertainty": "low",
+      "matched_queries": [
+        "Q3",
+        "Q4"
+      ],
+      "retrieval_stages": [
+        "followup"
+      ]
+    },
+    {
+      "paper_id": "10.54254/2754-1169/122/20242368",
+      "title": "Multi-Channel Supply Chains Considering Live Streaming Sales and Spillover Effects",
+      "authors": [
+        "Kehan Wang"
+      ],
+      "year": 2024,
+      "venue": "Advances in Economics Management and Political Sciences",
+      "doi": "10.54254/2754-1169/122/20242368",
+      "url": "https://doi.org/10.54254/2754-1169/122/20242368",
+
+      "abstract": "With the rapid development of e-commerce, an increasing number of companies, such as Huawei, Apple, and Adidas, are no longer confined to offline physical stores for product sales. They leverage third-party e-commerce platforms or establish online stores on their official websites. Modern consumers have access to various purchasing channels, including e-commerce platforms, offline stores, and manufacturer direct sales. In recent years, a new e-commerce model, live streaming sales, has emerged. In live streaming sales, professional salespersons or key opinion leaders (KOLs) showcase product performance, aiming to sell products online. Unlike traditional online channels, live streaming sales alleviate new consumers' uncertainty about product information through real-time interaction or comments from KOLs. Live streaming has been adopted by e-commerce giants worldwide, such as Taobao, JD.com, and Amazon, due to its significant sales revenue potential. Additionally, channels with KOLs may generate negative or positive spillover effects on other channels. These effects are crucial parameters for exploring the impact of seller profits in the multi-channel supply chain under live streaming conditions. Both domestic and international research have focused on live streaming sales, multi-channel sales, and spillover effects, with many studies yielding significant economic and social benefits. However, challenges faced by multi-channel supply chains, including complex channel management, difficulty in information synchronization, brand consistency issues, and increased costs, need to be addressed. To overcome these challenges, recommendations include integrating channel resources, optimizing channel experience, establishing cross-channel data analysis systems, strengthening supply chain coordination, continuous innovation and improvement, and strengthening brand building.",
+      "direct_topic_relevance": 4,
+      "scope_match": 3,
+      "review_usefulness": 3,
+      "total_score": 10,
+      "reason": "The paper directly examines multi-channel supply chains involving live streaming sales, including channel management, information synchronization, spillover effects, coordination, and seller profits. These are central to livestream e-commerce supply chain management, although the emphasis is on multi-channel sales and spillovers rather than the full range of supply chain management functions.",
+      "evidence_available": "title_and_abstract",
+      "uncertainty": "low",
+      "matched_queries": [
+        "Q3"
+      ],
+      "retrieval_stages": [
+        "followup"
+      ]
+    },
+    {
+      "paper_id": "10.1038/s41598-024-71379-2",
+      "title": "Livestream sales prediction based on an interpretable deep-learning model",
+      "authors": [
+        "Lijun Wang",
+        "Xian Zhang"
+      ],
+      "year": 2024,
+      "venue": "Scientific Reports",
+      "doi": "10.1038/s41598-024-71379-2",
+      "url": "https://doi.org/10.1038/s41598-024-71379-2",
+      "abstract": "Although live streaming is indispensable, live-streaming e-business requires accurate and timely sales-volume prediction to ensure a healthy supply-demand balance for companies. Practically, because various factors can significantly impact sales results, the development of a powerful, interpretable model is crucial for accurate sales prediction. In this study, we propose SaleNet, a deep-learning model designed for sales-volume prediction. Our model achieved correct prediction results on our private, real operating data. The mean absolute percentage error (MAPE) of our model's performance fell as low as 11.47% for a + 1.5-days forecast. Even for a 1-week forecast (+ 6 days), the MAPE was only 19.79%, meeting actual business needs and practical requirements. Notably, our model demonstrated robust interpretability, as evidenced by the feature contribution results which are consistent with prevailing research findings and industry expertise. Our findings provided a theoretical foundation for predicting shopping behavior in live-broadcast e-commerce and offered valuable insights for designing live-broadcast content and optimizing the user experience.",
+      "direct_topic_relevance": 3,
+      "scope_match": 2,
+      "review_usefulness": 3,
+      "total_score": 8,
+      "reason": "The paper directly addresses sales-volume prediction in livestream e-commerce and explicitly links forecasting to maintaining supply-demand balance. It is highly relevant to the demand-forecasting component of livestream e-commerce supply chain management, but it does not cover broader supply chain activities such as procurement, inventory, logistics, or coordination.",
+      "evidence_available": "title_and_abstract",
+      "uncertainty": "low",
+      "matched_queries": [
+        "Q5"
+      ],
+      "retrieval_stages": [
+        "followup"
+      ]
+    }
+  ],
+  "priority_borderline_title_only": [
+    {
+      "paper_id": "10.1007/s10660-023-09718-0",
+      "title": "Live streaming e-commerce supply chain decisions considering dominant streamer under agency selling and reselling formats",
+      "authors": [
+        "Xiaodong Zhu",
+        "Huiting Zhu",
+        "Yajie Guo",
+        "Lian Ding"
+      ],
+      "year": 2023,
+      "venue": "Electronic Commerce Research",
+      "doi": "10.1007/s10660-023-09718-0",
+      "url": "https://doi.org/10.1007/s10660-023-09718-0",
+      "abstract": null,
+      "direct_topic_relevance": 4,
+      "scope_match": 3,
+
+      "review_usefulness": 3,
+      "total_score": 10,
+      "reason": "The title directly identifies livestream e-commerce supply chain decisions as the main research problem, including platform/streamer dominance and agency-selling versus reselling formats. It is highly relevant to the topic, although the abstract is unavailable and the specific analytical methods and findings cannot be assessed.",
+      "evidence_available": "title_only",
+      "uncertainty": "medium",
+      "matched_queries": [
+        "Q1",
+        "Q2",
+        "Q3"
+      ],
+      "retrieval_stages": [
+        "exploration",
+        "followup"
+      ],
+      "recommended_next_action": "Prioritize abstract or full-text retrieval, then re-evaluate screening."
+    },
+    {
+      "paper_id": "10.1007/s10660-022-09591-3",
+      "title": "Optimal contract design for live streaming shopping in a manufacturer\u2013retailer\u2013streamer supply chain",
+      "authors": [
+        "Yi He",
+        "Lidong Chen",
+        "Jingjing Mu",
+        "Azmat Ullah"
+      ],
+      "year": 2022,
+      "venue": "Electronic Commerce Research",
+      "doi": "10.1007/s10660-022-09591-3",
+      "url": "https://doi.org/10.1007/s10660-022-09591-3",
+      "abstract": null,
+      "direct_topic_relevance": 4,
+      "scope_match": 3,
+      "review_usefulness": 2,
+      "total_score": 9,
+      "reason": "The title directly addresses live streaming shopping within a manufacturer\u2013retailer\u2013streamer supply chain and focuses on contract design, making it highly relevant to livestream e-commerce supply chain management. Its likely contribution to a review is substantive, but the abstract is unavailable, limiting assessment of the specific model, methods, and findings.",
+      "evidence_available": "title_only",
+      "uncertainty": "medium",
+      "matched_queries": [
+        "Q1",
+        "Q2"
+      ],
+      "retrieval_stages": [
+        "exploration",
+        "followup"
+      ],
+      "recommended_next_action": "Prioritize abstract or full-text retrieval, then re-evaluate screening."
+    },
+    {
+      "paper_id": "10.1007/s10660-022-09587-z",
+      "title": "Optimal platform sales mode in live streaming commerce supply chains",
+      "authors": [
+        "Lei Yang",
+        "Cong Zheng",
+        "Caixia Hao"
+      ],
+      "year": 2022,
+      "venue": "Electronic Commerce Research",
+      "doi": "10.1007/s10660-022-09587-z",
+      "url": "https://doi.org/10.1007/s10660-022-09587-z",
+      "abstract": null,
+      "direct_topic_relevance": 4,
+      "scope_match": 3,
+      "review_usefulness": 2,
+      "total_score": 9,
+      "reason": "The title directly addresses an optimal platform sales-mode decision within live streaming commerce supply chains, matching both the livestream e-commerce and supply chain management dimensions. The likely decision focus is useful for a review, but the abstract is unavailable, limiting assessment of methods, mechanisms, and conclusions.",
+      "evidence_available": "title_only",
+      "uncertainty": "high",
+      "matched_queries": [
+        "Q2"
+      ],
+      "retrieval_stages": [
+        "followup"
+      ],
+      "recommended_next_action": "Prioritize abstract or full-text retrieval, then re-evaluate screening."
+    },
+    {
+      "paper_id": "10.1007/s10660-022-09581-5",
+      "title": "Reselling or agency selling? The strategic role of live streaming commerce in distribution contract selection",
+      "authors": [
+        "Qiang Wang",
+        "Nenggui Zhao",
+        "Xiang Ji"
+      ],
+      "year": 2022,
+      "venue": "Electronic Commerce Research",
+      "doi": "10.1007/s10660-022-09581-5",
+      "url": "https://doi.org/10.1007/s10660-022-09581-5",
+      "abstract": null,
+      "direct_topic_relevance": 4,
+      "scope_match": 2,
+      "review_usefulness": 2,
+      "total_score": 8,
+      "reason": "The title directly examines livestream commerce in relation to distribution contract selection, which is a supply chain management decision. However, the abstract is unavailable, so the paper's specific supply-chain scope and findings cannot be verified.",
+      "evidence_available": "title_only",
+      "uncertainty": "high",
+      "matched_queries": [
+        "Q2"
+      ],
+      "retrieval_stages": [
+        "followup"
+      ],
+      "recommended_next_action": "Prioritize abstract or full-text retrieval, then re-evaluate screening."
+    },
+    {
+      "paper_id": "10.1007/s10479-023-05201-z",
+      "title": "Retailer service strategy on livestreaming platforms considering free riding behavior",
+      "authors": [
+        "Ping Xie",
+        "Ruixia Shi",
+        "Di Xu"
+      ],
+      "year": 2023,
+      "venue": "Annals of Operations Research",
+      "doi": "10.1007/s10479-023-05201-z",
+      "url": "https://doi.org/10.1007/s10479-023-05201-z",
+      "abstract": null,
+      "direct_topic_relevance": 3,
+      "scope_match": 2,
+      "review_usefulness": 2,
+      "total_score": 7,
+      "reason": "The title directly addresses retailer service strategy on livestreaming platforms, making it highly relevant to livestream commerce and a supply-chain decision context. However, the title does not explicitly establish broader e-commerce supply-chain management coverage or identify the specific supply-chain mechanisms analyzed beyond free riding behavior.",
+      "evidence_available": "title_only",
+      "uncertainty": "high",
+      "matched_queries": [
+        "Q2",
+        "Q3"
+      ],
+      "retrieval_stages": [
+
+        "followup"
+      ],
+      "recommended_next_action": "Prioritize abstract or full-text retrieval, then re-evaluate screening."
+    }
+  ],
+  "other_borderline": [
+    {
+      "paper_id": "10.1177/10591478251314455",
+      "title": "Designing E-commerce Livestreams: How\u00a0Product Presentation Duration Affects\u00a0Sales?",
+      "authors": [
+        "Si Xie",
+        "Siddhartha Sharma",
+        "Amit Mehra"
+      ],
+      "year": 2025,
+      "venue": "Production and Operations Management",
+      "doi": "10.1177/10591478251314455",
+      "url": "https://doi.org/10.1177/10591478251314455",
+      "abstract": "Livestream e-commerce has emerged as a novel way to promote and sell products. This channel differs from existing promotion channels like TV/online video advertising because viewers voluntarily consume the content on this channel and are highly engaged due to social interactivity with the livestreamer and other viewers. A key design aspect of product promotions is the duration for which a product is presented during a livestream session. In this article, we empirically study the impact of product presentation duration by analyzing a unique dataset from two of the largest livestream shopping platforms in China. We find that when the product duration is longer, product revenue is higher. However, as the average presentation time increases, the session revenue decreases. The role of presentation duration in driving sales may differ between official (single-brand) livestreams sponsored by brands and third-party (multi-brand) livestreams. On analyzing the heterogeneous effects between official and third-party livestreams, we find that the positive impact on product-level sales is largely driven by third-party livestreams. On the other hand, both official and third-party livestreams can improve session-level sales by reducing the average product duration in a session. Thus, in the context of third-party livestreams, we observe a tension between the incentives of the brands (advertisers) whose goal is to drive an individual product\u2019s sales and third-party livestreamers whose goal is to maximize total sales in a session. Our findings have useful implications for the design of e-commerce livestreams.",
+      "direct_topic_relevance": 2,
+      "scope_match": 1,
+      "review_usefulness": 2,
+      "total_score": 5,
+      "reason": "The paper directly studies livestream e-commerce operations and sales-design decisions, but its main focus is product presentation duration and revenue rather than supply chain management activities such as sourcing, inventory, fulfillment, or logistics. It is useful as a neighboring operations and channel-design study for understanding livestream sales mechanisms and stakeholder trade-offs.",
+      "evidence_available": "title_and_abstract",
+      "uncertainty": "low",
+      "matched_queries": [
+        "Q1"
+      ],
+      "retrieval_stages": [
+        "exploration",
+        "followup"
+      ],
+      "recommended_next_action": "Keep as supplementary pool; reconsider after evidence extraction or if review coverage requires it."
+    },
+    {
+      "paper_id": "10.3390/jtaer18020057",
+      "title": "A Multi-Criteria Group Decision-Making Method for Risk Assessment of Live-Streaming E-Commerce Platform",
+      "authors": [
+        "Jiafu Su",
+        "Dan Wang",
+        "Fengting Zhang",
+        "Baojian Xu",
+        "Zhiguang Ouyang"
+      ],
+      "year": 2023,
+      "venue": "Journal of theoretical and applied electronic commerce research",
+      "doi": "10.3390/jtaer18020057",
+      "url": "https://doi.org/10.3390/jtaer18020057",
+      "abstract": "Live-streaming e-commerce is the future development direction of the retail industry. When retailers choose a live-streaming e-commerce platform, they face the test of various risks of the platform, such as insecure control of capital flow, insufficient support of public domain traffic, etc. Therefore, it is necessary to evaluate the risks of the platform to help retailers identify the platform with the lowest risk. Considering the complexity of the risks of live-streaming e-commerce platforms and the ambiguity of the decision-makers thinking, the current method for multi-criteria group decision-making (MCGDM) method in a fuzzy environment rarely discusses the decision-makers weight for the criterion. This paper proposes interval-valued intuitionistic fuzzy multi-criteria group decision-making based on the decision-makers\u2019 professionalism to evaluate the platform\u2019s risks. This method determines the decision-maker\u2019s weight for the criterion based on the professionalism of the decision-maker and uses the technique for order preference by similarity to an ideal solution (TOPSIS) method to rank the alternative platforms. Finally, a risk assessment of the agricultural product live-streaming e-commerce platforms is used as a case study to demonstrate the feasibility and effectiveness of the proposed method. This research will not only provide practical guidance for retailers to choose the live-streaming e-commerce platform with the lowest comprehensive risk but also provide ideas for the research of live-streaming e-commerce from the perspective of risk assessment.",
+      "direct_topic_relevance": 2,
+      "scope_match": 1,
+      "review_usefulness": 2,
+      "total_score": 5,
+
+      "reason": "The paper directly addresses risk assessment and platform-selection decisions in livestream e-commerce, which is relevant to supply chain risk and governance. However, its main focus is evaluating platform risks with a fuzzy multi-criteria decision-making method, rather than managing core supply chain activities such as sourcing, fulfillment, logistics, inventory, or coordination.",
+      "evidence_available": "title_and_abstract",
+      "uncertainty": "low",
+      "matched_queries": [
+        "Q5"
+      ],
+      "retrieval_stages": [
+        "exploration",
+        "followup"
+      ],
+      "recommended_next_action": "Keep as supplementary pool; reconsider after evidence extraction or if review coverage requires it."
+    },
+    {
+      "paper_id": "10.1007/s11747-024-01073-2",
+      "title": "Influencer marketing unlocked: Understanding the value chains driving the creator economy",
+      "authors": [
+        "Barak Libai",
+        "Ana Babi\u0107 Rosario",
+        "Maximilian Beichert",
+        "Bas Donkers",
+        "Michael Haenlein",
+        "Reto Hofstetter",
+        "P. K. Kannan",
+        "Ralf van der Lans",
+        "Andreas Lanz",
+        "H. Alice Li",
+        "Dina Mayzlin",
+        "Eitan Muller",
+        "Daniel Shapira",
+        "Jeremy J. Yang",
+        "Lingling Zhang"
+      ],
+      "year": 2025,
+      "venue": "Journal of the Academy of Marketing Science",
+      "doi": "10.1007/s11747-024-01073-2",
+      "url": "https://doi.org/10.1007/s11747-024-01073-2",
+      "abstract": "Abstract As influencer marketing evolves into a dominant force in the marketing landscape, it necessitates a deeper theoretical exploration to understand its strategic implementations and impacts. This article examines the dynamics of influencer marketing within the growing creator economy, emphasizing the interactions among firms, influencers, followers, and digital platforms. We introduce a novel, equity-driven framework that analyzes how influencers contribute to customer equity, how influencers manage and leverage the value from their followers, and how platforms maximize the value from their users. We detail the complex relationships and value exchanges within the influencer marketing ecosystem, highlighting the challenges of measuring the return on investment and influencers\u2019 strategic use of content to maintain authenticity and influence. By synthesizing diverse academic literature and current industry practices, this manuscript provides a comprehensive overview of the mechanisms of value creation and exchange in influencer marketing, offers strategic implications for marketers aiming to optimize their influencer engagements, and outlines future work in the form of the eleven \u201cINFLUENCERS\u201d research directions.",
+      "direct_topic_relevance": 2,
+      "scope_match": 1,
+      "review_usefulness": 2,
+      "total_score": 5,
+      "reason": "The paper addresses value chains, relationships, and value exchanges among firms, influencers, followers, and digital platforms, offering a neighboring conceptual perspective for livestream commerce ecosystems. However, it focuses on influencer marketing and the creator economy rather than livestream e-commerce or supply chain management activities such as sourcing, fulfillment, logistics, inventory, or coordination.",
+      "evidence_available": "title_and_abstract",
+      "uncertainty": "low",
+      "matched_queries": [],
+      "retrieval_stages": [
+        "exploration"
+      ],
+      "recommended_next_action": "Keep as supplementary pool; reconsider after evidence extraction or if review coverage requires it."
+    },
+    {
+      "paper_id": "10.1111/ecot.12429",
+      "title": "Platform economy and missing entrepreneurship: Evidence from E\u2010commerce development policy in China",
+      "authors": [
+        "Sitong Pan",
+        "Qinghua Shi",
+        "Yue Zhang"
+      ],
+      "year": 2024,
+      "venue": "Economics of Transition and Institutional Change",
+      "doi": "10.1111/ecot.12429",
+      "url": "https://doi.org/10.1111/ecot.12429",
+      "abstract": "Abstract This paper utilises the staggered county\u2010level rollout of China's E\u2010commerce entering villages policy to examine the effect of policy\u2010driven platform economy development on local entrepreneurship. Exploiting county\u2010level variations in yearly new business registration with a difference\u2010in\u2010differences strategy, we find that policy\u2010driven platform economy development decreased the number of new business registrations and business entry rates by approximately 4.6% and 0.6%, respectively. The reduction effect is more prominent in business registration in micro\u2010small scale, tertiary industries, eastern regions, and rural areas. Microfinance plays a positive role in this association. Mechanism analysis shows that the platform\u2010driven supply chain transformation could rule out entrepreneurial opportunities, and the platform\u2010enabled gig work opportunities could weaken entrepreneurial motivation. Loss of entrepreneurial opportunities and motivation leads to less entrepreneurship.",
+      "direct_topic_relevance": 2,
+      "scope_match": 1,
+      "review_usefulness": 2,
+      "total_score": 5,
+
+      "reason": "The paper examines platform-driven e-commerce development and its supply chain transformation effects, but its main focus is entrepreneurship and policy impacts rather than livestream e-commerce supply chain management. It offers useful contextual and mechanism-level evidence on how platform development can reshape supply-chain opportunities.",
+      "evidence_available": "title_and_abstract",
+      "uncertainty": "low",
+      "matched_queries": [
+        "Q5"
+      ],
+      "retrieval_stages": [
+        "exploration",
+        "followup"
+      ],
+      "recommended_next_action": "Keep as supplementary pool; reconsider after evidence extraction or if review coverage requires it."
+    },
+    {
+      "paper_id": "10.1108/ijrdm-12-2022-0505",
+      "title": "Live streaming shopping as a\u00a0new\u00a0retail format: insights from\u00a0a\u00a0qualitative study of consumers\u00a0and retailers",
+      "authors": [
+        "Karine Picot-Coupey",
+        "Younes Bouragba",
+        "Isabelle Collin\u2010Lachaud",
+        "Martina G. Gallarza",
+        "Yacine Ouazzani"
+      ],
+      "year": 2023,
+      "venue": "International Journal of Retail & Distribution Management",
+      "doi": "10.1108/ijrdm-12-2022-0505",
+      "url": "https://doi.org/10.1108/ijrdm-12-2022-0505",
+      "abstract": "Purpose Considering the emergence of Live Streaming Shopping (LSS) in Europe and the scant academic coverage it has attracted in terms of characterization, this study's aim is twofold: (1) explore how both consumers and retailers assess the distinctive attributes of LSS in order to identify its characteristics as a new form of commerce, or even retail format, and (2) analyze the motivations of both consumers and retailers for choosing it. Design/methodology/approach A hybrid literature review \u2013 bibliometric and structured \u2013 summarizes the body of research available on LSS. Considering the research gap and the authors' two research questions, a qualitative methodology was adopted. This incorporates three primary data sets, collected in France from LSS experts, retail managers and consumers over 18 months. Findings LSS is a new online retail format, to be added to the range of existing options as it exhibits a typical retailing mix that is substantially different from other formats. From the retailer's perspective, three main motivations are identified while for the consumer, a total of seven motivations to participate in LSS sessions emerged. This new online format appears to be part of the continuum reflecting omnichannel integration. Research limitations/implications Once the LSS literature has been further developed, the bibliometric review could be repeated to better map the field within contemporary research. Practical implications Today's retailers cannot ignore LSS: it is a multifaceted hybrid format and touchpoint that is part of an omnichannel strategy and through which both quantitative and qualitative objectives can be achieved. Originality/value This paper (1) structures the emerging literature on LSS by developing the first hybrid literature review on the topic; (2) substantiates what characterizes LSS as a retail format from the consumer and retailer perspectives and a retail touchpoint in the consumer's omnichannel journey; and (3) proposes a definition of LSS and a research agenda.",
+      "direct_topic_relevance": 2,
+      "scope_match": 1,
+      "review_usefulness": 2,
+      "total_score": 5,
+      "reason": "The paper directly examines livestream shopping and includes retailer perspectives, but its main focus is consumer and retailer perceptions, motivations, and retail-format characteristics rather than supply chain management processes or decisions. It is useful for framing livestream e-commerce as a retail channel and for discussing retailer-side implications, but offers limited direct coverage of supply chain mechanisms.",
+      "evidence_available": "title_and_abstract",
+      "uncertainty": "low",
+      "matched_queries": [
+        "Q2",
+        "Q3"
+      ],
+      "retrieval_stages": [
+        "followup"
+      ],
+      "recommended_next_action": "Keep as supplementary pool; reconsider after evidence extraction or if review coverage requires it."
+    },
+    {
+      "paper_id": "10.3389/fsufs.2025.1685996",
+      "title": "Agricultural products live streaming E-commerce ecosystem dynamics research",
+      "authors": [
+        "Guoyu Zhao"
+      ],
+      "year": 2025,
+      "venue": "Frontiers in Sustainable Food Systems",
+      "doi": "10.3389/fsufs.2025.1685996",
+      "url": "https://doi.org/10.3389/fsufs.2025.1685996",
+
+      "abstract": "Purpose This study aims to explore the conceptual framework of the agricultural products live streaming e-commerce ecosystem and construct a theoretical model of the agricultural product live streaming e-commerce ecosystem based on system dynamics. The research findings provide recommendations for the sustainable development of the agricultural product live streaming e-commerce industry. Design/methodology/approach This study proposes a conceptual model of the agricultural products live streaming e-commerce ecosystem, analyzes the predation, mutual-benefit, competition, and parasitism relationships among the subjects, such as live streaming platforms, agricultural live streamers, and multi-channel network (MCN) agencies in the system, and uses system dynamics methods to establish causal circuit diagrams and simulation models. Reveal the development trends of key industrial indicators and the extent to which ecological relationships affect the system from 2016 to 2046. Findings The simulation results indicate: (1) During the period from 2016 to 2046, all key indicators in the agricultural products live streaming e-commerce ecosystem have shown an upward trend; (2) Competition and parasitism relationships have the most significant impact on the system, while predation and mutual-benefit relationships have a relatively weak influence. In practice, priority should be given to supporting live streaming e-commerce platforms and multi-channel network (MCN) agencies to promote the sustainable development of the industry. Originality / value This study employs the system dynamics method and, through qualitative and quantitative analysis, reveals the development laws of the live streaming e-commerce industry for agricultural products, and puts forward practical suggestions, providing a new perspective for research in the field of dynamic development.",
+      "direct_topic_relevance": 2,
+      "scope_match": 2,
+      "review_usefulness": 3,
+      "total_score": 7,
+      "reason": "The paper directly examines agricultural livestream e-commerce and models interactions among platforms, streamers, and MCN agencies using system dynamics. It provides useful ecosystem mechanisms, simulations, and sustainability recommendations, but its main focus is industry ecosystem dynamics rather than livestream e-commerce supply chain management specifically.",
+      "evidence_available": "title_and_abstract",
+      "uncertainty": "low",
+      "matched_queries": [
+        "Q4"
+      ],
+      "retrieval_stages": [
+        "followup"
+      ],
+      "recommended_next_action": "Keep as supplementary pool; reconsider after evidence extraction or if review coverage requires it."
+    },
+    {
+      "paper_id": "10.3390/app16052263",
+      "title": "Deep Learning for e-Commerce: Recent Developments in Prediction, Personalization and Decision Intelligence",
+      "authors": [
+        "Georgios Kostopoulos",
+        "Antonia Stefani",
+        "Vasilios Vasiliadis",
+        "Sotiris Kotsiantis"
+      ],
+      "year": 2026,
+      "venue": "Applied Sciences",
+      "doi": "10.3390/app16052263",
+      "url": "https://doi.org/10.3390/app16052263",
+      "abstract": "The rapid expansion of global e-commerce platforms has led to unprecedented volumes of heterogeneous, multimodal, and continuously evolving data, creating significant challenges for prediction, personalization, trust, and operational decision-making. Deep Learning has emerged as a core enabling technology for addressing these challenges, offering powerful representation learning, sequential reasoning, graph-based inference, and decision-centric optimization capabilities. This survey provides a comprehensive and decision-oriented review of recent advances in Deep Learning for e-commerce, covering consumer behavior prediction, demand forecasting, recommendation systems, sentiment and review intelligence, catalogue understanding, fraud detection, cybersecurity, and large-scale operational optimization. Beyond predictive and personalization tasks, the survey emphasizes decision intelligence, highlighting the growing role of Reinforcement Learning and integrated Artificial Intelligence systems in pricing, logistics, warehouse automation, and platform reliability. We organize the literature according to key e-commerce objectives and operational contexts, analyze methodological trends and deployment challenges, and discuss limitations related to scalability, robustness, interpretability, and cross-border adaptability. Finally, we identify open research directions toward unified multimodal foundation models, culturally adaptive intelligence, and trustworthy, sustainable Artificial Intelligence systems for next-generation e-commerce platforms.",
+      "direct_topic_relevance": 2,
+      "scope_match": 1,
+      "review_usefulness": 2,
+      "total_score": 5,
+      "reason": "The paper is a broad survey of deep learning in e-commerce rather than a study specifically focused on livestream commerce or its supply chain. It nevertheless covers supply-chain-adjacent applications including demand forecasting, logistics, warehouse automation, pricing, and operational optimization, which could provide useful background and methods for a review.",
+      "evidence_available": "title_and_abstract",
+      "uncertainty": "low",
+      "matched_queries": [
+        "Q4"
+      ],
+      "retrieval_stages": [
+        "followup"
+      ],
+
+      "recommended_next_action": "Keep as supplementary pool; reconsider after evidence extraction or if review coverage requires it."
+    },
+    {
+      "paper_id": "10.3390/jtaer19040144",
+      "title": "Signaling Effects in AI Streamers: Optimal Separation Strategy Under Different Market Conditions",
+      "authors": [
+        "Ying Yu",
+        "Yunpeng Yang"
+      ],
+      "year": 2024,
+      "venue": "Journal of theoretical and applied electronic commerce research",
+      "doi": "10.3390/jtaer19040144",
+      "url": "https://doi.org/10.3390/jtaer19040144",
+      "abstract": "The fusion of livestreaming e-commerce and AI technology is booming, and many firms have started to replace human streamers with AI streamers. Despite their popularity, the acceptance of AI streamers by consumers varies widely and the signaling effects of AI streamers still remain unclear. We build an analytical model and compare scenarios where the acceptance level is either exogenously given or endogenously determined, highlighting the implications for firms\u2019 optimal separation strategy. Our findings suggest that in markets with moderate information asymmetry, using both price and acceptance level as joint signals can be more profitable for high-quality firms. Conversely, in highly asymmetric markets, firms must incur additional costs to distinguish their high-quality products, regardless of the signaling strategy employed. Our paper provides strategic insights for firms aiming to leverage AI streamers in diverse market conditions.",
+      "direct_topic_relevance": 3,
+      "scope_match": 1,
+      "review_usefulness": 2,
+      "total_score": 6,
+      "reason": "The paper directly studies livestream e-commerce and provides an analytical model of firms' strategic decisions involving AI streamers, product quality signaling, pricing, and market conditions. However, it does not explicitly address supply chain management activities such as sourcing, inventory, fulfillment, logistics, or coordination across supply chain partners.",
+      "evidence_available": "title_and_abstract",
+      "uncertainty": "low",
+      "matched_queries": [
+        "Q4"
+      ],
+      "retrieval_stages": [
+        "followup"
+      ],
+      "recommended_next_action": "Keep as supplementary pool; reconsider after evidence extraction or if review coverage requires it."
+    }
+  ],
+  "excluded_summary": {
+    "count": 22,
+    "titles": [
+      "The effect of e-commerce livestreaming services on customer loyalty: a test of the chain mediation model",
+      "A Study on the Influencing Factors of Consumers' Purchase Intention During Livestreaming e-Commerce: The Mediating Effect of Emotion",
+      "Research on the Impact of Marketing Strategy on Consumers\u2019 Impulsive Purchase Behavior in Livestreaming E-commerce",
+      "Influencing Factors of Consumers\u2019 Impulse Purchase Intentions in Livestream E-Commerce Based on DEMATEL-AISM",
+      "Consumer resource integration and service innovation in social commerce: the role of social media influencers",
+      "Redefining E-Commerce Experience",
+      "Understanding consumer impulse buying in livestreaming commerce: The product involvement perspective",
+      "Harnessing the stream: algorithmic imaginary and coping strategies for live-streaming e-commerce entrepreneurs on Douyin",
+      "Rural E-Commerce and Income Inequality: Evidence from China",
+      "How social media live streams affect online buyers: A uses and gratifications perspective",
+      "Integrating the Supply Chain with RFID: A Technical and Business Analysis",
+      "Manufacturing reshoring and its limits: the UK automotive case",
+      "Intergenerational Differences in Impulse Purchasing in Live E-Commerce: A Multi-Dimensional Mechanism of the ASEAN Cross-Border Market",
+      "Spatiotemporal Distribution and Influencing Factors of Coupling Coordination between Digital Village and Green and High-Quality Agricultural Development\u2014Evidence from China",
+      "Digital Platforms, Competition Law, and Regulation",
+      "Does Digital Trade Development Promote Environmental Sustainability? Spatial Spillovers and Pollution Displacement in China",
+      "A Study of Persuasion Success Among Content Creators on Short Video Platforms: A Case Study of Douyin",
+      "Small farmers, big tech: agrarian commerce and knowledge on Myanmar Facebook",
+      "Effect of emotional factors on purchase intention in live streaming marketing of agricultural products: A moderated mediation model",
+      "Quantitative ABCD Analysis of Green Banking Practices and its Impact on Using Green Banking Products",
+      "The Impact of E-Commerce Live Streaming on Purchase Intention for Sustainable Green Agricultural Products: A Study in the Context of Agricultural Tourism Integration",
+      "From Online Markets to Green Fields: Unpacking the Impact of Farmers\u2019 E-Commerce Participation on Green Production Technology Adoption"
+    ],
+    "major_exclusion_patterns": [
+      {
+        "pattern": "Consumer behavior and purchase-outcome focus",
+        "count": 10,
+        "titles": [
+          "A Study on the Influencing Factors of Consumers' Purchase Intention During Livestreaming e-Commerce: The Mediating Effect of Emotion",
+          "Research on the Impact of Marketing Strategy on Consumers\u2019 Impulsive Purchase Behavior in Livestreaming E-commerce",
+
+          "Influencing Factors of Consumers\u2019 Impulse Purchase Intentions in Livestream E-Commerce Based on DEMATEL-AISM",
+          "Consumer resource integration and service innovation in social commerce: the role of social media influencers",
+          "Understanding consumer impulse buying in livestreaming commerce: The product involvement perspective",
+          "How social media live streams affect online buyers: A uses and gratifications perspective",
+          "Intergenerational Differences in Impulse Purchasing in Live E-Commerce: A Multi-Dimensional Mechanism of the ASEAN Cross-Border Market",
+          "A Study of Persuasion Success Among Content Creators on Short Video Platforms: A Case Study of Douyin",
+          "Effect of emotional factors on purchase intention in live streaming marketing of agricultural products: A moderated mediation model",
+          "The Impact of E-Commerce Live Streaming on Purchase Intention for Sustainable Green Agricultural Products: A Study in the Context of Agricultural Tourism Integration"
+        ],
+        "basis_from_existing_screening_reasons": "Grouped only from the focus described in existing screening reasons; no score or decision was changed."
+      },
+      {
+        "pattern": "General e-commerce, platform, policy, or rural-development context",
+        "count": 8,
+        "titles": [
+          "The effect of e-commerce livestreaming services on customer loyalty: a test of the chain mediation model",
+          "Redefining E-Commerce Experience",
+          "Rural E-Commerce and Income Inequality: Evidence from China",
+          "Spatiotemporal Distribution and Influencing Factors of Coupling Coordination between Digital Village and Green and High-Quality Agricultural Development\u2014Evidence from China",
+          "Digital Platforms, Competition Law, and Regulation",
+          "Does Digital Trade Development Promote Environmental Sustainability? Spatial Spillovers and Pollution Displacement in China",
+          "Small farmers, big tech: agrarian commerce and knowledge on Myanmar Facebook",
+          "From Online Markets to Green Fields: Unpacking the Impact of Farmers\u2019 E-Commerce Participation on Green Production Technology Adoption"
+        ],
+        "basis_from_existing_screening_reasons": "Grouped only from the focus described in existing screening reasons; no score or decision was changed."
+      },
+      {
+        "pattern": "Out-of-scope supply chain, industry, or banking topic",
+        "count": 3,
+        "titles": [
+          "Integrating the Supply Chain with RFID: A Technical and Business Analysis",
+          "Manufacturing reshoring and its limits: the UK automotive case",
+          "Quantitative ABCD Analysis of Green Banking Practices and its Impact on Using Green Banking Products"
+        ],
+        "basis_from_existing_screening_reasons": "Grouped only from the focus described in existing screening reasons; no score or decision was changed."
+      },
+      {
+        "pattern": "Platform-algorithm and entrepreneur labor focus",
+        "count": 1,
+        "titles": [
+          "Harnessing the stream: algorithmic imaginary and coping strategies for live-streaming e-commerce entrepreneurs on Douyin"
+        ],
+        "basis_from_existing_screening_reasons": "Grouped only from the focus described in existing screening reasons; no score or decision was changed."
+      }
+    ],
+    "note": "Patterns are a compact summary of existing screening reasons; they do not change any decision or score."
+  },
+  "next_phase_recommendations": [
+    "Prioritize abstract or full-text retrieval for the priority title-only Borderline papers.",
+    "Re-evaluate those papers only after additional evidence is available.",
+    "Confirm whether the final high-relevance set reaches at least 15 papers without lowering Phase 1 thresholds.",
+    "Extract PDF or abstract evidence for retained papers before extracting research question, methods, findings, limitations, and topic relationship.",
+    "Organize final literature-review themes only after evidence extraction; Phase 1 search facets are retrieval directions, not final review themes."
+  ]
+}

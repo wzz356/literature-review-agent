@@ -1,0 +1,26 @@
+[
+  {
+    "query_id": "SQ01",
+    "query": "open access PDF digital twins for supply chain resilience Modeling: research mechanisms and evidence",
+    "parent_gap_id": "gap:evidence:theme_modeling",
+    "purpose": "Address missing_evidence: 2/2 papers in 'Modeling: research mechanisms and evidence' lack parsed full text."
+  },
+  {
+    "query_id": "SQ02",
+    "query": "digital twins for supply chain resilience Modeling: research mechanisms and evidence method model survey case study",
+    "parent_gap_id": "gap:methods:theme_modeling",
+    "purpose": "Address limited_methods: Theme 'Modeling: research mechanisms and evidence' has at most one extractable method statement."
+  },
+  {
+    "query_id": "SQ03",
+    "query": "digital twins for supply chain resilience 2023 2024 2025",
+    "parent_gap_id": "gap:recent",
+    "purpose": "Address insufficient_recent_work: Only 0 retained papers are dated 2023 or later."
+  },
+  {
+    "query_id": "SQ04",
+    "query": "digital twins for supply chain resilience Modeling: research mechanisms and evidence empirical or analytical study",
+    "parent_gap_id": "gap:thin:theme_modeling",
+    "purpose": "Address thin_theme: Theme 'Modeling: research mechanisms and evidence' has 2 primary paper(s); the plan requires at least three for reliable synthesis."
+  }
+]

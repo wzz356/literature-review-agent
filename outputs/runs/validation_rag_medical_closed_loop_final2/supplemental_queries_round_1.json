@@ -1,0 +1,26 @@
+[
+  {
+    "query_id": "SQ01",
+    "query": "open access PDF retrieval-augmented generation for medical question answering Application contexts and task adaptation",
+    "parent_gap_id": "gap:evidence:theme_application",
+    "purpose": "Address missing_evidence: 1/1 papers in 'Application contexts and task adaptation' lack parsed full text."
+  },
+  {
+    "query_id": "SQ02",
+    "query": "open access PDF retrieval-augmented generation for medical question answering System design and core mechanisms",
+    "parent_gap_id": "gap:evidence:theme_system_design",
+    "purpose": "Address missing_evidence: 3/5 papers in 'System design and core mechanisms' lack parsed full text."
+  },
+  {
+    "query_id": "SQ03",
+    "query": "retrieval-augmented generation for medical question answering Application contexts and task adaptation empirical or analytical study",
+    "parent_gap_id": "gap:thin:theme_application",
+    "purpose": "Address thin_theme: Theme 'Application contexts and task adaptation' has 1 primary paper(s); the plan requires at least three for reliable synthesis."
+  },
+  {
+    "query_id": "SQ04",
+    "query": "retrieval-augmented generation for medical question answering Evaluation, benchmarking, and performance empirical or analytical study",
+    "parent_gap_id": "gap:thin:theme_evaluation",
+    "purpose": "Address thin_theme: Theme 'Evaluation, benchmarking, and performance' has 1 primary paper(s); the plan requires at least three for reliable synthesis."
+  }
+]

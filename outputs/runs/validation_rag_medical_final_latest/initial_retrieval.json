@@ -1,0 +1,1537 @@
+{
+  "topic": "retrieval-augmented generation for medical question answering",
+  "queries": [
+    {
+      "query_id": "IQ01",
+      "query": "retrieval-augmented generation for medical question answering",
+      "query_type": "broad",
+      "facet": "core concept",
+      "purpose": "Define the fundamental scope and definition of retrieval-augmented generation in medical Q&A",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ02",
+      "query": "mechanisms of retrieval-augmented generation in medical question answering systems",
+      "query_type": "focused",
+      "facet": "mechanisms",
+      "purpose": "Identify key technical mechanisms and architectures",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ03",
+      "query": "impact of retrieval accuracy on medical question answering performance",
+      "query_type": "focused",
+      "facet": "determinants",
+      "purpose": "Assess how retrieval accuracy influences Q&A outcomes",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ04",
+      "query": "evaluation metrics for retrieval-augmented medical question answering",
+      "query_type": "focused",
+      "facet": "methods",
+      "purpose": "Determine standard evaluation techniques and metrics",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ05",
+      "query": "clinical implementation challenges in retrieval-augmented medical Q&A systems",
+      "query_type": "targeted",
+      "facet": "contexts",
+      "purpose": "Identify real-world deployment barriers in clinical settings",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ06",
+      "query": "limitations of retrieval-augmented generation for medical question answering",
+      "query_type": "targeted",
+      "facet": "limitations/governance",
+      "purpose": "Analyze constraints and regulatory considerations",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ07",
+      "query": "recent advances in retrieval-augmented medical question answering",
+      "query_type": "broad",
+      "facet": "recent developments",
+      "purpose": "Capture the latest innovations and trends",
+      "generator": "llm_structured"
+    }
+  ],
+  "candidate_count": 36,
+  "statistics": {
+    "query_count": 7,
+    "raw_source_counts": {
+      "openalex": 70,
+      "semantic_scholar": 10
+    },
+    "deduplicated_candidate_count": 45,
+    "returned_candidate_count": 36
+  },
+  "query_errors": [
+    {
+      "source": "semantic_scholar",
+      "query_id": "IQ01",
+      "query": "retrieval-augmented generation for medical question answering",
+      "message": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=retrieval-augmented+generation+for+medical+question+answering&limit=10&fields=paperId%2Ctitle%2Cauthors%2Cyear%2Cabstract%2Cvenue%2CcitationCount%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source": "semantic_scholar",
+      "query_id": "IQ02",
+      "query": "mechanisms of retrieval-augmented generation in medical question answering systems",
+      "message": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=mechanisms+of+retrieval-augmented+generation+in+medical+question+answering+systems&limit=10&fields=paperId%2Ctitle%2Cauthors%2Cyear%2Cabstract%2Cvenue%2CcitationCount%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "10.1186/s40537-021-00444-8",
+      "title": "Review of deep learning: concepts, CNN architectures, challenges, applications, future directions",
+      "authors": [
+        "Laith Alzubaidi",
+        "Jinglan Zhang",
+        "Amjad J. Humaidi",
+        "Ayad Q. Al-Dujaili",
+        "Ye Duan",
+        "Omran Al-Shamma",
+        "José Santamaría",
+        "Mohammed A. Fadhel",
+        "Muthana Al‐Amidie",
+        "Laith Farhan"
+      ],
+      "year": 2021,
+      "abstract": "In the last few years, the deep learning (DL) computing paradigm has been deemed the Gold Standard in the machine learning (ML) community. Moreover, it has gradually become the most widely used computational approach in the field of ML, thus achieving outstanding results on several complex cognitive tasks, matching or even beating those provided by human performance. One of the benefits of DL is the ability to learn massive amounts of data. The DL field has grown fast in the last few years and it has been extensively used to successfully address a wide range of traditional applications. More importantly, DL has outperformed well-known ML techniques in many domains, e.g., cybersecurity, natural language processing, bioinformatics, robotics and control, and medical information processing, among many others. Despite it has been contributed several works reviewing the State-of-the-Art on DL, all of them only tackled one aspect of the DL, which leads to an overall lack of knowledge about it. Therefore, in this contribution, we propose using a more holistic approach in order to provide a more suitable starting point from which to develop a full understanding of DL. Specifically, this review attempts to provide a more comprehensive survey of the most important aspects of DL and including those enhancements recently added to the field. In particular, this paper outlines the importance of DL, presents the types of DL techniques and networks. It then presents convolutional neural networks (CNNs) which the most utilized DL network type and describes the development of CNNs architectures together with their main features, e.g., starting with the AlexNet network and closing with the High-Resolution network (HR.Net). Finally, we further present the challenges and suggested solutions to help researchers understand the existing research gaps. It is followed by a list of the major DL applications. Computational tools including FPGA, GPU, and CPU are summarized along with a description of their influence on DL. The paper ends with the evolution matrix, benchmark datasets, and summary and conclusion.",
+      "venue": "Journal Of Big Data",
+      "doi": "10.1186/s40537-021-00444-8",
+      "url": "https://doi.org/10.1186/s40537-021-00444-8",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 7718,
+        "oa_pdf_url": "https://journalofbigdata.springeropen.com/counter/pdf/10.1186/s40537-021-00444-8",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3140854437"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1186/s12864-019-6413-7",
+      "title": "The advantages of the Matthews correlation coefficient (MCC) over F1 score and accuracy in binary classification evaluation",
+      "authors": [
+        "Davide Chicco",
+        "Giuseppe Jurman"
+      ],
+      "year": 2020,
+      "abstract": "Abstract Background To evaluate binary classifications and their confusion matrices, scientific researchers can employ several statistical rates, accordingly to the goal of the experiment they are investigating. Despite being a crucial issue in machine learning, no widespread consensus has been reached on a unified elective chosen measure yet. Accuracy and F 1 score computed on confusion matrices have been (and still are) among the most popular adopted metrics in binary classification tasks. However, these statistical measures can dangerously show overoptimistic inflated results, especially on imbalanced datasets. Results The Matthews correlation coefficient (MCC), instead, is a more reliable statistical rate which produces a high score only if the prediction obtained good results in all of the four confusion matrix categories (true positives, false negatives, true negatives, and false positives), proportionally both to the size of positive elements and the size of negative elements in the dataset. Conclusions In this article, we show how MCC produces a more informative and truthful score in evaluating binary classifications than accuracy and F 1 score, by first explaining the mathematical properties, and then the asset of MCC in six synthetic use cases and in a real genomics scenario. We believe that the Matthews correlation coefficient should be preferred to accuracy and F 1 score in evaluating binary classification tasks by all scientific communities.",
+      "venue": "BMC Genomics",
+      "doi": "10.1186/s12864-019-6413-7",
+      "url": "https://doi.org/10.1186/s12864-019-6413-7",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 5984,
+        "oa_pdf_url": "https://bmcgenomics.biomedcentral.com/counter/pdf/10.1186/s12864-019-6413-7",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2999309192"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1561/2200000083",
+      "title": "Advances and Open Problems in Federated Learning",
+      "authors": [
+        "Peter Kairouz",
+        "H. Brendan McMahan",
+        "Brendan Avent",
+        "Aurélien Bellet",
+        "Mehdi Bennis",
+        "Arjun Nitin Bhagoji",
+        "Kallista Bonawitz",
+        "Zachary Charles",
+        "Graham Cormode",
+        "Rachel Cummings",
+        "Rafael G. L. D’Oliveira",
+        "Hubert Eichner",
+        "Salim El Rouayheb",
+        "David Evans",
+        "Joshua Gardner",
+        "Zachary Garrett",
+        "Adrià Gascón",
+        "Badih Ghazi",
+        "Phillip B. Gibbons",
+        "Marco Gruteser",
+        "Zaïd Harchaoui",
+        "Chaoyang He",
+        "Lingxiao He",
+        "Zhouyuan Huo",
+        "Ben Hutchinson",
+        "Justin Hsu",
+        "Martin Jaggi",
+        "Tara Javidi",
+        "Gauri Joshi",
+        "Mikhail Khodak",
+        "Jakub Konečný",
+        "Aleksandra Korolova",
+        "Farinaz Koushanfar",
+        "Sanmi Koyejo",
+        "Tancrède Lepoint",
+        "Yang Liu",
+        "Prateek Mittal",
+        "Mehryar Mohri",
+        "Richard Nock",
+        "Ayfer Özgür",
+        "Rasmus Pagh",
+        "Hang Qi",
+        "Daniel Ramage",
+        "Ramesh Raskar",
+        "Mariana Raykova",
+        "Dawn Song",
+        "Weikang Song",
+        "Sebastian U. Stich",
+        "Ziteng Sun",
+        "Ananda Theertha Suresh",
+        "Florian Tramèr",
+        "Praneeth Vepakomma",
+        "Jianyu Wang",
+        "Li Xiong",
+        "Zheng Xu",
+        "Qiang Yang",
+        "Felix X. Yu",
+        "Han Yu",
+        "Sen Zhao"
+      ],
+      "year": 2020,
+      "abstract": "Federated learning (FL) is a machine learning setting where many clients (e.g., mobile devices or whole organizations) collaboratively train a model under the orchestration of a central server (e.g., service provider), while keeping the training data decentralized. FL embodies the principles of focused data collection and minimization, and can mitigate many of the systemic privacy risks and costs resulting from traditional, centralized machine learning and data science approaches. Motivated by the explosive growth in FL research, this monograph discusses recent advances and presents an extensive collection of open problems and challenges.",
+      "venue": "Foundations and Trends® in Machine Learning",
+      "doi": "10.1561/2200000083",
+      "url": "http://arxiv.org/abs/1912.04977",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 5007,
+        "oa_pdf_url": "https://arxiv.org/pdf/1912.04977",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2995022099"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1038/s41586-023-06291-2",
+      "title": "Large language models encode clinical knowledge",
+      "authors": [
+        "Karan Singhal",
+        "Shekoofeh Azizi",
+        "Tao Tu",
+        "S. Sara Mahdavi",
+        "Jason Lee",
+        "Hyung Won Chung",
+        "Nathan Scales",
+        "Ajay Kumar Tanwani",
+        "Heather Cole-Lewis",
+        "Stephen Pfohl",
+        "Perry W. Payne",
+        "Martin Seneviratne",
+        "Paul Gamble",
+        "Christopher Kelly",
+        "Abubakr Babiker",
+        "Nathanael Schärli",
+        "Aakanksha Chowdhery",
+        "P. Mansfield",
+        "Dina Demner‐Fushman",
+        "Blaise Agüera y Arcas",
+        "Dale R. Webster",
+        "Greg S. Corrado",
+        "Yossi Matias",
+        "Katherine Chou",
+        "Juraj Gottweis",
+        "Nenad Tomašev",
+        "Yun Liu",
+        "Alvin Rajkomar",
+        "Joëlle Barral",
+        "Christopher Semturs",
+        "Alan Karthikesalingam",
+        "Vivek Natarajan"
+      ],
+      "year": 2023,
+      "abstract": "Abstract Large language models (LLMs) have demonstrated impressive capabilities, but the bar for clinical applications is high. Attempts to assess the clinical knowledge of models typically rely on automated evaluations based on limited benchmarks. Here, to address these limitations, we present MultiMedQA, a benchmark combining six existing medical question answering datasets spanning professional medicine, research and consumer queries and a new dataset of medical questions searched online, HealthSearchQA. We propose a human evaluation framework for model answers along multiple axes including factuality, comprehension, reasoning, possible harm and bias. In addition, we evaluate Pathways Language Model 1 (PaLM, a 540-billion parameter LLM) and its instruction-tuned variant, Flan-PaLM 2 on MultiMedQA. Using a combination of prompting strategies, Flan-PaLM achieves state-of-the-art accuracy on every MultiMedQA multiple-choice dataset (MedQA 3 , MedMCQA 4 , PubMedQA 5 and Measuring Massive Multitask Language Understanding (MMLU) clinical topics 6 ), including 67.6% accuracy on MedQA (US Medical Licensing Exam-style questions), surpassing the prior state of the art by more than 17%. However, human evaluation reveals key gaps. To resolve this, we introduce instruction prompt tuning, a parameter-efficient approach for aligning LLMs to new domains using a few exemplars. The resulting model, Med-PaLM, performs encouragingly, but remains inferior to clinicians. We show that comprehension, knowledge recall and reasoning improve with model scale and instruction prompt tuning, suggesting the potential utility of LLMs in medicine. Our human evaluations reveal limitations of today’s models, reinforcing the importance of both evaluation frameworks and method development in creating safe, helpful LLMs for clinical applications.",
+      "venue": "Nature",
+      "doi": "10.1038/s41586-023-06291-2",
+      "url": "https://doi.org/10.1038/s41586-023-06291-2",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03",
+        "IQ04",
+        "IQ05",
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 3457,
+        "oa_pdf_url": "https://www.nature.com/articles/s41586-023-06291-2.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4384071683"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1038/s41746-020-0221-y",
+      "title": "An overview of clinical decision support systems: benefits, risks, and strategies for success",
+      "authors": [
+        "Reed T. Sutton",
+        "David Pincock",
+        "Daniel C. Baumgart",
+        "Daniel Sadowski",
+        "Richard N. Fedorak",
+        "Karen I. Kroeker"
+      ],
+      "year": 2020,
+      "abstract": "Computerized clinical decision support systems, or CDSS, represent a paradigm shift in healthcare today. CDSS are used to augment clinicians in their complex decision-making processes. Since their first use in the 1980s, CDSS have seen a rapid evolution. They are now commonly administered through electronic medical records and other computerized clinical workflows, which has been facilitated by increasing global adoption of electronic medical records with advanced capabilities. Despite these advances, there remain unknowns regarding the effect CDSS have on the providers who use them, patient outcomes, and costs. There have been numerous published examples in the past decade(s) of CDSS success stories, but notable setbacks have also shown us that CDSS are not without risks. In this paper, we provide a state-of-the-art overview on the use of clinical decision support systems in medicine, including the different types, current use cases with proven efficacy, common pitfalls, and potential harms. We conclude with evidence-based recommendations for minimizing risk in CDSS design, implementation, evaluation, and maintenance.",
+      "venue": "npj Digital Medicine",
+      "doi": "10.1038/s41746-020-0221-y",
+      "url": "https://doi.org/10.1038/s41746-020-0221-y",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 2925,
+        "oa_pdf_url": "https://www.nature.com/articles/s41746-020-0221-y.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3004612364"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.inffus.2021.05.008",
+      "title": "A review of uncertainty quantification in deep learning: Techniques, applications and challenges",
+      "authors": [
+        "Moloud Abdar",
+        "Farhad Pourpanah",
+        "Sadiq Hussain",
+        "Dana Rezazadegan",
+        "Li Liu",
+        "Mohammad Ghavamzadeh",
+        "Paul Fieguth",
+        "Xiaochun Cao",
+        "Abbas Khosravi",
+        "U. Rajendra Acharya",
+        "Vladimir Makarenkov",
+        "Saeid Nahavandi"
+      ],
+      "year": 2021,
+      "abstract": "Uncertainty quantification (UQ) methods play a pivotal role in reducing the impact of uncertainties during both optimization and decision making processes. They have been applied to solve a variety of real-world problems in science and engineering. Bayesian approximation and ensemble learning techniques are two widely-used types of uncertainty quantification (UQ) methods. In this regard, researchers have proposed different UQ methods and examined their performance in a variety of applications such as computer vision (e.g., self-driving cars and object detection), image processing (e.g., image restoration), medical image analysis (e.g., medical image classification and segmentation), natural language processing (e.g., text classification, social media texts and recidivism risk-scoring), bioinformatics, etc. This study reviews recent advances in UQ methods used in deep learning, investigates the application of these methods in reinforcement learning, and highlights fundamental research challenges and directions associated with UQ.",
+      "venue": "Information Fusion",
+      "doi": "10.1016/j.inffus.2021.05.008",
+      "url": "https://doi.org/10.1016/j.inffus.2021.05.008",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 2539,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S1566253521001081/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3102100346"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1136/bmjopen-2016-012799",
+      "title": "STARD 2015 guidelines for reporting diagnostic accuracy studies: explanation and elaboration",
+      "authors": [
+        "Jérémie F. Cohen",
+        "Daniël A. Korevaar",
+        "Douglas G. Altman",
+        "David E. Bruns",
+        "Constantine Gatsonis",
+        "Lotty Hooft",
+        "Les Irwig",
+        "Deborah Levine",
+        "Johannes B. Reitsma",
+        "Henrica C. W. de Vet",
+        "Patrick M. Bossuyt"
+      ],
+      "year": 2016,
+      "abstract": "Diagnostic accuracy studies are, like other clinical studies, at risk of bias due to shortcomings in design and conduct, and the results of a diagnostic accuracy study may not apply to other patient groups and settings. Readers of study reports need to be informed about study design and conduct, in sufficient detail to judge the trustworthiness and applicability of the study findings. The STARD statement (Standards for Reporting of Diagnostic Accuracy Studies) was developed to improve the completeness and transparency of reports of diagnostic accuracy studies. STARD contains a list of essential items that can be used as a checklist, by authors, reviewers and other readers, to ensure that a report of a diagnostic accuracy study contains the necessary information. STARD was recently updated. All updated STARD materials, including the checklist, are available at http://www.equator-network.org/reporting-guidelines/stard Here, we present the STARD 2015 explanation and elaboration document. Through commented examples of appropriate reporting, we clarify the rationale for each of the 30 items on the STARD 2015 checklist, and describe what is expected from authors in developing sufficiently informative study reports.",
+      "venue": "BMJ Open",
+      "doi": "10.1136/bmjopen-2016-012799",
+      "url": "https://doi.org/10.1136/bmjopen-2016-012799",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 2530,
+        "oa_pdf_url": "https://bmjopen.bmj.com/content/bmjopen/6/11/e012799.full.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2554140915"
+        }
+      }
+    },
+    {
+      "paper_id": "10.2196/45312",
+      "title": "How Does ChatGPT Perform on the United States Medical Licensing Examination (USMLE)? The Implications of Large Language Models for Medical Education and Knowledge Assessment",
+      "authors": [
+        "Aidan Gilson",
+        "Conrad Safranek",
+        "Thomas Huang",
+        "Vimig Socrates",
+        "Ling Chi",
+        "Richard A. Taylor",
+        "David Chartash"
+      ],
+      "year": 2023,
+      "abstract": "BACKGROUND: Chat Generative Pre-trained Transformer (ChatGPT) is a 175-billion-parameter natural language processing model that can generate conversation-style responses to user input. OBJECTIVE: This study aimed to evaluate the performance of ChatGPT on questions within the scope of the United States Medical Licensing Examination (USMLE) Step 1 and Step 2 exams, as well as to analyze responses for user interpretability. METHODS: We used 2 sets of multiple-choice questions to evaluate ChatGPT's performance, each with questions pertaining to Step 1 and Step 2. The first set was derived from AMBOSS, a commonly used question bank for medical students, which also provides statistics on question difficulty and the performance on an exam relative to the user base. The second set was the National Board of Medical Examiners (NBME) free 120 questions. ChatGPT's performance was compared to 2 other large language models, GPT-3 and InstructGPT. The text output of each ChatGPT response was evaluated across 3 qualitative metrics: logical justification of the answer selected, presence of information internal to the question, and presence of information external to the question. RESULTS: Of the 4 data sets, AMBOSS-Step1, AMBOSS-Step2, NBME-Free-Step1, and NBME-Free-Step2, ChatGPT achieved accuracies of 44% (44/100), 42% (42/100), 64.4% (56/87), and 57.8% (59/102), respectively. ChatGPT outperformed InstructGPT by 8.15% on average across all data sets, and GPT-3 performed similarly to random chance. The model demonstrated a significant decrease in performance as question difficulty increased (P=.01) within the AMBOSS-Step1 data set. We found that logical justification for ChatGPT's answer selection was present in 100% of outputs of the NBME data sets. Internal information to the question was present in 96.8% (183/189) of all questions. The presence of information external to the question was 44.5% and 27% lower for incorrect answers relative to correct answers on the NBME-Free-Step1 (P<.001) and NBME-Free-Step2 (P=.001) data sets, respectively. CONCLUSIONS: ChatGPT marks a significant improvement in natural language processing models on the tasks of medical question answering. By performing at a greater than 60% threshold on the NBME-Free-Step-1 data set, we show that the model achieves the equivalent of a passing score for a third-year medical student. Additionally, we highlight ChatGPT's capacity to provide logic and informational context across the majority of answers. These facts taken together make a compelling case for the potential applications of ChatGPT as an interactive medical education tool to support learning.",
+      "venue": "JMIR Medical Education",
+      "doi": "10.2196/45312",
+      "url": "https://doi.org/10.2196/45312",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 2088,
+        "oa_pdf_url": "https://mededu.jmir.org/2023/1/e45312/PDF",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4319460874"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/educsci13040410",
+      "title": "What Is the Impact of ChatGPT on Education? A Rapid Review of the Literature",
+      "authors": [
+        "Chung Kwan Lo"
+      ],
+      "year": 2023,
+      "abstract": "An artificial intelligence-based chatbot, ChatGPT, was launched in November 2022 and is capable of generating cohesive and informative human-like responses to user input. This rapid review of the literature aims to enrich our understanding of ChatGPT’s capabilities across subject domains, how it can be used in education, and potential issues raised by researchers during the first three months of its release (i.e., December 2022 to February 2023). A search of the relevant databases and Google Scholar yielded 50 articles for content analysis (i.e., open coding, axial coding, and selective coding). The findings of this review suggest that ChatGPT’s performance varied across subject domains, ranging from outstanding (e.g., economics) and satisfactory (e.g., programming) to unsatisfactory (e.g., mathematics). Although ChatGPT has the potential to serve as an assistant for instructors (e.g., to generate course materials and provide suggestions) and a virtual tutor for students (e.g., to answer questions and facilitate collaboration), there were challenges associated with its use (e.g., generating incorrect or fake information and bypassing plagiarism detectors). Immediate action should be taken to update the assessment methods and institutional policies in schools and universities. Instructor training and student education are also essential to respond to the impact of ChatGPT on the educational environment.",
+      "venue": "Education Sciences",
+      "doi": "10.3390/educsci13040410",
+      "url": "https://doi.org/10.3390/educsci13040410",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1797,
+        "oa_pdf_url": "https://www.mdpi.com/2227-7102/13/4/410/pdf?version=1681825504",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4366420437"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1038/s41586-023-05881-4",
+      "title": "Foundation models for generalist medical artificial intelligence",
+      "authors": [
+        "Michael Moor",
+        "Oishi Banerjee",
+        "Zahra Shakeri Hossein Abad",
+        "Harlan M. Krumholz",
+        "Jure Leskovec",
+        "Eric J. Topol",
+        "Pranav Rajpurkar"
+      ],
+      "year": 2023,
+      "abstract": "The exceptionally rapid development of highly flexible, reusable artificial intelligence (AI) models is likely to usher in newfound capabilities in medicine. We propose a new paradigm for medical AI, which we refer to as generalist medical AI (GMAI). GMAI models will be capable of carrying out a diverse set of tasks using very little or no task-specific labelled data. Built through self-supervision on large, diverse datasets, GMAI will flexibly interpret different combinations of medical modalities, including data from imaging, electronic health records, laboratory results, genomics, graphs or medical text. Models will in turn produce expressive outputs such as free-text explanations, spoken recommendations or image annotations that demonstrate advanced medical reasoning abilities. Here we identify a set of high-impact potential applications for GMAI and lay out specific technical capabilities and training datasets necessary to enable them. We expect that GMAI-enabled applications will challenge current strategies for regulating and validating AI devices for medicine and will shift practices associated with the collection of large medical datasets. This review discusses generalist medical artificial intelligence, identifying potential applications and setting out specific technical capabilities and training datasets necessary to enable them, as well as highlighting challenges to its implementation.",
+      "venue": "Nature",
+      "doi": "10.1038/s41586-023-05881-4",
+      "url": "https://doi.org/10.1038/s41586-023-05881-4",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03",
+        "IQ05",
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1724,
+        "oa_pdf_url": "https://www.nature.com/articles/s41586-023-05881-4.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4365143687"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1038/s41746-020-00376-2",
+      "title": "Deep learning-enabled medical computer vision",
+      "authors": [
+        "Andre Esteva",
+        "Katherine Chou",
+        "Serena Yeung",
+        "Nikhil Naik",
+        "Ali Madani",
+        "Ali Mottaghi",
+        "Yun Liu",
+        "Eric J. Topol",
+        "Jeff Dean",
+        "Richard Socher"
+      ],
+      "year": 2021,
+      "abstract": "A decade of unprecedented progress in artificial intelligence (AI) has demonstrated the potential for many fields-including medicine-to benefit from the insights that AI techniques can extract from data. Here we survey recent progress in the development of modern computer vision techniques-powered by deep learning-for medical applications, focusing on medical imaging, medical video, and clinical deployment. We start by briefly summarizing a decade of progress in convolutional neural networks, including the vision tasks they enable, in the context of healthcare. Next, we discuss several example medical imaging applications that stand to benefit-including cardiology, pathology, dermatology, ophthalmology-and propose new avenues for continued work. We then expand into general medical video, highlighting ways in which clinical workflows can integrate computer vision to enhance care. Finally, we discuss the challenges and hurdles required for real-world clinical deployment of these technologies.",
+      "venue": "npj Digital Medicine",
+      "doi": "10.1038/s41746-020-00376-2",
+      "url": "https://doi.org/10.1038/s41746-020-00376-2",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1331,
+        "oa_pdf_url": "https://www.nature.com/articles/s41746-020-00376-2.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3120894151"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1038/s41591-024-03423-7",
+      "title": "Toward expert-level medical question answering with large language models",
+      "authors": [
+        "K. K. Singhal",
+        "Tao Tu",
+        "Juraj Gottweis",
+        "Rory Sayres",
+        "Ellery Wulczyn",
+        "Mohamed Amin",
+        "Le Hou",
+        "Kevin Clark",
+        "Stephen Pfohl",
+        "Heather Cole-Lewis",
+        "Darlene Neal",
+        "Qazi Mamunur Rashid",
+        "Mike Schaekermann",
+        "Amy Wang",
+        "Dev Dash",
+        "Jonathan H. Chen",
+        "Nigam H. Shah",
+        "Sami Lachgar",
+        "P. Mansfield",
+        "Sushant Prakash",
+        "Bradley Green",
+        "Ewa Dominowska",
+        "Blaise Agüera y Arcas",
+        "Nenad Tomašev",
+        "Yun Liu",
+        "Renee Wong",
+        "Christopher Semturs",
+        "S. Sara Mahdavi",
+        "Joëlle Barral",
+        "Dale R. Webster",
+        "Greg S. Corrado",
+        "Yossi Matias",
+        "Shekoofeh Azizi",
+        "Alan Karthikesalingam",
+        "Vivek Natarajan"
+      ],
+      "year": 2025,
+      "abstract": "Large language models (LLMs) have shown promise in medical question answering, with Med-PaLM being the first to exceed a 'passing' score in United States Medical Licensing Examination style questions. However, challenges remain in long-form medical question answering and handling real-world workflows. Here, we present Med-PaLM 2, which bridges these gaps with a combination of base LLM improvements, medical domain fine-tuning and new strategies for improving reasoning and grounding through ensemble refinement and chain of retrieval. Med-PaLM 2 scores up to 86.5% on the MedQA dataset, improving upon Med-PaLM by over 19%, and demonstrates dramatic performance increases across MedMCQA, PubMedQA and MMLU clinical topics datasets. Our detailed human evaluations framework shows that physicians prefer Med-PaLM 2 answers to those from other physicians on eight of nine clinical axes. Med-PaLM 2 also demonstrates significant improvements over its predecessor across all evaluation metrics, particularly on new adversarial datasets designed to probe LLM limitations (P < 0.001). In a pilot study using real-world medical questions, specialists preferred Med-PaLM 2 answers to generalist physician answers 65% of the time. While specialist answers were still preferred overall, both specialists and generalists rated Med-PaLM 2 to be as safe as physician answers, demonstrating its growing potential in real-world medical applications.",
+      "venue": "Nature Medicine",
+      "doi": "10.1038/s41591-024-03423-7",
+      "url": "https://doi.org/10.1038/s41591-024-03423-7",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ03",
+        "IQ04",
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 815,
+        "oa_pdf_url": "https://www.nature.com/articles/s41591-024-03423-7.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4406152279"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1146/annurev-control-100819-063206",
+      "title": "Recent Advances in Robot Learning from Demonstration",
+      "authors": [
+        "Harish Ravichandar",
+        "Athanasios Polydoros",
+        "Sonia Chernova",
+        "Aude Billard"
+      ],
+      "year": 2019,
+      "abstract": "In the context of robotics and automation, learning from demonstration (LfD) is the paradigm in which robots acquire new skills by learning to imitate an expert. The choice of LfD over other robot learning methods is compelling when ideal behavior can be neither easily scripted (as is done in traditional robot programming) nor easily defined as an optimization problem, but can be demonstrated. While there have been multiple surveys of this field in the past, there is a need for a new one given the considerable growth in the number of publications in recent years. This review aims to provide an overview of the collection of machine-learning methods used to enable a robot to learn from and imitate a teacher. We focus on recent advancements in the field and present an updated taxonomy and characterization of existing methods. We also discuss mature and emerging application areas for LfD and highlight the significant challenges that remain to be overcome both in theory and in practice.",
+      "venue": "Annual Review of Control Robotics and Autonomous Systems",
+      "doi": "10.1146/annurev-control-100819-063206",
+      "url": "https://doi.org/10.1146/annurev-control-100819-063206",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 726,
+        "oa_pdf_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-control-100819-063206",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2994446013"
+        }
+      }
+    },
+    {
+      "paper_id": "10.48550/arxiv.2312.10997",
+      "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+      "authors": [
+        "Yunfan Gao",
+        "Yun Xiong",
+        "Xinyu Gao",
+        "Kangxiang Jia",
+        "Jinliu Pan",
+        "Yuxi Bi",
+        "Yi Dai",
+        "Jiawei Sun",
+        "Wang, Meng",
+        "Wang, Haofen"
+      ],
+      "year": 2023,
+      "abstract": "Large Language Models (LLMs) showcase impressive capabilities but encounter challenges like hallucination, outdated knowledge, and non-transparent, untraceable reasoning processes. Retrieval-Augmented Generation (RAG) has emerged as a promising solution by incorporating knowledge from external databases. This enhances the accuracy and credibility of the generation, particularly for knowledge-intensive tasks, and allows for continuous knowledge updates and integration of domain-specific information. RAG synergistically merges LLMs' intrinsic knowledge with the vast, dynamic repositories of external databases. This comprehensive review paper offers a detailed examination of the progression of RAG paradigms, encompassing the Naive RAG, the Advanced RAG, and the Modular RAG. It meticulously scrutinizes the tripartite foundation of RAG frameworks, which includes the retrieval, the generation and the augmentation techniques. The paper highlights the state-of-the-art technologies embedded in each of these critical components, providing a profound understanding of the advancements in RAG systems. Furthermore, this paper introduces up-to-date evaluation framework and benchmark. At the end, this article delineates the challenges currently faced and points out prospective avenues for research and development.",
+      "venue": "arXiv (Cornell University)",
+      "doi": "10.48550/arxiv.2312.10997",
+      "url": "http://arxiv.org/abs/2312.10997",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ02",
+        "IQ04",
+        "IQ06",
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 694,
+        "oa_pdf_url": "https://arxiv.org/pdf/2312.10997",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4389984066"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1109/jbhi.2020.2991043",
+      "title": "AI in Medical Imaging Informatics: Current Challenges and Future Directions",
+      "authors": [
+        "Andreas S. Panayides",
+        "Amir A. Amini",
+        "Nenad Filipović",
+        "Ashish Sharma",
+        "Sotirios A. Tsaftaris",
+        "Alistair A. Young",
+        "David J. Foran",
+        "Nhan Do",
+        "Spyretta Golemati",
+        "Tahsin Kurç",
+        "Kun Huang",
+        "Konstantina S. Nikita",
+        "Ben P. Veasey",
+        "Michalis Zervakis",
+        "Joel Saltz",
+        "Constantinos S. Pattichis"
+      ],
+      "year": 2020,
+      "abstract": "This paper reviews state-of-the-art research solutions across the spectrum of medical imaging informatics, discusses clinical translation, and provides future directions for advancing clinical practice. More specifically, it summarizes advances in medical imaging acquisition technologies for different modalities, highlighting the necessity for efficient medical data management strategies in the context of AI in big healthcare data analytics. It then provides a synopsis of contemporary and emerging algorithmic methods for disease classification and organ/ tissue segmentation, focusing on AI and deep learning architectures that have already become the de facto approach. The clinical benefits of in-silico modelling advances linked with evolving 3D reconstruction and visualization applications are further documented. Concluding, integrative analytics approaches driven by associate research branches highlighted in this study promise to revolutionize imaging informatics as known today across the healthcare continuum for both radiology and digital pathology applications. The latter, is projected to enable informed, more accurate diagnosis, timely prognosis, and effective treatment planning, underpinning precision medicine.",
+      "venue": "IEEE Journal of Biomedical and Health Informatics",
+      "doi": "10.1109/jbhi.2020.2991043",
+      "url": "https://doi.org/10.1109/jbhi.2020.2991043",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 679,
+        "oa_pdf_url": "https://ieeexplore.ieee.org/ielx7/6221020/9130988/09103969.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3030790048"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1145/3637528.3671470",
+      "title": "A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models",
+      "authors": [
+        "Wenqi Fan",
+        "Yujuan Ding",
+        "Liangbo Ning",
+        "Shijie Wang",
+        "Hengyun Li",
+        "Dawei Yin",
+        "Tat‐Seng Chua",
+        "Qing Li"
+      ],
+      "year": 2024,
+      "abstract": "As one of the most advanced techniques in AI, Retrieval-Augmented Generation (RAG) can offer reliable and up-to-date external knowledge, providing huge convenience for numerous tasks. Particularly in the era of AI-Generated Content (AIGC), the powerful capacity of retrieval in providing additional knowledge enables RAG to assist existing generative AI in producing high-quality outputs. Recently, Large Language Models (LLMs) have demonstrated revolutionary abilities in language understanding and generation, while still facing inherent limitations such as hallucinations and out-of-date internal knowledge. Given the powerful abilities of RAG in providing the latest and helpful auxiliary information, Retrieval-Augmented Large Language Models (RA-LLMs) have emerged to harness external and authoritative knowledge bases, rather than solely relying on the model's internal knowledge, to augment the quality of the generated content of LLMs. In this survey, we comprehensively review existing research studies in RA-LLMs, covering three primary technical perspectives: Furthermore, to deliver deeper insights, we discuss current limitations and several promising directions for future research. Updated information about this survey can be found at: https://advanced-recommender-systems.github.io/RAG-Meets-LLMs/",
+      "venue": null,
+      "doi": "10.1145/3637528.3671470",
+      "url": "https://doi.org/10.1145/3637528.3671470",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ02",
+        "IQ04",
+        "IQ06",
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 640,
+        "oa_pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3637528.3671470",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4401857375"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/fi15080260",
+      "title": "The Power of Generative AI: A Review of Requirements, Models, Input–Output Formats, Evaluation Metrics, and Challenges",
+      "authors": [
+        "Ajay Bandi",
+        "Pydi Venkata Satya Ramesh Adapa",
+        "Yudu Eswar Vinay Pratap Kumar Kuchi"
+      ],
+      "year": 2023,
+      "abstract": "Generative artificial intelligence (AI) has emerged as a powerful technology with numerous applications in various domains. There is a need to identify the requirements and evaluation metrics for generative AI models designed for specific tasks. The purpose of the research aims to investigate the fundamental aspects of generative AI systems, including their requirements, models, input–output formats, and evaluation metrics. The study addresses key research questions and presents comprehensive insights to guide researchers, developers, and practitioners in the field. Firstly, the requirements necessary for implementing generative AI systems are examined and categorized into three distinct categories: hardware, software, and user experience. Furthermore, the study explores the different types of generative AI models described in the literature by presenting a taxonomy based on architectural characteristics, such as variational autoencoders (VAEs), generative adversarial networks (GANs), diffusion models, transformers, language models, normalizing flow models, and hybrid models. A comprehensive classification of input and output formats used in generative AI systems is also provided. Moreover, the research proposes a classification system based on output types and discusses commonly used evaluation metrics in generative AI. The findings contribute to advancements in the field, enabling researchers, developers, and practitioners to effectively implement and evaluate generative AI models for various applications. The significance of the research lies in understanding that generative AI system requirements are crucial for effective planning, design, and optimal performance. A taxonomy of models aids in selecting suitable options and driving advancements. Classifying input–output formats enables leveraging diverse formats for customized systems, while evaluation metrics establish standardized methods to assess model quality and performance.",
+      "venue": "Future Internet",
+      "doi": "10.3390/fi15080260",
+      "url": "https://doi.org/10.3390/fi15080260",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ04"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 599,
+        "oa_pdf_url": "https://www.mdpi.com/1999-5903/15/8/260/pdf?version=1690812126",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4385416665"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1186/s12859-015-0564-6",
+      "title": "An overview of the BIOASQ large-scale biomedical semantic indexing and question answering competition",
+      "authors": [
+        "George Tsatsaronis",
+        "Georgios Balikas",
+        "Prodromos Malakasiotis",
+        "Ioannis Partalas",
+        "Matthias Zschunke",
+        "Michael R. Alvers",
+        "Dirk Weissenborn",
+        "Anastasia Krithara",
+        "Sergios Petridis",
+        "Dimitris Polychronopoulos",
+        "Yannis Almirantis",
+        "John Pavlopoulos",
+        "Nicolas Baskiotis",
+        "Patrick Gallinari",
+        "Thierry Artières",
+        "Axel-Cyrille Ngonga Ngomo",
+        "Norman Heino",
+        "Éric Gaussier",
+        "Liliana Barrio-Alvers",
+        "Michael Schroeder",
+        "Ion Androutsopoulos",
+        "Γεώργιος Παλιούρας"
+      ],
+      "year": 2015,
+      "abstract": "BACKGROUND: This article provides an overview of the first BIOASQ challenge, a competition on large-scale biomedical semantic indexing and question answering (QA), which took place between March and September 2013. BIOASQ assesses the ability of systems to semantically index very large numbers of biomedical scientific articles, and to return concise and user-understandable answers to given natural language questions by combining information from biomedical articles and ontologies. RESULTS: The 2013 BIOASQ competition comprised two tasks, Task 1a and Task 1b. In Task 1a participants were asked to automatically annotate new PUBMED documents with MESH headings. Twelve teams participated in Task 1a, with a total of 46 system runs submitted, and one of the teams performing consistently better than the MTI indexer used by NLM to suggest MESH headings to curators. Task 1b used benchmark datasets containing 29 development and 282 test English questions, along with gold standard (reference) answers, prepared by a team of biomedical experts from around Europe and participants had to automatically produce answers. Three teams participated in Task 1b, with 11 system runs. The BIOASQ infrastructure, including benchmark datasets, evaluation mechanisms, and the results of the participants and baseline methods, is publicly available. CONCLUSIONS: A publicly available evaluation infrastructure for biomedical semantic indexing and QA has been developed, which includes benchmark datasets, and can be used to evaluate systems that: assign MESH headings to published articles or to English questions; retrieve relevant RDF triples from ontologies, relevant articles and snippets from PUBMED Central; produce \"exact\" and paragraph-sized \"ideal\" answers (summaries). The results of the systems that participated in the 2013 BIOASQ competition are promising. In Task 1a one of the systems performed consistently better from the NLM's MTI indexer. In Task 1b the systems received high scores in the manual evaluation of the \"ideal\" answers; hence, they produced high quality summaries as answers. Overall, BIOASQ helped obtain a unified view of how techniques from text classification, semantic indexing, document and passage retrieval, question answering, and text summarization can be combined to allow biomedical experts to obtain concise, user-understandable answers to questions reflecting their real information needs.",
+      "venue": "BMC Bioinformatics",
+      "doi": "10.1186/s12859-015-0564-6",
+      "url": "https://doi.org/10.1186/s12859-015-0564-6",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02",
+        "IQ03",
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 594,
+        "oa_pdf_url": "https://bmcbioinformatics.biomedcentral.com/counter/pdf/10.1186/s12859-015-0564-6",
+        "source_ids": {
+          "openalex": "https://openalex.org/w1981208470"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/app11146421",
+      "title": "What Disease Does This Patient Have? A Large-Scale Open Domain Question Answering Dataset from Medical Exams",
+      "authors": [
+        "Di Jin",
+        "Eileen Pan",
+        "Nassim Oufattole",
+        "Wei‐Hung Weng",
+        "Hanyi Fang",
+        "Peter Szolovits"
+      ],
+      "year": 2021,
+      "abstract": "Open domain question answering (OpenQA) tasks have been recently attracting more and more attention from the natural language processing (NLP) community. In this work, we present the first free-form multiple-choice OpenQA dataset for solving medical problems, MedQA, collected from the professional medical board exams. It covers three languages: English, simplified Chinese, and traditional Chinese, and contains 12,723, 34,251, and 14,123 questions for the three languages, respectively. We implement both rule-based and popular neural methods by sequentially combining a document retriever and a machine comprehension model. Through experiments, we find that even the current best method can only achieve 36.7%, 42.0%, and 70.1% of test accuracy on the English, traditional Chinese, and simplified Chinese questions, respectively. We expect MedQA to present great challenges to existing OpenQA systems and hope that it can serve as a platform to promote much stronger OpenQA models from the NLP community in the future.",
+      "venue": "Applied Sciences",
+      "doi": "10.3390/app11146421",
+      "url": "https://doi.org/10.3390/app11146421",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 522,
+        "oa_pdf_url": "https://www.mdpi.com/2076-3417/11/14/6421/pdf?version=1626944908",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3162922479"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1007/s40593-019-00186-y",
+      "title": "A Systematic Review of Automatic Question Generation for Educational Purposes",
+      "authors": [
+        "Ghader Kurdi",
+        "Jared Leo",
+        "Bijan Parsia",
+        "Uli Sattler",
+        "Salam Al-E’mari"
+      ],
+      "year": 2019,
+      "abstract": "Abstract While exam-style questions are a fundamental educational tool serving a variety of purposes, manual construction of questions is a complex process that requires training, experience, and resources. This, in turn, hinders and slows down the use of educational activities (e.g. providing practice questions) and new advances (e.g. adaptive testing) that require a large pool of questions. To reduce the expenses associated with manual construction of questions and to satisfy the need for a continuous supply of new questions, automatic question generation (AQG) techniques were introduced. This review extends a previous review on AQG literature that has been published up to late 2014. It includes 93 papers that were between 2015 and early 2019 and tackle the automatic generation of questions for educational purposes. The aims of this review are to: provide an overview of the AQG community and its activities, summarise the current trends and advances in AQG, highlight the changes that the area has undergone in the recent years, and suggest areas for improvement and future opportunities for AQG. Similar to what was found previously, there is little focus in the current literature on generating questions of controlled difficulty, enriching question forms and structures, automating template construction, improving presentation, and generating feedback. Our findings also suggest the need to further improve experimental reporting, harmonise evaluation metrics, and investigate other evaluation methods that are more feasible.",
+      "venue": "International Journal of Artificial Intelligence in Education",
+      "doi": "10.1007/s40593-019-00186-y",
+      "url": "https://doi.org/10.1007/s40593-019-00186-y",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 482,
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s40593-019-00186-y.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2989613245"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1001/jamanetworkopen.2023.36483",
+      "title": "Accuracy and Reliability of Chatbot Responses to Physician Questions",
+      "authors": [
+        "Rachel Goodman",
+        "James R. Patrinely",
+        "Cosby A. Stone",
+        "Eli E. Zimmerman",
+        "Rebecca R. Donald",
+        "Sam S. Chang",
+        "Sean T. Berkowitz",
+        "Avni P. Finn",
+        "Eiman Jahangir",
+        "Elizabeth Scoville",
+        "Tyler Reese",
+        "Debra L. Friedman",
+        "Julie A. Bastarache",
+        "Yuri F. van der Heijden",
+        "J. J. Wright",
+        "Feifei Ye",
+        "Nick Carter",
+        "Matthew R. Alexander",
+        "Jennifer H. Choe",
+        "Cody A. Chastain",
+        "John A. Zic",
+        "Sara Horst",
+        "Isik Turker",
+        "Rajiv Agarwal",
+        "Evan C. Osmundson",
+        "Kamran Idrees",
+        "Colleen M. Kiernan",
+        "Chandrasekhar Padmanabhan",
+        "Christina E. Bailey",
+        "Cameron Schlegel",
+        "Lola B. Chambless",
+        "Michael K. Gibson",
+        "Travis Osterman",
+        "Lee Wheless",
+        "Douglas B. Johnson"
+      ],
+      "year": 2023,
+      "abstract": "Importance: Natural language processing tools, such as ChatGPT (generative pretrained transformer, hereafter referred to as chatbot), have the potential to radically enhance the accessibility of medical information for health professionals and patients. Assessing the safety and efficacy of these tools in answering physician-generated questions is critical to determining their suitability in clinical settings, facilitating complex decision-making, and optimizing health care efficiency. Objective: To assess the accuracy and comprehensiveness of chatbot-generated responses to physician-developed medical queries, highlighting the reliability and limitations of artificial intelligence-generated medical information. Design, Setting, and Participants: Thirty-three physicians across 17 specialties generated 284 medical questions that they subjectively classified as easy, medium, or hard with either binary (yes or no) or descriptive answers. The physicians then graded the chatbot-generated answers to these questions for accuracy (6-point Likert scale with 1 being completely incorrect and 6 being completely correct) and completeness (3-point Likert scale, with 1 being incomplete and 3 being complete plus additional context). Scores were summarized with descriptive statistics and compared using the Mann-Whitney U test or the Kruskal-Wallis test. The study (including data analysis) was conducted from January to May 2023. Main Outcomes and Measures: Accuracy, completeness, and consistency over time and between 2 different versions (GPT-3.5 and GPT-4) of chatbot-generated medical responses. Results: Across all questions (n = 284) generated by 33 physicians (31 faculty members and 2 recent graduates from residency or fellowship programs) across 17 specialties, the median accuracy score was 5.5 (IQR, 4.0-6.0) (between almost completely and complete correct) with a mean (SD) score of 4.8 (1.6) (between mostly and almost completely correct). The median completeness score was 3.0 (IQR, 2.0-3.0) (complete and comprehensive) with a mean (SD) score of 2.5 (0.7). For questions rated easy, medium, and hard, the median accuracy scores were 6.0 (IQR, 5.0-6.0), 5.5 (IQR, 5.0-6.0), and 5.0 (IQR, 4.0-6.0), respectively (mean [SD] scores were 5.0 [1.5], 4.7 [1.7], and 4.6 [1.6], respectively; P = .05). Accuracy scores for binary and descriptive questions were similar (median score, 6.0 [IQR, 4.0-6.0] vs 5.0 [IQR, 3.4-6.0]; mean [SD] score, 4.9 [1.6] vs 4.7 [1.6]; P = .07). Of 36 questions with scores of 1.0 to 2.0, 34 were requeried or regraded 8 to 17 days later with substantial improvement (median score 2.0 [IQR, 1.0-3.0] vs 4.0 [IQR, 2.0-5.3]; P < .01). A subset of questions, regardless of initial scores (version 3.5), were regenerated and rescored using version 4 with improvement (mean accuracy [SD] score, 5.2 [1.5] vs 5.7 [0.8]; median score, 6.0 [IQR, 5.0-6.0] for original and 6.0 [IQR, 6.0-6.0] for rescored; P = .002). Conclusions and Relevance: In this cross-sectional study, chatbot generated largely accurate information to diverse medical queries as judged by academic physician specialists with improvement over time, although it had important limitations. Further research and model development are needed to correct inaccuracies and for validation.",
+      "venue": "JAMA Network Open",
+      "doi": "10.1001/jamanetworkopen.2023.36483",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2023.36483",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 464,
+        "oa_pdf_url": "https://jamanetwork.com/journals/jamanetworkopen/articlepdf/2809975/goodman_2023_oi_231053_1695240536.8461.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4387242094"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1056/aioa2300068",
+      "title": "Almanac — Retrieval-Augmented Language Models for Clinical Medicine",
+      "authors": [
+        "Cyril Zakka",
+        "Rohan Shad",
+        "Akash Chaurasia",
+        "Alex R. Dalal",
+        "Jennifer L. Kim",
+        "Michael Moor",
+        "Robyn Fong",
+        "C. Phillips",
+        "Kevin Alexander",
+        "Euan A. Ashley",
+        "Jack Boyd",
+        "Kathleen Boyd",
+        "Karen G. Hirsch",
+        "Curt Langlotz",
+        "Rita Lee",
+        "Joanna Melia",
+        "Joanna Nelson",
+        "Karim Sallam",
+        "Stacey Tullis",
+        "Melissa A. Vogelsong",
+        "John P. Cunningham",
+        "William Hiesinger"
+      ],
+      "year": 2024,
+      "abstract": "BACKGROUND: Large language models (LLMs) have recently shown impressive zero-shot capabilities, whereby they can use auxiliary data, without the availability of task-specific training examples, to complete a variety of natural language tasks, such as summarization, dialogue generation, and question answering. However, despite many promising applications of LLMs in clinical medicine, adoption of these models has been limited by their tendency to generate incorrect and sometimes even harmful statements. METHODS: We tasked a panel of eight board-certified clinicians and two health care practitioners with evaluating Almanac, an LLM framework augmented with retrieval capabilities from curated medical resources for medical guideline and treatment recommendations. The panel compared responses from Almanac and standard LLMs (ChatGPT-4, Bing, and Bard) versus a novel data set of 314 clinical questions spanning nine medical specialties. RESULTS: Almanac showed a significant improvement in performance compared with the standard LLMs across axes of factuality, completeness, user preference, and adversarial safety. CONCLUSIONS: Our results show the potential for LLMs with access to domain-specific corpora to be effective in clinical decision-making. The findings also underscore the importance of carefully testing LLMs before deployment to mitigate their shortcomings. (Funded by the National Institutes of Health, National Heart, Lung, and Blood Institute.).",
+      "venue": "NEJM AI",
+      "doi": "10.1056/aioa2300068",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/10857783",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ02",
+        "IQ04",
+        "IQ05",
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 364,
+        "oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10857783/pdf/nihms-1962112.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4391221150"
+        }
+      }
+    },
+    {
+      "paper_id": "10.18653/v1/2024.findings-acl.372",
+      "title": "Benchmarking Retrieval-Augmented Generation for Medicine",
+      "authors": [
+        "Guangzhi Xiong",
+        "Qiao Jin",
+        "Zhiyong Lu",
+        "Aidong Zhang"
+      ],
+      "year": 2024,
+      "abstract": "While large language models (LLMs) have achieved state-of-the-art performance on a wide range of medical question answering (QA) tasks, they still face challenges with hallucinations and outdated knowledge.Retrievalaugmented generation (RAG) is a promising solution and has been widely adopted.However, a RAG system can involve multiple flexible components, and there is a lack of best practices regarding the optimal RAG setting for various medical purposes.To systematically evaluate such systems, we propose the Medical Information Retrieval-Augmented Generation Evaluation (MIRAGE), a first-of-its-kind benchmark including 7,663 questions from five medical QA datasets.Using MIRAGE, we conducted large-scale experiments with over 1.8 trillion prompt tokens on 41 combinations of different corpora, retrievers, and backbone LLMs through the MEDRAG toolkit introduced in this work.Overall, MEDRAG improves the accuracy of six different LLMs by up to 18% over chain-of-thought prompting, elevating the performance of GPT-3.5 and Mixtral to GPT-4level.Our results show that the combination of various medical corpora and retrievers achieves the best performance.In addition, we discovered a log-linear scaling property and the \"lostin-the-middle\" effects in medical RAG.We believe our comprehensive evaluations can serve as practical guidelines for implementing RAG systems for medicine 1 .",
+      "venue": null,
+      "doi": "10.18653/v1/2024.findings-acl.372",
+      "url": "https://doi.org/10.18653/v1/2024.findings-acl.372",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ04",
+        "IQ05",
+        "IQ06",
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 235,
+        "oa_pdf_url": "https://aclanthology.org/2024.findings-acl.372.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4402670290"
+        }
+      }
+    },
+    {
+      "paper_id": "10.48550/arxiv.2208.03299",
+      "title": "Atlas: Few-shot Learning with Retrieval Augmented Language Models",
+      "authors": [
+        "Gautier Izacard",
+        "Patrick Lewis",
+        "María Lomelí",
+        "Lucas Hosseini",
+        "Fabio Petroni",
+        "Timo Schick",
+        "Jane Dwivedi-Yu",
+        "Armand Joulin",
+        "Sebastian Riedel",
+        "Édouard Grave"
+      ],
+      "year": 2022,
+      "abstract": "Large language models have shown impressive few-shot results on a wide range of tasks. However, when knowledge is key for such results, as is the case for tasks such as question answering and fact checking, massive parameter counts to store knowledge seem to be needed. Retrieval augmented models are known to excel at knowledge intensive tasks without the need for as many parameters, but it is unclear whether they work in few-shot settings. In this work we present Atlas, a carefully designed and pre-trained retrieval augmented language model able to learn knowledge intensive tasks with very few training examples. We perform evaluations on a wide range of tasks, including MMLU, KILT and NaturalQuestions, and study the impact of the content of the document index, showing that it can easily be updated. Notably, Atlas reaches over 42% accuracy on Natural Questions using only 64 examples, outperforming a 540B parameters model by 3% despite having 50x fewer parameters.",
+      "venue": "arXiv (Cornell University)",
+      "doi": "10.48550/arxiv.2208.03299",
+      "url": "http://arxiv.org/abs/2208.03299",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02",
+        "IQ04"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 201,
+        "oa_pdf_url": "https://arxiv.org/pdf/2208.03299",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4301243929"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1038/s41746-024-01091-y",
+      "title": "Optimization of hepatological clinical guidelines interpretation by large language models: a retrieval augmented generation-based framework",
+      "authors": [
+        "Simone Kresevic",
+        "Mauro Giuffrè",
+        "Miloš Ajčević",
+        "Agostino Accardo",
+        "Lory Saveria Crocè",
+        "Dennis Shung"
+      ],
+      "year": 2024,
+      "abstract": "Large language models (LLMs) can potentially transform healthcare, particularly in providing the right information to the right provider at the right time in the hospital workflow. This study investigates the integration of LLMs into healthcare, specifically focusing on improving clinical decision support systems (CDSSs) through accurate interpretation of medical guidelines for chronic Hepatitis C Virus infection management. Utilizing OpenAI's GPT-4 Turbo model, we developed a customized LLM framework that incorporates retrieval augmented generation (RAG) and prompt engineering. Our framework involved guideline conversion into the best-structured format that can be efficiently processed by LLMs to provide the most accurate output. An ablation study was conducted to evaluate the impact of different formatting and learning strategies on the LLM's answer generation accuracy. The baseline GPT-4 Turbo model's performance was compared against five experimental setups with increasing levels of complexity: inclusion of in-context guidelines, guideline reformatting, and implementation of few-shot learning. Our primary outcome was the qualitative assessment of accuracy based on expert review, while secondary outcomes included the quantitative measurement of similarity of LLM-generated responses to expert-provided answers using text-similarity scores. The results showed a significant improvement in accuracy from 43 to 99% (p < 0.001), when guidelines were provided as context in a coherent corpus of text and non-text sources were converted into text. In addition, few-shot learning did not seem to improve overall accuracy. The study highlights that structured guideline reformatting and advanced prompt engineering (data quality vs. data quantity) can enhance the efficacy of LLM integrations to CDSSs for guideline delivery.",
+      "venue": "npj Digital Medicine",
+      "doi": "10.1038/s41746-024-01091-y",
+      "url": "https://doi.org/10.1038/s41746-024-01091-y",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 191,
+        "oa_pdf_url": "https://www.nature.com/articles/s41746-024-01091-y.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4395050972"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3389/frai.2024.1430984",
+      "title": "Vision-language models for medical report generation and visual question answering: a review",
+      "authors": [
+        "Iryna Hartsock",
+        "Ghulam Rasool"
+      ],
+      "year": 2024,
+      "abstract": "Medical vision-language models (VLMs) combine computer vision (CV) and natural language processing (NLP) to analyze visual and textual medical data. Our paper reviews recent advancements in developing VLMs specialized for healthcare, focusing on publicly available models designed for medical report generation and visual question answering (VQA). We provide background on NLP and CV, explaining how techniques from both fields are integrated into VLMs, with visual and language data often fused using Transformer-based architectures to enable effective learning from multimodal data. Key areas we address include the exploration of 18 public medical vision-language datasets, in-depth analyses of the architectures and pre-training strategies of 16 recent noteworthy medical VLMs, and comprehensive discussion on evaluation metrics for assessing VLMs' performance in medical report generation and VQA. We also highlight current challenges facing medical VLM development, including limited data availability, concerns with data privacy, and lack of proper evaluation metrics, among others, while also proposing future directions to address these obstacles. Overall, our review summarizes the recent progress in developing VLMs to harness multimodal medical data for improved healthcare applications.",
+      "venue": "Frontiers in Artificial Intelligence",
+      "doi": "10.3389/frai.2024.1430984",
+      "url": "https://doi.org/10.3389/frai.2024.1430984",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02",
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 186,
+        "oa_pdf_url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2024.1430984/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4404509535"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1371/journal.pdig.0000877",
+      "title": "Retrieval augmented generation for large language models in healthcare: A systematic review",
+      "authors": [
+        "Lameck Mbangula Amugongo",
+        "Pietro Mascheroni",
+        "Steven E. Brooks",
+        "Stefan Doering",
+        "Jan Seidel"
+      ],
+      "year": 2025,
+      "abstract": "Large Language Models (LLMs) have demonstrated promising capabilities to solve complex tasks in critical sectors such as healthcare. However, LLMs are limited by their training data which is often outdated, the tendency to generate inaccurate (\"hallucinated\") content and a lack of transparency in the content they generate. To address these limitations, retrieval augmented generation (RAG) grounds the responses of LLMs by exposing them to external knowledge sources. However, in the healthcare domain there is currently a lack of systematic understanding of which datasets, RAG methodologies and evaluation frameworks are available. This review aims to bridge this gap by assessing RAG-based approaches employed by LLMs in healthcare, focusing on the different steps of retrieval, augmentation and generation. Additionally, we identify the limitations, strengths and gaps in the existing literature. Our synthesis shows that 78.9% of studies used English datasets and 21.1% of the datasets are in Chinese. We find that a range of techniques are employed RAG-based LLMs in healthcare, including Naive RAG, Advanced RAG, and Modular RAG. Surprisingly, proprietary models such as GPT-3.5/4 are the most used for RAG applications in healthcare. We find that there is a lack of standardised evaluation frameworks for RAG-based applications. In addition, the majority of the studies do not assess or address ethical considerations related to RAG in healthcare. It is important to account for ethical challenges that are inherent when AI systems are implemented in the clinical setting. Lastly, we highlight the need for further research and development to ensure responsible and effective adoption of RAG in the medical domain.",
+      "venue": "PLOS Digital Health",
+      "doi": "10.1371/journal.pdig.0000877",
+      "url": "https://doi.org/10.1371/journal.pdig.0000877",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 175,
+        "oa_pdf_url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4411203672"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1109/access.2023.3295776",
+      "title": "Information Retrieval: Recent Advances and Beyond",
+      "authors": [
+        "Kailash Hambarde",
+        "Hugo Proença"
+      ],
+      "year": 2023,
+      "abstract": "This paper provides an extensive and thorough overview of the models and techniques utilized in the first and second stages of the typical information retrieval processing chain. Our discussion encompasses the current state-of-the-art models, covering a wide range of methods and approaches in the field of information retrieval. We delve into the historical development of these models, analyze the key advancements and breakthroughs, and address the challenges and limitations faced by researchers and practitioners in the domain. By offering a comprehensive understanding of the field, this survey is a valuable resource for researchers, practitioners, and newcomers to the information retrieval domain, fostering knowledge growth, innovation, and the development of novel ideas and techniques.",
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2023.3295776",
+      "url": "https://doi.org/10.1109/access.2023.3295776",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 134,
+        "oa_pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/10005208/10184013.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4384388099"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1038/s41746-025-01519-z",
+      "title": "Retrieval augmented generation for 10 large language models and its generalizability in assessing medical fitness",
+      "authors": [
+        "Yu He Ke",
+        "Liyuan Jin",
+        "Kabilan Elangovan",
+        "Hairil Rizal Abdullah",
+        "Nan Liu",
+        "Alex Tiong Heng Sia",
+        "Chai Rick Soh",
+        "Joshua Yi Min Tung",
+        "Jasmine Chiat Ling Ong",
+        "Chang‐Fu Kuo",
+        "Shaochun Wu",
+        "Vesela Kovacheva",
+        "Daniel Shu Wei Ting"
+      ],
+      "year": 2025,
+      "abstract": "Large Language Models (LLMs) hold promise for medical applications but often lack domain-specific expertise. Retrieval Augmented Generation (RAG) enables customization by integrating specialized knowledge. This study assessed the accuracy, consistency, and safety of LLM-RAG models in determining surgical fitness and delivering preoperative instructions using 35 local and 23 international guidelines. Ten LLMs (e.g., GPT3.5, GPT4, GPT4o, Gemini, Llama2, and Llama3, Claude) were tested across 14 clinical scenarios. A total of 3234 responses were generated and compared to 448 human-generated answers. The GPT4 LLM-RAG model with international guidelines generated answers within 20 s and achieved the highest accuracy, which was significantly better than human-generated responses (96.4% vs. 86.6%, p = 0.016). Additionally, the model exhibited an absence of hallucinations and produced more consistent output than humans. This study underscores the potential of GPT-4-based LLM-RAG models to deliver highly accurate, efficient, and consistent preoperative assessments.",
+      "venue": "npj Digital Medicine",
+      "doi": "10.1038/s41746-025-01519-z",
+      "url": "https://doi.org/10.1038/s41746-025-01519-z",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 117,
+        "oa_pdf_url": "https://www.nature.com/articles/s41746-025-01519-z.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4409157497"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1093/bioinformatics/btae238",
+      "title": "Improving medical reasoning through retrieval and self-reflection with retrieval-augmented large language models",
+      "authors": [
+        "Minbyul Jeong",
+        "Jiwoong Sohn",
+        "Mujeen Sung",
+        "Jaewoo Kang"
+      ],
+      "year": 2024,
+      "abstract": "SUMMARY: Recent proprietary large language models (LLMs), such as GPT-4, have achieved a milestone in tackling diverse challenges in the biomedical domain, ranging from multiple-choice questions to long-form generations. To address challenges that still cannot be handled with the encoded knowledge of LLMs, various retrieval-augmented generation (RAG) methods have been developed by searching documents from the knowledge corpus and appending them unconditionally or selectively to the input of LLMs for generation. However, when applying existing methods to different domain-specific problems, poor generalization becomes apparent, leading to fetching incorrect documents or making inaccurate judgments. In this paper, we introduce Self-BioRAG, a framework reliable for biomedical text that specializes in generating explanations, retrieving domain-specific documents, and self-reflecting generated responses. We utilize 84k filtered biomedical instruction sets to train Self-BioRAG that can assess its generated explanations with customized reflective tokens. Our work proves that domain-specific components, such as a retriever, domain-related document corpus, and instruction sets are necessary for adhering to domain-related instructions. Using three major medical question-answering benchmark datasets, experimental results of Self-BioRAG demonstrate significant performance gains by achieving a 7.2% absolute improvement on average over the state-of-the-art open-foundation model with a parameter size of 7B or less. Similarly, Self-BioRAG outperforms RAG by 8% Rouge-1 score in generating more proficient answers on two long-form question-answering benchmarks on average. Overall, we analyze that Self-BioRAG finds the clues in the question, retrieves relevant documents if needed, and understands how to answer with information from retrieved documents and encoded knowledge as a medical expert does. We release our data and code for training our framework components and model weights (7B and 13B) to enhance capabilities in biomedical and clinical domains. AVAILABILITY AND IMPLEMENTATION: Self-BioRAG is available at https://github.com/dmis-lab/self-biorag.",
+      "venue": "Bioinformatics",
+      "doi": "10.1093/bioinformatics/btae238",
+      "url": "https://doi.org/10.1093/bioinformatics/btae238",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ06",
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 116,
+        "oa_pdf_url": null,
+        "source_ids": {
+          "openalex": "https://openalex.org/w4400128031"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.artmed.2024.102938",
+      "title": "MedExpQA: Multilingual Benchmarking of Large Language Models for Medical Question Answering",
+      "authors": [
+        "Iñigo Alonso",
+        "Maite Oronoz",
+        "Rodrigo Agerri"
+      ],
+      "year": 2024,
+      "abstract": "Large Language Models (LLMs) have the potential of facilitating the development of Artificial Intelligence technology to assist medical experts for interactive decision support. This potential has been illustrated by the state-of-the-art performance obtained by LLMs in Medical Question Answering, with striking results such as passing marks in licensing medical exams. However, while impressive, the required quality bar for medical applications remains far from being achieved. Currently, LLMs remain challenged by outdated knowledge and by their tendency to generate hallucinated content. Furthermore, most benchmarks to assess medical knowledge lack reference gold explanations which means that it is not possible to evaluate the reasoning of LLMs predictions. Finally, the situation is particularly grim if we consider benchmarking LLMs for languages other than English which remains, as far as we know, a totally neglected topic. In order to address these shortcomings, in this paper we present MedExpQA, the first multilingual benchmark based on medical exams to evaluate LLMs in Medical Question Answering. To the best of our knowledge, MedExpQA includes for the first time reference gold explanations, written by medical doctors, of the correct and incorrect options in the exams. Comprehensive multilingual experimentation using both the gold reference explanations and Retrieval Augmented Generation (RAG) approaches show that performance of LLMs, with best results around 75 accuracy for English, still has large room for improvement, especially for languages other than English, for which accuracy drops 10 points. Therefore, despite using state-of-the-art RAG methods, our results also demonstrate the difficulty of obtaining and integrating readily available medical knowledge that may positively impact results on downstream evaluations for Medical Question Answering. Data, code, and fine-tuned models will be made publicly available.1.",
+      "venue": "Artif. Intell. Medicine",
+      "doi": "10.1016/j.artmed.2024.102938",
+      "url": "https://www.semanticscholar.org/paper/e9074f72c156c504f67a74d1bc40d3090a2085b2",
+      "source": "semantic_scholar",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 91,
+        "oa_pdf_url": "https://doi.org/10.1016/j.artmed.2024.102938",
+        "source_ids": {
+          "semantic_scholar": "e9074f72c156c504f67a74d1bc40d3090a2085b2"
+        }
+      }
+    },
+    {
+      "paper_id": "10.48550/arxiv.2009.13081",
+      "title": "PRAG: Paninian Retrieval-Augmented Generation for Safety-Critical Medical Question Answering",
+      "authors": [
+        "Di Jin",
+        "Eileen Pan",
+        "Nassim Oufattole",
+        "Wei‐Hung Weng",
+        "Hanyi Fang",
+        "Peter Szolovits"
+      ],
+      "year": 2020,
+      "abstract": "Open domain question answering (OpenQA) tasks have been recently attracting more and more attention from the natural language processing (NLP) community. In this work, we present the first free-form multiple-choice OpenQA dataset for solving medical problems, MedQA, collected from the professional medical board exams. It covers three languages: English, simplified Chinese, and traditional Chinese, and contains 12,723, 34,251, and 14,123 questions for the three languages, respectively. We implement both rule-based and popular neural methods by sequentially combining a document retriever and a machine comprehension model. Through experiments, we find that even the current best method can only achieve 36.7\\%, 42.0\\%, and 70.1\\% of test accuracy on the English, traditional Chinese, and simplified Chinese questions, respectively. We expect MedQA to present great challenges to existing OpenQA systems and hope that it can serve as a platform to promote much stronger OpenQA models from the NLP community in the future.",
+      "venue": "arXiv (Cornell University)",
+      "doi": "10.48550/arxiv.2009.13081",
+      "url": "http://arxiv.org/abs/2009.13081",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 63,
+        "oa_pdf_url": "https://arxiv.org/pdf/2009.13081",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3088056511"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1038/s41746-025-01651-w",
+      "title": "Leveraging long context in retrieval augmented language models for medical question answering",
+      "authors": [
+        "Gongbo Zhang",
+        "Zihan Xu",
+        "Qiao Jin",
+        "Fangyi Chen",
+        "Yilu Fang",
+        "Yi Liu",
+        "Justin F. Rousseau",
+        "Ziyang Xu",
+        "Zhiyong Lu",
+        "Chunhua Weng",
+        "Yifan Peng"
+      ],
+      "year": 2025,
+      "abstract": "While holding great promise for improving and facilitating healthcare through applications of medical literature summarization, large language models (LLMs) struggle to produce up-to-date responses on evolving topics due to outdated knowledge or hallucination. Retrieval-augmented generation (RAG) is a pivotal innovation that improves the accuracy and relevance of LLM responses by integrating LLMs with a search engine and external sources of knowledge. However, the quality of RAG responses can be largely impacted by the rank and density of key information in the retrieval results, such as the \"lost-in-the-middle\" problem. In this work, we aim to improve the robustness and reliability of the RAG workflow in the medical domain. Specifically, we propose a map-reduce strategy, BriefContext, to combat the \"lost-in-the-middle\" issue without modifying the model weights. We demonstrated the advantage of the workflow with various LLM backbones and on multiple QA datasets. This method promises to improve the safety and reliability of LLMs deployed in healthcare domains by reducing the risk of misinformation, ensuring critical clinical content is retained in generated responses, and enabling more trustworthy use of LLMs in critical tasks such as medical question answering, clinical decision support, and patient-facing applications.",
+      "venue": "npj Digital Medicine",
+      "doi": "10.1038/s41746-025-01651-w",
+      "url": "https://doi.org/10.1038/s41746-025-01651-w",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02",
+        "IQ04"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 62,
+        "oa_pdf_url": "https://www.nature.com/articles/s41746-025-01651-w.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4410030662"
+        }
+      }
+    },
+    {
+      "paper_id": "10.48550/arxiv.2309.16035",
+      "title": "MKRAG: Medical Knowledge Retrieval Augmented Generation for Medical Question Answering",
+      "authors": [
+        "Yucheng Shi",
+        "Shaochen Xu",
+        "Yang, Tianze",
+        "Zhengliang Liu",
+        "Tianming Liu",
+        "Li, Quanzheng",
+        "Xiang Li",
+        "Ninghao Liu"
+      ],
+      "year": 2023,
+      "abstract": "Large Language Models (LLMs), although powerful in general domains, often perform poorly on domain-specific tasks such as medical question answering (QA). In addition, LLMs tend to function as \"black-boxes\", making it challenging to modify their behavior. To address the problem, our work employs a transparent process of retrieval augmented generation (RAG), aiming to improve LLM responses without the need for fine-tuning or retraining. Specifically, we propose a comprehensive retrieval strategy to extract medical facts from an external knowledge base, and then inject them into the LLM's query prompt. Focusing on medical QA, we evaluate the impact of different retrieval models and the number of facts on LLM performance using the MedQA-SMILE dataset. Notably, our retrieval-augmented Vicuna-7B model exhibited an accuracy improvement from 44.46% to 48.54%. This work underscores the potential of RAG to enhance LLM performance, offering a practical approach to mitigate the challenges posed by black-box LLMs.",
+      "venue": "arXiv (Cornell University)",
+      "doi": "10.48550/arxiv.2309.16035",
+      "url": "http://arxiv.org/abs/2309.16035",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 54,
+        "oa_pdf_url": "https://arxiv.org/pdf/2309.16035",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4410761148",
+          "semantic_scholar": "c234381686e782987a556e44aed061aaedd8c2de"
+        }
+      }
+    },
+    {
+      "paper_id": "10.48550/arxiv.2411.00300",
+      "title": "Rationale-Guided Retrieval Augmented Generation for Medical Question Answering",
+      "authors": [
+        "Jiwoong Sohn",
+        "Yein Park",
+        "Chanwoong Yoon",
+        "Sihyeon Park",
+        "Hyeon Seok Hwang",
+        "Mujeen Sung",
+        "Hyunjae Kim",
+        "Jaewoo Kang"
+      ],
+      "year": 2024,
+      "abstract": "Large language models (LLM) hold significant potential for applications in biomedicine, but they struggle with hallucinations and outdated knowledge. While retrieval-augmented generation (RAG) is generally employed to address these issues, it also has its own set of challenges: (1) LLMs are vulnerable to irrelevant or incorrect context, (2) medical queries are often not well-targeted for helpful information, and (3) retrievers are prone to bias toward the specific source corpus they were trained on. In this study, we present RAG$^2$ (RAtionale-Guided RAG), a new framework for enhancing the reliability of RAG in biomedical contexts. RAG$^2$ incorporates three key innovations: a small filtering model trained on perplexity-based labels of rationales, which selectively augments informative snippets of documents while filtering out distractors; LLM-generated rationales as queries to improve the utility of retrieved snippets; a structure designed to retrieve snippets evenly from a comprehensive set of four biomedical corpora, effectively mitigating retriever bias. Our experiments demonstrate that RAG$^2$ improves the state-of-the-art LLMs of varying sizes, with improvements of up to 6.1\\%, and it outperforms the previous best medical RAG model by up to 5.6\\% across three medical question-answering benchmarks. Our code is available at https://github.com/dmis-lab/RAG2.",
+      "venue": "arXiv (Cornell University)",
+      "doi": "10.48550/arxiv.2411.00300",
+      "url": "http://arxiv.org/abs/2411.00300",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 26,
+        "oa_pdf_url": "https://arxiv.org/pdf/2411.00300",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4404344855"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1002/bcp.70119",
+      "title": "LLM‐based generation of USMLE‐style questions with ASPET/AMSPC knowledge objectives: All RAGs and no riches",
+      "authors": [
+        "Thomas Thesen",
+        "R. Tuan",
+        "J. Blumer",
+        "Michael W Lee"
+      ],
+      "year": 2025,
+      "abstract": "Developing high‐quality pharmacology multiple‐choice questions (MCQs) is challenging in large part due to continually evolving therapeutic guidelines and the complex integration of basic science and clinical medicine in this subject area. Large language models (LLMs) like ChatGPT‐4 have repeatedly demonstrated proficiency in answering medical licensing exam questions, prompting interest in their use for generating high stakes exam‐style questions. This study evaluates the performance of ChatGPT‐4o in generating USMLE‐style pharmacology questions based on American Society for Pharmacology and Experimental Therapeutics/Association of Medical School Pharmacology Chairs (ASPET/AMSPC) knowledge objectives and assesses the impact of retrieval‐augmented generation (RAG) on question accuracy and quality. Using standardized prompts, 50 questions (25 RAG and 25 non‐RAG) were generated and subsequently evaluated by expert reviewers. Results showed higher accuracy for non‐RAG questions (88.0% vs. 69.2%), though the difference was not statistically significant. No significant differences were observed in other quality dimensions. These findings suggest that sophisticated LLMs can generate high‐quality pharmacology questions efficiently without RAG, though human oversight remains crucial.",
+      "venue": "British Journal of Clinical Pharmacology",
+      "doi": "10.1002/bcp.70119",
+      "url": "https://www.semanticscholar.org/paper/d4f342bb5ec413598db4aed9045e8b122858141e",
+      "source": "semantic_scholar",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 5,
+        "oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13420880/pdf/BCP-92-2569.pdf",
+        "source_ids": {
+          "semantic_scholar": "d4f342bb5ec413598db4aed9045e8b122858141e"
+        }
+      }
+    }
+  ]
+}

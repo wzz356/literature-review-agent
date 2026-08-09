@@ -1,0 +1,61 @@
+{
+  "topic": "artificial intelligence in logistics and supply chain management",
+  "queries": [
+    {
+      "query_id": "IQ01",
+      "query": "(\"artificial intelligence\" OR \"AI\") AND (\"supply chain\" OR logistics)",
+      "query_type": "broad",
+      "facet": "Core Concept",
+      "purpose": "Retrieve general literature on AI applications in supply chain and logistics.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ02",
+      "query": "(\"artificial intelligence\" OR \"machine learning\") AND (demand forecasting OR inventory management OR route optimization) AND (\"supply chain\" OR logistics)",
+      "query_type": "focused",
+      "facet": "Mechanisms",
+      "purpose": "Focus on AI-driven mechanisms in key SCM functions like forecasting and optimization.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ03",
+      "query": "(\"machine learning\" OR \"deep learning\" OR \"reinforcement learning\") AND (\"supply chain\" AND optimization)",
+      "query_type": "targeted",
+      "facet": "Methods",
+      "purpose": "Target papers employing specific AI methods for supply chain optimization.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ04",
+      "query": "(\"artificial intelligence\" AND (\"supply chain\" OR logistics)) AND (performance OR efficiency OR cost OR sustainability)",
+      "query_type": "targeted",
+      "facet": "Outcomes",
+      "purpose": "Capture studies measuring AI's impact on supply chain performance metrics.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ05",
+      "query": "(\"AI\" OR \"artificial intelligence\") AND (\"last-mile delivery\" OR \"warehouse automation\" OR \"cold chain\")",
+      "query_type": "focused",
+      "facet": "Contexts",
+      "purpose": "Focus on specific application contexts like last-mile delivery and warehouse automation.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ06",
+      "query": "(\"artificial intelligence\" AND (\"supply chain\" OR logistics)) AND (challenges OR barriers OR risks OR ethics OR bias OR governance)",
+      "query_type": "focused",
+      "facet": "Limitations & Governance",
+      "purpose": "Identify challenges, ethical concerns, and governance issues in AI adoption for SCM.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ07",
+      "query": "(\"digital twin\" OR \"generative AI\" OR \"autonomous vehicles\") AND (\"supply chain\" OR logistics)",
+      "query_type": "targeted",
+      "facet": "Recent Developments",
+      "purpose": "Capture cutting-edge AI technologies like digital twins and generative AI in supply chains.",
+      "generator": "llm_structured"
+    }
+  ]
+}

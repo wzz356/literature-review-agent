@@ -1,0 +1,47 @@
+{
+  "title": "Literature review: digital twins and digital technologies for supply chain resilience",
+  "introduction_points": [
+    "Scope and retained-paper basis",
+    "Theme-led analytical structure",
+    "Evidence qualifications"
+  ],
+  "theme_sections": [
+    {
+      "theme_id": "theme_twin",
+      "heading": "Twin: research mechanisms and evidence",
+      "key_points": [
+        "Studies whose extracted questions, methods, or findings repeatedly foreground 'Twin'.",
+        "This theme is induced from repeated evidence-card language for the current topic, not from a fixed domain taxonomy."
+      ],
+      "paper_ids": [
+        "10.1016/j.eng.2019.01.014",
+        "10.33889/ijmems.2020.5.6.111",
+        "10.3390/logistics9010022",
+        "10.1016/j.crm.2021.100387"
+      ]
+    },
+    {
+      "theme_id": "theme_decision_making",
+      "heading": "Decision Making: research mechanisms and evidence",
+      "key_points": [
+        "Studies whose extracted questions, methods, or findings repeatedly foreground 'Decision Making'.",
+        "This theme is induced from repeated evidence-card language for the current topic, not from a fixed domain taxonomy."
+      ],
+      "paper_ids": []
+    },
+    {
+      "theme_id": "theme_physical",
+      "heading": "Physical: research mechanisms and evidence",
+      "key_points": [
+        "Studies whose extracted questions, methods, or findings repeatedly foreground 'Physical'.",
+        "This theme is induced from repeated evidence-card language for the current topic, not from a fixed domain taxonomy."
+      ],
+      "paper_ids": []
+    }
+  ],
+  "conclusion_points": [
+    "Cross-theme synthesis",
+    "Evidence-bounded gaps",
+    "Research agenda"
+  ]
+}

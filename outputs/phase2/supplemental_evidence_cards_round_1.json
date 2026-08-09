@@ -1,0 +1,1951 @@
+[
+  {
+    "paper_id": "10.1016/j.addr.2021.113958",
+    "title": "Connected healthcare: Improving patient care using digital health technologies",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [],
+    "limitations": [],
+    "topic_relation": "Title scope: Connected healthcare: Improving patient care using digital health technologies",
+    "evidence_source": "unavailable",
+    "supporting_spans": [
+      {
+        "field": "topic_relation",
+        "text": "Connected healthcare: Improving patient care using digital health technologies",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "main_findings",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.jbusres.2021.09.062",
+    "title": "The impact of the COVID-19 pandemic on the creative industries: A literature review and future research agenda",
+    "research_question": "Our objective is to identify the literature on the impact of the COVID-19 pandemic on the creative industries and to suggest directions for future research.",
+    "method": "The distribution of reviewed papers among themes with the key findings and research gaps Theme No of Papers Methodology Country of Research Key Findings Research Gaps Cultural entrepreneurs and economy 12 Qualitative The UK, Germany, Australia, Argentina, South Africa, African continent, Latin America, China, New Zealand, the Netherlands Employment in the creative sector collapsed due to venue closures and social distancing rules.",
+    "data_or_sample": "The most recent examples include the creation of library consortia, which allow all consortia members to access and share digital technologies (e.g., cloud technology, big data, websites, marketing) in order to reduce costs and provide broader access to digital infrastructure.",
+    "main_findings": [
+      "Having considered the unique characteristics of this sector, Archer (2009) developed a resilience model for creative workers, which for the first time introduced two main characteristics describing creative workers and the context they work in: a) sustainability and b) challenging the current system in order to satisfy customer demand without major disruption.",
+      "The COVID-19 pandemic has pushed many businesses, including those within the creative industries, to operate rapidly and develop new, more resilient ways of functioning (Eggers, 2020; Ivanov, 2020).",
+      "In this study, we were guided by the TCCM-based review protocol (Paul and Rosado-Serrano, 2019, Rosado-Serrano et al., 2018) in order to develop an agenda for future research, thus narrowing down the literature review approach (Chen, Mandler, and Meyer-Waarden, 2021)."
+    ],
+    "limitations": [
+      "The COVID-19 pandemic has changed the way social capital is created and maintained, because it significantly restricted the traditional forms of networking between the creative workers and the communities (Dahles and Susilowati, 2015; Torres, Marshall, and Sydnor, 2019) and created the demand for new business models for creative industries."
+    ],
+    "topic_relation": "Title scope: The impact of the COVID-19 pandemic on the creative industries: A literature review and future research agenda",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Our objective is to identify the literature on the impact of the COVID-19 pandemic on the creative industries and to suggest directions for future research.",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.1016/j.jbusres.2021.09.062:p12:c61"
+      },
+      {
+        "field": "method",
+        "text": "The distribution of reviewed papers among themes with the key findings and research gaps Theme No of Papers Methodology Country of Research Key Findings Research Gaps Cultural entrepreneurs and economy 12 Qualitative The UK, Germany, Australia, Argentina, South Africa, African continent, Latin America, China, New Zealand, the Netherlands Employment in the creative sector collapsed due to venue closures and social distancing rules.",
+        "section": "method",
+        "page_start": 20,
+        "page_end": 20,
+        "chunk_id": "10.1016/j.jbusres.2021.09.062:p20:c94"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "The most recent examples include the creation of library consortia, which allow all consortia members to access and share digital technologies (e.g., cloud technology, big data, websites, marketing) in order to reduce costs and provide broader access to digital infrastructure.",
+        "section": "method",
+        "page_start": 23,
+        "page_end": 23,
+        "chunk_id": "10.1016/j.jbusres.2021.09.062:p23:c108"
+      },
+      {
+        "field": "main_finding",
+        "text": "Having considered the unique characteristics of this sector, Archer (2009) developed a resilience model for creative workers, which for the first time introduced two main characteristics describing creative workers and the context they work in: a) sustainability and b) challenging the current system in order to satisfy customer demand without major disruption.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1016/j.jbusres.2021.09.062:p10:c50"
+      },
+      {
+        "field": "main_finding",
+        "text": "The COVID-19 pandemic has pushed many businesses, including those within the creative industries, to operate rapidly and develop new, more resilient ways of functioning (Eggers, 2020; Ivanov, 2020).",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1016/j.jbusres.2021.09.062:p10:c51"
+      },
+      {
+        "field": "main_finding",
+        "text": "In this study, we were guided by the TCCM-based review protocol (Paul and Rosado-Serrano, 2019, Rosado-Serrano et al., 2018) in order to develop an agenda for future research, thus narrowing down the literature review approach (Chen, Mandler, and Meyer-Waarden, 2021).",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.1016/j.jbusres.2021.09.062:p12:c60"
+      },
+      {
+        "field": "limitation",
+        "text": "The COVID-19 pandemic has changed the way social capital is created and maintained, because it significantly restricted the traditional forms of networking between the creative workers and the communities (Dahles and Susilowati, 2015; Torres, Marshall, and Sydnor, 2019) and created the demand for new business models for creative industries.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1016/j.jbusres.2021.09.062:p11:c54"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The impact of the COVID-19 pandemic on the creative industries: A literature review and future research agenda",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1108/md-10-2024-2309",
+    "title": "The impact of artificial intelligence on business models: a bibliometric-systematic literature review",
+    "research_question": "Purpose This study aims to conduct a bibliometric-Systematic Literature Review’ (B-SLR) to trace the impact of artificial intelligence (AI) on business models (BM).",
+    "method": "Design/methodology/approach The analysis covers 87 journal articles retrieved from the Scopus database.",
+    "data_or_sample": null,
+    "main_findings": [
+      "Purpose This study aims to conduct a bibliometric-Systematic Literature Review’ (B-SLR) to trace the impact of artificial intelligence (AI) on business models (BM).",
+      "A framework of AI adoption in BM is developed, suggesting promising directions for future research.",
+      "Originality/value This study provides an up-to-date, comprehensive analysis of AI’s impact on BM, contributing to both academic literature and practical business strategies by synthesizing recent developments and suggesting future research directions."
+    ],
+    "limitations": [
+      "It explores the intellectual structure, key thematic clusters and the evolution of this emerging field, with the aim of identifying current trends and future research directions."
+    ],
+    "topic_relation": "Title scope: The impact of artificial intelligence on business models: a bibliometric-systematic literature review",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Purpose This study aims to conduct a bibliometric-Systematic Literature Review’ (B-SLR) to trace the impact of artificial intelligence (AI) on business models (BM).",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/md-10-2024-2309:abstract"
+      },
+      {
+        "field": "method",
+        "text": "Design/methodology/approach The analysis covers 87 journal articles retrieved from the Scopus database.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/md-10-2024-2309:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Purpose This study aims to conduct a bibliometric-Systematic Literature Review’ (B-SLR) to trace the impact of artificial intelligence (AI) on business models (BM).",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/md-10-2024-2309:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "A framework of AI adoption in BM is developed, suggesting promising directions for future research.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/md-10-2024-2309:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Originality/value This study provides an up-to-date, comprehensive analysis of AI’s impact on BM, contributing to both academic literature and practical business strategies by synthesizing recent developments and suggesting future research directions.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/md-10-2024-2309:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "It explores the intellectual structure, key thematic clusters and the evolution of this emerging field, with the aim of identifying current trends and future research directions.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/md-10-2024-2309:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The impact of artificial intelligence on business models: a bibliometric-systematic literature review",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "data_or_sample"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.33096/jmb.v10i1.485",
+    "title": "Covid-19 Pandemic as a Catalyst for Digital Transformation: A Bibliometric Analysis using Vosviewer",
+    "research_question": "This research aims to examine 446 articles related to Covid-19 as a catalyst for digital transformation in various fields that have received the researchers’ attention.",
+    "method": "By using a systematic literature review methodology and a bibliometric analysis approach, the results of the Vosviewer software analysis divide the emergence of keywords in both article titles and abstracts as many as 14 clusters which are divided into three subject areas of concern to researchers, namely psychology and health, socio- economics, and education.",
+    "data_or_sample": "Fluctuation of public interest in COVID-19 in the United States: retrospective analysis of google trends search data.",
+    "main_findings": [
+      "Of the three fields, various digital technologies are utilized for digital transformation purposes, such as the internet of things, artificial intelligence, biosensors, digital health, e-learning, and others that can be further developed for the benefit of more specific fields.",
+      "Impact of COVID-19 Pandemic on Dental Education, Research, and Students.",
+      "A Comprehensive Review of the COVID- 19 Pandemic and the Role of IoT, Drones, AI, Blockchain, and 5G in Managing its Impact."
+    ],
+    "limitations": [
+      "Digital Transformation : A Literature Review and Guidelines for Future Research."
+    ],
+    "topic_relation": "Title scope: Covid-19 Pandemic as a Catalyst for Digital Transformation: A Bibliometric Analysis using Vosviewer",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This research aims to examine 446 articles related to Covid-19 as a catalyst for digital transformation in various fields that have received the researchers’ attention.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.33096/jmb.v10i1.485:p1:c7"
+      },
+      {
+        "field": "method",
+        "text": "By using a systematic literature review methodology and a bibliometric analysis approach, the results of the Vosviewer software analysis divide the emergence of keywords in both article titles and abstracts as many as 14 clusters which are divided into three subject areas of concern to researchers, namely psychology and health, socio- economics, and education.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.33096/jmb.v10i1.485:p1:c7"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Fluctuation of public interest in COVID-19 in the United States: retrospective analysis of google trends search data.",
+        "section": "results",
+        "page_start": 14,
+        "page_end": 14,
+        "chunk_id": "10.33096/jmb.v10i1.485:p14:c45"
+      },
+      {
+        "field": "main_finding",
+        "text": "Of the three fields, various digital technologies are utilized for digital transformation purposes, such as the internet of things, artificial intelligence, biosensors, digital health, e-learning, and others that can be further developed for the benefit of more specific fields.",
+        "section": "results",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.33096/jmb.v10i1.485:p10:c37"
+      },
+      {
+        "field": "main_finding",
+        "text": "Impact of COVID-19 Pandemic on Dental Education, Research, and Students.",
+        "section": "results",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.33096/jmb.v10i1.485:p10:c38"
+      },
+      {
+        "field": "main_finding",
+        "text": "A Comprehensive Review of the COVID- 19 Pandemic and the Role of IoT, Drones, AI, Blockchain, and 5G in Managing its Impact.",
+        "section": "results",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.33096/jmb.v10i1.485:p12:c41"
+      },
+      {
+        "field": "limitation",
+        "text": "Digital Transformation : A Literature Review and Guidelines for Future Research.",
+        "section": "results",
+        "page_start": 20,
+        "page_end": 20,
+        "chunk_id": "10.33096/jmb.v10i1.485:p20:c57"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Covid-19 Pandemic as a Catalyst for Digital Transformation: A Bibliometric Analysis using Vosviewer",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.2478/ijmbr-2023-0005",
+    "title": "Sustaining Innovation: Digital Live Music Models in a Post-COVID-19 Trinidad and Tobago",
+    "research_question": "Research question Tests RQ1: What are the customer profiles for online concerts emerging out of the COVID-19 pandemic in T&T?",
+    "method": "The Research Approach This study adopted a quantitative approach, executed through a cross-sectional survey design.",
+    "data_or_sample": "This enabled an initial examination of associations among variables of the wider population of live music fans, by studying a sample of the population (Creswell and David Creswell, 2017).",
+    "main_findings": [
+      "We therefore fail to reject the null hypothesis and conclude that there was no statistically significant difference in mean maximum expenditure for the four payment methods.",
+      "In addition to outlining the demographic, technographic, psychographic and behavioural features, it followed up on core aspects of the potential model for digital live music showcase and monetisation (Figure 1) as proposed by Joseph (2021).",
+      "This serves to improve the reach and awareness of local live music by diminishing barriers to international distribution and can be integral to connecting the diaspora to local live music in an increasingly digital-centric live music sector."
+    ],
+    "limitations": [
+      "Limitations One of the challenges of working during the COVID-19 stay-at-home period was finding creative ways to conduct research on fan behaviour."
+    ],
+    "topic_relation": "Title scope: Sustaining Innovation: Digital Live Music Models in a Post-COVID-19 Trinidad and Tobago",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Research question Tests RQ1: What are the customer profiles for online concerts emerging out of the COVID-19 pandemic in T&T?",
+        "section": "method",
+        "page_start": 8,
+        "page_end": 8,
+        "chunk_id": "10.2478/ijmbr-2023-0005:p8:c21"
+      },
+      {
+        "field": "method",
+        "text": "The Research Approach This study adopted a quantitative approach, executed through a cross-sectional survey design.",
+        "section": "method",
+        "page_start": 7,
+        "page_end": 7,
+        "chunk_id": "10.2478/ijmbr-2023-0005:p7:c17"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "This enabled an initial examination of associations among variables of the wider population of live music fans, by studying a sample of the population (Creswell and David Creswell, 2017).",
+        "section": "method",
+        "page_start": 7,
+        "page_end": 7,
+        "chunk_id": "10.2478/ijmbr-2023-0005:p7:c17"
+      },
+      {
+        "field": "main_finding",
+        "text": "We therefore fail to reject the null hypothesis and conclude that there was no statistically significant difference in mean maximum expenditure for the four payment methods.",
+        "section": "results",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.2478/ijmbr-2023-0005:p10:c24"
+      },
+      {
+        "field": "main_finding",
+        "text": "In addition to outlining the demographic, technographic, psychographic and behavioural features, it followed up on core aspects of the potential model for digital live music showcase and monetisation (Figure 1) as proposed by Joseph (2021).",
+        "section": "discussion",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.2478/ijmbr-2023-0005:p12:c27"
+      },
+      {
+        "field": "main_finding",
+        "text": "This serves to improve the reach and awareness of local live music by diminishing barriers to international distribution and can be integral to connecting the diaspora to local live music in an increasingly digital-centric live music sector.",
+        "section": "discussion",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.2478/ijmbr-2023-0005:p12:c29"
+      },
+      {
+        "field": "limitation",
+        "text": "Limitations One of the challenges of working during the COVID-19 stay-at-home period was finding creative ways to conduct research on fan behaviour.",
+        "section": "discussion",
+        "page_start": 13,
+        "page_end": 13,
+        "chunk_id": "10.2478/ijmbr-2023-0005:p13:c31"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Sustaining Innovation: Digital Live Music Models in a Post-COVID-19 Trinidad and Tobago",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/978-3-030-95220-4_5",
+    "title": "Holding the Line: Responsibility, Digital Citizenship and the Platforms",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "It asks what changes platform media would need to make to ‘take responsibility’ in the digital landscape., and undertaken an exploration of existing regulatory approaches and analyses of practice, to propose an enhanced vision of digital corporations’ application of CSR to benefit individuals and societies."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Holding the Line: Responsibility, Digital Citizenship and the Platforms",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "main_finding",
+        "text": "It asks what changes platform media would need to make to ‘take responsibility’ in the digital landscape., and undertaken an exploration of existing regulatory approaches and analyses of practice, to propose an enhanced vision of digital corporations’ application of CSR to benefit individuals and societies.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/978-3-030-95220-4_5:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Holding the Line: Responsibility, Digital Citizenship and the Platforms",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.jbvi.2023.e00385",
+    "title": "How entrepreneurial behaviors manifest in non-traditional, heterodox contexts: Exploration of the Daigou phenomenon",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [],
+    "limitations": [],
+    "topic_relation": "Title scope: How entrepreneurial behaviors manifest in non-traditional, heterodox contexts: Exploration of the Daigou phenomenon",
+    "evidence_source": "unavailable",
+    "supporting_spans": [
+      {
+        "field": "topic_relation",
+        "text": "How entrepreneurial behaviors manifest in non-traditional, heterodox contexts: Exploration of the Daigou phenomenon",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "main_findings",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.17323/1996-7845-2023-01-02",
+    "title": "G20 at the Critical Juncture. Indonesia’s 2022 Presidency: Internal and External Shocks, Risks of Power Rebalancing and Eventual Demise, Causes of Resilience and Re-Equilibrium",
+    "research_question": null,
+    "method": "The article presents a qualitative case study of G20 dynamics in 2022, tracing interactions of the interdependent variables—actors, institutions, and agendas.",
+    "data_or_sample": null,
+    "main_findings": [
+      "It concludes by summing up variables affecting the G20’s performance and development in 2022 and the causes of its resilience."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: G20 at the Critical Juncture. Indonesia’s 2022 Presidency: Internal and External Shocks, Risks of Power Rebalancing and Eventual Demise, Causes of Resilience and Re-Equilibrium",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "The article presents a qualitative case study of G20 dynamics in 2022, tracing interactions of the interdependent variables—actors, institutions, and agendas.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.17323/1996-7845-2023-01-02:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "It concludes by summing up variables affecting the G20’s performance and development in 2022 and the causes of its resilience.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.17323/1996-7845-2023-01-02:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "G20 at the Critical Juncture. Indonesia’s 2022 Presidency: Internal and External Shocks, Risks of Power Rebalancing and Eventual Demise, Causes of Resilience and Re-Equilibrium",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.64818/pijpl.3107.4634.0019",
+    "title": "The Cosmic Blueprint for Ethical Action: A Multi-Dimensional Analysis of Jnana Karma Sannyasa in the Fourth Chapter of Bhagavad Gita",
+    "research_question": "Purpose: The purpose of this research case study is to systematically analyze the philosophical tenets of Jnana Karma Sannyasa Yoga as presented in the fourth chapter of the Bhagavad Gita.",
+    "method": "Purpose: The purpose of this research case study is to systematically analyze the philosophical tenets of Jnana Karma Sannyasa Yoga as presented in the fourth chapter of the Bhagavad Gita.",
+    "data_or_sample": "Methodology: This exploratory case study draws on information from reliable sources such as websites, Google Scholar, and AI-driven GPTs, analyzing the data through suitable frameworks aligned with the paper’s objectives.",
+    "main_findings": [
+      "Type of Paper: Qualitative Exploratory Research Analysis."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: The Cosmic Blueprint for Ethical Action: A Multi-Dimensional Analysis of Jnana Karma Sannyasa in the Fourth Chapter of Bhagavad Gita",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Purpose: The purpose of this research case study is to systematically analyze the philosophical tenets of Jnana Karma Sannyasa Yoga as presented in the fourth chapter of the Bhagavad Gita.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.64818/pijpl.3107.4634.0019:abstract"
+      },
+      {
+        "field": "method",
+        "text": "Purpose: The purpose of this research case study is to systematically analyze the philosophical tenets of Jnana Karma Sannyasa Yoga as presented in the fourth chapter of the Bhagavad Gita.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.64818/pijpl.3107.4634.0019:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Methodology: This exploratory case study draws on information from reliable sources such as websites, Google Scholar, and AI-driven GPTs, analyzing the data through suitable frameworks aligned with the paper’s objectives.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.64818/pijpl.3107.4634.0019:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Type of Paper: Qualitative Exploratory Research Analysis.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.64818/pijpl.3107.4634.0019:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The Cosmic Blueprint for Ethical Action: A Multi-Dimensional Analysis of Jnana Karma Sannyasa in the Fourth Chapter of Bhagavad Gita",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.64818/pijpl.3107.4634.0020",
+    "title": "The Unified Path to Inner Sovereignty: A Multi-Dimensional Analysis of Karma Sannyasa in the Fifth Chapter of the Bhagavad Gita",
+    "research_question": "Purpose: The purpose of this research case study is to conduct a holistic and multi-dimensional analysis of the fifth chapter of the Bhagavad Gita, known as Karma Sannyasa Yoga.",
+    "method": "Purpose: The purpose of this research case study is to conduct a holistic and multi-dimensional analysis of the fifth chapter of the Bhagavad Gita, known as Karma Sannyasa Yoga.",
+    "data_or_sample": "Methodology: This exploratory research employs a qualitative case study design, synthesizing data gathered from a range of credible sources such as academic databases, reputable websites, and AI-driven language models.",
+    "main_findings": [
+      "Type of Paper: Qualitative Exploratory Research Analysis."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: The Unified Path to Inner Sovereignty: A Multi-Dimensional Analysis of Karma Sannyasa in the Fifth Chapter of the Bhagavad Gita",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Purpose: The purpose of this research case study is to conduct a holistic and multi-dimensional analysis of the fifth chapter of the Bhagavad Gita, known as Karma Sannyasa Yoga.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.64818/pijpl.3107.4634.0020:abstract"
+      },
+      {
+        "field": "method",
+        "text": "Purpose: The purpose of this research case study is to conduct a holistic and multi-dimensional analysis of the fifth chapter of the Bhagavad Gita, known as Karma Sannyasa Yoga.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.64818/pijpl.3107.4634.0020:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Methodology: This exploratory research employs a qualitative case study design, synthesizing data gathered from a range of credible sources such as academic databases, reputable websites, and AI-driven language models.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.64818/pijpl.3107.4634.0020:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Type of Paper: Qualitative Exploratory Research Analysis.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.64818/pijpl.3107.4634.0020:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The Unified Path to Inner Sovereignty: A Multi-Dimensional Analysis of Karma Sannyasa in the Fifth Chapter of the Bhagavad Gita",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.5040/9781509969418",
+    "title": "Digital Platforms, Competition Law, and Regulation",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "The book explores whether the application of these rules would effectively tackle the contestability-related concerns in the platform markets, whether they can be applied without undermining other rights such as privacy, and whether they are appropriate for this digital age as well as the new digital era ahead of us.</JATS1:p> <JATS1:p>Part 1 offers a detailed inter-disciplinary perspective on the most recent legislative solutions in the European Union, namely, the Digital Services Act, the Digital Markets Act, and the Data Act.",
+    "main_findings": [
+      "How can a more economic analysis strengthen innovation policies to achieve a truly competitive digital single market?</JATS1:p> <JATS1:p>The book provides a rigorous discussion of the many reasons why the regulatory responses, not just in Europe but in other jurisdictions too, may fall short."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Digital Platforms, Competition Law, and Regulation",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "The book explores whether the application of these rules would effectively tackle the contestability-related concerns in the platform markets, whether they can be applied without undermining other rights such as privacy, and whether they are appropriate for this digital age as well as the new digital era ahead of us.</JATS1:p> <JATS1:p>Part 1 offers a detailed inter-disciplinary perspective on the most recent legislative solutions in the European Union, namely, the Digital Services Act, the Digital Markets Act, and the Data Act.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.5040/9781509969418:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "How can a more economic analysis strengthen innovation policies to achieve a truly competitive digital single market?</JATS1:p> <JATS1:p>The book provides a rigorous discussion of the many reasons why the regulatory responses, not just in Europe but in other jurisdictions too, may fall short.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.5040/9781509969418:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Digital Platforms, Competition Law, and Regulation",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.54254/2754-1169/2025.ld29513",
+    "title": "The Strategic Role of Alibaba’s Cross-Border E-Commerce in Facilitating the U.S. Market Expansion of Small-Scale Chinese Manufacturers",
+    "research_question": "This study investigates the contribution of Alibaba’s cross-border e-commerce platform in supporting small Chinese manufacturing enterprises in entering the U.S.",
+    "method": "Through case studies, the paper illustrates how Alibaba’s platform contributes to export growth, based on data and interview insights from selected enterprises, while examining the actual challenges and potential future trends confronting these enterprises.",
+    "data_or_sample": "In addition, it further analyzes how the platform can utilize resource advantages to help small manufacturers accurately reach international customers through big data and overseas marketing tools.",
+    "main_findings": [
+      "The results show that Alibaba can not only reduce the transaction barriers of small and medium-sized enterprises and improve resource access but also play an active role in promoting the sustainable growth of exports.",
+      "For instance, Grey Electronics in Yiwu utilized Alibaba’s big data platform to find U.S.",
+      "After integrating these services, user retention and platform stickiness improve significantly, and SMEs experience higher repeat order rates, thus reflecting the overall value of the platform’s comprehensive support [4]."
+    ],
+    "limitations": [
+      "market necessitates that Chinese small and medium-sized manufacturing enterprises address common challenges, including high transaction costs, limited overseas market awareness, and restricted marketing resources."
+    ],
+    "topic_relation": "Title scope: The Strategic Role of Alibaba’s Cross-Border E-Commerce in Facilitating the U.S. Market Expansion of Small-Scale Chinese Manufacturers",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This study investigates the contribution of Alibaba’s cross-border e-commerce platform in supporting small Chinese manufacturing enterprises in entering the U.S.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.54254/2754-1169/2025.ld29513:p1:c1"
+      },
+      {
+        "field": "method",
+        "text": "Through case studies, the paper illustrates how Alibaba’s platform contributes to export growth, based on data and interview insights from selected enterprises, while examining the actual challenges and potential future trends confronting these enterprises.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.54254/2754-1169/2025.ld29513:p1:c1"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "In addition, it further analyzes how the platform can utilize resource advantages to help small manufacturers accurately reach international customers through big data and overseas marketing tools.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.54254/2754-1169/2025.ld29513:p1:c1"
+      },
+      {
+        "field": "main_finding",
+        "text": "The results show that Alibaba can not only reduce the transaction barriers of small and medium-sized enterprises and improve resource access but also play an active role in promoting the sustainable growth of exports.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.54254/2754-1169/2025.ld29513:p1:c1"
+      },
+      {
+        "field": "main_finding",
+        "text": "For instance, Grey Electronics in Yiwu utilized Alibaba’s big data platform to find U.S.",
+        "section": "unknown",
+        "page_start": 3,
+        "page_end": 3,
+        "chunk_id": "10.54254/2754-1169/2025.ld29513:p3:c5"
+      },
+      {
+        "field": "main_finding",
+        "text": "After integrating these services, user retention and platform stickiness improve significantly, and SMEs experience higher repeat order rates, thus reflecting the overall value of the platform’s comprehensive support [4].",
+        "section": "unknown",
+        "page_start": 3,
+        "page_end": 3,
+        "chunk_id": "10.54254/2754-1169/2025.ld29513:p3:c6"
+      },
+      {
+        "field": "limitation",
+        "text": "market necessitates that Chinese small and medium-sized manufacturing enterprises address common challenges, including high transaction costs, limited overseas market awareness, and restricted marketing resources.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.54254/2754-1169/2025.ld29513:p1:c1"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The Strategic Role of Alibaba’s Cross-Border E-Commerce in Facilitating the U.S. Market Expansion of Small-Scale Chinese Manufacturers",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.54394/qiqe7255",
+    "title": "Partenariats entre les syndicats et l'économie sociale et solidaire pour soutenir les travailleurs de l'économie informelle",
+    "research_question": "The objective of this paper is to provide a panoramic description and analysis of the diversi­ ty of the new forms of employment that have been emerging in China, with the focus on their background, the main types, the status quo of labour rights protection, and the government's responses to the challenges of labour regulations brought by NFE.",
+    "method": "06 ILO Working Paper 103 List of Boxes Box 1: The historical evolution of employment forms in China \b 10 Box 2: case study: Quhuo Technology company \b 30 Box 3: Implementation measures to safeguard the labour rights and interests of workers in new employment forms in Zhejiang province \b 40 Box 4: Platform companies listen to workers with new employment forms and improve their algorithms \b 44",
+    "data_or_sample": "Particularly, the new forms of employment have the advantages of flexible time arrangement and free market access, showing the inclusiveness of the digital economy and low employment threshold; as a result, it has furthermore provided job opportunities with relatively higher income for China's secondary labour market participants including urban migrants, young people, wom­ en, the low-skilled, and the long-term unemployed, and thus contributing to the inclusive growth of the Chinese economy.",
+    "main_findings": [
+      "06 ILO Working Paper 103 List of Boxes Box 1: The historical evolution of employment forms in China \b 10 Box 2: case study: Quhuo Technology company \b 30 Box 3: Implementation measures to safeguard the labour rights and interests of workers in new employment forms in Zhejiang province \b 40 Box 4: Platform companies listen to workers with new employment forms and improve their algorithms \b 44",
+      "Compared to developed economies, the scale of the new forms of employment in China is much larger and most associated with digital platforms.",
+      "Finally, on the basis of the above, the paper puts forward corresponding policy recommendations on how to improve work­ ers' protection in NFE."
+    ],
+    "limitations": [
+      "However, the turnover rate within such teams also remains high.30 In terms of motivation, economic factors play an important role in micro-task crowdsourcing workers' career decisions, with around 27.4 per cent of them working for extra income, and 15.7 per working to earn the tuition.31 The remote, home-based nature of micro-tasking is also a key attraction for workers, with around 15.3 per cent of workers choosing the job because they pre­ fer to work from home or they are restricted to working from home."
+    ],
+    "topic_relation": "Title scope: Partenariats entre les syndicats et l'économie sociale et solidaire pour soutenir les travailleurs de l'économie informelle",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The objective of this paper is to provide a panoramic description and analysis of the diversi­ ty of the new forms of employment that have been emerging in China, with the focus on their background, the main types, the status quo of labour rights protection, and the government's responses to the challenges of labour regulations brought by NFE.",
+        "section": "abstract",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.54394/qiqe7255:p12:c18"
+      },
+      {
+        "field": "method",
+        "text": "06 ILO Working Paper 103 List of Boxes Box 1: The historical evolution of employment forms in China \b 10 Box 2: case study: Quhuo Technology company \b 30 Box 3: Implementation measures to safeguard the labour rights and interests of workers in new employment forms in Zhejiang province \b 40 Box 4: Platform companies listen to workers with new employment forms and improve their algorithms \b 44",
+        "section": "abstract",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.54394/qiqe7255:p10:c15"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Particularly, the new forms of employment have the advantages of flexible time arrangement and free market access, showing the inclusiveness of the digital economy and low employment threshold; as a result, it has furthermore provided job opportunities with relatively higher income for China's secondary labour market participants including urban migrants, young people, wom­ en, the low-skilled, and the long-term unemployed, and thus contributing to the inclusive growth of the Chinese economy.",
+        "section": "abstract",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.54394/qiqe7255:p12:c18"
+      },
+      {
+        "field": "main_finding",
+        "text": "06 ILO Working Paper 103 List of Boxes Box 1: The historical evolution of employment forms in China \b 10 Box 2: case study: Quhuo Technology company \b 30 Box 3: Implementation measures to safeguard the labour rights and interests of workers in new employment forms in Zhejiang province \b 40 Box 4: Platform companies listen to workers with new employment forms and improve their algorithms \b 44",
+        "section": "abstract",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.54394/qiqe7255:p10:c15"
+      },
+      {
+        "field": "main_finding",
+        "text": "Compared to developed economies, the scale of the new forms of employment in China is much larger and most associated with digital platforms.",
+        "section": "abstract",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.54394/qiqe7255:p12:c17"
+      },
+      {
+        "field": "main_finding",
+        "text": "Finally, on the basis of the above, the paper puts forward corresponding policy recommendations on how to improve work­ ers' protection in NFE.",
+        "section": "abstract",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.54394/qiqe7255:p12:c18"
+      },
+      {
+        "field": "limitation",
+        "text": "However, the turnover rate within such teams also remains high.30 In terms of motivation, economic factors play an important role in micro-task crowdsourcing workers' career decisions, with around 27.4 per cent of them working for extra income, and 15.7 per working to earn the tuition.31 The remote, home-based nature of micro-tasking is also a key attraction for workers, with around 15.3 per cent of workers choosing the job because they pre­ fer to work from home or they are restricted to working from home.",
+        "section": "abstract",
+        "page_start": 29,
+        "page_end": 29,
+        "chunk_id": "10.54394/qiqe7255:p29:c60"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Partenariats entre les syndicats et l'économie sociale et solidaire pour soutenir les travailleurs de l'économie informelle",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.5817/cz.muni.p280-0231-2022",
+    "title": "COFOLA International 2022. Current Challenges of Resolution of International (Cross-Border) Disputes",
+    "research_question": "COFOLA INTERNATIONAL 2022 132 significance and made abstract or academic” 30, thus “any adjudication is devoid of purpose” 31.",
+    "method": "However, it is not a frequently used method in ASEAN.",
+    "data_or_sample": "As such, the Compendium gives a snapshot on the rules of recognition and enforcement of foreign judgments which were in effect in 2017 in each of the surveyed fifteen jurisdictions.",
+    "main_findings": [
+      "The finding in the doctrine that the Tribunal and the Court have broad powers in granting temporary legal protection under Article 279 TFEU37 should be confirmed, while the judge hearing an application for interim measures is more powerful than the Court in the main case, since it is for the parties to a case to draw the necessary consequences from a judgment, whereas the judge hearing an application for interim measures may determine how the ordered measure needs to be executed.38 Commenting on Poland’s failure to implement interim measures, the doctrine rightly argued that: “It was the time of a unique accumulation of multifarious events which, when put together, may be considered a continuation towards even deeper crisis of the rule of law in Poland and our country’s further divergence from European standards […] If the general impression of this review leaves one with a sense of chaos and uncertainty, and at times even of amazement and disbelief, rest assured that these feelings are fully justified.” 39 On the other hand, the very admissibility of their application in the realities of this case raises numerous doubts in the doctrine.",
+      "Courts of certain jurisdictions had been put in a position where they seemingly could have accepted the set-aside decision as having stripped an international arbitral award of its legal effect.",
+      "In this light, one can find it easier to navigate within the possibilities that the discretion granted by the Article V para."
+    ],
+    "limitations": [
+      "COFOLA INTERNATIONAL 2022 314 a limitation to confidentiality, it is far from the award being publicly available for a factual precedent-like coherent decision-making system to be built upon it."
+    ],
+    "topic_relation": "Title scope: COFOLA International 2022. Current Challenges of Resolution of International (Cross-Border) Disputes",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "COFOLA INTERNATIONAL 2022 132 significance and made abstract or academic” 30, thus “any adjudication is devoid of purpose” 31.",
+        "section": "introduction",
+        "page_start": 134,
+        "page_end": 134,
+        "chunk_id": "10.5817/cz.muni.p280-0231-2022:p134:c223"
+      },
+      {
+        "field": "method",
+        "text": "However, it is not a frequently used method in ASEAN.",
+        "section": "abstract",
+        "page_start": 101,
+        "page_end": 101,
+        "chunk_id": "10.5817/cz.muni.p280-0231-2022:p101:c165"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "As such, the Compendium gives a snapshot on the rules of recognition and enforcement of foreign judgments which were in effect in 2017 in each of the surveyed fifteen jurisdictions.",
+        "section": "abstract",
+        "page_start": 103,
+        "page_end": 103,
+        "chunk_id": "10.5817/cz.muni.p280-0231-2022:p103:c169"
+      },
+      {
+        "field": "main_finding",
+        "text": "The finding in the doctrine that the Tribunal and the Court have broad powers in granting temporary legal protection under Article 279 TFEU37 should be confirmed, while the judge hearing an application for interim measures is more powerful than the Court in the main case, since it is for the parties to a case to draw the necessary consequences from a judgment, whereas the judge hearing an application for interim measures may determine how the ordered measure needs to be executed.38 Commenting on Poland’s failure to implement interim measures, the doctrine rightly argued that: “It was the time of a unique accumulation of multifarious events which, when put together, may be considered a continuation towards even deeper crisis of the rule of law in Poland and our country’s further divergence from European standards […] If the general impression of this review leaves one with a sense of chaos and uncertainty, and at times even of amazement and disbelief, rest assured that these feelings are fully justified.” 39 On the other hand, the very admissibility of their application in the realities of this case raises numerous doubts in the doctrine.",
+        "section": "conclusion",
+        "page_start": 168,
+        "page_end": 168,
+        "chunk_id": "10.5817/cz.muni.p280-0231-2022:p168:c287"
+      },
+      {
+        "field": "main_finding",
+        "text": "Courts of certain jurisdictions had been put in a position where they seemingly could have accepted the set-aside decision as having stripped an international arbitral award of its legal effect.",
+        "section": "conclusion",
+        "page_start": 298,
+        "page_end": 298,
+        "chunk_id": "10.5817/cz.muni.p280-0231-2022:p298:c524"
+      },
+      {
+        "field": "main_finding",
+        "text": "In this light, one can find it easier to navigate within the possibilities that the discretion granted by the Article V para.",
+        "section": "conclusion",
+        "page_start": 298,
+        "page_end": 298,
+        "chunk_id": "10.5817/cz.muni.p280-0231-2022:p298:c524"
+      },
+      {
+        "field": "limitation",
+        "text": "COFOLA INTERNATIONAL 2022 314 a limitation to confidentiality, it is far from the award being publicly available for a factual precedent-like coherent decision-making system to be built upon it.",
+        "section": "conclusion",
+        "page_start": 316,
+        "page_end": 316,
+        "chunk_id": "10.5817/cz.muni.p280-0231-2022:p316:c558"
+      },
+      {
+        "field": "topic_relation",
+        "text": "COFOLA International 2022. Current Challenges of Resolution of International (Cross-Border) Disputes",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s11747-024-01073-2",
+    "title": "Influencer marketing unlocked: Understanding the value chains driving the creator economy",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "By synthesizing diverse academic literature and current industry practices, this manuscript provides a comprehensive overview of the mechanisms of value creation and exchange in influencer marketing, offers strategic implications for marketers aiming to optimize their influencer engagements, and outlines future work in the form of the eleven “INFLUENCERS” research directions."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Influencer marketing unlocked: Understanding the value chains driving the creator economy",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "main_finding",
+        "text": "By synthesizing diverse academic literature and current industry practices, this manuscript provides a comprehensive overview of the mechanisms of value creation and exchange in influencer marketing, offers strategic implications for marketers aiming to optimize their influencer engagements, and outlines future work in the form of the eleven “INFLUENCERS” research directions.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s11747-024-01073-2:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Influencer marketing unlocked: Understanding the value chains driving the creator economy",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3389/fbloc.2023.1204090",
+    "title": "Decentralized justice: state of the art, recurring criticisms and next-generation research topics",
+    "research_question": "Determining what is “fair” is a subjective, controversial philosophical endeavor, and it is not the purpose of this paper to delve into such debates (Fennell and McAdams, 2014), but it must be noted that Ast and Deffains state that decentralized justice systems such as Kleros can be deemed to be “fair” in accordance with some formal models of deﬁning fairness, such as Daniel Dimov’s model of procedural fairness (Dimov, 2017; Ast and Deffains, 2021).",
+    "method": "What type of regulatory changes would be necessary for decentralized justice to become more acceptable as a method for dispute resolution?",
+    "data_or_sample": "There might be inadvertent friction even with other ﬁelds of emerging regulation, such as in the context of data protection.",
+    "main_findings": [
+      "For instance, in 2020, the Council of the European Union issued a series of conclusions that emphasize that “the use of digital technologies can also improve access to out-of-court/tribunal and alternative methods of dispute resolution while respecting the right to effective judicial protection in each individual case and the right to a fair trial, as well as access to information tools on rights and obligations for citizens, which can contribute to avoiding disputes” (Council Conclusions, 2020).",
+      "In order for decentralized systems to ensure seamless adoption, it may be desirable to provide them a layer of legal protection that takes the form of a “binding” effect, where courts will refuse to reopen a case that has been validly disposed of by a valid ADR mechanism.",
+      "Different frameworks have been proposed to answer this question, coming from normative perspectives such as utilitarianism (Elfstrom, 1991), Kantian ethics (Bowie, 2017) and Aristotelian virtue ethics (Solomon, 1992)."
+    ],
+    "limitations": [
+      "Perhaps future research about the regulation of decentralized arbitration mechanisms can be informed by contemporary cases where said mechanisms have interacted with national courts."
+    ],
+    "topic_relation": "Title scope: Decentralized justice: state of the art, recurring criticisms and next-generation research topics",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Determining what is “fair” is a subjective, controversial philosophical endeavor, and it is not the purpose of this paper to delve into such debates (Fennell and McAdams, 2014), but it must be noted that Ast and Deffains state that decentralized justice systems such as Kleros can be deemed to be “fair” in accordance with some formal models of deﬁning fairness, such as Daniel Dimov’s model of procedural fairness (Dimov, 2017; Ast and Deffains, 2021).",
+        "section": "unknown",
+        "page_start": 4,
+        "page_end": 4,
+        "chunk_id": "10.3389/fbloc.2023.1204090:p4:c9"
+      },
+      {
+        "field": "method",
+        "text": "What type of regulatory changes would be necessary for decentralized justice to become more acceptable as a method for dispute resolution?",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.3389/fbloc.2023.1204090:p12:c38"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "There might be inadvertent friction even with other ﬁelds of emerging regulation, such as in the context of data protection.",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.3389/fbloc.2023.1204090:p12:c38"
+      },
+      {
+        "field": "main_finding",
+        "text": "For instance, in 2020, the Council of the European Union issued a series of conclusions that emphasize that “the use of digital technologies can also improve access to out-of-court/tribunal and alternative methods of dispute resolution while respecting the right to effective judicial protection in each individual case and the right to a fair trial, as well as access to information tools on rights and obligations for citizens, which can contribute to avoiding disputes” (Council Conclusions, 2020).",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.3389/fbloc.2023.1204090:p11:c34"
+      },
+      {
+        "field": "main_finding",
+        "text": "In order for decentralized systems to ensure seamless adoption, it may be desirable to provide them a layer of legal protection that takes the form of a “binding” effect, where courts will refuse to reopen a case that has been validly disposed of by a valid ADR mechanism.",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.3389/fbloc.2023.1204090:p12:c37"
+      },
+      {
+        "field": "main_finding",
+        "text": "Different frameworks have been proposed to answer this question, coming from normative perspectives such as utilitarianism (Elfstrom, 1991), Kantian ethics (Bowie, 2017) and Aristotelian virtue ethics (Solomon, 1992).",
+        "section": "unknown",
+        "page_start": 14,
+        "page_end": 14,
+        "chunk_id": "10.3389/fbloc.2023.1204090:p14:c44"
+      },
+      {
+        "field": "limitation",
+        "text": "Perhaps future research about the regulation of decentralized arbitration mechanisms can be informed by contemporary cases where said mechanisms have interacted with national courts.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.3389/fbloc.2023.1204090:p10:c30"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Decentralized justice: state of the art, recurring criticisms and next-generation research topics",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.2478/minib-2022-0019",
+    "title": "Omnichannel environment — phenomena, processes and the directions of change",
+    "research_question": "Not only the data stealing and its usage not in accordance with the intended purpose, it might also be dangerous.",
+    "method": "We used the literature review method, focusing mainly on two professional journals: Total Retail and Multichannel Merchant.",
+    "data_or_sample": "For that reason, companies are forced to use the newest technologies for order completion or use historical data to accurately forecast the demand.",
+    "main_findings": [
+      "It is also noticeable that the spectre of delivery methods has developed significantly, including dock and load or instant delivery.",
+      "A Better Way to Find a 3PL: The Extensiv Fulfillment Marketplace Launched to Improve Omnichannel Fulfilment, Multichannel Merchant, 29 June 2022.",
+      "Retrieved from https://multichannelmerchant.com/press-releases/a-better-way-to-find- a-3pl-the-extensiv-fulfillment-marketplace-launched-to-improve-omnichannel- fulfillment/ (accessed 10 July 2022)."
+    ],
+    "limitations": [
+      "Although it is a serious limitation that the attention was focused only on two professional online journals, the number of over 300 analysed papers concerning omnichannel addressed mainly to enterprises which implement them can be of a certain value."
+    ],
+    "topic_relation": "Title scope: Omnichannel environment — phenomena, processes and the directions of change",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Not only the data stealing and its usage not in accordance with the intended purpose, it might also be dangerous.",
+        "section": "introduction",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.2478/minib-2022-0019:p12:c20"
+      },
+      {
+        "field": "method",
+        "text": "We used the literature review method, focusing mainly on two professional journals: Total Retail and Multichannel Merchant.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.2478/minib-2022-0019:p1:c1"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "For that reason, companies are forced to use the newest technologies for order completion or use historical data to accurately forecast the demand.",
+        "section": "introduction",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.2478/minib-2022-0019:p10:c16"
+      },
+      {
+        "field": "main_finding",
+        "text": "It is also noticeable that the spectre of delivery methods has developed significantly, including dock and load or instant delivery.",
+        "section": "discussion",
+        "page_start": 16,
+        "page_end": 16,
+        "chunk_id": "10.2478/minib-2022-0019:p16:c28"
+      },
+      {
+        "field": "main_finding",
+        "text": "A Better Way to Find a 3PL: The Extensiv Fulfillment Marketplace Launched to Improve Omnichannel Fulfilment, Multichannel Merchant, 29 June 2022.",
+        "section": "discussion",
+        "page_start": 19,
+        "page_end": 19,
+        "chunk_id": "10.2478/minib-2022-0019:p19:c35"
+      },
+      {
+        "field": "main_finding",
+        "text": "Retrieved from https://multichannelmerchant.com/press-releases/a-better-way-to-find- a-3pl-the-extensiv-fulfillment-marketplace-launched-to-improve-omnichannel- fulfillment/ (accessed 10 July 2022).",
+        "section": "discussion",
+        "page_start": 19,
+        "page_end": 19,
+        "chunk_id": "10.2478/minib-2022-0019:p19:c35"
+      },
+      {
+        "field": "limitation",
+        "text": "Although it is a serious limitation that the attention was focused only on two professional online journals, the number of over 300 analysed papers concerning omnichannel addressed mainly to enterprises which implement them can be of a certain value.",
+        "section": "discussion",
+        "page_start": 16,
+        "page_end": 16,
+        "chunk_id": "10.2478/minib-2022-0019:p16:c28"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Omnichannel environment — phenomena, processes and the directions of change",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1108/jfmm-08-2025-0462",
+    "title": "The rise of live shopping and immersive technologies in the fashion retail: from an exploratory literature review to a conceptual framework",
+    "research_question": "Purpose The study presents an exploratory literature review on the Live Shopping Streaming (LSS) phenomenon to map the evolving landscape within the broader context of digital transformation in fashion retail.",
+    "method": "Design/methodology/approach An exploratory literature review was conducted on peer-reviewed articles sourced from Scopus and Web of Science, spanning 2017 to 2025.",
+    "data_or_sample": null,
+    "main_findings": [
+      "Findings Starting from the results emerging from the exploratory literature review, the study proposes a conceptual framework that captures the multi-layered impact of LSS and related digital innovations on fashion retail."
+    ],
+    "limitations": [
+      "It highlights emerging trends, reshaped business models, and offers strategic insights to guide future research and practice in digital and omnichannel transformation."
+    ],
+    "topic_relation": "Title scope: The rise of live shopping and immersive technologies in the fashion retail: from an exploratory literature review to a conceptual framework",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Purpose The study presents an exploratory literature review on the Live Shopping Streaming (LSS) phenomenon to map the evolving landscape within the broader context of digital transformation in fashion retail.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/jfmm-08-2025-0462:abstract"
+      },
+      {
+        "field": "method",
+        "text": "Design/methodology/approach An exploratory literature review was conducted on peer-reviewed articles sourced from Scopus and Web of Science, spanning 2017 to 2025.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/jfmm-08-2025-0462:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Findings Starting from the results emerging from the exploratory literature review, the study proposes a conceptual framework that captures the multi-layered impact of LSS and related digital innovations on fashion retail.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/jfmm-08-2025-0462:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "It highlights emerging trends, reshaped business models, and offers strategic insights to guide future research and practice in digital and omnichannel transformation.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/jfmm-08-2025-0462:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The rise of live shopping and immersive technologies in the fashion retail: from an exploratory literature review to a conceptual framework",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "data_or_sample"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.36501/0197-9191/20-021",
+    "title": "Maritime Freight Data Collection Systems and Database to Support Performance Measures and Market Analyses",
+    "research_question": "RESEARCH OBJECTIVES The main objective of this research is to create an integrated, comprehensive, and maintainable database that enables performance measurement of maritime freight to, from, and through Illinois.",
+    "method": "70 APPENDIX B: STATE DOT AND STAKEHOLDERS GENERIC TELEPHONE INTERVIEW SCRIPT .",
+    "data_or_sample": "88 Category Index Measures Definition Justification Data Collection Comment 5:8 Income of Inland Waterways Trust Funds The Inland Waterways Trust Fund (IWTF) was created as part of the Inland Waterways Revenue Act of 1978.",
+    "main_findings": [
+      "Especially developed for southbound shipments originating along the Mississippi River.",
+      "Direct The indicator illustrates the impact of certain amounts of investment.",
+      "They proposed to collect the data for value of cargo lost or damaged1."
+    ],
+    "limitations": [
+      "ISSUES AND LIMITATIONS IDENTIFIED Several issues hindering the use of performance measures or the adoption of more data-informed operations were noted among and between stakeholder groups."
+    ],
+    "topic_relation": "Title scope: Maritime Freight Data Collection Systems and Database to Support Performance Measures and Market Analyses",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "RESEARCH OBJECTIVES The main objective of this research is to create an integrated, comprehensive, and maintainable database that enables performance measurement of maritime freight to, from, and through Illinois.",
+        "section": "unknown",
+        "page_start": 20,
+        "page_end": 20,
+        "chunk_id": "10.36501/0197-9191/20-021:p20:c29"
+      },
+      {
+        "field": "method",
+        "text": "70 APPENDIX B: STATE DOT AND STAKEHOLDERS GENERIC TELEPHONE INTERVIEW SCRIPT .",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.36501/0197-9191/20-021:p10:c12"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "88 Category Index Measures Definition Justification Data Collection Comment 5:8 Income of Inland Waterways Trust Funds The Inland Waterways Trust Fund (IWTF) was created as part of the Inland Waterways Revenue Act of 1978.",
+        "section": "unknown",
+        "page_start": 100,
+        "page_end": 100,
+        "chunk_id": "10.36501/0197-9191/20-021:p100:c602"
+      },
+      {
+        "field": "main_finding",
+        "text": "Especially developed for southbound shipments originating along the Mississippi River.",
+        "section": "unknown",
+        "page_start": 100,
+        "page_end": 100,
+        "chunk_id": "10.36501/0197-9191/20-021:p100:c605"
+      },
+      {
+        "field": "main_finding",
+        "text": "Direct The indicator illustrates the impact of certain amounts of investment.",
+        "section": "unknown",
+        "page_start": 100,
+        "page_end": 100,
+        "chunk_id": "10.36501/0197-9191/20-021:p100:c607"
+      },
+      {
+        "field": "main_finding",
+        "text": "They proposed to collect the data for value of cargo lost or damaged1.",
+        "section": "unknown",
+        "page_start": 104,
+        "page_end": 104,
+        "chunk_id": "10.36501/0197-9191/20-021:p104:c643"
+      },
+      {
+        "field": "limitation",
+        "text": "ISSUES AND LIMITATIONS IDENTIFIED Several issues hindering the use of performance measures or the adoption of more data-informed operations were noted among and between stakeholder groups.",
+        "section": "unknown",
+        "page_start": 49,
+        "page_end": 49,
+        "chunk_id": "10.36501/0197-9191/20-021:p49:c130"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Maritime Freight Data Collection Systems and Database to Support Performance Measures and Market Analyses",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3934/jimo.2026113",
+    "title": "Strategy selection of logistics services and live-streaming formats in the fresh agri-food supply chain",
+    "research_question": "Brunelli, Environmentally sustainable inventory control for per- ishable products: A bi-objective reorder-level policy, Int.",
+    "method": "The supplier chooses the agency sale model.",
+    "data_or_sample": "A multitude of data substantiate this trend.",
+    "main_findings": [
+      "Equilibrium analysis This section derives the equilibrium solutions for the model under Scenarios S, KA, and KR, respectively, and examines the impact of key parameter variations on the equilibrium outcomes.",
+      "Lemma 4.1 summarizes the impact of the 3PL’s decisions on the supplier’s optimal responses.",
+      "When the potential market size is small, the stimulus effect of price changes on sales volume is limited."
+    ],
+    "limitations": [
+      "Therefore, examining the impact of diﬀerent spoilage types and the allocation of compensation between sellers and 3PLs represents a promising direction for future research."
+    ],
+    "topic_relation": "Title scope: Strategy selection of logistics services and live-streaming formats in the fresh agri-food supply chain",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Brunelli, Environmentally sustainable inventory control for per- ishable products: A bi-objective reorder-level policy, Int.",
+        "section": "unknown",
+        "page_start": 32,
+        "page_end": 32,
+        "chunk_id": "10.3934/jimo.2026113:p32:c58"
+      },
+      {
+        "field": "method",
+        "text": "The supplier chooses the agency sale model.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.3934/jimo.2026113:p10:c19"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "A multitude of data substantiate this trend.",
+        "section": "unknown",
+        "page_start": 2,
+        "page_end": 2,
+        "chunk_id": "10.3934/jimo.2026113:p2:c3"
+      },
+      {
+        "field": "main_finding",
+        "text": "Equilibrium analysis This section derives the equilibrium solutions for the model under Scenarios S, KA, and KR, respectively, and examines the impact of key parameter variations on the equilibrium outcomes.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.3934/jimo.2026113:p11:c21"
+      },
+      {
+        "field": "main_finding",
+        "text": "Lemma 4.1 summarizes the impact of the 3PL’s decisions on the supplier’s optimal responses.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.3934/jimo.2026113:p11:c21"
+      },
+      {
+        "field": "main_finding",
+        "text": "When the potential market size is small, the stimulus effect of price changes on sales volume is limited.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.3934/jimo.2026113:p11:c22"
+      },
+      {
+        "field": "limitation",
+        "text": "Therefore, examining the impact of diﬀerent spoilage types and the allocation of compensation between sellers and 3PLs represents a promising direction for future research.",
+        "section": "unknown",
+        "page_start": 30,
+        "page_end": 30,
+        "chunk_id": "10.3934/jimo.2026113:p30:c56"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Strategy selection of logistics services and live-streaming formats in the fresh agri-food supply chain",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/admsci15010013",
+    "title": "Does a Feedforward Orientation Provide Competitive Advantages Under Disruptive Conditions? A Review of Control Literature with an Illustrative Case",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "Additionally, broadening the conceptual definition of feedforward (from its cybernetic origins) to also include strategic foresight might also enable organizations to develop dynamic capabilities.",
+      "These new capabilities can not only help organizations to counter newly emergent threats and survive, but also help them to dynamically cultivate and develop newer sources of competitive advantages."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Does a Feedforward Orientation Provide Competitive Advantages Under Disruptive Conditions? A Review of Control Literature with an Illustrative Case",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "main_finding",
+        "text": "Additionally, broadening the conceptual definition of feedforward (from its cybernetic origins) to also include strategic foresight might also enable organizations to develop dynamic capabilities.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/admsci15010013:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "These new capabilities can not only help organizations to counter newly emergent threats and survive, but also help them to dynamically cultivate and develop newer sources of competitive advantages.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/admsci15010013:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Does a Feedforward Orientation Provide Competitive Advantages Under Disruptive Conditions? A Review of Control Literature with an Illustrative Case",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.31387/oscm0630502",
+    "title": "Optimal Channel Strategy in E-Commerce under Revised Consumer Preferences and Endogenous Commission Rates",
+    "research_question": "Based on Lemma 1, we investigate the manufacturer’s channel preference, which is summarized in Proposition 2.",
+    "method": "Marketplace, reseller, or hybrid: Strategic analysis of an emerging e‐ commerce model.",
+    "data_or_sample": "We further define Π𝑐ℎ𝑎𝑛𝑛𝑒𝑙 as the total channel profit, which is the total profit accrued across all participants in the distribution system, that is the sum of the manufacturer’s profit Π, the platform’s profit Π̂, and the retailer’s profit π.",
+    "main_findings": [
+      "The impact of contracts and competition on upstream innovation in a supply chain.",
+      "Combined effect of the multichannel retailer’s price self-matching strategy and channel role.",
+      "Thus, we find that: When 𝑝𝑚𝑑−(1 −𝛿) ≤𝑝𝑟𝑑≤𝛿𝑝𝑚𝑑 the demand in the reselling channel is 𝐷𝑟𝑑= 𝑝𝑚𝑑−𝑝𝑟𝑑 1−δ − 𝑝𝑟𝑑 δ ."
+    ],
+    "limitations": [
+      "In the early 2000s, it was widely assumed that consumers experienced diminished utility when shopping online, largely due to limitations in product inspection, trust, and overall customer experience (Chiang et al., 2003)."
+    ],
+    "topic_relation": "Title scope: Optimal Channel Strategy in E-Commerce under Revised Consumer Preferences and Endogenous Commission Rates",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Based on Lemma 1, we investigate the manufacturer’s channel preference, which is summarized in Proposition 2.",
+        "section": "unknown",
+        "page_start": 5,
+        "page_end": 5,
+        "chunk_id": "10.31387/oscm0630502:p5:c28"
+      },
+      {
+        "field": "method",
+        "text": "Marketplace, reseller, or hybrid: Strategic analysis of an emerging e‐ commerce model.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.31387/oscm0630502:p10:c60"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "We further define Π𝑐ℎ𝑎𝑛𝑛𝑒𝑙 as the total channel profit, which is the total profit accrued across all participants in the distribution system, that is the sum of the manufacturer’s profit Π, the platform’s profit Π̂, and the retailer’s profit π.",
+        "section": "unknown",
+        "page_start": 3,
+        "page_end": 3,
+        "chunk_id": "10.31387/oscm0630502:p3:c16"
+      },
+      {
+        "field": "main_finding",
+        "text": "The impact of contracts and competition on upstream innovation in a supply chain.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.31387/oscm0630502:p10:c62"
+      },
+      {
+        "field": "main_finding",
+        "text": "Combined effect of the multichannel retailer’s price self-matching strategy and channel role.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.31387/oscm0630502:p10:c62"
+      },
+      {
+        "field": "main_finding",
+        "text": "Thus, we find that: When 𝑝𝑚𝑑−(1 −𝛿) ≤𝑝𝑟𝑑≤𝛿𝑝𝑚𝑑 the demand in the reselling channel is 𝐷𝑟𝑑= 𝑝𝑚𝑑−𝑝𝑟𝑑 1−δ − 𝑝𝑟𝑑 δ .",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.31387/oscm0630502:p12:c69"
+      },
+      {
+        "field": "limitation",
+        "text": "In the early 2000s, it was widely assumed that consumers experienced diminished utility when shopping online, largely due to limitations in product inspection, trust, and overall customer experience (Chiang et al., 2003).",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.31387/oscm0630502:p1:c8"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Optimal Channel Strategy in E-Commerce under Revised Consumer Preferences and Endogenous Commission Rates",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.63781/xmzu5667",
+    "title": "APPLICATION OF BUSINESS ECONOMY IN THE LI NINGCOMPANY’S MANAGERIAL DECISIONS",
+    "research_question": "These techniques ensure that limited capital is not distributed based on intuition or hierarchy, but rather on measurable and objective value-creating potential.",
+    "method": "Furthermore, essential part of this research is a case study of Li Ning Company’s management practices.",
+    "data_or_sample": "Professional, outstandingly performing cross-functional team can operate a process for continuous updating of data and ongoing evaluation of demand and supply shocks.",
+    "main_findings": [
+      "Strategic planning allows managers to define goals, anticipate market changes, and develop actionable paths for sustainable growth.",
+      "Business economics plays a crucial role in enhancing this process by supplying decision-makers with tools to assess risk, model financial impact, and test hypothetical scenarios.",
+      "Cost-volume-profit models serve as planning instruments to assess whether proposed"
+    ],
+    "limitations": [
+      "For example, we couldn’t include data from markets like Africa or Latin America, which would make future research more complete."
+    ],
+    "topic_relation": "Title scope: APPLICATION OF BUSINESS ECONOMY IN THE LI NINGCOMPANY’S MANAGERIAL DECISIONS",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "These techniques ensure that limited capital is not distributed based on intuition or hierarchy, but rather on measurable and objective value-creating potential.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.63781/xmzu5667:p10:c38"
+      },
+      {
+        "field": "method",
+        "text": "Furthermore, essential part of this research is a case study of Li Ning Company’s management practices.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.63781/xmzu5667:p10:c36"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Professional, outstandingly performing cross-functional team can operate a process for continuous updating of data and ongoing evaluation of demand and supply shocks.",
+        "section": "unknown",
+        "page_start": 13,
+        "page_end": 13,
+        "chunk_id": "10.63781/xmzu5667:p13:c47"
+      },
+      {
+        "field": "main_finding",
+        "text": "Strategic planning allows managers to define goals, anticipate market changes, and develop actionable paths for sustainable growth.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.63781/xmzu5667:p10:c37"
+      },
+      {
+        "field": "main_finding",
+        "text": "Business economics plays a crucial role in enhancing this process by supplying decision-makers with tools to assess risk, model financial impact, and test hypothetical scenarios.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.63781/xmzu5667:p10:c37"
+      },
+      {
+        "field": "main_finding",
+        "text": "Cost-volume-profit models serve as planning instruments to assess whether proposed",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.63781/xmzu5667:p10:c38"
+      },
+      {
+        "field": "limitation",
+        "text": "For example, we couldn’t include data from markets like Africa or Latin America, which would make future research more complete.",
+        "section": "unknown",
+        "page_start": 21,
+        "page_end": 21,
+        "chunk_id": "10.63781/xmzu5667:p21:c88"
+      },
+      {
+        "field": "topic_relation",
+        "text": "APPLICATION OF BUSINESS ECONOMY IN THE LI NINGCOMPANY’S MANAGERIAL DECISIONS",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.58837/chula.is.2022.65",
+    "title": "The Chinese people’s intention to participate in livestream environmental marketing communications based on the technology acceptance model (tam)",
+    "research_question": "The Livestream shopping platform, in contrast to other Livestreaming platforms, is based on an e-commerce foundation and has a strong, results-oriented objective, namely, that more purchases should be produced by live viewers.",
+    "method": "CHAPTER 3 METHODOLOGY The current study aims to explore the effects of PU, PEU and PE on Chinese people’s intention to participate in Livestream environmental marketing communications.",
+    "data_or_sample": "An online survey is used as the research tool to collect data quantitatively for the study.",
+    "main_findings": [
+      "THE IMPACT OF TECHNOLOGY IN EDUCATION.",
+      "Effect of Website Quality Factors on the Success of Agricultural Products B2C E-commerce.",
+      "Participating in Livestream helps me find more sellers (as or suppose I am a consumer) or reach more customers (as or suppose I am a seller)."
+    ],
+    "limitations": [
+      "71 5.4 Limitations of the Study........................................................................................."
+    ],
+    "topic_relation": "Title scope: The Chinese people’s intention to participate in livestream environmental marketing communications based on the technology acceptance model (tam)",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The Livestream shopping platform, in contrast to other Livestreaming platforms, is based on an e-commerce foundation and has a strong, results-oriented objective, namely, that more purchases should be produced by live viewers.",
+        "section": "introduction",
+        "page_start": 16,
+        "page_end": 16,
+        "chunk_id": "10.58837/chula.is.2022.65:p16:c43"
+      },
+      {
+        "field": "method",
+        "text": "CHAPTER 3 METHODOLOGY The current study aims to explore the effects of PU, PEU and PE on Chinese people’s intention to participate in Livestream environmental marketing communications.",
+        "section": "method",
+        "page_start": 52,
+        "page_end": 52,
+        "chunk_id": "10.58837/chula.is.2022.65:p52:c116"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "An online survey is used as the research tool to collect data quantitatively for the study.",
+        "section": "method",
+        "page_start": 52,
+        "page_end": 52,
+        "chunk_id": "10.58837/chula.is.2022.65:p52:c116"
+      },
+      {
+        "field": "main_finding",
+        "text": "THE IMPACT OF TECHNOLOGY IN EDUCATION.",
+        "section": "results",
+        "page_start": 100,
+        "page_end": 100,
+        "chunk_id": "10.58837/chula.is.2022.65:p100:c225"
+      },
+      {
+        "field": "main_finding",
+        "text": "Effect of Website Quality Factors on the Success of Agricultural Products B2C E-commerce.",
+        "section": "results",
+        "page_start": 102,
+        "page_end": 102,
+        "chunk_id": "10.58837/chula.is.2022.65:p102:c229"
+      },
+      {
+        "field": "main_finding",
+        "text": "Participating in Livestream helps me find more sellers (as or suppose I am a consumer) or reach more customers (as or suppose I am a seller).",
+        "section": "results",
+        "page_start": 104,
+        "page_end": 104,
+        "chunk_id": "10.58837/chula.is.2022.65:p104:c236"
+      },
+      {
+        "field": "limitation",
+        "text": "71 5.4 Limitations of the Study.........................................................................................",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.58837/chula.is.2022.65:p11:c34"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The Chinese people’s intention to participate in livestream environmental marketing communications based on the technology acceptance model (tam)",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/forecast6030028",
+    "title": "Systematic Mapping Study of Sales Forecasting: Methods, Trends, and Future Directions",
+    "research_question": "Additionally, we explore the challenges and limitations that influence forecasting accuracy, focusing on complex market structures and the benefits of extensive data availability.",
+    "method": "The methodology involves a detailed analysis of 516 articles, categorized into classical qualitative approaches, traditional statistical methods, machine learning models, deep learning techniques, and hybrid approaches.",
+    "data_or_sample": "This growth underscores their growing prominence and effectiveness in handling complex time series data.",
+    "main_findings": [
+      "Additionally, we explore the challenges and limitations that influence forecasting accuracy, focusing on complex market structures and the benefits of extensive data availability."
+    ],
+    "limitations": [
+      "Additionally, we explore the challenges and limitations that influence forecasting accuracy, focusing on complex market structures and the benefits of extensive data availability."
+    ],
+    "topic_relation": "Title scope: Systematic Mapping Study of Sales Forecasting: Methods, Trends, and Future Directions",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Additionally, we explore the challenges and limitations that influence forecasting accuracy, focusing on complex market structures and the benefits of extensive data availability.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/forecast6030028:abstract"
+      },
+      {
+        "field": "method",
+        "text": "The methodology involves a detailed analysis of 516 articles, categorized into classical qualitative approaches, traditional statistical methods, machine learning models, deep learning techniques, and hybrid approaches.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/forecast6030028:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "This growth underscores their growing prominence and effectiveness in handling complex time series data.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/forecast6030028:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Additionally, we explore the challenges and limitations that influence forecasting accuracy, focusing on complex market structures and the benefits of extensive data availability.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/forecast6030028:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "Additionally, we explore the challenges and limitations that influence forecasting accuracy, focusing on complex market structures and the benefits of extensive data availability.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/forecast6030028:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Systematic Mapping Study of Sales Forecasting: Methods, Trends, and Future Directions",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.64818/pijbas.3107.8478.0009",
+    "title": "Organic Alchemy: Panchagavya’s Role in Green Agriculture Transformation",
+    "research_question": "Purpose: Panchagavya, an organic formulation derived from cow-based products—milk, curd, ghee, urine, and dung—has gained prominence as a sustainable alternative to chemical fertilizers in agriculture.",
+    "method": "Methodology: The paper uses exploratory qualitative research method.",
+    "data_or_sample": "The relevant information is collected using keyword-based search in Google search engine, Google Scholar search engine, and AI-driven GPTs.",
+    "main_findings": [
+      "Originality/Values: The paper examines the role in Green Agriculture Transformation by Panchagavya which is rooted in traditional Indian farming practices, fostering soil health, enhancing crop yield, and promoting eco-friendly pest management."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Organic Alchemy: Panchagavya’s Role in Green Agriculture Transformation",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Purpose: Panchagavya, an organic formulation derived from cow-based products—milk, curd, ghee, urine, and dung—has gained prominence as a sustainable alternative to chemical fertilizers in agriculture.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.64818/pijbas.3107.8478.0009:abstract"
+      },
+      {
+        "field": "method",
+        "text": "Methodology: The paper uses exploratory qualitative research method.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.64818/pijbas.3107.8478.0009:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "The relevant information is collected using keyword-based search in Google search engine, Google Scholar search engine, and AI-driven GPTs.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.64818/pijbas.3107.8478.0009:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Originality/Values: The paper examines the role in Green Agriculture Transformation by Panchagavya which is rooted in traditional Indian farming practices, fostering soil health, enhancing crop yield, and promoting eco-friendly pest management.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.64818/pijbas.3107.8478.0009:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Organic Alchemy: Panchagavya’s Role in Green Agriculture Transformation",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s11573-023-01189-x",
+    "title": "Value creation in post-pandemic retailing: a conceptual framework and implications",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "The authors develop a conceptual framework encompassing five key dimensions that likely will reshape value creation in post-pandemic retailing: hyperfunctional shopping, holistic health, hybrid connectedness, conscious hedonism, and responsible consumption.",
+      "The authors propose that consumers will prefer retailers that accomplish creating value based on these dimensions through next-level customer experiences rooted in inspiration and social interaction, novel technologies, and innovations in store concepts, services, or retail operations."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Value creation in post-pandemic retailing: a conceptual framework and implications",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "main_finding",
+        "text": "The authors develop a conceptual framework encompassing five key dimensions that likely will reshape value creation in post-pandemic retailing: hyperfunctional shopping, holistic health, hybrid connectedness, conscious hedonism, and responsible consumption.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s11573-023-01189-x:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The authors propose that consumers will prefer retailers that accomplish creating value based on these dimensions through next-level customer experiences rooted in inspiration and social interaction, novel technologies, and innovations in store concepts, services, or retail operations.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s11573-023-01189-x:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Value creation in post-pandemic retailing: a conceptual framework and implications",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.64818/pijpl.3107.4634.0022",
+    "title": "The Theology of Immanence in the Seventh Chapter of Bhagavad Gita: A Framework for Global Well-being and Ethical Conduct through Jnana-Vijnana Yoga",
+    "research_question": "Purpose: This research case study aims to interpret the theology of divine immanence presented in the seventh chapter of the Bhagavad Gita, known as Jnana-Vijnana Yoga.",
+    "method": "Purpose: This research case study aims to interpret the theology of divine immanence presented in the seventh chapter of the Bhagavad Gita, known as Jnana-Vijnana Yoga.",
+    "data_or_sample": "Methodology: This exploratory research case study synthesizes data from a range of credible sources, such as academic databases like Google Scholar, verified websites, and AI-driven GPT analytical tools.",
+    "main_findings": [
+      "Type of Paper: Qualitative Exploratory Research Analysis."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: The Theology of Immanence in the Seventh Chapter of Bhagavad Gita: A Framework for Global Well-being and Ethical Conduct through Jnana-Vijnana Yoga",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Purpose: This research case study aims to interpret the theology of divine immanence presented in the seventh chapter of the Bhagavad Gita, known as Jnana-Vijnana Yoga.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.64818/pijpl.3107.4634.0022:abstract"
+      },
+      {
+        "field": "method",
+        "text": "Purpose: This research case study aims to interpret the theology of divine immanence presented in the seventh chapter of the Bhagavad Gita, known as Jnana-Vijnana Yoga.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.64818/pijpl.3107.4634.0022:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Methodology: This exploratory research case study synthesizes data from a range of credible sources, such as academic databases like Google Scholar, verified websites, and AI-driven GPT analytical tools.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.64818/pijpl.3107.4634.0022:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Type of Paper: Qualitative Exploratory Research Analysis.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.64818/pijpl.3107.4634.0022:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The Theology of Immanence in the Seventh Chapter of Bhagavad Gita: A Framework for Global Well-being and Ethical Conduct through Jnana-Vijnana Yoga",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.techsoc.2022.101953",
+    "title": "A new perspective of innovation toward a non-contact society - Amazon's initiative in pioneering growing seamless switching",
+    "research_question": "This paper aims to reveal a theoretical and empirical demonstration of this dynamism, which gives rise to insights for pioneering a new frontier beyond current business models toward a non-contact society after the COVID-19 pandemic ends.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "An empirical analysis using a techno-economic approach focusing on Amazon's endeavor to develop a series of advanced digital fashions (ADFs) and online-based luxury brands (neo-luxury) before and during the COVID-19 pandemic was conducted.",
+      "This infrastructure incorporates a generative function and develops a cloud-based fashion platform by integrating all stakeholders in one place."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: A new perspective of innovation toward a non-contact society - Amazon's initiative in pioneering growing seamless switching",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This paper aims to reveal a theoretical and empirical demonstration of this dynamism, which gives rise to insights for pioneering a new frontier beyond current business models toward a non-contact society after the COVID-19 pandemic ends.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.techsoc.2022.101953:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "An empirical analysis using a techno-economic approach focusing on Amazon's endeavor to develop a series of advanced digital fashions (ADFs) and online-based luxury brands (neo-luxury) before and during the COVID-19 pandemic was conducted.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.techsoc.2022.101953:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "This infrastructure incorporates a generative function and develops a cloud-based fashion platform by integrating all stakeholders in one place.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.techsoc.2022.101953:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A new perspective of innovation toward a non-contact society - Amazon's initiative in pioneering growing seamless switching",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  }
+]

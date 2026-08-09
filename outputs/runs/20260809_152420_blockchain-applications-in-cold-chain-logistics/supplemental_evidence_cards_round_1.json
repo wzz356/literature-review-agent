@@ -1,0 +1,1824 @@
+[
+  {
+    "paper_id": "10.3390/en14071885",
+    "title": "Digitization, Digital Twins, Blockchain, and Industry 4.0 as Elements of Management Process in Enterprises in the Energy Sector",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "The relationships between innovative strategies, including, inter alia, digitization, and Industry 4.0 solutions, in the development of companies and the achieved results concerning sustainable development and environmental impact.",
+      "Reducing energy consumption in industry and at the same time increasing energy efficiency for which the European Union is fighting in the clean air package for all Europeans have a positive impact on environmental protection, sustainable development, and the implementation of the decarbonization program."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Digitization, Digital Twins, Blockchain, and Industry 4.0 as Elements of Management Process in Enterprises in the Energy Sector",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "main_finding",
+        "text": "The relationships between innovative strategies, including, inter alia, digitization, and Industry 4.0 solutions, in the development of companies and the achieved results concerning sustainable development and environmental impact.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/en14071885:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Reducing energy consumption in industry and at the same time increasing energy efficiency for which the European Union is fighting in the clean air package for all Europeans have a positive impact on environmental protection, sustainable development, and the implementation of the decarbonization program.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/en14071885:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Digitization, Digital Twins, Blockchain, and Industry 4.0 as Elements of Management Process in Enterprises in the Energy Sector",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1080/00207543.2024.2309309",
+    "title": "Generative artificial intelligence in supply chain and operations management: a capability-based framework for analysis and implementation",
+    "research_question": "This research examines the transformative potential of artificial intelligence (AI) in general and Generative AI (GAI) in particular in supply chain and operations management (SCOM).Through the lens of the resource-based view and based on key AI capabilities such as learning, perception, prediction, interaction, adaptation, and reasoning, we explore how AI and GAI can impact 13 distinct SCOM decision-making areas.These areas include but are not limited to demand forecasting, inventory management, supply chain design, and risk management.With its outcomes, this study provides a comprehensive understanding of AI and GAI's functionality and applications in the SCOM context, offering a practical framework for both practitioners and researchers.The proposed framework systematically identifies where and how AI and GAI can be applied in SCOM, focussing on decision-making enhancement, process optimisation, investment prioritisation, and skills development.Managers can use it as a guidance to evaluate their operational processes and identify areas where AI and GAI can deliver improved efficiency, accuracy, resilience, and overall effectiveness.The research underscores that AI and GAI, with their multifaceted capabilities and applications, open a revolutionary potential and substantial implications for future SCOM practices, innovations, and research.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "This research examines the transformative potential of artificial intelligence (AI) in general and Generative AI (GAI) in particular in supply chain and operations management (SCOM).Through the lens of the resource-based view and based on key AI capabilities such as learning, perception, prediction, interaction, adaptation, and reasoning, we explore how AI and GAI can impact 13 distinct SCOM decision-making areas.These areas include but are not limited to demand forecasting, inventory management, supply chain design, and risk management.With its outcomes, this study provides a comprehensive understanding of AI and GAI's functionality and applications in the SCOM context, offering a practical framework for both practitioners and researchers.The proposed framework systematically identifies where and how AI and GAI can be applied in SCOM, focussing on decision-making enhancement, process optimisation, investment prioritisation, and skills development.Managers can use it as a guidance to evaluate their operational processes and identify areas where AI and GAI can deliver improved efficiency, accuracy, resilience, and overall effectiveness.The research underscores that AI and GAI, with their multifaceted capabilities and applications, open a revolutionary potential and substantial implications for future SCOM practices, innovations, and research."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Generative artificial intelligence in supply chain and operations management: a capability-based framework for analysis and implementation",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This research examines the transformative potential of artificial intelligence (AI) in general and Generative AI (GAI) in particular in supply chain and operations management (SCOM).Through the lens of the resource-based view and based on key AI capabilities such as learning, perception, prediction, interaction, adaptation, and reasoning, we explore how AI and GAI can impact 13 distinct SCOM decision-making areas.These areas include but are not limited to demand forecasting, inventory management, supply chain design, and risk management.With its outcomes, this study provides a comprehensive understanding of AI and GAI's functionality and applications in the SCOM context, offering a practical framework for both practitioners and researchers.The proposed framework systematically identifies where and how AI and GAI can be applied in SCOM, focussing on decision-making enhancement, process optimisation, investment prioritisation, and skills development.Managers can use it as a guidance to evaluate their operational processes and identify areas where AI and GAI can deliver improved efficiency, accuracy, resilience, and overall effectiveness.The research underscores that AI and GAI, with their multifaceted capabilities and applications, open a revolutionary potential and substantial implications for future SCOM practices, innovations, and research.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/00207543.2024.2309309:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "This research examines the transformative potential of artificial intelligence (AI) in general and Generative AI (GAI) in particular in supply chain and operations management (SCOM).Through the lens of the resource-based view and based on key AI capabilities such as learning, perception, prediction, interaction, adaptation, and reasoning, we explore how AI and GAI can impact 13 distinct SCOM decision-making areas.These areas include but are not limited to demand forecasting, inventory management, supply chain design, and risk management.With its outcomes, this study provides a comprehensive understanding of AI and GAI's functionality and applications in the SCOM context, offering a practical framework for both practitioners and researchers.The proposed framework systematically identifies where and how AI and GAI can be applied in SCOM, focussing on decision-making enhancement, process optimisation, investment prioritisation, and skills development.Managers can use it as a guidance to evaluate their operational processes and identify areas where AI and GAI can deliver improved efficiency, accuracy, resilience, and overall effectiveness.The research underscores that AI and GAI, with their multifaceted capabilities and applications, open a revolutionary potential and substantial implications for future SCOM practices, innovations, and research.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/00207543.2024.2309309:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Generative artificial intelligence in supply chain and operations management: a capability-based framework for analysis and implementation",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/logistics5010002",
+    "title": "Food Logistics 4.0: Opportunities and Challenges",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "It focuses primarily on food logistics, including resource planning, warehouse management, transportation management, predictive maintenance, and data security.",
+    "main_findings": [
+      "It states that real-time information and the interconnectivity of things, supplemented with novel technologies will revolutionise and improve the way food logistics is carried out."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Food Logistics 4.0: Opportunities and Challenges",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "It focuses primarily on food logistics, including resource planning, warehouse management, transportation management, predictive maintenance, and data security.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/logistics5010002:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "It states that real-time information and the interconnectivity of things, supplemented with novel technologies will revolutionise and improve the way food logistics is carried out.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/logistics5010002:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Food Logistics 4.0: Opportunities and Challenges",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/su16219145",
+    "title": "Artificial Intelligence in Logistics Optimization with Sustainable Criteria: A Review",
+    "research_question": null,
+    "method": "The discussion covers several techniques, including generative models, machine learning methods, metaheuristic algorithms, and their synergistic combinations with traditional optimization and simulation methods.",
+    "data_or_sample": "Furthermore, the paper explores emerging trends in AI-driven logistics optimization, such as the integration of real-time data analytics, blockchain technology, and autonomous systems, which hold immense potential for enhancing efficiency and sustainability.",
+    "main_findings": [
+      "Finally, the paper outlines future research directions, emphasizing the need for further exploration of hybrid AI approaches, robust optimization frameworks, and scalable solutions that accommodate dynamic and uncertain logistics environments."
+    ],
+    "limitations": [
+      "Finally, the paper outlines future research directions, emphasizing the need for further exploration of hybrid AI approaches, robust optimization frameworks, and scalable solutions that accommodate dynamic and uncertain logistics environments."
+    ],
+    "topic_relation": "Title scope: Artificial Intelligence in Logistics Optimization with Sustainable Criteria: A Review",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "The discussion covers several techniques, including generative models, machine learning methods, metaheuristic algorithms, and their synergistic combinations with traditional optimization and simulation methods.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su16219145:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Furthermore, the paper explores emerging trends in AI-driven logistics optimization, such as the integration of real-time data analytics, blockchain technology, and autonomous systems, which hold immense potential for enhancing efficiency and sustainability.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su16219145:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Finally, the paper outlines future research directions, emphasizing the need for further exploration of hybrid AI approaches, robust optimization frameworks, and scalable solutions that accommodate dynamic and uncertain logistics environments.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su16219145:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "Finally, the paper outlines future research directions, emphasizing the need for further exploration of hybrid AI approaches, robust optimization frameworks, and scalable solutions that accommodate dynamic and uncertain logistics environments.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su16219145:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Artificial Intelligence in Logistics Optimization with Sustainable Criteria: A Review",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/joitmc7010054",
+    "title": "Supply Chain Management Open Innovation: Virtual Integration in the Network Logistics System",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "The logistics potential allows additional income by reducing the total costs of participants in the network, thus increasing the competitiveness of companies; this can be implemented based on new models of interaction in the current digital environment through, firstly, system integration.",
+    "main_findings": [
+      "Modern businesses need to build integrated supply chains, which require well-developed infrastructure and easily available complementary services, relying on logistics as a networking technology."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Supply Chain Management Open Innovation: Virtual Integration in the Network Logistics System",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "The logistics potential allows additional income by reducing the total costs of participants in the network, thus increasing the competitiveness of companies; this can be implemented based on new models of interaction in the current digital environment through, firstly, system integration.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/joitmc7010054:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Modern businesses need to build integrated supply chains, which require well-developed infrastructure and easily available complementary services, relying on logistics as a networking technology.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/joitmc7010054:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Supply Chain Management Open Innovation: Virtual Integration in the Network Logistics System",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s42979-022-01148-3",
+    "title": "A Blockchain-Based System for Agri-Food Supply Chain Traceability Management",
+    "research_question": "Blockchain technology represents a particular class of dis- tributed systems and as such was born with the aim of over- coming some of the problems related to centralized systems ([13, 14]).",
+    "method": "Indeed, this class imple- ments methods that, except for the init() method, represent the smart contract operations that have been illustrated pre- viously in Sect.",
+    "data_or_sample": "Using a database node as local storage for a peer node is not necessary, but it allows for greater availability and for more complex queries on ledger data.",
+    "main_findings": [
+      "SN Computer Science (2022) 3: 279 279 Page 20 of 21 SN Computer Science Conclusions A complete model of a blockchain-based agri-food supply chain traceability system has been proposed in this work, also showing a prototype implementation.",
+      "The proposed system allows to automate supply chain management operations with the use of the smart con- tract primitive and maintain traceability information in a transparent, secure and immutable way.",
+      "Food safety regula- tory systems in europe and china: A study of how co-regulation can improve regulatory effectiveness."
+    ],
+    "limitations": [
+      "Food supply chain management: systems, implementations, and future research."
+    ],
+    "topic_relation": "Title scope: A Blockchain-Based System for Agri-Food Supply Chain Traceability Management",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Blockchain technology represents a particular class of dis- tributed systems and as such was born with the aim of over- coming some of the problems related to centralized systems ([13, 14]).",
+        "section": "unknown",
+        "page_start": 2,
+        "page_end": 2,
+        "chunk_id": "10.1007/s42979-022-01148-3:p2:c8"
+      },
+      {
+        "field": "method",
+        "text": "Indeed, this class imple- ments methods that, except for the init() method, represent the smart contract operations that have been illustrated pre- viously in Sect.",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.1007/s42979-022-01148-3:p12:c29"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Using a database node as local storage for a peer node is not necessary, but it allows for greater availability and for more complex queries on ledger data.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s42979-022-01148-3:p10:c26"
+      },
+      {
+        "field": "main_finding",
+        "text": "SN Computer Science (2022) 3: 279 279 Page 20 of 21 SN Computer Science Conclusions A complete model of a blockchain-based agri-food supply chain traceability system has been proposed in this work, also showing a prototype implementation.",
+        "section": "conclusion",
+        "page_start": 20,
+        "page_end": 20,
+        "chunk_id": "10.1007/s42979-022-01148-3:p20:c43"
+      },
+      {
+        "field": "main_finding",
+        "text": "The proposed system allows to automate supply chain management operations with the use of the smart con- tract primitive and maintain traceability information in a transparent, secure and immutable way.",
+        "section": "conclusion",
+        "page_start": 20,
+        "page_end": 20,
+        "chunk_id": "10.1007/s42979-022-01148-3:p20:c43"
+      },
+      {
+        "field": "main_finding",
+        "text": "Food safety regula- tory systems in europe and china: A study of how co-regulation can improve regulatory effectiveness.",
+        "section": "conclusion",
+        "page_start": 20,
+        "page_end": 20,
+        "chunk_id": "10.1007/s42979-022-01148-3:p20:c45"
+      },
+      {
+        "field": "limitation",
+        "text": "Food supply chain management: systems, implementations, and future research.",
+        "section": "conclusion",
+        "page_start": 21,
+        "page_end": 21,
+        "chunk_id": "10.1007/s42979-022-01148-3:p21:c46"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A Blockchain-Based System for Agri-Food Supply Chain Traceability Management",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1021/acs.jafc.4c01934",
+    "title": "Digital Twins in Agriculture: Orchestration and Applications",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "Challenges and limitations are disclosed regarding the complexity of managing such an amount of data and a multitude of (often) simultaneous operations and supports.",
+    "main_findings": [
+      "Challenges and limitations are disclosed regarding the complexity of managing such an amount of data and a multitude of (often) simultaneous operations and supports."
+    ],
+    "limitations": [
+      "The review is organized for each step of agricultural lifecycle, edaphic, phytotechnologic, postharvest, and farm infrastructure, with supporting case studies demonstrating direct benefits for agriculture production and supply chain considering both benefits and limitations of such an approach."
+    ],
+    "topic_relation": "Title scope: Digital Twins in Agriculture: Orchestration and Applications",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "Challenges and limitations are disclosed regarding the complexity of managing such an amount of data and a multitude of (often) simultaneous operations and supports.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1021/acs.jafc.4c01934:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Challenges and limitations are disclosed regarding the complexity of managing such an amount of data and a multitude of (often) simultaneous operations and supports.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1021/acs.jafc.4c01934:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "The review is organized for each step of agricultural lifecycle, edaphic, phytotechnologic, postharvest, and farm infrastructure, with supporting case studies demonstrating direct benefits for agriculture production and supply chain considering both benefits and limitations of such an approach.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1021/acs.jafc.4c01934:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Digital Twins in Agriculture: Orchestration and Applications",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.31585/jbba-1-1-(10)2018",
+    "title": "Food Traceability on Blockchain: Walmart’s Pork and Mango Pilots with IBM",
+    "research_question": "According to McDermott (2017), “Blockchain is not solving a technical problem, it is solving a social problem.” With prevention, preparedness, and proof, Walmart’s blockchain pilot serves a larger purpose and has a positive effect on the Walmart brand.",
+    "method": "In 2011, China witnessed a massive pork mislabeling Case Study Keywords: Food safety,",
+    "data_or_sample": "Author’s contribution: RK1 is the primary author responsible for data collection and writing the manuscript.",
+    "main_findings": [
+      "Walmart’s blockchain pilots for food provenance Walmart worked with IBM to develop and implement its food provenance pilots using blockchain technology (Tiwari, 2016).",
+      "This foundational trust has a flywheel effect.",
+      "The center studies food-borne contaminants and develops risk assessment models that other corporations and organizations will be able to use (Bloomberg, 2016)."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Food Traceability on Blockchain: Walmart’s Pork and Mango Pilots with IBM",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "According to McDermott (2017), “Blockchain is not solving a technical problem, it is solving a social problem.” With prevention, preparedness, and proof, Walmart’s blockchain pilot serves a larger purpose and has a positive effect on the Walmart brand.",
+        "section": "unknown",
+        "page_start": 4,
+        "page_end": 4,
+        "chunk_id": "10.31585/jbba-1-1-(10)2018:p4:c11"
+      },
+      {
+        "field": "method",
+        "text": "In 2011, China witnessed a massive pork mislabeling Case Study Keywords: Food safety,",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.31585/jbba-1-1-(10)2018:p1:c1"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Author’s contribution: RK1 is the primary author responsible for data collection and writing the manuscript.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.31585/jbba-1-1-(10)2018:p1:c1"
+      },
+      {
+        "field": "main_finding",
+        "text": "Walmart’s blockchain pilots for food provenance Walmart worked with IBM to develop and implement its food provenance pilots using blockchain technology (Tiwari, 2016).",
+        "section": "unknown",
+        "page_start": 2,
+        "page_end": 2,
+        "chunk_id": "10.31585/jbba-1-1-(10)2018:p2:c4"
+      },
+      {
+        "field": "main_finding",
+        "text": "This foundational trust has a flywheel effect.",
+        "section": "unknown",
+        "page_start": 2,
+        "page_end": 2,
+        "chunk_id": "10.31585/jbba-1-1-(10)2018:p2:c5"
+      },
+      {
+        "field": "main_finding",
+        "text": "The center studies food-borne contaminants and develops risk assessment models that other corporations and organizations will be able to use (Bloomberg, 2016).",
+        "section": "unknown",
+        "page_start": 2,
+        "page_end": 2,
+        "chunk_id": "10.31585/jbba-1-1-(10)2018:p2:c6"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Food Traceability on Blockchain: Walmart’s Pork and Mango Pilots with IBM",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s10479-022-04868-0",
+    "title": "Blockchain as the “trust-building machine” for supply chain management",
+    "research_question": "This paper aims to investigate the impact of blockchain application on trust levels in supply chains.",
+    "method": "For instance, Di Vaio and Varriale (2020) performed a single case study of blockchain applications in the aviation industry and found that blockchain-enabled information sharing did encourage trust and cooperation between airlines, airport operators, ground handlers, and air trafﬁc controllers.",
+    "data_or_sample": "The enhanced trust stems from three main sources of the blockchain’s reinforced capacity, namely the superiority of information security (e.g., Kayikci et al., 2020; Treiblmaier & Sillaber, 2021), faster data transmission speed (e.g., Palas & Bunduchi, 2020; Tseng & Shang, 2021), self-executing governance, and monitoring (e.g., Qian & Papadonikolaki, 2020; Velmovitsky et al., 2021).",
+    "main_findings": [
+      "The blockchain-entrusted model was then developed in the three variations to converge the contradicting views of blockchain application to trust in supply chains as well as present a case for swift trust formation mecha- nisms between unknown partners within supply chains.",
+      "These two views propose rather contradicting ideas on blockchain implications for trust in supply chains and the actors who assume the roles of trustor and trustee.",
+      "This dimension clariﬁed how utilizing advanced technologies such as blockchain in supply chain settings fur- ther enhanced trust between two supply chain partners even though those technologies had a minimal effect on traditional trust between partners, characterized by bonds and attachments (Wong et al., 2008)."
+    ],
+    "limitations": [
+      "The outcome of this literature synthesis and the proposed blockchain-entrusted models helped identify several gaps in the extant literature and lay foundations for future research implications as follows."
+    ],
+    "topic_relation": "Title scope: Blockchain as the “trust-building machine” for supply chain management",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This paper aims to investigate the impact of blockchain application on trust levels in supply chains.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10479-022-04868-0:metadata_abstract"
+      },
+      {
+        "field": "method",
+        "text": "For instance, Di Vaio and Varriale (2020) performed a single case study of blockchain applications in the aviation industry and found that blockchain-enabled information sharing did encourage trust and cooperation between airlines, airport operators, ground handlers, and air trafﬁc controllers.",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.1007/s10479-022-04868-0:p12:c23"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "The enhanced trust stems from three main sources of the blockchain’s reinforced capacity, namely the superiority of information security (e.g., Kayikci et al., 2020; Treiblmaier & Sillaber, 2021), faster data transmission speed (e.g., Palas & Bunduchi, 2020; Tseng & Shang, 2021), self-executing governance, and monitoring (e.g., Qian & Papadonikolaki, 2020; Velmovitsky et al., 2021).",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s10479-022-04868-0:p10:c18"
+      },
+      {
+        "field": "main_finding",
+        "text": "The blockchain-entrusted model was then developed in the three variations to converge the contradicting views of blockchain application to trust in supply chains as well as present a case for swift trust formation mecha- nisms between unknown partners within supply chains.",
+        "section": "discussion",
+        "page_start": 30,
+        "page_end": 30,
+        "chunk_id": "10.1007/s10479-022-04868-0:p30:c53"
+      },
+      {
+        "field": "main_finding",
+        "text": "These two views propose rather contradicting ideas on blockchain implications for trust in supply chains and the actors who assume the roles of trustor and trustee.",
+        "section": "discussion",
+        "page_start": 30,
+        "page_end": 30,
+        "chunk_id": "10.1007/s10479-022-04868-0:p30:c53"
+      },
+      {
+        "field": "main_finding",
+        "text": "This dimension clariﬁed how utilizing advanced technologies such as blockchain in supply chain settings fur- ther enhanced trust between two supply chain partners even though those technologies had a minimal effect on traditional trust between partners, characterized by bonds and attachments (Wong et al., 2008).",
+        "section": "discussion",
+        "page_start": 30,
+        "page_end": 30,
+        "chunk_id": "10.1007/s10479-022-04868-0:p30:c54"
+      },
+      {
+        "field": "limitation",
+        "text": "The outcome of this literature synthesis and the proposed blockchain-entrusted models helped identify several gaps in the extant literature and lay foundations for future research implications as follows.",
+        "section": "discussion",
+        "page_start": 32,
+        "page_end": 32,
+        "chunk_id": "10.1007/s10479-022-04868-0:p32:c58"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Blockchain as the “trust-building machine” for supply chain management",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s40171-021-00281-x",
+    "title": "The Effect of Traceability System and Managerial Initiative on Indonesian Food Cold Chain Performance: A Covid-19 Pandemic Perspective",
+    "research_question": "The cross-loading test aims to determine the value of each cluster.",
+    "method": "This study is formed by the manifest variable (indicator) reﬂective model and the framework illustrated in Fig.",
+    "data_or_sample": "The sample data’s tendency is seen from the mean value of each indicator and variable.",
+    "main_findings": [
+      "The outer model is a measurement of the relationship between variables and manifest vari- ables in terms of validity and reliability; in other words, the outer model’s suitability evaluates the measurement model, whereas the inner model is more about regression to assess the effect of one variable on other variables (construct) or it is known as the structural model evaluation (Hair et al., 2010; Tenenhaus et al., 2005).",
+      "However, the deletion of these items will impact other values.",
+      "this study’s cross-loading test results show in Table 8, all indicator items in each variable are valid because all values in the gray box are higher than the other values in a row."
+    ],
+    "limitations": [
+      "Conclusion and Limitations Conclusion This study discusses how food cold-chain performance can be improved during the current Covid-19 pandemic worldwide."
+    ],
+    "topic_relation": "Title scope: The Effect of Traceability System and Managerial Initiative on Indonesian Food Cold Chain Performance: A Covid-19 Pandemic Perspective",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The cross-loading test aims to determine the value of each cluster.",
+        "section": "unknown",
+        "page_start": 13,
+        "page_end": 13,
+        "chunk_id": "10.1007/s40171-021-00281-x:p13:c28"
+      },
+      {
+        "field": "method",
+        "text": "This study is formed by the manifest variable (indicator) reﬂective model and the framework illustrated in Fig.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1007/s40171-021-00281-x:p11:c24"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "The sample data’s tendency is seen from the mean value of each indicator and variable.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s40171-021-00281-x:p10:c23"
+      },
+      {
+        "field": "main_finding",
+        "text": "The outer model is a measurement of the relationship between variables and manifest vari- ables in terms of validity and reliability; in other words, the outer model’s suitability evaluates the measurement model, whereas the inner model is more about regression to assess the effect of one variable on other variables (construct) or it is known as the structural model evaluation (Hair et al., 2010; Tenenhaus et al., 2005).",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1007/s40171-021-00281-x:p11:c24"
+      },
+      {
+        "field": "main_finding",
+        "text": "However, the deletion of these items will impact other values.",
+        "section": "unknown",
+        "page_start": 13,
+        "page_end": 13,
+        "chunk_id": "10.1007/s40171-021-00281-x:p13:c28"
+      },
+      {
+        "field": "main_finding",
+        "text": "this study’s cross-loading test results show in Table 8, all indicator items in each variable are valid because all values in the gray box are higher than the other values in a row.",
+        "section": "unknown",
+        "page_start": 13,
+        "page_end": 13,
+        "chunk_id": "10.1007/s40171-021-00281-x:p13:c29"
+      },
+      {
+        "field": "limitation",
+        "text": "Conclusion and Limitations Conclusion This study discusses how food cold-chain performance can be improved during the current Covid-19 pandemic worldwide.",
+        "section": "unknown",
+        "page_start": 22,
+        "page_end": 22,
+        "chunk_id": "10.1007/s40171-021-00281-x:p22:c49"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The Effect of Traceability System and Managerial Initiative on Indonesian Food Cold Chain Performance: A Covid-19 Pandemic Perspective",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/s20030828",
+    "title": "5G support for Industrial IoT Applications— Challenges, Solutions, and Research gaps",
+    "research_question": "The aim of this paper is to identify current research challenges and solutions in relation to 5G-enabled Industrial IoT, based on the initial requirements and promises of both domains.",
+    "method": "The methodology of the paper follows the steps of surveying state-of-the art, comparing results to identify further challenges, and drawing conclusions as lessons learned for each research domain.",
+    "data_or_sample": null,
+    "main_findings": [
+      "Beside surveying the current challenges and solutions, the paper aims to provide meaningful comparisons for each of these areas (in relation to 5G-enabled IIoT) to draw conclusions on current research gaps."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: 5G support for Industrial IoT Applications— Challenges, Solutions, and Research gaps",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The aim of this paper is to identify current research challenges and solutions in relation to 5G-enabled Industrial IoT, based on the initial requirements and promises of both domains.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/s20030828:abstract"
+      },
+      {
+        "field": "method",
+        "text": "The methodology of the paper follows the steps of surveying state-of-the art, comparing results to identify further challenges, and drawing conclusions as lessons learned for each research domain.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/s20030828:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Beside surveying the current challenges and solutions, the paper aims to provide meaningful comparisons for each of these areas (in relation to 5G-enabled IIoT) to draw conclusions on current research gaps.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/s20030828:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "5G support for Industrial IoT Applications— Challenges, Solutions, and Research gaps",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s10479-022-04906-x",
+    "title": "A two-stage decision-support approach for improving sustainable last-mile cold chain logistics operations of COVID-19 vaccines",
+    "research_question": "To ensure the global access and equitable allocation of COVID-19 vaccines, the WHO in cooperation with several large manufacturers and many countries launches the COVAX program, which aims particularly at helping the vulnerable and low-income countries to get COVID-19 vaccines.",
+    "method": "84 Annals of Operations Research (2023) 328:75–105 Table 1 Comparison between mathematical optimization and advanced simulation Mathematical optimization Advanced computer-based simulation Method Prescriptive analytics Descriptive analytics Problem-focused Problem-solving with a large number of alternatives Comprehensive performance analysis of limited scenarios Uncertainty Parametric randomness Parametric randomness, dynamic changes in system conﬁguration and policies, and operational uncertainty Modeling A highly abstract and simpliﬁed system with many assumptions A realistic system representation with minimum assumptions Data aggregation High level Low level Analysis Static Dynamic Outputs Statistically optimum Practical analytical result Fig.",
+    "data_or_sample": "84 Annals of Operations Research (2023) 328:75–105 Table 1 Comparison between mathematical optimization and advanced simulation Mathematical optimization Advanced computer-based simulation Method Prescriptive analytics Descriptive analytics Problem-focused Problem-solving with a large number of alternatives Comprehensive performance analysis of limited scenarios Uncertainty Parametric randomness Parametric randomness, dynamic changes in system conﬁguration and policies, and operational uncertainty Modeling A highly abstract and simpliﬁed system with many assumptions A realistic system representation with minimum assumptions Data aggregation High level Low level Analysis Static Dynamic Outputs Statistically optimum Practical analytical result Fig.",
+    "main_findings": [
+      "A comprehensive simulation model combining both discrete event simulation and Monte Carlo simulation is then developed in the second stage to holistically measure and evaluate the sustainability indicators, i.e., service level, lead time, transportation cost, and CO2 emissions.",
+      "The effective- ness and applicability of the proposed method are shown through a real-world case study in Inland County, Norway, and ﬁve implications are generalized to show a better understanding of sustainable last-mile vaccine cold chain logistics planning and operations.",
+      "The contributions of this research can be summarized as follows: • Combining both optimization models and advanced simulation methods, a new two-stage decision-support approach is developed to improve the planning of sustainable last-mile vaccine cold chain logistics operations."
+    ],
+    "limitations": [
+      "Nevertheless, the current research has several limitations: • Only four sustainable performance indicators are considered in this research, but more measurement indicators, e.g., resilience (Goodarzian et al., 2021a), reliability (Tirkolaee et al., 2020b), etc., may be needed in the decision-support system to obtain a holistic analysis of the COVID-19 vaccine logistics system."
+    ],
+    "topic_relation": "Title scope: A two-stage decision-support approach for improving sustainable last-mile cold chain logistics operations of COVID-19 vaccines",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "To ensure the global access and equitable allocation of COVID-19 vaccines, the WHO in cooperation with several large manufacturers and many countries launches the COVAX program, which aims particularly at helping the vulnerable and low-income countries to get COVID-19 vaccines.",
+        "section": "unknown",
+        "page_start": 2,
+        "page_end": 2,
+        "chunk_id": "10.1007/s10479-022-04906-x:p2:c3"
+      },
+      {
+        "field": "method",
+        "text": "84 Annals of Operations Research (2023) 328:75–105 Table 1 Comparison between mathematical optimization and advanced simulation Mathematical optimization Advanced computer-based simulation Method Prescriptive analytics Descriptive analytics Problem-focused Problem-solving with a large number of alternatives Comprehensive performance analysis of limited scenarios Uncertainty Parametric randomness Parametric randomness, dynamic changes in system conﬁguration and policies, and operational uncertainty Modeling A highly abstract and simpliﬁed system with many assumptions A realistic system representation with minimum assumptions Data aggregation High level Low level Analysis Static Dynamic Outputs Statistically optimum Practical analytical result Fig.",
+        "section": "method",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s10479-022-04906-x:p10:c18"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "84 Annals of Operations Research (2023) 328:75–105 Table 1 Comparison between mathematical optimization and advanced simulation Mathematical optimization Advanced computer-based simulation Method Prescriptive analytics Descriptive analytics Problem-focused Problem-solving with a large number of alternatives Comprehensive performance analysis of limited scenarios Uncertainty Parametric randomness Parametric randomness, dynamic changes in system conﬁguration and policies, and operational uncertainty Modeling A highly abstract and simpliﬁed system with many assumptions A realistic system representation with minimum assumptions Data aggregation High level Low level Analysis Static Dynamic Outputs Statistically optimum Practical analytical result Fig.",
+        "section": "method",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s10479-022-04906-x:p10:c18"
+      },
+      {
+        "field": "main_finding",
+        "text": "A comprehensive simulation model combining both discrete event simulation and Monte Carlo simulation is then developed in the second stage to holistically measure and evaluate the sustainability indicators, i.e., service level, lead time, transportation cost, and CO2 emissions.",
+        "section": "conclusion",
+        "page_start": 26,
+        "page_end": 26,
+        "chunk_id": "10.1007/s10479-022-04906-x:p26:c43"
+      },
+      {
+        "field": "main_finding",
+        "text": "The effective- ness and applicability of the proposed method are shown through a real-world case study in Inland County, Norway, and ﬁve implications are generalized to show a better understanding of sustainable last-mile vaccine cold chain logistics planning and operations.",
+        "section": "conclusion",
+        "page_start": 26,
+        "page_end": 26,
+        "chunk_id": "10.1007/s10479-022-04906-x:p26:c43"
+      },
+      {
+        "field": "main_finding",
+        "text": "The contributions of this research can be summarized as follows: • Combining both optimization models and advanced simulation methods, a new two-stage decision-support approach is developed to improve the planning of sustainable last-mile vaccine cold chain logistics operations.",
+        "section": "conclusion",
+        "page_start": 26,
+        "page_end": 26,
+        "chunk_id": "10.1007/s10479-022-04906-x:p26:c43"
+      },
+      {
+        "field": "limitation",
+        "text": "Nevertheless, the current research has several limitations: • Only four sustainable performance indicators are considered in this research, but more measurement indicators, e.g., resilience (Goodarzian et al., 2021a), reliability (Tirkolaee et al., 2020b), etc., may be needed in the decision-support system to obtain a holistic analysis of the COVID-19 vaccine logistics system.",
+        "section": "conclusion",
+        "page_start": 26,
+        "page_end": 26,
+        "chunk_id": "10.1007/s10479-022-04906-x:p26:c44"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A two-stage decision-support approach for improving sustainable last-mile cold chain logistics operations of COVID-19 vaccines",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.jobe.2021.103299",
+    "title": "Artificial intelligence in the construction industry: A review of present status, opportunities and future challenges",
+    "research_question": "This study aims to unravel AI applications, examine AI techniques being used and identify opportunites and challenges for AI applications in the construction industry.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "The subfields of AI such as machine learning, knowledge-based systems, computer vision, robotics and optimisation have successfully been applied in other industries to achieve increased profitability, efficiency, safety and security."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Artificial intelligence in the construction industry: A review of present status, opportunities and future challenges",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This study aims to unravel AI applications, examine AI techniques being used and identify opportunites and challenges for AI applications in the construction industry.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.jobe.2021.103299:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The subfields of AI such as machine learning, knowledge-based systems, computer vision, robotics and optimisation have successfully been applied in other industries to achieve increased profitability, efficiency, safety and security.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.jobe.2021.103299:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Artificial intelligence in the construction industry: A review of present status, opportunities and future challenges",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s10796-021-10228-3",
+    "title": "Disruptive Technologies for Achieving Supply Chain Resilience in COVID-19 Era: An Implementation Case Study of Satellite Imagery and Blockchain Technologies in Fish Supply Chain",
+    "research_question": "The objective of our paper was not to verify all the properties of the blockchain technology and how at the back end it is implemented.",
+    "method": "The moment the consumer is able to verify the per- ishability dimension of the produce, prices will tend to move towards the fair price model since consumers are able to determine the right quality and hence pric- ing will move towards an equilibrium point agreeable to both the buyer and the seller.",
+    "data_or_sample": "Our study has important implications to both developing markets and food supply chain practitioners as this paper tackles issues such as perishability, demand-supply mismatch, unfair prices, and quality related data transparency in the entire value chain.",
+    "main_findings": [
+      "Through a positive deviance approach, we show how firms can help unorganized supply chains with economically disadvantaged suppliers by carefully redesigning the supply chain through the integration of satellite imagery and blockchain technology.",
+      "With COVID-19 in the backdrop, we highlight how such technologies significantly improves the supply chain resilience and at the same time contributes to the income generating opportunities of poor fisherfolks in developing nations.",
+      "Numer8 has developed a food supply chain system using Blockchain framework and data science."
+    ],
+    "limitations": [
+      "7.4 \u0007Limitations and Future Scope Our paper has limitations and opens up areas for"
+    ],
+    "topic_relation": "Title scope: Disruptive Technologies for Achieving Supply Chain Resilience in COVID-19 Era: An Implementation Case Study of Satellite Imagery and Blockchain Technologies in Fish Supply Chain",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The objective of our paper was not to verify all the properties of the blockchain technology and how at the back end it is implemented.",
+        "section": "unknown",
+        "page_start": 14,
+        "page_end": 14,
+        "chunk_id": "10.1007/s10796-021-10228-3:p14:c44"
+      },
+      {
+        "field": "method",
+        "text": "The moment the consumer is able to verify the per- ishability dimension of the produce, prices will tend to move towards the fair price model since consumers are able to determine the right quality and hence pric- ing will move towards an equilibrium point agreeable to both the buyer and the seller.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1007/s10796-021-10228-3:p11:c36"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Our study has important implications to both developing markets and food supply chain practitioners as this paper tackles issues such as perishability, demand-supply mismatch, unfair prices, and quality related data transparency in the entire value chain.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10796-021-10228-3:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Through a positive deviance approach, we show how firms can help unorganized supply chains with economically disadvantaged suppliers by carefully redesigning the supply chain through the integration of satellite imagery and blockchain technology.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10796-021-10228-3:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "With COVID-19 in the backdrop, we highlight how such technologies significantly improves the supply chain resilience and at the same time contributes to the income generating opportunities of poor fisherfolks in developing nations.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10796-021-10228-3:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Numer8 has developed a food supply chain system using Blockchain framework and data science.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s10796-021-10228-3:p10:c34"
+      },
+      {
+        "field": "limitation",
+        "text": "7.4 \u0007Limitations and Future Scope Our paper has limitations and opens up areas for",
+        "section": "unknown",
+        "page_start": 14,
+        "page_end": 14,
+        "chunk_id": "10.1007/s10796-021-10228-3:p14:c43"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Disruptive Technologies for Achieving Supply Chain Resilience in COVID-19 Era: An Implementation Case Study of Satellite Imagery and Blockchain Technologies in Fish Supply Chain",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.clscn.2022.100087",
+    "title": "Removing barriers to Blockchain use in circular food supply chains: Practitioner views on achieving operational effectiveness",
+    "research_question": "The purpose of this paper is to investigate the integration barriers of Blockchain Technology (BCT) within Circular Food Supply Chains (CFSCs) towards firm’s operational effectiveness through a multi-methodological process.",
+    "method": "Initially the integration barriers are identified through a review of literature and these risks are categorised, using evidence obtained by survey questionnaire completed by experts in the integrated research arena.",
+    "data_or_sample": "Finally, through semi-structured interviews with Blockchain and Food Supply Chain (FSC) experts, an examination of how the integration barriers affect operational effectiveness may be mitigated is provided.",
+    "main_findings": [
+      "The increasing demand for a sustainable, reliable and secure supply chain for food products has led to the application of digital technologies such as blockchain to improve operational effectiveness.",
+      "This paper concludes that the identified barriers to blockchain integration have an incremental and real impact on the operational effectiveness of the firm that can only be further clarified through industry-wide standardised processes."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Removing barriers to Blockchain use in circular food supply chains: Practitioner views on achieving operational effectiveness",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The purpose of this paper is to investigate the integration barriers of Blockchain Technology (BCT) within Circular Food Supply Chains (CFSCs) towards firm’s operational effectiveness through a multi-methodological process.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.clscn.2022.100087:abstract"
+      },
+      {
+        "field": "method",
+        "text": "Initially the integration barriers are identified through a review of literature and these risks are categorised, using evidence obtained by survey questionnaire completed by experts in the integrated research arena.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.clscn.2022.100087:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Finally, through semi-structured interviews with Blockchain and Food Supply Chain (FSC) experts, an examination of how the integration barriers affect operational effectiveness may be mitigated is provided.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.clscn.2022.100087:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The increasing demand for a sustainable, reliable and secure supply chain for food products has led to the application of digital technologies such as blockchain to improve operational effectiveness.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.clscn.2022.100087:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "This paper concludes that the identified barriers to blockchain integration have an incremental and real impact on the operational effectiveness of the firm that can only be further clarified through industry-wide standardised processes.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.clscn.2022.100087:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Removing barriers to Blockchain use in circular food supply chains: Practitioner views on achieving operational effectiveness",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1109/access.2021.3072849",
+    "title": "A Survey on Blockchain Technology: Evolution, Architecture and Security",
+    "research_question": null,
+    "method": "Unlike other Blockchain surveys focusing on either its applications, challenges, characteristics, or security, we present a comprehensive survey of Blockchain technology’s evolution, architecture, development frameworks, and security issues.",
+    "data_or_sample": null,
+    "main_findings": [
+      "Blockchain is a revolutionary technology that is making a great impact on modern society due to its transparency, decentralization, and security properties."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: A Survey on Blockchain Technology: Evolution, Architecture and Security",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "Unlike other Blockchain surveys focusing on either its applications, challenges, characteristics, or security, we present a comprehensive survey of Blockchain technology’s evolution, architecture, development frameworks, and security issues.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/access.2021.3072849:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Blockchain is a revolutionary technology that is making a great impact on modern society due to its transparency, decentralization, and security properties.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/access.2021.3072849:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A Survey on Blockchain Technology: Evolution, Architecture and Security",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1108/ijopm-12-2019-0781",
+    "title": "Designing blockchain systems to prevent counterfeiting in wine supply chains: a multiple-case study",
+    "research_question": "Purpose The purpose of this paper is to contribute to the debate on blockchain (BC) adoption for preventing counterfeiting by investigating BC systems where different options for BC feeding and reading complement the use of BC technology.",
+    "method": "Design/methodology/approach This is a multiple-case study of five Italian wine companies using BC to prevent counterfeiting.",
+    "data_or_sample": null,
+    "main_findings": [
+      "It explains how feeding and reading process options can be configured in BC systems to assure different degrees of counterfeiting protection."
+    ],
+    "limitations": [
+      "Research limitations/implications The cases investigated are Italian companies within the wine sector, and the BC projects analysed are in the pilot phase."
+    ],
+    "topic_relation": "Title scope: Designing blockchain systems to prevent counterfeiting in wine supply chains: a multiple-case study",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Purpose The purpose of this paper is to contribute to the debate on blockchain (BC) adoption for preventing counterfeiting by investigating BC systems where different options for BC feeding and reading complement the use of BC technology.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/ijopm-12-2019-0781:abstract"
+      },
+      {
+        "field": "method",
+        "text": "Design/methodology/approach This is a multiple-case study of five Italian wine companies using BC to prevent counterfeiting.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/ijopm-12-2019-0781:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "It explains how feeding and reading process options can be configured in BC systems to assure different degrees of counterfeiting protection.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/ijopm-12-2019-0781:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "Research limitations/implications The cases investigated are Italian companies within the wine sector, and the BC projects analysed are in the pilot phase.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/ijopm-12-2019-0781:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Designing blockchain systems to prevent counterfeiting in wine supply chains: a multiple-case study",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "data_or_sample"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1109/ojcs.2020.3025313",
+    "title": "How Blockchain Enhances Supply Chain Management: A Survey",
+    "research_question": null,
+    "method": "In this paper, we introduce blockchain and survey recent blockchain frameworks that address some of the supply chain challenges.",
+    "data_or_sample": "Providing transparency and trust among participants and stakeholders and ensuring an efficient operation are current supply chain challenges.",
+    "main_findings": [
+      "We also summarize the properties of a blockchain framework for its successful adoption in future supply chains and discuss several remaining challenges and opportunities."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: How Blockchain Enhances Supply Chain Management: A Survey",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "In this paper, we introduce blockchain and survey recent blockchain frameworks that address some of the supply chain challenges.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/ojcs.2020.3025313:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Providing transparency and trust among participants and stakeholders and ensuring an efficient operation are current supply chain challenges.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/ojcs.2020.3025313:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "We also summarize the properties of a blockchain framework for its successful adoption in future supply chains and discuss several remaining challenges and opportunities.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/ojcs.2020.3025313:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "How Blockchain Enhances Supply Chain Management: A Survey",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1111/jbl.12368",
+    "title": "A review of supply chain transparency research: Antecedents, technologies, types, and outcomes",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "Third, we systematically detect and classify future research opportunities arising from the building blocks of SCT."
+    ],
+    "limitations": [
+      "Third, we systematically detect and classify future research opportunities arising from the building blocks of SCT."
+    ],
+    "topic_relation": "Title scope: A review of supply chain transparency research: Antecedents, technologies, types, and outcomes",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "main_finding",
+        "text": "Third, we systematically detect and classify future research opportunities arising from the building blocks of SCT.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1111/jbl.12368:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "Third, we systematically detect and classify future research opportunities arising from the building blocks of SCT.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1111/jbl.12368:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A review of supply chain transparency research: Antecedents, technologies, types, and outcomes",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.jbusres.2021.12.039",
+    "title": "Circular economy and digital capabilities of SMEs for providing value to customers: Combined resource-based view and ambidexterity perspective",
+    "research_question": "- Users may download and print one copy of any publication from the public portal for the purpose of private study or research.",
+    "method": "Details of the interview and the role of respondents, together with the number and duration of interviews, are shown in Table 1.",
+    "data_or_sample": "Details of the interview and the role of respondents, together with the number and duration of interviews, are shown in Table 1.",
+    "main_findings": [
+      "will help us analyse the relative role, balance, or simultaneous use of exploitation and exploration capabilities to generate value for customers, as it may be difficult for SMEs to achieve the above balance (Junni et al., 2013; Solis-Molina et al., 2018).",
+      "It will also help to understand how SMEs that have a CE-based business model but have not adopted digital technologies develop different forms of exploitation and",
+      "It is also important to note that the SMEs covered in our research developed a CE-based business model based on the existing resources and capabilities of the founding members that could be exploited."
+    ],
+    "limitations": [
+      "The study has certain limitations as it is based on four case companies."
+    ],
+    "topic_relation": "Title scope: Circular economy and digital capabilities of SMEs for providing value to customers: Combined resource-based view and ambidexterity perspective",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "- Users may download and print one copy of any publication from the public portal for the purpose of private study or research.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.1016/j.jbusres.2021.12.039:p1:c1"
+      },
+      {
+        "field": "method",
+        "text": "Details of the interview and the role of respondents, together with the number and duration of interviews, are shown in Table 1.",
+        "section": "method",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1016/j.jbusres.2021.12.039:p11:c19"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Details of the interview and the role of respondents, together with the number and duration of interviews, are shown in Table 1.",
+        "section": "method",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1016/j.jbusres.2021.12.039:p11:c19"
+      },
+      {
+        "field": "main_finding",
+        "text": "will help us analyse the relative role, balance, or simultaneous use of exploitation and exploration capabilities to generate value for customers, as it may be difficult for SMEs to achieve the above balance (Junni et al., 2013; Solis-Molina et al., 2018).",
+        "section": "conclusion",
+        "page_start": 28,
+        "page_end": 28,
+        "chunk_id": "10.1016/j.jbusres.2021.12.039:p28:c52"
+      },
+      {
+        "field": "main_finding",
+        "text": "It will also help to understand how SMEs that have a CE-based business model but have not adopted digital technologies develop different forms of exploitation and",
+        "section": "conclusion",
+        "page_start": 28,
+        "page_end": 28,
+        "chunk_id": "10.1016/j.jbusres.2021.12.039:p28:c52"
+      },
+      {
+        "field": "main_finding",
+        "text": "It is also important to note that the SMEs covered in our research developed a CE-based business model based on the existing resources and capabilities of the founding members that could be exploited.",
+        "section": "conclusion",
+        "page_start": 29,
+        "page_end": 29,
+        "chunk_id": "10.1016/j.jbusres.2021.12.039:p29:c53"
+      },
+      {
+        "field": "limitation",
+        "text": "The study has certain limitations as it is based on four case companies.",
+        "section": "conclusion",
+        "page_start": 28,
+        "page_end": 28,
+        "chunk_id": "10.1016/j.jbusres.2021.12.039:p28:c51"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Circular economy and digital capabilities of SMEs for providing value to customers: Combined resource-based view and ambidexterity perspective",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1109/iciccs53718.2022.9788216",
+    "title": "Scoping Analysis of Leveraging IoT with Blockchain for Monitoring and Ensuring Efficacy of Vaccine Cold Chains",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "In our study temperature and moisture parameters are collected using Sensors in IoT and then the complete voyage of vaccine cold units will be monitored using Blockchain Transactions till it has been delivered.",
+    "main_findings": [
+      "The recent pandemic has brought an unprecedented tangible effect on the adversaries of understanding the importance of Vaccines.",
+      "A framework is proposed on a Ethereum platform and consensus mechanism which will eventually avoid any possible alterations and counterfeiting of the deliverable Vaccine Units ensuring a safe transit which will be accessible and transparent even to the receiving patients, healthcare members along with the Governments body."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Scoping Analysis of Leveraging IoT with Blockchain for Monitoring and Ensuring Efficacy of Vaccine Cold Chains",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "In our study temperature and moisture parameters are collected using Sensors in IoT and then the complete voyage of vaccine cold units will be monitored using Blockchain Transactions till it has been delivered.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/iciccs53718.2022.9788216:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The recent pandemic has brought an unprecedented tangible effect on the adversaries of understanding the importance of Vaccines.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/iciccs53718.2022.9788216:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "A framework is proposed on a Ethereum platform and consensus mechanism which will eventually avoid any possible alterations and counterfeiting of the deliverable Vaccine Units ensuring a safe transit which will be accessible and transparent even to the receiving patients, healthcare members along with the Governments body.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/iciccs53718.2022.9788216:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Scoping Analysis of Leveraging IoT with Blockchain for Monitoring and Ensuring Efficacy of Vaccine Cold Chains",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s12553-021-00593-z",
+    "title": "Blockchain as an enabling technology in the COVID-19 pandemic: a systematic review",
+    "research_question": "Within this scenario, this work aims to study and analyze how the blockchain technology can help in the struggle against the COVID-19 pandemic through a systematic review of the literature.",
+    "method": "Supply chain risk management: A new methodology for a systematic literature review.",
+    "data_or_sample": "Examples are [41] that show that for a charitable donation service it is more appropriate to adopt a hybrid form involving public and alliance blockchain, combining decentralization and data authenticity, due to the complex conditions of relationship between various organizations and individuals.",
+    "main_findings": [
+      "Although the study is limited by the moment when the crisis is still in progress, the results show that it is clear that the adoption of the blockchain can effectively help in the fight against the coronavirus, considering that the main features of the blockchain can support the successful implementation of many use cases.",
+      "The knowledge needed to identify the range of new technologies and the impact they will have on people's lives is still growing.",
+      "Several sectors are being contemplated with proposals of blockchain systems, mainly the health one, considering the impact of the crisis on people's lives."
+    ],
+    "limitations": [
+      "The purpose of this section was not to report limitations as failures, but rather to highlight possible research opportuni- ties and applications for future work."
+    ],
+    "topic_relation": "Title scope: Blockchain as an enabling technology in the COVID-19 pandemic: a systematic review",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Within this scenario, this work aims to study and analyze how the blockchain technology can help in the struggle against the COVID-19 pandemic through a systematic review of the literature.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s12553-021-00593-z:metadata_abstract"
+      },
+      {
+        "field": "method",
+        "text": "Supply chain risk management: A new methodology for a systematic literature review.",
+        "section": "unknown",
+        "page_start": 13,
+        "page_end": 13,
+        "chunk_id": "10.1007/s12553-021-00593-z:p13:c27"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Examples are [41] that show that for a charitable donation service it is more appropriate to adopt a hybrid form involving public and alliance blockchain, combining decentralization and data authenticity, due to the complex conditions of relationship between various organizations and individuals.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s12553-021-00593-z:p10:c19"
+      },
+      {
+        "field": "main_finding",
+        "text": "Although the study is limited by the moment when the crisis is still in progress, the results show that it is clear that the adoption of the blockchain can effectively help in the fight against the coronavirus, considering that the main features of the blockchain can support the successful implementation of many use cases.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s12553-021-00593-z:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The knowledge needed to identify the range of new technologies and the impact they will have on people's lives is still growing.",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.1007/s12553-021-00593-z:p12:c24"
+      },
+      {
+        "field": "main_finding",
+        "text": "Several sectors are being contemplated with proposals of blockchain systems, mainly the health one, considering the impact of the crisis on people's lives.",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.1007/s12553-021-00593-z:p12:c25"
+      },
+      {
+        "field": "limitation",
+        "text": "The purpose of this section was not to report limitations as failures, but rather to highlight possible research opportuni- ties and applications for future work.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1007/s12553-021-00593-z:p11:c22"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Blockchain as an enabling technology in the COVID-19 pandemic: a systematic review",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.6028/nist.ir.8301-draft",
+    "title": "Blockchain Networks:",
+    "research_question": "Blockchain-enabled virtual machines offer limited instruction sets, such 324 as Bitcoin Script, or provide general-purpose programing environments, such as the Ethereum 325 Virtual Machine, allowing smart contract execution.",
+    "method": "There are two record-keeping models that blockchain protocols use to represent tokens: the 460 unspent transaction output-based (UTXO) model and the account-based model.",
+    "data_or_sample": "ITL develops tests, test methods, reference data, proof of concept implementations, and technical analyses to advance the development and productive use of information technology.",
+    "main_findings": [
+      "With the ability to implement self-enforceable, built-in usage and governance 2028 features, tokens can act as coordination tools to achieve community objectives.",
+      "Infrastructure tools to help develop applications 2039 that integrate blockchain networks and second layer protocols were also reviewed.",
+      "With many blockchain projects 2056 being explored or developed, organizations should consider what specific needs issuing tokenized 2057 representations of existing assets or creating new ones could help meet, who the parties involved 2058 are, which desirable features and processes the tokens should implement internally, and how they 2059 should be distributed and managed."
+    ],
+    "limitations": [
+      "Available at https://github.com/ethereum/eips/issues/1410 [6] Gierlach R, Poole J, Borda M, Baker L (2018) ERC-1404 Simple Restricted Token Standard."
+    ],
+    "topic_relation": "Title scope: Blockchain Networks:",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Blockchain-enabled virtual machines offer limited instruction sets, such 324 as Bitcoin Script, or provide general-purpose programing environments, such as the Ethereum 325 Virtual Machine, allowing smart contract execution.",
+        "section": "introduction",
+        "page_start": 13,
+        "page_end": 13,
+        "chunk_id": "10.6028/nist.ir.8301-draft:p13:c73"
+      },
+      {
+        "field": "method",
+        "text": "There are two record-keeping models that blockchain protocols use to represent tokens: the 460 unspent transaction output-based (UTXO) model and the account-based model.",
+        "section": "introduction",
+        "page_start": 18,
+        "page_end": 18,
+        "chunk_id": "10.6028/nist.ir.8301-draft:p18:c94"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "ITL develops tests, test methods, reference data, proof of concept implementations, and technical analyses to advance the development and productive use of information technology.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.6028/nist.ir.8301-draft:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "With the ability to implement self-enforceable, built-in usage and governance 2028 features, tokens can act as coordination tools to achieve community objectives.",
+        "section": "conclusion",
+        "page_start": 66,
+        "page_end": 66,
+        "chunk_id": "10.6028/nist.ir.8301-draft:p66:c314"
+      },
+      {
+        "field": "main_finding",
+        "text": "Infrastructure tools to help develop applications 2039 that integrate blockchain networks and second layer protocols were also reviewed.",
+        "section": "conclusion",
+        "page_start": 66,
+        "page_end": 66,
+        "chunk_id": "10.6028/nist.ir.8301-draft:p66:c314"
+      },
+      {
+        "field": "main_finding",
+        "text": "With many blockchain projects 2056 being explored or developed, organizations should consider what specific needs issuing tokenized 2057 representations of existing assets or creating new ones could help meet, who the parties involved 2058 are, which desirable features and processes the tokens should implement internally, and how they 2059 should be distributed and managed.",
+        "section": "conclusion",
+        "page_start": 66,
+        "page_end": 66,
+        "chunk_id": "10.6028/nist.ir.8301-draft:p66:c315"
+      },
+      {
+        "field": "limitation",
+        "text": "Available at https://github.com/ethereum/eips/issues/1410 [6] Gierlach R, Poole J, Borda M, Baker L (2018) ERC-1404 Simple Restricted Token Standard.",
+        "section": "conclusion",
+        "page_start": 67,
+        "page_end": 67,
+        "chunk_id": "10.6028/nist.ir.8301-draft:p67:c319"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Blockchain Networks:",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/su151712809",
+    "title": "Diversified Impacts of Enabling a Technology-Intensified Agricultural Supply Chain on the Quality of Life in Hinterland Communities",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "Points of discussion emerged with respect to precision agriculture, the Artificially Intelligent Internet of Things, big data analytics, blockchain, artificial intelligence, cyber-physical systems, robotics, automation, and e-commerce, and how these enabling technologies enhance fresh food supply and distribution and deliberately affect stakeholders’ life quality indexes through the analysis of situational case studies in India, South America, Malaysia, China, and Europe.",
+    "main_findings": [
+      "The quality of life (QoL) in the hinterland can improve with the introduction of disruptive technologies, but no comprehensive studies have explored the QoL of individuals involved in the ASC–socioeconomic system of hinterland communities.",
+      "The identification of these points of discussion was also achieved purely based on research performed on the related literature.",
+      "The positive impacts of these technologies, such as the boosting of efficiency and the ensuring of a steady supply of fresh produce, ultimately improve the overall QoL."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Diversified Impacts of Enabling a Technology-Intensified Agricultural Supply Chain on the Quality of Life in Hinterland Communities",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "Points of discussion emerged with respect to precision agriculture, the Artificially Intelligent Internet of Things, big data analytics, blockchain, artificial intelligence, cyber-physical systems, robotics, automation, and e-commerce, and how these enabling technologies enhance fresh food supply and distribution and deliberately affect stakeholders’ life quality indexes through the analysis of situational case studies in India, South America, Malaysia, China, and Europe.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su151712809:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The quality of life (QoL) in the hinterland can improve with the introduction of disruptive technologies, but no comprehensive studies have explored the QoL of individuals involved in the ASC–socioeconomic system of hinterland communities.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su151712809:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The identification of these points of discussion was also achieved purely based on research performed on the related literature.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su151712809:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The positive impacts of these technologies, such as the boosting of efficiency and the ensuring of a steady supply of fresh produce, ultimately improve the overall QoL.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su151712809:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Diversified Impacts of Enabling a Technology-Intensified Agricultural Supply Chain on the Quality of Life in Hinterland Communities",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.aqrep.2021.100611",
+    "title": "Aquaculture in Brazil: past, present and future",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "The challenge is to develop truly sustainable production systems to support a perennial industry."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Aquaculture in Brazil: past, present and future",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "main_finding",
+        "text": "The challenge is to develop truly sustainable production systems to support a perennial industry.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.aqrep.2021.100611:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Aquaculture in Brazil: past, present and future",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/su12208460",
+    "title": "Understanding Smart City—A Data-Driven Literature Review",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "This paper systematically reviews the top 200 Google Scholar publications in the area of smart city with the aid of data-driven methods from the fields natural language processing and time series forecasting.",
+    "main_findings": [
+      "Each stream is evaluated in a deep-dive analysis by (i) creating a word cloud to find the most important keywords, (ii) examining the main contributions, and (iii) applying time series methodologies to determine the past and future relevance."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Understanding Smart City—A Data-Driven Literature Review",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "This paper systematically reviews the top 200 Google Scholar publications in the area of smart city with the aid of data-driven methods from the fields natural language processing and time series forecasting.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su12208460:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Each stream is evaluated in a deep-dive analysis by (i) creating a word cloud to find the most important keywords, (ii) examining the main contributions, and (iii) applying time series methodologies to determine the past and future relevance.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su12208460:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Understanding Smart City—A Data-Driven Literature Review",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.18543/ogtg8126",
+    "title": "The Oil and Gas value chain: a focus on oil refining",
+    "research_question": "It also analyzes the fine balance that refineries aim to achieve between the production of the desired product mix, the access to different types of crude oil and the capital availability.",
+    "method": "A seismic survey indicates the potential of O&G before drilling a well, by creating an image of subsurface rock.",
+    "data_or_sample": "Exploration Once an E&P agreement is in place, the company's exploration team begins gathering the subsurface data that it will use to select locations for drilling one or more exploration, or \"wildcat,” wells.",
+    "main_findings": [
+      "It also analyzes the fine balance that refineries aim to achieve between the production of the desired product mix, the access to different types of crude oil and the capital availability.",
+      "Under these agreements, the contractor assumes all the risks and costs of finding, developing and production.",
+      "Geological surveys involve geologists collecting and analyzing rock samples, in order to find areas that may hold hydrocarbons."
+    ],
+    "limitations": [
+      "It is a heavy aromatic FCC byproduct, normally blended into heavy fuel as a viscosity cutter (within its low API limitations)."
+    ],
+    "topic_relation": "Title scope: The Oil and Gas value chain: a focus on oil refining",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "It also analyzes the fine balance that refineries aim to achieve between the production of the desired product mix, the access to different types of crude oil and the capital availability.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.18543/ogtg8126:metadata_abstract"
+      },
+      {
+        "field": "method",
+        "text": "A seismic survey indicates the potential of O&G before drilling a well, by creating an image of subsurface rock.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.18543/ogtg8126:p11:c29"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Exploration Once an E&P agreement is in place, the company's exploration team begins gathering the subsurface data that it will use to select locations for drilling one or more exploration, or \"wildcat,” wells.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.18543/ogtg8126:p11:c29"
+      },
+      {
+        "field": "main_finding",
+        "text": "It also analyzes the fine balance that refineries aim to achieve between the production of the desired product mix, the access to different types of crude oil and the capital availability.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.18543/ogtg8126:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Under these agreements, the contractor assumes all the risks and costs of finding, developing and production.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.18543/ogtg8126:p10:c26"
+      },
+      {
+        "field": "main_finding",
+        "text": "Geological surveys involve geologists collecting and analyzing rock samples, in order to find areas that may hold hydrocarbons.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.18543/ogtg8126:p11:c29"
+      },
+      {
+        "field": "limitation",
+        "text": "It is a heavy aromatic FCC byproduct, normally blended into heavy fuel as a viscosity cutter (within its low API limitations).",
+        "section": "unknown",
+        "page_start": 41,
+        "page_end": 41,
+        "chunk_id": "10.18543/ogtg8126:p41:c109"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The Oil and Gas value chain: a focus on oil refining",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s44312-023-00013-y",
+    "title": "Digital empowerment and innovation in risk control strategies for fishery supply chain finance—a case study of Puhui agriculture and animal husbandry financing guarantee company limited",
+    "research_question": "This depends on the objective conditions of the farmers’ availability of sub- stantial capital and the subjective willingness to repay the debt ethically.",
+    "method": "Abstract To examine how to innovate the model of financing a fishery supply chain and develop risk control strategies for seafood and aquaculture enterprises in the digital empowerment scenario, this study conducts field research on a leading agricultural enterprise, New Hope Liuhe Company Limited (hereinafter referred to as ‘New Hope Liuhe’) and its subsidiary Puhui Agriculture and Animal Husbandry Financing Guarantee Company Limited (hereinafter referred to as ‘Agriculture and Animal Husbandry Guarantee Co.’), based on business and financial risks from three phases of loan application, loan use, and loan recovery.",
+    "data_or_sample": "The study found that New Hope Liuhe optimizes the division of functions among core enterprises in supply chain finance and develops innovative digital risk control strategies using ‘online big data + offline visits’ to effectively control business and financial risks in fishery supply chain finance.",
+    "main_findings": [
+      "Abstract To examine how to innovate the model of financing a fishery supply chain and develop risk control strategies for seafood and aquaculture enterprises in the digital empowerment scenario, this study conducts field research on a leading agricultural enterprise, New Hope Liuhe Company Limited (hereinafter referred to as ‘New Hope Liuhe’) and its subsidiary Puhui Agriculture and Animal Husbandry Financing Guarantee Company Limited (hereinafter referred to as ‘Agriculture and Animal Husbandry Guarantee Co.’), based on business and financial risks from three phases of loan application, loan use, and loan recovery.",
+      "The study found that New Hope Liuhe optimizes the division of functions among core enterprises in supply chain finance and develops innovative digital risk control strategies using ‘online big data + offline visits’ to effectively control business and financial risks in fishery supply chain finance.",
+      "Due to the chain effect of the supply chain, its upstream aquaculture processing plants will also be affected, thus blocking their sales to downstream dealers and then leading to a backlog of inventory in aquaculture processing plants that cannot be realized."
+    ],
+    "limitations": [
+      "Critical factors for the successful implementation of Industry 40: a review and future research direction."
+    ],
+    "topic_relation": "Title scope: Digital empowerment and innovation in risk control strategies for fishery supply chain finance—a case study of Puhui agriculture and animal husbandry financing guarantee company limited",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This depends on the objective conditions of the farmers’ availability of sub- stantial capital and the subjective willingness to repay the debt ethically.",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.1007/s44312-023-00013-y:p12:c34"
+      },
+      {
+        "field": "method",
+        "text": "Abstract To examine how to innovate the model of financing a fishery supply chain and develop risk control strategies for seafood and aquaculture enterprises in the digital empowerment scenario, this study conducts field research on a leading agricultural enterprise, New Hope Liuhe Company Limited (hereinafter referred to as ‘New Hope Liuhe’) and its subsidiary Puhui Agriculture and Animal Husbandry Financing Guarantee Company Limited (hereinafter referred to as ‘Agriculture and Animal Husbandry Guarantee Co.’), based on business and financial risks from three phases of loan application, loan use, and loan recovery.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s44312-023-00013-y:metadata_abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "The study found that New Hope Liuhe optimizes the division of functions among core enterprises in supply chain finance and develops innovative digital risk control strategies using ‘online big data + offline visits’ to effectively control business and financial risks in fishery supply chain finance.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s44312-023-00013-y:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Abstract To examine how to innovate the model of financing a fishery supply chain and develop risk control strategies for seafood and aquaculture enterprises in the digital empowerment scenario, this study conducts field research on a leading agricultural enterprise, New Hope Liuhe Company Limited (hereinafter referred to as ‘New Hope Liuhe’) and its subsidiary Puhui Agriculture and Animal Husbandry Financing Guarantee Company Limited (hereinafter referred to as ‘Agriculture and Animal Husbandry Guarantee Co.’), based on business and financial risks from three phases of loan application, loan use, and loan recovery.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s44312-023-00013-y:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The study found that New Hope Liuhe optimizes the division of functions among core enterprises in supply chain finance and develops innovative digital risk control strategies using ‘online big data + offline visits’ to effectively control business and financial risks in fishery supply chain finance.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s44312-023-00013-y:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Due to the chain effect of the supply chain, its upstream aquaculture processing plants will also be affected, thus blocking their sales to downstream dealers and then leading to a backlog of inventory in aquaculture processing plants that cannot be realized.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s44312-023-00013-y:p10:c28"
+      },
+      {
+        "field": "limitation",
+        "text": "Critical factors for the successful implementation of Industry 40: a review and future research direction.",
+        "section": "unknown",
+        "page_start": 19,
+        "page_end": 19,
+        "chunk_id": "10.1007/s44312-023-00013-y:p19:c60"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Digital empowerment and innovation in risk control strategies for fishery supply chain finance—a case study of Puhui agriculture and animal husbandry financing guarantee company limited",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  }
+]

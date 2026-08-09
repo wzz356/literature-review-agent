@@ -1,0 +1,881 @@
+{
+  "round": 1,
+  "queries": [
+    {
+      "query_id": "SQ01",
+      "query": "open access PDF livestream e-commerce supply chain demand intelligence and digital operations",
+      "parent_gap_id": "gap:evidence:analytics_demand",
+      "purpose": "Address missing_evidence: 1/1 papers in 'Demand intelligence and digital operations' lack parsed full text."
+    },
+    {
+      "query_id": "SQ02",
+      "query": "open access PDF livestream e-commerce supply chain channel and contractual governance",
+      "parent_gap_id": "gap:evidence:contract_channel",
+      "purpose": "Address missing_evidence: 8/9 papers in 'Channel and contractual governance' lack parsed full text."
+    },
+    {
+      "query_id": "SQ03",
+      "query": "open access PDF livestream e-commerce supply chain coordination, pricing, and operational decisions",
+      "parent_gap_id": "gap:evidence:coordination_operations",
+      "purpose": "Address missing_evidence: 4/5 papers in 'Coordination, pricing, and operational decisions' lack parsed full text."
+    },
+    {
+      "query_id": "SQ04",
+      "query": "open access PDF livestream e-commerce supply chain ecosystems and sustainable supply-chain development",
+      "parent_gap_id": "gap:evidence:ecosystem_sustainability",
+      "purpose": "Address missing_evidence: 1/1 papers in 'Ecosystems and sustainable supply-chain development' lack parsed full text."
+    }
+  ],
+  "candidate_count_before": 16,
+  "retrieved_unique_count": 29,
+  "candidate_count_after": 45,
+  "new_paper_count": 29,
+  "new_papers": [
+    {
+      "paper_id": "10.1016/j.addr.2021.113958",
+      "title": "Connected healthcare: Improving patient care using digital health technologies",
+      "authors": [
+        "Atheer Awad",
+        "Sarah J. Trenfield",
+        "Thomas D. Pollard",
+        "Jun Jie Ong",
+        "Moe Elbadawi",
+        "Laura E. McCoubrey",
+        "Álvaro Goyanes",
+        "Simon Gaisford",
+        "Abdul W. Basit"
+      ],
+      "year": 2021,
+      "abstract": null,
+      "venue": "Advanced Drug Delivery Reviews",
+      "doi": "10.1016/j.addr.2021.113958",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10135529/",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://discovery.ucl.ac.uk/10135529/1/1-s2.0-S0169409X21003513-main.pdf",
+        "parent_gap_id": "gap:evidence:analytics_demand"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.jbusres.2021.09.062",
+      "title": "The impact of the COVID-19 pandemic on the creative industries: A literature review and future research agenda",
+      "authors": [
+        "Olena Khlystova",
+        "Yelena Kalyuzhnova",
+        "Maksim Belitski"
+      ],
+      "year": 2021,
+      "abstract": null,
+      "venue": "Journal of Business Research",
+      "doi": "10.1016/j.jbusres.2021.09.062",
+      "url": "https://centaur.reading.ac.uk/view/creators/90012452.html>",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://centaur.reading.ac.uk/101201/1/Khlystova2021.pdf",
+        "parent_gap_id": "gap:evidence:analytics_demand"
+      }
+    },
+    {
+      "paper_id": "10.1108/md-10-2024-2309",
+      "title": "The impact of artificial intelligence on business models: a bibliometric-systematic literature review",
+      "authors": [
+        "Joshua Jobstreibizer",
+        "Tatiana Beliaeva",
+        "Marcos Ferasso",
+        "Sascha Kraus",
+        "Andreas Kallmuenzer"
+      ],
+      "year": 2025,
+      "abstract": "Purpose This study aims to conduct a bibliometric-Systematic Literature Review’ (B-SLR) to trace the impact of artificial intelligence (AI) on business models (BM). It explores the intellectual structure, key thematic clusters and the evolution of this emerging field, with the aim of identifying current trends and future research directions. Design/methodology/approach The analysis covers 87 journal articles retrieved from the Scopus database. It follows the guidelines of a multi-method literature review, combining a bibliometric analysis and a systematic literature review. Co-citation, co-occurrence and timeline analyses were performed to uncover intellectual foundations, map key research areas and track recent developments. Findings The study highlights the central role of AI in reshaping BM, particularly in areas such as customer engagement, innovation, sustainability, Industry 4.0 and digitalization. Recent developments emphasize AI’s applications in narrow fields, circular BM and the growing influence of generative AI. A framework of AI adoption in BM is developed, suggesting promising directions for future research. Research limitations/implications This study suggests that future research should explore AI’s role in BM more deeply by integrating interdisciplinary perspectives. It highlights the need for more empirical studies on AI-driven innovation and its long-term effects on business strategies, particularly in emerging areas such as generative AI and circular economy models. Practical implications This review provides managers with insights into how AI can drive BM innovation and highlights emerging areas of AI applications. It offers a roadmap for integrating AI technologies into BM to gain competitive advantages. Originality/value This study provides an up-to-date, comprehensive analysis of AI’s impact on BM, contributing to both academic literature and practical business strategies by synthesizing recent developments and suggesting future research directions.",
+      "venue": "Management Decision",
+      "doi": "10.1108/md-10-2024-2309",
+      "url": "https://doi.org/10.1108/md-10-2024-2309",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": null,
+        "parent_gap_id": "gap:evidence:analytics_demand"
+      }
+    },
+    {
+      "paper_id": "10.33096/jmb.v10i1.485",
+      "title": "Covid-19 Pandemic as a Catalyst for Digital Transformation: A Bibliometric Analysis using Vosviewer",
+      "authors": [
+        "Heri Purwanto",
+        "Lili Adi Wibowo",
+        "Agus Rahayu"
+      ],
+      "year": 2023,
+      "abstract": "The pandemic of Covid-19 has become a global event that has an effect on every aspect of life. Since the announcement of Covid-19 as a pandemic on March 11, 2020 by the World Health Organization (WHO), until the end of December 2020 the pandemic is still ongoing in various parts of the world, a number of studies related to the impact of Covid-19 have been published in various international journals. This research aims to examine 446 articles related to Covid-19 as a catalyst for digital transformation in various fields that have received the researchers’ attention. By using a systematic literature review methodology and a bibliometric analysis approach, the results of the Vosviewer software analysis divide the emergence of keywords in both article titles and abstracts as many as 14 clusters which are divided into three subject areas of concern to researchers, namely psychology and health, socio-economics, and education. From those three fields, various digital technologies are utilized for digital transformation purposes, such as the internet of things, artificial intelligence, biosensors, digital health, e-learning, and others that can be used for further development for the benefit of more specific fields.",
+      "venue": "JURNAL MANAJEMEN BISNIS",
+      "doi": "10.33096/jmb.v10i1.485",
+      "url": "http://dx.doi.org/10.33096/jmb.v10i1.485",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://jurnal.fe.umi.ac.id/index.php/JMB/article/download/485/329",
+        "parent_gap_id": "gap:evidence:analytics_demand"
+      }
+    },
+    {
+      "paper_id": "10.2478/ijmbr-2023-0005",
+      "title": "Sustaining Innovation: Digital Live Music Models in a Post-COVID-19 Trinidad and Tobago",
+      "authors": [
+        "Farley Joel Joseph"
+      ],
+      "year": 2023,
+      "abstract": "Abstract Joseph (2021) advanced a detailed qualitative portrayal of the impact of the COVID-19 pandemic on the value network of the Trinidad and Tobago (T&amp;T) live music sector. The study culminated by proposing a potential business model for digital live music showcase and monetisation. Supported by a cross-sectional survey with a group of 204 live music fans, this paper pursues an initial quantitative examination of Joseph’s study (2021). It follows-up on select aspects of the sustainability and adoption possibilities of the proposed model. The results outline the customer profiles of online concert fans during the COVID-19 lockdown period in T&amp;T, identifying 25–34-year-old fans as constituting a major audience segment, followed by the 35–45-year-old category. Tertiary education is a defining feature of the audience, who are tech savvy lovers of local music. They thrive in online environments, gaining information from social media, and are familiar with making online purchases using credit cards and alternative payment methods. Expanding on payment technology, the data suggest that there is no statistically significant relationship between the method of payment used for online concerts and spending, making the case for multiple payment options for monetisation of online concerts. Conversely, there is a statistically significant relationship between incorporating augmented reality/virtual reality features as well as on-demand business models, with the majority of fans expressing a willingness to spend on the format.",
+      "venue": "International Journal of Music Business Research",
+      "doi": "10.2478/ijmbr-2023-0005",
+      "url": "http://dx.doi.org/10.2478/ijmbr-2023-0005",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://sciendo.com/pdf/10.2478/ijmbr-2023-0005",
+        "parent_gap_id": "gap:evidence:analytics_demand"
+      }
+    },
+    {
+      "paper_id": "10.1007/978-3-030-95220-4_5",
+      "title": "Holding the Line: Responsibility, Digital Citizenship and the Platforms",
+      "authors": [
+        "Lelia Green",
+        "Viet Tho Le"
+      ],
+      "year": 2022,
+      "abstract": "Abstract This chapter analyses examples of conflicts in standards that may illustrate the need for digital platforms to adopt a more proactive approach to corporate social responsibility (CSR). It asks what changes platform media would need to make to ‘take responsibility’ in the digital landscape., and undertaken an exploration of existing regulatory approaches and analyses of practice, to propose an enhanced vision of digital corporations’ application of CSR to benefit individuals and societies. The suggestion is that digital platforms be constructed as publishers of information, requiring them to be accountable for material carried on their sites.",
+      "venue": "Palgrave global media policy and business",
+      "doi": "10.1007/978-3-030-95220-4_5",
+      "url": "https://doi.org/10.1007/978-3-030-95220-4_5",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-95220-4_5.pdf",
+        "parent_gap_id": "gap:evidence:analytics_demand"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.jbvi.2023.e00385",
+      "title": "How entrepreneurial behaviors manifest in non-traditional, heterodox contexts: Exploration of the Daigou phenomenon",
+      "authors": [
+        "Charmaine Glavas",
+        "Gary Mortimer",
+        "Han Ding",
+        "L Grimmer",
+        "Oscar Vorobjovas-Pinta",
+        "Martin Grimmer"
+      ],
+      "year": 2023,
+      "abstract": null,
+      "venue": "Journal of Business Venturing Insights",
+      "doi": "10.1016/j.jbvi.2023.e00385",
+      "url": "https://doi.org/10.1016/j.jbvi.2023.e00385",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S2352673423000148",
+        "parent_gap_id": "gap:evidence:analytics_demand"
+      }
+    },
+    {
+      "paper_id": "10.17323/1996-7845-2023-01-02",
+      "title": "G20 at the Critical Juncture. Indonesia’s 2022 Presidency: Internal and External Shocks, Risks of Power Rebalancing and Eventual Demise, Causes of Resilience and Re-Equilibrium",
+      "authors": [
+        "Marina Ларионова",
+        "Marina Larionova"
+      ],
+      "year": 2023,
+      "abstract": "The 2022 Indonesian presidency was a critical juncture in the history of the Group of 20 (G20). Indonesia took over the presidency at a time when surging tensions between the U.S., China and Russiaimpeded concerted action by the G20 essential to secure sustainable and equitable recovery and long-term growth. Following the launch of the special military operation in Ukraine, the Group of 7 (G7) put immense pressure on the presidency to expel Russia from G20 activities. Emerging market countries wanted Russia to remain a member and regarded the pressure as an effort to enhance the G7’s dominance in the forum’s decision-making. Their choice was in favour of the G20, which can cooperate as an institute equally owned by emerging market and advanced countries, thus driving reform and restoring multilateralism. The G20 was deeply split. The presidency managed to save the agenda and ensured that the G20 remained a premier forum of cooperation between advanced and emerging economies in which the voice of the emerging economies at the negotiating table was strong and pluralism prevailed. This article analyses how the G20 survived the crisis activated by exogeneous and endogenous shocks in 2022 and whether and how it transformed in the course of this critical juncture. The article presents a qualitative case study of G20 dynamics in 2022, tracing interactions of the interdependent variables—actors, institutions, and agendas. The study applies a systemic process analysis and content analysis of the key actors’ narratives. The article starts with a review of the G20’s state-of play at the Indonesian presidency’s takeover from Italy and examines the new presidency’s agenda. It then outlines the main challenges the world and the G20 faced in early 2022, just before the eruption of the crisis. It goes on to explore the tensions within the G20, the roles played by the presidency, the G7, and the BRICS group formed by Brazil, Russia, India, China and South Africa. The author focuses on the endeavor by Joko Widodo’s team to steer the G20 through the external pressures and internal confrontations, forge collective decisions on the presidency’s priorities, save the institution as a catalyst for global economic recovery, and advance an agenda that would respond to developing countries’ interests. It concludes by summing up variables affecting the G20’s performance and development in 2022 and the causes of its resilience.",
+      "venue": "International Organisations Research Journal",
+      "doi": "10.17323/1996-7845-2023-01-02",
+      "url": "http://dx.doi.org/10.17323/1996-7845-2023-01-02",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://iorj.hse.ru/data/2023/05/11/2016864237/2_Larionova.pdf",
+        "parent_gap_id": "gap:evidence:analytics_demand"
+      }
+    },
+    {
+      "paper_id": "10.64818/pijpl.3107.4634.0019",
+      "title": "The Cosmic Blueprint for Ethical Action: A Multi-Dimensional Analysis of Jnana Karma Sannyasa in the Fourth Chapter of Bhagavad Gita",
+      "authors": [
+        "P. S. Aithal",
+        "Sheela Ramanathan"
+      ],
+      "year": 2025,
+      "abstract": "Purpose: The purpose of this research case study is to systematically analyze the philosophical tenets of Jnana Karma Sannyasa Yoga as presented in the fourth chapter of the Bhagavad Gita. It aims to explore the synthesis of knowledge, action, and renunciation, and to evaluate their practical implications for modern ethical and spiritual living. Furthermore, the study seeks to assess the transformative potential and contemporary relevance of this integrated path using structured analytical frameworks like SWOC and ABCD. Methodology: This exploratory case study draws on information from reliable sources such as websites, Google Scholar, and AI-driven GPTs, analyzing the data through suitable frameworks aligned with the paper’s objectives. Results/Analysis: The SWOC and ABCD analysis reveals that Jnana Karma Sannyasa Yoga is a transformative, integrated path that resolves the tension between worldly action and spiritual renunciation. The core result is the establishment of a \"new ethics\" where morality is rooted in the individual's purified intellect (buddhi) and selfless motive, making action itself a non-binding sacrifice (yajna). This comprehensive framework demonstrates its enduring relevance by offering a psychological blueprint for individual resilience and a theological basis for collective ethical renewal and sustainable global living. Originality/Value: This research provides unique originality and value by employing SWOC and ABCD frameworks to analyze the philosophical tenets of Jnana Karma Sannyasa Yoga, moving the discourse from pure exegesis to a multi-dimensional, actionable appraisal. It offers a critical and pragmatic evaluation of the fourth chapter's integrated path, establishing its modern relevance as a comprehensive ethical blueprint for individual resilience and global ethical renewal. Type of Paper: Qualitative Exploratory Research Analysis.",
+      "venue": "Poornaprajna International Journal of Philosophy & Languages (PIJPL)",
+      "doi": "10.64818/pijpl.3107.4634.0019",
+      "url": "https://doi.org/10.64818/pijpl.3107.4634.0019",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://poornaprajnapublication.com/index.php/pijpl/article/download/147/124/465",
+        "parent_gap_id": "gap:evidence:analytics_demand"
+      }
+    },
+    {
+      "paper_id": "10.64818/pijpl.3107.4634.0020",
+      "title": "The Unified Path to Inner Sovereignty: A Multi-Dimensional Analysis of Karma Sannyasa in the Fifth Chapter of the Bhagavad Gita",
+      "authors": [
+        "P. S. Aithal",
+        "Ramanathan Srinivasan"
+      ],
+      "year": 2025,
+      "abstract": "Purpose: The purpose of this research case study is to conduct a holistic and multi-dimensional analysis of the fifth chapter of the Bhagavad Gita, known as Karma Sannyasa Yoga. It aims to deconstruct the chapter's central thesis—the identity of the paths of knowledge and action—using the SWOC and ABCD analytical frameworks. Ultimately, the study seeks to evaluate the transformative potential of this philosophy on individual autonomy and societal well-being, offering actionable insights for future generations. Methodology: This exploratory research employs a qualitative case study design, synthesizing data gathered from a range of credible sources such as academic databases, reputable websites, and AI-driven language models. The collected information is systematically examined through the application of established analytical frameworks, namely SWOC and ABCD analysis, to effectively address the study's stated objectives. Results/Analysis: The analysis reveals that the application of SWOC and ABCD frameworks to the fifth chapter of the Bhagavad Gita demonstrates the profound practicality of Karma Sannyasa Yoga, identifying key strengths such as psychological liberation and stress reduction, alongside challenges like its perceived difficulty and risk of misinterpretation. From a stakeholder perspective, the philosophy offers significant advantages like inner freedom and ethical clarity for the individual, while also presenting potential disadvantages such as social misunderstanding. Ultimately, the study confirms the chapter's core thesis, establishing Karma Sannyasa as a transformative, internally-sourced ethics that enables full worldly engagement while cultivating unshakable inner sovereignty. Originality/Value: This research offers significant originality by applying contemporary strategic management frameworks—SWOC and ABCD analysis—to the ancient philosophical discourse of the Bhagavad Gita's fifth chapter, a novel methodological approach not commonly found in existing literature. The study provides substantial value by translating the esoteric principles of Karma Sannyasa into a practical, stakeholder-centric ethics, demonstrating its transformative potential for achieving inner sovereignty and purposeful engagement in modern life. Type of Paper: Qualitative Exploratory Research Analysis.",
+      "venue": "Poornaprajna International Journal of Philosophy & Languages (PIJPL)",
+      "doi": "10.64818/pijpl.3107.4634.0020",
+      "url": "https://doi.org/10.64818/pijpl.3107.4634.0020",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://poornaprajnapublication.com/index.php/pijpl/article/download/157/129/466",
+        "parent_gap_id": "gap:evidence:analytics_demand"
+      }
+    },
+    {
+      "paper_id": "10.5040/9781509969418",
+      "title": "Digital Platforms, Competition Law, and Regulation",
+      "authors": [
+        "Tyagi, Kalpana",
+        "Kamperman Sanders, Anselm 1968-",
+        "Cauffman, Caroline"
+      ],
+      "year": 2024,
+      "abstract": "<JATS1:p>This open access book offers a comparative and inter-disciplinary perspective on the unique competition law challenges presented by the converged digital markets.</JATS1:p> <JATS1:p>Following the digitalisation of even the most traditional bricks-and-mortar sectors of the economy, a well-functioning internal market can only be guaranteed by ensuring the competitiveness of the digital markets. What role do intellectual property law and competition law play in this digital world? How can a more economic analysis strengthen innovation policies to achieve a truly competitive digital single market?</JATS1:p> <JATS1:p>The book provides a rigorous discussion of the many reasons why the regulatory responses, not just in Europe but in other jurisdictions too, may fall short. It addresses an array of procedural, substantive and other issues that are generating intense debate across the antitrust community. This includes the scope and objectives of digital regulation, whether the application of ex-ante rules would result in fragmentation and inconsistencies, and whether such regulatory regimes are an appropriate tool for substantive assessment. The book explores whether the application of these rules would effectively tackle the contestability-related concerns in the platform markets, whether they can be applied without undermining other rights such as privacy, and whether they are appropriate for this digital age as well as the new digital era ahead of us.</JATS1:p> <JATS1:p>Part 1 offers a detailed inter-disciplinary perspective on the most recent legislative solutions in the European Union, namely, the Digital Services Act, the Digital Markets Act, and the Data Act. Part 2 offers competition and regulatory responses to these ever-emerging digital challenges by the UK, US, Latin American, Indian and Chinese regulators.</JATS1:p>",
+      "venue": "Hart Publishing eBooks",
+      "doi": "10.5040/9781509969418",
+      "url": "https://doi.org/10.5040/9781509969418",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ02"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": null,
+        "parent_gap_id": "gap:evidence:contract_channel"
+      }
+    },
+    {
+      "paper_id": "10.54254/2754-1169/2025.ld29513",
+      "title": "The Strategic Role of Alibaba’s Cross-Border E-Commerce in Facilitating the U.S. Market Expansion of Small-Scale Chinese Manufacturers",
+      "authors": [
+        "Yi Wang"
+      ],
+      "year": 2025,
+      "abstract": "The process of entering the U.S. market necessitates that Chinese small and medium-sized manufacturing enterprises address common challenges, including high transaction costs, limited overseas market awareness, and restricted marketing resources. This study investigates the contribution of Alibaba’s cross-border e-commerce platform in supporting small Chinese manufacturing enterprises in entering the U.S. market. Through an analysis of the platform using transaction cost theory, the mechanisms by which Alibaba reduces transaction barriers are revealed, including its roles in information matching, intelligent matching, online payment, and logistics solutions. In addition, it further analyzes how the platform can utilize resource advantages to help small manufacturers accurately reach international customers through big data and overseas marketing tools. Besides, the expansion dynamics of the platform ecosystem are analyzed. Through case studies, the paper illustrates how Alibaba’s platform contributes to export growth, based on data and interview insights from selected enterprises, while examining the actual challenges and potential future trends confronting these enterprises. The results show that Alibaba can not only reduce the transaction barriers of small and medium-sized enterprises and improve resource access but also play an active role in promoting the sustainable growth of exports. However, it still faces challenges in compliance supervision, market competition and digital adaptation, which will affect the future development trend.",
+      "venue": "Advances in Economics Management and Political Sciences",
+      "doi": "10.54254/2754-1169/2025.ld29513",
+      "url": "https://doi.org/10.54254/2754-1169/2025.ld29513",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ02"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.ewadirect.com/proceedings/aemps/article/view/29513/pdf",
+        "parent_gap_id": "gap:evidence:contract_channel"
+      }
+    },
+    {
+      "paper_id": "10.54394/qiqe7255",
+      "title": "Partenariats entre les syndicats et l'économie sociale et solidaire pour soutenir les travailleurs de l'économie informelle",
+      "authors": [
+        "Wei, Tu",
+        "Xueyu, Wang"
+      ],
+      "year": 2024,
+      "abstract": "Cette note documente les partenariats entre les syndicats et l'économie sociale et solidaire en faveur des travailleurs de l'économie informelle. Il est basé sur une étude de recherche qui a impliqué une revue de la littérature et un examen de partenariats sélectionnés à travers le développement d'études de cas provenant de pays tels que le Brésil, la Colombie, le Kenya et l’Afrique du Sud. Les résultats de cette étude ont fait l’objet d’une validation des organisations de travailleurs de l'économie informelle",
+      "venue": null,
+      "doi": "10.54394/qiqe7255",
+      "url": "http://hdl.handle.net/10419/286386",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ02"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.econstor.eu/bitstream/10419/286386/1/1881411680.pdf",
+        "parent_gap_id": "gap:evidence:contract_channel"
+      }
+    },
+    {
+      "paper_id": "10.5817/cz.muni.p280-0231-2022",
+      "title": "COFOLA International 2022. Current Challenges of Resolution of International (Cross-Border) Disputes",
+      "authors": [
+        "Klára Drličková",
+        "Radovan Malachta",
+        "Patrik Provazník",
+        "Adrian Hemler",
+        "Orsolya Antal",
+        "Hana Kršňáková",
+        "Lilla Király",
+        "Eszter Papp",
+        "Peng Wang",
+        "Marcin Dorochowicz",
+        "Zdeněk Nový",
+        "Tereza Ševčíková",
+        "Patrik Provazník",
+        "Bára Bečvářová",
+        "Lenka Psárska",
+        "Jan Hodermarsky",
+        "Vlastislav Stavinoha",
+        "Martina Tičić",
+        "Chan Monica",
+        "Krzysztof Żok",
+        "Lea Pődör",
+        "Martina Filipová",
+        "Veronika Barková"
+      ],
+      "year": 2022,
+      "abstract": "She also works as a lawyer, psychologist, and mediator.Her research is focused on the impact assessment of the regulation and training system for mediation.She has been using mediation as a method in her private practice for almost a decade.Typically, she assists clients in family, relationship, youth, divorce, and child placement conflicts, complemented by her couple and family therapy approach.",
+      "venue": null,
+      "doi": "10.5817/cz.muni.p280-0231-2022",
+      "url": "http://dx.doi.org/10.5817/cz.muni.p280-0231-2022",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ02"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://munispace.muni.cz/library/catalog/download/2196/6485/4756-1",
+        "parent_gap_id": "gap:evidence:contract_channel"
+      }
+    },
+    {
+      "paper_id": "10.1007/s11747-024-01073-2",
+      "title": "Influencer marketing unlocked: Understanding the value chains driving the creator economy",
+      "authors": [
+        "Barak Libai",
+        "Ana Babić Rosario",
+        "Maximilian Beichert",
+        "Bas Donkers",
+        "Michael Haenlein",
+        "Reto Hofstetter",
+        "P. K. Kannan",
+        "Ralf van der Lans",
+        "Andreas Lanz",
+        "H. Alice Li",
+        "Dina Mayzlin",
+        "Eitan Muller",
+        "Daniel Shapira",
+        "Jeremy J. Yang",
+        "Lingling Zhang"
+      ],
+      "year": 2025,
+      "abstract": "Abstract As influencer marketing evolves into a dominant force in the marketing landscape, it necessitates a deeper theoretical exploration to understand its strategic implementations and impacts. This article examines the dynamics of influencer marketing within the growing creator economy, emphasizing the interactions among firms, influencers, followers, and digital platforms. We introduce a novel, equity-driven framework that analyzes how influencers contribute to customer equity, how influencers manage and leverage the value from their followers, and how platforms maximize the value from their users. We detail the complex relationships and value exchanges within the influencer marketing ecosystem, highlighting the challenges of measuring the return on investment and influencers’ strategic use of content to maintain authenticity and influence. By synthesizing diverse academic literature and current industry practices, this manuscript provides a comprehensive overview of the mechanisms of value creation and exchange in influencer marketing, offers strategic implications for marketers aiming to optimize their influencer engagements, and outlines future work in the form of the eleven “INFLUENCERS” research directions.",
+      "venue": "Journal of the Academy of Marketing Science",
+      "doi": "10.1007/s11747-024-01073-2",
+      "url": "https://doi.org/10.1007/s11747-024-01073-2",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ03"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s11747-024-01073-2.pdf",
+        "parent_gap_id": "gap:evidence:coordination_operations"
+      }
+    },
+    {
+      "paper_id": "10.3389/fbloc.2023.1204090",
+      "title": "Decentralized justice: state of the art, recurring criticisms and next-generation research topics",
+      "authors": [
+        "Federico Ast",
+        "William R. George",
+        "Jamilya Kamalova",
+        "Abeer Sharma",
+        "Yann Aouidef"
+      ],
+      "year": 2023,
+      "abstract": "Decentralized justice is a novel approach to online dispute resolution based on blockchain, crowdsourcing and game theory for adjudicating claims in a neutral and efficient way. Since the launch of the first decentralized justice platform in 2018, the field has attracted wide interest both from practitioners and academics in Web3 and dispute resolution. The decentralized justice approach is based on the ideas of decentralization, economic incentives and a claim to fairness in its decisions. At the current stage of development, decentralized justice is facing a number of technical, market, legal and ethical challenges for further development. This paper provides a review of the short history of decentralized justice, addresses a number of recurrent topics and lays down a path for future exploration.",
+      "venue": "Frontiers in Blockchain",
+      "doi": "10.3389/fbloc.2023.1204090",
+      "url": "https://doi.org/10.3389/fbloc.2023.1204090",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ03"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.frontiersin.org/articles/10.3389/fbloc.2023.1204090/pdf?isPublishedV2=False",
+        "parent_gap_id": "gap:evidence:coordination_operations"
+      }
+    },
+    {
+      "paper_id": "10.2478/minib-2022-0019",
+      "title": "Omnichannel environment — phenomena, processes and the directions of change",
+      "authors": [
+        "Gregor Bogdan",
+        "Beata Gotwald"
+      ],
+      "year": 2022,
+      "abstract": "Abstract Omnichannel as a concept was introduced to the business practice due to the development of multichannel actions and their integration. This paper aims to identify processes and phenomena occurring in an omnichannel environment in the past years (2020–2022) and their evaluation based on the literature. We used the literature review method, focusing mainly on two professional journals: Total Retail and Multichannel Merchant. Based on the literature studies, we can say that in the analysed period, the major issues discussed were the extension of customer experience and personalisation of contact, development of offered ways of delivery (including the curbside delivery or ‘dock and load’) and payment methods (including m-payments), the need for more frequent actualisation of POS solutions, changes in the way in which stock and supplier relations are managed, implementation of new technologies (such as headless e-commerce and Progressive Web Application [PWA]), development of contact-less shopping and further development of sustainable commerce.",
+      "venue": "Marketing of Scientific and Research Organizations",
+      "doi": "10.2478/minib-2022-0019",
+      "url": "http://dx.doi.org/10.2478/minib-2022-0019",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ03"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://sciendo.com/pdf/10.2478/minib-2022-0019",
+        "parent_gap_id": "gap:evidence:coordination_operations"
+      }
+    },
+    {
+      "paper_id": "10.1108/jfmm-08-2025-0462",
+      "title": "The rise of live shopping and immersive technologies in the fashion retail: from an exploratory literature review to a conceptual framework",
+      "authors": [
+        "Rosita Capurro",
+        "Raffaele Fiorentino",
+        "Benedetta Russo"
+      ],
+      "year": 2026,
+      "abstract": "Purpose The study presents an exploratory literature review on the Live Shopping Streaming (LSS) phenomenon to map the evolving landscape within the broader context of digital transformation in fashion retail. The aim is to offer an integrated perspective on how LSS, alongside related innovations like gamification and immersive technologies, is reshaping business models, consumer experiences, and value creation mechanisms. Design/methodology/approach An exploratory literature review was conducted on peer-reviewed articles sourced from Scopus and Web of Science, spanning 2017 to 2025. Selection criteria prioritized contributions addressing digital transformation, omnichannel strategies, immersive retail technologies, and consumer behavior in fashion commerce. A qualitative synthesis was performed to extract thematic insights and identify conceptual frameworks. Findings Starting from the results emerging from the exploratory literature review, the study proposes a conceptual framework that captures the multi-layered impact of LSS and related digital innovations on fashion retail. It highlights emerging trends, reshaped business models, and offers strategic insights to guide future research and practice in digital and omnichannel transformation. Practical implications This study supports managers and practitioners in the fashion to better face digital transformation through LSS and related innovations. It supports the development of omnichannel business models, enhances consumer engagement, and identifies emerging trends. The insights can guide managers to catch the evolving needs of the fashion retail ecosystem. Originality/value This study addresses a relatively underexplored area in academic literature by offering an exploratory literature review on the LSS phenomenon within the context of fashion retail. By connecting LSS with emerging technologies such as gamification and immersive experiences, the study provides a novel conceptual lens to understand the digital transformation of the sector and opens new avenues for research and strategic application.",
+      "venue": "Journal of Fashion Marketing and Management",
+      "doi": "10.1108/jfmm-08-2025-0462",
+      "url": "https://doi.org/10.1108/jfmm-08-2025-0462",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ03"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.emerald.com/jfmm/article-pdf/doi/10.1108/JFMM-08-2025-0462/11404321/jfmm-08-2025-0462en.pdf",
+        "parent_gap_id": "gap:evidence:coordination_operations"
+      }
+    },
+    {
+      "paper_id": "10.36501/0197-9191/20-021",
+      "title": "Maritime Freight Data Collection Systems and Database to Support Performance Measures and Market Analyses",
+      "authors": [
+        "P S Sriraj",
+        "Bo Zou",
+        "Lise Dirks",
+        "Nahid Parvez Farazi",
+        "Elliott S. Lewis",
+        "Jean Paul Manzanarez"
+      ],
+      "year": 2020,
+      "abstract": "The Illinois Marine Transportation System (IMTS) is a key component of the nation’s inland waterway system. IMTS is comprised of 27 locks and dams, 19 port districts, more than 350 active terminals, and 1,118 miles of navigable inland waterways traversing along the borderline or within the state of Illinois. However, the infrastructure of IMTS is aging and its conditions are deteriorating. To monitor the performance of IMTS and guide infrastructure investment to enhance safety, efficiency, and reliability of the system, a comprehensive performance measurement program is needed. To this end, the objective of this project is to create an integrated, comprehensive, and maintainable database that facilitates performance measurement of maritime freight to, from, and through Illinois. To achieve this objective, a review of the literature on maritime freight transportation both in the United States and abroad was performed. To gauge practitioners’ points of view, a series of phone interviews and online surveys of Illinois’ neighboring state DOT officials, officials from the US Army Corps of Engineers, Illinois port district authorities, and carriers operating in Illinois was also conducted. With the findings from the literature review and an understanding of state DOT practices, the needed and available data sources for a maritime freight performance measurement program were identified. Building on all the above efforts, a first-of-its-kind PM database for IMTS was designed and developed, along with a detailed user manual, ready for IDOT’s immediate use and future updates. In addition, opportunities for IDOT to use the database to conduct analysis are discussed. Key programmatic recommendations that outline the role of IDOT as a champion and as a facilitator are further included. The outcome of this project will help IDOT gain much-needed knowledge of and develop programs to improve IMTS performance, increase multimodal transportation network capacity, and expand the transportation and logistics sector of the state, which ultimately benefit the people and economy of Illinois.",
+      "venue": null,
+      "doi": "10.36501/0197-9191/20-021",
+      "url": "https://doi.org/10.36501/0197-9191/20-021",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ03"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://doi.org/10.36501/0197-9191/20-021",
+        "parent_gap_id": "gap:evidence:coordination_operations"
+      }
+    },
+    {
+      "paper_id": "10.3934/jimo.2026113",
+      "title": "Strategy selection of logistics services and live-streaming formats in the fresh agri-food supply chain",
+      "authors": [
+        "Chun-Yi Liu",
+        "HU Jie-lin",
+        "Li Liu"
+      ],
+      "year": 2026,
+      "abstract": "Live-streaming can boost agricultural sales and increase farmers' income, yet the perishability of fresh produce generates high logistics costs and spoilage compensation expenses. Responsibility for these costs varies across different live-streaming formats. This paper develops a game-theoretic framework under three scenarios—supplier self-broadcasting (S), key opinion leader(KOL)-assisted agency sales (KA), and KOL-resale (KR)—to examine optimal logistics and live-streaming strategies in fresh agri-food supply chains. The results reveal that (1) the allocation of rights and responsibilities across live-streaming formats critically shapes supply chain members' optimal responses and profit outcomes. Member behaviors largely align in Scenarios S and KR but diverge in Scenario KA; (2) although higher KOL traffic expands market demand, it does not necessarily improve profitability for supply chain members, particularly under the KA model; and (3) the KR model achieves a win–win–win outcome when both the initial spoilage rate and compensation price are high and KOL traffic is at a moderate level. In other cases, while 3PLs and suppliers maintain aligned incentives, KOL preferences differ.",
+      "venue": "Journal of Industrial and Management Optimization",
+      "doi": "10.3934/jimo.2026113",
+      "url": "https://doi.org/10.3934/jimo.2026113",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ03"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "http://www.aimspress.com/aimspress-data/jimo/2026/6/PDF/jimo-22-06-113.pdf",
+        "parent_gap_id": "gap:evidence:coordination_operations"
+      }
+    },
+    {
+      "paper_id": "10.3390/admsci15010013",
+      "title": "Does a Feedforward Orientation Provide Competitive Advantages Under Disruptive Conditions? A Review of Control Literature with an Illustrative Case",
+      "authors": [
+        "Rajaram Veliyath"
+      ],
+      "year": 2024,
+      "abstract": "This paper identifies the salient features of feedforward control and the advantages that it provides vis-à-vis feedback control. These advantages are especially salient in strategic control situations and also during periods of environmental turbulence and extreme strategic discontinuity. Consciously adopting a feedforward orientation in organizational strategic management processes could enhance an organization’s competitive advantages and potentially lead to sustainable, superior performance. Additionally, broadening the conceptual definition of feedforward (from its cybernetic origins) to also include strategic foresight might also enable organizations to develop dynamic capabilities. The example of Zara, a leader in ‘fast-fashion’ retailing, is presented as an example of how feedforward attributes can be identified, inculcated, and ingrained/retained as organizational attributes that become a part of an organization’s DNA. Moreover, when severe external environmental disruptions inevitably erode an organization’s resource bases and pose an existential threat to the organization’s survival, such a feedforward orientation could be the catalyst for coping, adapting, and developing new dynamic capabilities. These new capabilities can not only help organizations to counter newly emergent threats and survive, but also help them to dynamically cultivate and develop newer sources of competitive advantages.",
+      "venue": "Administrative Sciences",
+      "doi": "10.3390/admsci15010013",
+      "url": "https://doi.org/10.3390/admsci15010013",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ03"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.mdpi.com/2076-3387/15/1/13/pdf?version=1735552291",
+        "parent_gap_id": "gap:evidence:coordination_operations"
+      }
+    },
+    {
+      "paper_id": "10.31387/oscm0630502",
+      "title": "Optimal Channel Strategy in E-Commerce under Revised Consumer Preferences and Endogenous Commission Rates",
+      "authors": [
+        "Cheng-Hsun Hsieh",
+        "Lu Hsiao",
+        "N. Wang"
+      ],
+      "year": 2025,
+      "abstract": "The rapid growth of e-commerce has fundamentally reshaped consumer shopping behavior, with online channels now surpassing physical retail in both usage and sales volume.This shift challenges traditional channel strategy models that assume consumers derive higher utility from offline shopping.Motivated by these changes, we investigated a manufacturer's optimal channel strategy in the context of e-commerce, considering marketplace selling, reselling, and dualchannel configurations.We developed a game-theoretic model featuring heterogeneous consumers who, unlike in prior studies, exhibit a stronger preference for online channels.ur key findings are as follows: (1) Under exogenous commission rates, the optimal strategy depends on the commission level, favoring marketplace selling at low rates, dual-channel at moderate rates, and reselling at high rates; (2) When commission rates are endogenous, platforms strategically lower commissions to retain the manufacturer, making marketplace or dual-channel strategies more attractive; (3) The presence of retailer competition shifts the optimal strategy toward reselling under exogenous rates and toward marketplace under endogenous rates; and (4) The dual-channel configuration yields the lowest profit when consumer online preference is moderate.This study contributes to the distribution channel literature by incorporating evolving consumer preferences, modeling commission rate endogeneity, and examining their joint influence on channel structure decisions in the digital marketplace.",
+      "venue": "Operations and Supply Chain Management An International Journal",
+      "doi": "10.31387/oscm0630502",
+      "url": "https://doi.org/10.31387/oscm0630502",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ03"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://journal.oscm-forum.org/journal/journal/download/20251112060124_oscm-2025-optimal-channel-strategy-ecommerce.pdf",
+        "parent_gap_id": "gap:evidence:coordination_operations"
+      }
+    },
+    {
+      "paper_id": "10.63781/xmzu5667",
+      "title": "APPLICATION OF BUSINESS ECONOMY IN THE LI NINGCOMPANY’S MANAGERIAL DECISIONS",
+      "authors": [
+        "Zoltán Peredy",
+        "László Vígh",
+        "Xiaoyu Fang"
+      ],
+      "year": 2025,
+      "abstract": "dr PEREDY ZOLTÁN Edutus University, Hungary dr VÍGH László Edutus University, Hungary FANG Xiaoyu Edutus University, Hungary https://doi.org/10.63781/XMZU5667Issue: online nr 2025/02 (68), date: 03.12.2025 Keywords: business economics; cultural differentiation; CVP analysis; supply chain management; pricing; digital transformation; globalization Summary: Due to the intensified globalization, technological change, and shifting consumer preferences require managers tobase decisions on",
+      "venue": "Zeszyty Naukowe Zachodniopomorskiej Szkoły Biznesu Firma i Rynek",
+      "doi": "10.63781/xmzu5667",
+      "url": "https://doi.org/10.63781/xmzu5667",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ03"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.zpsb.pl/wp-content/uploads/2025/12/2-Z_Peredy_FIR_2_2025.pdf",
+        "parent_gap_id": "gap:evidence:coordination_operations"
+      }
+    },
+    {
+      "paper_id": "10.58837/chula.is.2022.65",
+      "title": "The Chinese people’s intention to participate in livestream environmental marketing communications based on the technology acceptance model (tam)",
+      "authors": [
+        "Yanfei Liu"
+      ],
+      "year": 2022,
+      "abstract": "The objective of the study is to study the effects of perceived usefulness (PU), perceived ease of use (PEU), and perceived enjoyment (PE) on Chinese people's intention to participate in Livestream (IPL) environmental marketing communications based on the Technology Acceptance Model (TAM). The study is conducted in a quantitative approach by using online questionnaires as a tool to collect data from 200 respondents who are Chinese, aged between 18 to 60 years old, and have watched the Livestream shopping video about green products before. The finding result shows that overall respondents have a high level of agreement with PU (M=4.04), PEU (M=3.89), and PE (M=3.73) in participating in Livestream environmental marketing communications. In terms of intention, respondents have a high intention to participate in Livestream (M = 3.59). Furthermore, the multiple-regression analysis reveals that PU (β=0.327), PEU （β=0.259）, and PE (β=0.250) all have positive effects on IPL (R2 adj = 0.391). Among them, the most influential factor towards IPL is PU. For example, most people （over 75%) think participating in Livestream to sell or buy green products can help them protect their health during COVID-19 (79.5%), save money or increase income (77.5%), find more sellers or customers(76.5%), and increase shopping or selling effectiveness (75.5%). Based on the findings, this study suggests Livestreaming platforms, brands, and marketers need to show people that participating in environmental marketing communications via Livestream is useful. enjoyable, and easy. These strategies can help increase people's intention and awareness of environmental protection.",
+      "venue": null,
+      "doi": "10.58837/chula.is.2022.65",
+      "url": "https://doi.org/10.58837/chula.is.2022.65",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ04"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "http://cuir.car.chula.ac.th/bitstream/123456789/81929/1/6488026428.pdf",
+        "parent_gap_id": "gap:evidence:ecosystem_sustainability"
+      }
+    },
+    {
+      "paper_id": "10.3390/forecast6030028",
+      "title": "Systematic Mapping Study of Sales Forecasting: Methods, Trends, and Future Directions",
+      "authors": [
+        "Hamid Ahaggach",
+        "Lylia Abrouk",
+        "Éric Lebon"
+      ],
+      "year": 2024,
+      "abstract": "In a dynamic business environment, the accuracy of sales forecasts plays a pivotal role in strategic decision making and resource allocation. This article offers a systematic review of the existing literature on techniques and methodologies used in forecasting, especially in sales forecasting across various domains, aiming to provide a nuanced understanding of the field. Our study examines the literature from 2013 to 2023, identifying key techniques and their evolution over time. The methodology involves a detailed analysis of 516 articles, categorized into classical qualitative approaches, traditional statistical methods, machine learning models, deep learning techniques, and hybrid approaches. The results highlight a significant shift towards advanced methods, with machine learning and deep learning techniques experiencing an explosive increase in adoption. The popularity of these models has surged, as evidenced by a rise from 10 articles in 2013 to over 110 by 2023. This growth underscores their growing prominence and effectiveness in handling complex time series data. Additionally, we explore the challenges and limitations that influence forecasting accuracy, focusing on complex market structures and the benefits of extensive data availability.",
+      "venue": "Forecasting",
+      "doi": "10.3390/forecast6030028",
+      "url": "https://doi.org/10.3390/forecast6030028",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ04"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.mdpi.com/2571-9394/6/3/28/pdf?version=1720176575",
+        "parent_gap_id": "gap:evidence:ecosystem_sustainability"
+      }
+    },
+    {
+      "paper_id": "10.64818/pijbas.3107.8478.0009",
+      "title": "Organic Alchemy: Panchagavya’s Role in Green Agriculture Transformation",
+      "authors": [
+        "Ramanathan Srinivasan",
+        "P. S. Aithal"
+      ],
+      "year": 2025,
+      "abstract": "Purpose: Panchagavya, an organic formulation derived from cow-based products—milk, curd, ghee, urine, and dung—has gained prominence as a sustainable alternative to chemical fertilizers in agriculture. Rooted in traditional Indian farming practices, it fosters soil health, enhances crop yield, and promotes eco-friendly pest management. Its bio-stimulant properties encourage microbial activity, improving nutrient availability and soil structure. Panchagavya also supports plant growth, and resilience against environmental stresses, and contributes to the production of healthier, chemical-free food. This paper examines the scientific basis, benefits, and potential challenges of integrating Panchagavya into modern farming systems. It emphasizes the role of Panchagavya in aligning agricultural practices with environmental conservation, sustainable resource utilization, and biodiversity preservation. Methodology: The paper uses exploratory qualitative research method. The relevant information is collected using keyword-based search in Google search engine, Google Scholar search engine, and AI-driven GPTs. This information is analysed and interpreted as per the objectives of the paper. Results/Analysis: The future of Panchkavya lies in bridging traditional knowledge with cutting-edge scientific research. By investing in advanced formulation techniques, molecular studies, and meticulousness agriculture integration, we can unlock new potentials and enhance the efficacy of this time-honoured practice. Furthermore, exploring Panchkavya's role in climate change adaptation and ecosystem services can position it as a crucial player in building resilient agricultural systems. Originality/Values: The paper examines the role in Green Agriculture Transformation by Panchagavya which is rooted in traditional Indian farming practices, fostering soil health, enhancing crop yield, and promoting eco-friendly pest management.",
+      "venue": "Poornaprajna International Journal of Basic & Applied Sciences (PIJBAS)",
+      "doi": "10.64818/pijbas.3107.8478.0009",
+      "url": "https://doi.org/10.64818/pijbas.3107.8478.0009",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ04"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://poornaprajnapublication.com/index.php/pijbas/article/download/77/62/516",
+        "parent_gap_id": "gap:evidence:ecosystem_sustainability"
+      }
+    },
+    {
+      "paper_id": "10.1007/s11573-023-01189-x",
+      "title": "Value creation in post-pandemic retailing: a conceptual framework and implications",
+      "authors": [
+        "Monika Imschloß",
+        "Martin Schwemmle"
+      ],
+      "year": 2023,
+      "abstract": "Abstract In the wake of the Covid-19 pandemic, the retail landscape has undergone profound and enduring changes, necessitating a comprehensive examination of its implications for both consumers and retailers. This study provides a systematic analysis of emergent shifts in consumer behavior and the resulting changes in consumer value creation. The authors develop a conceptual framework encompassing five key dimensions that likely will reshape value creation in post-pandemic retailing: hyperfunctional shopping, holistic health, hybrid connectedness, conscious hedonism, and responsible consumption. The authors propose that consumers will prefer retailers that accomplish creating value based on these dimensions through next-level customer experiences rooted in inspiration and social interaction, novel technologies, and innovations in store concepts, services, or retail operations. Critical to successfully delivering next-level customer experiences in this new retail landscape is retailers’ engagement in collaborations—both within the industry and with external partners. Accounting for these developments, this study offers implications for retailing practice and provides a roadmap for future retailing research in five key areas pertaining to the management of responsible, health-related, and digital customer experiences, the management of collaborations for creating next-level customer experiences, and the effective monetization of the evolving dimensions of value creation.",
+      "venue": "Journal of Business Economics",
+      "doi": "10.1007/s11573-023-01189-x",
+      "url": "https://doi.org/10.1007/s11573-023-01189-x",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ04"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s11573-023-01189-x.pdf",
+        "parent_gap_id": "gap:evidence:ecosystem_sustainability"
+      }
+    },
+    {
+      "paper_id": "10.64818/pijpl.3107.4634.0022",
+      "title": "The Theology of Immanence in the Seventh Chapter of Bhagavad Gita: A Framework for Global Well-being and Ethical Conduct through Jnana-Vijnana Yoga",
+      "authors": [
+        "P. S. Aithal",
+        "Sheela Ramanathan"
+      ],
+      "year": 2025,
+      "abstract": "Purpose: This research case study aims to interpret the theology of divine immanence presented in the seventh chapter of the Bhagavad Gita, known as Jnana-Vijnana Yoga. It seeks to analyze how the integration of metaphysical knowledge (Jnana) and realized wisdom (Vijnana) provides a holistic framework for ethical conduct and global well-being. The purpose is to translate these ancient theological principles into actionable models for modern challenges in leadership, sustainability, and personal development. Methodology: This exploratory research case study synthesizes data from a range of credible sources, such as academic databases like Google Scholar, verified websites, and AI-driven GPT analytical tools. The collected information is then systematically examined using appropriate analytical frameworks, including SWOC and ABCD analysis, to align with the study's specific objectives. Results/Analysis: The analysis reveals that the theology of divine immanence in the Bhagavad Gita’s seventh chapter provides a coherent framework integrating metaphysical knowledge (Jnana) with realized wisdom (Vijnana), fostering ethical conduct and ecological responsibility. Through structured SWOC and ABCD analyses, the study identifies key strengths—such as universal applicability and psychological resilience—alongside practical challenges like philosophical complexity and cultural translation. These insights affirm the chapter’s potential to inform sustainable models of leadership, governance, and global well-being by reorienting human action toward reverence for the interconnectedness of all life. Originality/Value: This research offers an original contribution by systematically applying modern analytical frameworks like SWOC and ABCD analysis to the ancient theological principles of the Bhagavad Gita's seventh chapter. Its value lies in translating the esoteric concepts of Jnana-Vijnana Yoga into an actionable, universal model for ethical leadership, ecological responsibility, and global well-being in the contemporary world. Type of Paper: Qualitative Exploratory Research Analysis.",
+      "venue": "Poornaprajna International Journal of Philosophy & Languages (PIJPL)",
+      "doi": "10.64818/pijpl.3107.4634.0022",
+      "url": "https://doi.org/10.64818/pijpl.3107.4634.0022",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ04"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://poornaprajnapublication.com/index.php/pijpl/article/download/162/134/457",
+        "parent_gap_id": "gap:evidence:ecosystem_sustainability"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.techsoc.2022.101953",
+      "title": "A new perspective of innovation toward a non-contact society - Amazon's initiative in pioneering growing seamless switching",
+      "authors": [
+        "Chihiro Watanabe",
+        "Waleed Akhtar",
+        "Yuji Tou",
+        "Pekka Neittaanmäki"
+      ],
+      "year": 2022,
+      "abstract": "This paper elucidates the inside of the black box of Amazon's unique research and development (R&D) dynamism that made it the world's top R&D leader by transforming “routine or periodic alterations” into “significant improvement” during the R&D process. This dynamism also succeeded in transforming the COVID-19 pandemic period into a springboard for new innovation, leading to Amazon's notable growth notwithstanding the pandemic. An empirical analysis using a techno-economic approach focusing on Amazon's endeavor to develop a series of advanced digital fashions (ADFs) and online-based luxury brands (neo-luxury) before and during the COVID-19 pandemic was conducted. Amazon became a global apparel leader based on learning orchestration externality through developing a series of ADFs that emerged co-evolution with neo-luxury corresponding to the cultural shift to a new age of meaning. The focal driver of design-driven innovation is meaning, and meaning-seeking innovation emerges as a self-propagating generative function. Amazon has been advancing Amazon Web Services (AWS) as an innovative, advanced composite cloud infrastructure. This infrastructure incorporates a generative function and develops a cloud-based fashion platform by integrating all stakeholders in one place. Given the common key function, the self-propagating generative function, AWS, and neo-luxury resonate and induce co-evolution between them. This co-evolution emerges as growing seamless switching. Thus, a new perspective of innovation toward a non-contact society can be explored. This paper aims to reveal a theoretical and empirical demonstration of this dynamism, which gives rise to insights for pioneering a new frontier beyond current business models toward a non-contact society after the COVID-19 pandemic ends.",
+      "venue": "Technology in Society",
+      "doi": "10.1016/j.techsoc.2022.101953",
+      "url": "https://doi.org/10.1016/j.techsoc.2022.101953",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ04"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S0160791X2200094X/pdf",
+        "parent_gap_id": "gap:evidence:ecosystem_sustainability"
+      }
+    }
+  ],
+  "selected_paper_count_before_rescreen": 16,
+  "query_errors": []
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "gap_id": "gap:evidence:theme_system_design",
+    "gap_type": "missing_evidence",
+    "description": "3/6 papers in 'System design and core mechanisms' lack parsed full text.",
+    "affected_theme_ids": [
+      "theme_system_design"
+    ],
+    "severity": "high",
+    "recommended_search_direction": "open access PDF digital twin applications in supply chain resilience System design and core mechanisms"
+  },
+  {
+    "gap_id": "gap:thin:theme_application",
+    "gap_type": "thin_theme",
+    "description": "Theme 'Application contexts and task adaptation' has 2 primary paper(s); the plan requires at least three for reliable synthesis.",
+    "affected_theme_ids": [
+      "theme_application"
+    ],
+    "severity": "medium",
+    "recommended_search_direction": "digital twin applications in supply chain resilience Application contexts and task adaptation empirical or analytical study"
+  },
+  {
+    "gap_id": "gap:thin:theme_governance",
+    "gap_type": "thin_theme",
+    "description": "Theme 'Safety, privacy, and governance' has 2 primary paper(s); the plan requires at least three for reliable synthesis.",
+    "affected_theme_ids": [
+      "theme_governance"
+    ],
+    "severity": "medium",
+    "recommended_search_direction": "digital twin applications in supply chain resilience Safety, privacy, and governance empirical or analytical study"
+  },
+  {
+    "gap_id": "gap:evidence:theme_governance",
+    "gap_type": "missing_evidence",
+    "description": "2/2 papers in 'Safety, privacy, and governance' lack parsed full text.",
+    "affected_theme_ids": [
+      "theme_governance"
+    ],
+    "severity": "high",
+    "recommended_search_direction": "open access PDF digital twin applications in supply chain resilience Safety, privacy, and governance"
+  },
+  {
+    "gap_id": "gap:methods:theme_governance",
+    "gap_type": "limited_methods",
+    "description": "Theme 'Safety, privacy, and governance' has at most one extractable method statement.",
+    "affected_theme_ids": [
+      "theme_governance"
+    ],
+    "severity": "medium",
+    "recommended_search_direction": "digital twin applications in supply chain resilience Safety, privacy, and governance method model survey case study"
+  }
+]

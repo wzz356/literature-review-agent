@@ -1,0 +1,1466 @@
+{
+  "topic": "retrieval-augmented generation for medical question answering",
+  "queries": [
+    {
+      "query_id": "IQ01",
+      "query": "retrieval-augmented generation for medical question answering",
+      "query_type": "broad",
+      "facet": "core concept",
+      "purpose": "Define the fundamental scope and definition of retrieval-augmented generation in medical Q&A",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ02",
+      "query": "how retrieval-augmented generation improves accuracy in medical question answering systems",
+      "query_type": "focused",
+      "facet": "mechanisms or determinants",
+      "purpose": "Identify specific mechanisms that enhance accuracy in medical Q&A applications",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ03",
+      "query": "evaluation metrics for retrieval-augmented generation in medical contexts",
+      "query_type": "focused",
+      "facet": "methods",
+      "purpose": "Determine standard evaluation metrics used in medical RAG systems",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ04",
+      "query": "clinical implementation challenges of retrieval-augmented generation for medical question answering",
+      "query_type": "targeted",
+      "facet": "contexts",
+      "purpose": "Identify practical challenges in real-world clinical deployment of medical RAG",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ05",
+      "query": "impact of medical knowledge retrieval on diagnostic accuracy using retrieval-augmented generation",
+      "query_type": "focused",
+      "facet": "outcomes",
+      "purpose": "Assess how medical knowledge retrieval affects diagnostic accuracy in RAG systems",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ06",
+      "query": "ethical considerations in retrieval-augmented generation for medical question answering",
+      "query_type": "targeted",
+      "facet": "limitations/governance",
+      "purpose": "Explore ethical and regulatory constraints in medical RAG applications",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ07",
+      "query": "recent advancements in retrieval-augmented generation for medical question answering",
+      "query_type": "broad",
+      "facet": "recent developments",
+      "purpose": "Capture the latest innovations in medical RAG technology",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ08",
+      "query": "integration of retrieval-augmented generation with electronic health records for medical question answering",
+      "query_type": "focused",
+      "facet": "methods",
+      "purpose": "Examine integration techniques with EHR data in medical RAG systems",
+      "generator": "llm_structured"
+    }
+  ],
+  "candidate_count": 36,
+  "statistics": {
+    "query_count": 8,
+    "raw_source_counts": {
+      "openalex": 80,
+      "semantic_scholar": 0
+    },
+    "deduplicated_candidate_count": 41,
+    "returned_candidate_count": 36
+  },
+  "query_errors": [
+    {
+      "source": "semantic_scholar",
+      "query_id": "IQ01",
+      "query": "retrieval-augmented generation for medical question answering",
+      "message": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=retrieval-augmented+generation+for+medical+question+answering&limit=10&fields=paperId%2Ctitle%2Cauthors%2Cyear%2Cabstract%2Cvenue%2CcitationCount%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source": "semantic_scholar",
+      "query_id": "IQ02",
+      "query": "how retrieval-augmented generation improves accuracy in medical question answering systems",
+      "message": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=how+retrieval-augmented+generation+improves+accuracy+in+medical+question+answering+systems&limit=10&fields=paperId%2Ctitle%2Cauthors%2Cyear%2Cabstract%2Cvenue%2CcitationCount%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source": "semantic_scholar",
+      "query_id": "IQ03",
+      "query": "evaluation metrics for retrieval-augmented generation in medical contexts",
+      "message": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=evaluation+metrics+for+retrieval-augmented+generation+in+medical+contexts&limit=10&fields=paperId%2Ctitle%2Cauthors%2Cyear%2Cabstract%2Cvenue%2CcitationCount%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source": "semantic_scholar",
+      "query_id": "IQ04",
+      "query": "clinical implementation challenges of retrieval-augmented generation for medical question answering",
+      "message": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=clinical+implementation+challenges+of+retrieval-augmented+generation+for+medical+question+answering&limit=10&fields=paperId%2Ctitle%2Cauthors%2Cyear%2Cabstract%2Cvenue%2CcitationCount%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "10.1145/331499.331504",
+      "title": "Data clustering",
+      "authors": [
+        "Anil K. Jain",
+        "M. Narasimha Murty",
+        "Patrick J. Flynn"
+      ],
+      "year": 1999,
+      "abstract": "Clustering is the unsupervised classification of patterns (observations, data items, or feature vectors) into groups (clusters). The clustering problem has been addressed in many contexts and by researchers in many disciplines; this reflects its broad appeal and usefulness as one of the steps in exploratory data analysis. However, clustering is a difficult problem combinatorially, and differences in assumptions and contexts in different communities has made the transfer of useful generic concepts and methodologies slow to occur. This paper presents an overview of pattern clustering methods from a statistical pattern recognition perspective, with a goal of providing useful advice and references to fundamental concepts accessible to the broad community of clustering practitioners. We present a taxonomy of clustering techniques, and identify cross-cutting themes and recent advances. We also describe some important applications of clustering algorithms such as image segmentation, object recognition, and information retrieval.",
+      "venue": "ACM Computing Surveys",
+      "doi": "10.1145/331499.331504",
+      "url": "https://doi.org/10.1145/331499.331504",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 13234,
+        "oa_pdf_url": "https://dl.acm.org/doi/pdf/10.1145/331499.331504",
+        "source_ids": {
+          "openalex": "https://openalex.org/w1992419399"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1186/s40537-021-00444-8",
+      "title": "Review of deep learning: concepts, CNN architectures, challenges, applications, future directions",
+      "authors": [
+        "Laith Alzubaidi",
+        "Jinglan Zhang",
+        "Amjad J. Humaidi",
+        "Ayad Q. Al-Dujaili",
+        "Ye Duan",
+        "Omran Al-Shamma",
+        "José Santamaría",
+        "Mohammed A. Fadhel",
+        "Muthana Al‐Amidie",
+        "Laith Farhan"
+      ],
+      "year": 2021,
+      "abstract": "In the last few years, the deep learning (DL) computing paradigm has been deemed the Gold Standard in the machine learning (ML) community. Moreover, it has gradually become the most widely used computational approach in the field of ML, thus achieving outstanding results on several complex cognitive tasks, matching or even beating those provided by human performance. One of the benefits of DL is the ability to learn massive amounts of data. The DL field has grown fast in the last few years and it has been extensively used to successfully address a wide range of traditional applications. More importantly, DL has outperformed well-known ML techniques in many domains, e.g., cybersecurity, natural language processing, bioinformatics, robotics and control, and medical information processing, among many others. Despite it has been contributed several works reviewing the State-of-the-Art on DL, all of them only tackled one aspect of the DL, which leads to an overall lack of knowledge about it. Therefore, in this contribution, we propose using a more holistic approach in order to provide a more suitable starting point from which to develop a full understanding of DL. Specifically, this review attempts to provide a more comprehensive survey of the most important aspects of DL and including those enhancements recently added to the field. In particular, this paper outlines the importance of DL, presents the types of DL techniques and networks. It then presents convolutional neural networks (CNNs) which the most utilized DL network type and describes the development of CNNs architectures together with their main features, e.g., starting with the AlexNet network and closing with the High-Resolution network (HR.Net). Finally, we further present the challenges and suggested solutions to help researchers understand the existing research gaps. It is followed by a list of the major DL applications. Computational tools including FPGA, GPU, and CPU are summarized along with a description of their influence on DL. The paper ends with the evolution matrix, benchmark datasets, and summary and conclusion.",
+      "venue": "Journal Of Big Data",
+      "doi": "10.1186/s40537-021-00444-8",
+      "url": "https://doi.org/10.1186/s40537-021-00444-8",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ04"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 7718,
+        "oa_pdf_url": "https://journalofbigdata.springeropen.com/counter/pdf/10.1186/s40537-021-00444-8",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3140854437"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1002/spe.995",
+      "title": "CloudSim: a toolkit for modeling and simulation of cloud computing environments and evaluation of resource provisioning algorithms",
+      "authors": [
+        "Rodrigo N. Calheiros",
+        "Rajiv Ranjan",
+        "Anton Beloglazov",
+        "César A. F. De Rose",
+        "Rajkumar Buyya"
+      ],
+      "year": 2010,
+      "abstract": "Abstract Cloud computing is a recent advancement wherein IT infrastructure and applications are provided as ‘services’ to end‐users under a usage‐based payment model. It can leverage virtualized services even on the fly based on requirements (workload patterns and QoS) varying with time. The application services hosted under Cloud computing model have complex provisioning, composition, configuration, and deployment requirements. Evaluating the performance of Cloud provisioning policies, application workload models, and resources performance models in a repeatable manner under varying system and user configurations and requirements is difficult to achieve. To overcome this challenge, we propose CloudSim: an extensible simulation toolkit that enables modeling and simulation of Cloud computing systems and application provisioning environments. The CloudSim toolkit supports both system and behavior modeling of Cloud system components such as data centers, virtual machines (VMs) and resource provisioning policies. It implements generic application provisioning techniques that can be extended with ease and limited effort. Currently, it supports modeling and simulation of Cloud computing environments consisting of both single and inter‐networked clouds (federation of clouds). Moreover, it exposes custom interfaces for implementing policies and provisioning techniques for allocation of VMs under inter‐networked Cloud computing scenarios. Several researchers from organizations, such as HP Labs in U.S.A., are using CloudSim in their investigation on Cloud resource provisioning and energy‐efficient management of data center resources. The usefulness of CloudSim is demonstrated by a case study involving dynamic provisioning of application services in the hybrid federated clouds environment. The result of this case study proves that the federated Cloud computing model significantly improves the application QoS requirements under fluctuating resource and service demand patterns. Copyright © 2010 John Wiley &amp; Sons, Ltd.",
+      "venue": "Software Practice and Experience",
+      "doi": "10.1002/spe.995",
+      "url": "https://doi.org/10.1002/spe.995",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 4940,
+        "oa_pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/spe.995",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2045287414"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1038/s41586-023-06291-2",
+      "title": "Large language models encode clinical knowledge",
+      "authors": [
+        "Karan Singhal",
+        "Shekoofeh Azizi",
+        "Tao Tu",
+        "S. Sara Mahdavi",
+        "Jason Lee",
+        "Hyung Won Chung",
+        "Nathan Scales",
+        "Ajay Kumar Tanwani",
+        "Heather Cole-Lewis",
+        "Stephen Pfohl",
+        "Perry W. Payne",
+        "Martin Seneviratne",
+        "Paul Gamble",
+        "Christopher Kelly",
+        "Abubakr Babiker",
+        "Nathanael Schärli",
+        "Aakanksha Chowdhery",
+        "P. Mansfield",
+        "Dina Demner‐Fushman",
+        "Blaise Agüera y Arcas",
+        "Dale R. Webster",
+        "Greg S. Corrado",
+        "Yossi Matias",
+        "Katherine Chou",
+        "Juraj Gottweis",
+        "Nenad Tomašev",
+        "Yun Liu",
+        "Alvin Rajkomar",
+        "Joëlle Barral",
+        "Christopher Semturs",
+        "Alan Karthikesalingam",
+        "Vivek Natarajan"
+      ],
+      "year": 2023,
+      "abstract": "Abstract Large language models (LLMs) have demonstrated impressive capabilities, but the bar for clinical applications is high. Attempts to assess the clinical knowledge of models typically rely on automated evaluations based on limited benchmarks. Here, to address these limitations, we present MultiMedQA, a benchmark combining six existing medical question answering datasets spanning professional medicine, research and consumer queries and a new dataset of medical questions searched online, HealthSearchQA. We propose a human evaluation framework for model answers along multiple axes including factuality, comprehension, reasoning, possible harm and bias. In addition, we evaluate Pathways Language Model 1 (PaLM, a 540-billion parameter LLM) and its instruction-tuned variant, Flan-PaLM 2 on MultiMedQA. Using a combination of prompting strategies, Flan-PaLM achieves state-of-the-art accuracy on every MultiMedQA multiple-choice dataset (MedQA 3 , MedMCQA 4 , PubMedQA 5 and Measuring Massive Multitask Language Understanding (MMLU) clinical topics 6 ), including 67.6% accuracy on MedQA (US Medical Licensing Exam-style questions), surpassing the prior state of the art by more than 17%. However, human evaluation reveals key gaps. To resolve this, we introduce instruction prompt tuning, a parameter-efficient approach for aligning LLMs to new domains using a few exemplars. The resulting model, Med-PaLM, performs encouragingly, but remains inferior to clinicians. We show that comprehension, knowledge recall and reasoning improve with model scale and instruction prompt tuning, suggesting the potential utility of LLMs in medicine. Our human evaluations reveal limitations of today’s models, reinforcing the importance of both evaluation frameworks and method development in creating safe, helpful LLMs for clinical applications.",
+      "venue": "Nature",
+      "doi": "10.1038/s41586-023-06291-2",
+      "url": "https://doi.org/10.1038/s41586-023-06291-2",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02",
+        "IQ04",
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 3457,
+        "oa_pdf_url": "https://www.nature.com/articles/s41586-023-06291-2.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4384071683"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1186/s12909-023-04698-z",
+      "title": "Revolutionizing healthcare: the role of artificial intelligence in clinical practice",
+      "authors": [
+        "Shuroug A. Alowais",
+        "Sahar S. Alghamdi",
+        "Nada Alsuhebany",
+        "Tariq Alqahtani",
+        "Abdulrahman Alshaya",
+        "Sumaya N. Almohareb",
+        "Atheer Aldairem",
+        "Mohammed Alrashed",
+        "Khalid Bin Saleh",
+        "Hisham A. Badreldin",
+        "Majed S. Al Yami",
+        "Shmeylan Al Harbi",
+        "Abdulkareem Albekairy"
+      ],
+      "year": 2023,
+      "abstract": "INTRODUCTION: Healthcare systems are complex and challenging for all stakeholders, but artificial intelligence (AI) has transformed various fields, including healthcare, with the potential to improve patient care and quality of life. Rapid AI advancements can revolutionize healthcare by integrating it into clinical practice. Reporting AI's role in clinical practice is crucial for successful implementation by equipping healthcare providers with essential knowledge and tools. RESEARCH SIGNIFICANCE: This review article provides a comprehensive and up-to-date overview of the current state of AI in clinical practice, including its potential applications in disease diagnosis, treatment recommendations, and patient engagement. It also discusses the associated challenges, covering ethical and legal considerations and the need for human expertise. By doing so, it enhances understanding of AI's significance in healthcare and supports healthcare organizations in effectively adopting AI technologies. MATERIALS AND METHODS: The current investigation analyzed the use of AI in the healthcare system with a comprehensive review of relevant indexed literature, such as PubMed/Medline, Scopus, and EMBASE, with no time constraints but limited to articles published in English. The focused question explores the impact of applying AI in healthcare settings and the potential outcomes of this application. RESULTS: Integrating AI into healthcare holds excellent potential for improving disease diagnosis, treatment selection, and clinical laboratory testing. AI tools can leverage large datasets and identify patterns to surpass human performance in several healthcare aspects. AI offers increased accuracy, reduced costs, and time savings while minimizing human errors. It can revolutionize personalized medicine, optimize medication dosages, enhance population health management, establish guidelines, provide virtual health assistants, support mental health care, improve patient education, and influence patient-physician trust. CONCLUSION: AI can be used to diagnose diseases, develop personalized treatment plans, and assist clinicians with decision-making. Rather than simply automating tasks, AI is about developing technologies that can enhance patient care across healthcare settings. However, challenges related to data privacy, bias, and the need for human expertise must be addressed for the responsible and effective implementation of AI in healthcare.",
+      "venue": "BMC Medical Education",
+      "doi": "10.1186/s12909-023-04698-z",
+      "url": "https://doi.org/10.1186/s12909-023-04698-z",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ04"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 2935,
+        "oa_pdf_url": "https://bmcmededuc.biomedcentral.com/counter/pdf/10.1186/s12909-023-04698-z",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4386958277"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1038/s41586-023-05881-4",
+      "title": "Foundation models for generalist medical artificial intelligence",
+      "authors": [
+        "Michael Moor",
+        "Oishi Banerjee",
+        "Zahra Shakeri Hossein Abad",
+        "Harlan M. Krumholz",
+        "Jure Leskovec",
+        "Eric J. Topol",
+        "Pranav Rajpurkar"
+      ],
+      "year": 2023,
+      "abstract": "The exceptionally rapid development of highly flexible, reusable artificial intelligence (AI) models is likely to usher in newfound capabilities in medicine. We propose a new paradigm for medical AI, which we refer to as generalist medical AI (GMAI). GMAI models will be capable of carrying out a diverse set of tasks using very little or no task-specific labelled data. Built through self-supervision on large, diverse datasets, GMAI will flexibly interpret different combinations of medical modalities, including data from imaging, electronic health records, laboratory results, genomics, graphs or medical text. Models will in turn produce expressive outputs such as free-text explanations, spoken recommendations or image annotations that demonstrate advanced medical reasoning abilities. Here we identify a set of high-impact potential applications for GMAI and lay out specific technical capabilities and training datasets necessary to enable them. We expect that GMAI-enabled applications will challenge current strategies for regulating and validating AI devices for medicine and will shift practices associated with the collection of large medical datasets. This review discusses generalist medical artificial intelligence, identifying potential applications and setting out specific technical capabilities and training datasets necessary to enable them, as well as highlighting challenges to its implementation.",
+      "venue": "Nature",
+      "doi": "10.1038/s41586-023-05881-4",
+      "url": "https://doi.org/10.1038/s41586-023-05881-4",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02",
+        "IQ05",
+        "IQ08"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1724,
+        "oa_pdf_url": "https://www.nature.com/articles/s41586-023-05881-4.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4365143687"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.jclinepi.2015.09.016",
+      "title": "Million Veteran Program: A mega-biobank to study genetic influences on health and disease",
+      "authors": [
+        "John Michael Gaziano",
+        "John Concato",
+        "Mary T. Brophy",
+        "Louis D. Fiore",
+        "Saiju Pyarajan",
+        "James L. Breeling",
+        "Stacey B. Whitbourne",
+        "Jennifer E. Deen",
+        "Colleen Shannon",
+        "Donald E. Humphries",
+        "Peter Guarino",
+        "Mihaela Aslan",
+        "Daniel R. Anderson",
+        "Rene LaFleur",
+        "Timothy G. Hammond",
+        "Kendra L. Schaa",
+        "Jennifer Moser",
+        "Grant D. Huang",
+        "Sumitra Muralidhar",
+        "Ronald M. Przygodzki",
+        "Timothy J. O’Leary"
+      ],
+      "year": 2015,
+      "abstract": "OBJECTIVE: To describe the design and ongoing conduct of the Million Veteran Program (MVP), as an observational cohort study and mega-biobank in the Department of Veterans Affairs (VA) health care system. STUDY DESIGN AND SETTING: Data are being collected from participants using questionnaires, the VA electronic health record, and a blood sample for genomic and other testing. Several ongoing projects are linked to MVP, both as peer-reviewed research studies and as activities to help develop an infrastructure for future, broad-based research uses. RESULTS: Formal planning for MVP commenced in 2009; the protocol was approved in 2010, and enrollment began in 2011. As of August 3, 2015, and with a steady state of ≈50 recruiting sites nationwide, N = 397,104 veterans have been enrolled. Among N = 199,348 with currently available genotyping data, most participants (as expected) are male (92.0%) between the ages of 50 and 69 years (55.0%). On the basis of self-reported race, white (77.2%) and African American (13.5%) populations are well represented. CONCLUSIONS: By helping to promote the future integration of genetic testing in health care delivery, including clinical decision making, the MVP is designed to contribute to the development of precision medicine.",
+      "venue": "Journal of Clinical Epidemiology",
+      "doi": "10.1016/j.jclinepi.2015.09.016",
+      "url": "https://doi.org/10.1016/j.jclinepi.2015.09.016",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ08"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1137,
+        "oa_pdf_url": "http://www.jclinepi.com/article/S0895435615004448/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w1911952697"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1055/s-0038-1638592",
+      "title": "Extracting Information from Textual Documents in the Electronic Health Record: A Review of Recent Research",
+      "authors": [
+        "Guergana Savova",
+        "Karin Kipper-Schuler",
+        "John F. Hurdle",
+        "S. M. Meystre"
+      ],
+      "year": 2008,
+      "abstract": "OBJECTIVES: We examine recent published research on the extraction of information from textual documents in the Electronic Health Record (EHR). METHODS: Literature review of the research published after 1995, based on PubMed, conference proceedings, and the ACM Digital Library, as well as on relevant publications referenced in papers already included. RESULTS: 174 publications were selected and are discussed in this review in terms of methods used, pre-processing of textual documents, contextual features detection and analysis, extraction of information in general, extraction of codes and of information for decision-support and enrichment of the EHR, information extraction for surveillance, research, automated terminology management, and data mining, and de-identification of clinical text. CONCLUSIONS: Performance of information extraction systems with clinical text has improved since the last systematic review in 1995, but they are still rarely applied outside of the laboratory they have been developed in. Competitive challenges for information extraction from clinical text, along with the availability of annotated clinical text corpora, and further improvements in system performance are important factors to stimulate advances in this field and to increase the acceptance and usage of these systems in concrete clinical and biomedical research contexts.",
+      "venue": "Yearbook of Medical Informatics",
+      "doi": "10.1055/s-0038-1638592",
+      "url": "https://doi.org/10.1055/s-0038-1638592",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ08"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 901,
+        "oa_pdf_url": "http://www.thieme-connect.de/products/ejournals/pdf/10.1055/s-0038-1638592.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2114388055"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1038/s41591-024-03423-7",
+      "title": "Toward expert-level medical question answering with large language models",
+      "authors": [
+        "K. K. Singhal",
+        "Tao Tu",
+        "Juraj Gottweis",
+        "Rory Sayres",
+        "Ellery Wulczyn",
+        "Mohamed Amin",
+        "Le Hou",
+        "Kevin Clark",
+        "Stephen Pfohl",
+        "Heather Cole-Lewis",
+        "Darlene Neal",
+        "Qazi Mamunur Rashid",
+        "Mike Schaekermann",
+        "Amy Wang",
+        "Dev Dash",
+        "Jonathan H. Chen",
+        "Nigam H. Shah",
+        "Sami Lachgar",
+        "P. Mansfield",
+        "Sushant Prakash",
+        "Bradley Green",
+        "Ewa Dominowska",
+        "Blaise Agüera y Arcas",
+        "Nenad Tomašev",
+        "Yun Liu",
+        "Renee Wong",
+        "Christopher Semturs",
+        "S. Sara Mahdavi",
+        "Joëlle Barral",
+        "Dale R. Webster",
+        "Greg S. Corrado",
+        "Yossi Matias",
+        "Shekoofeh Azizi",
+        "Alan Karthikesalingam",
+        "Vivek Natarajan"
+      ],
+      "year": 2025,
+      "abstract": "Large language models (LLMs) have shown promise in medical question answering, with Med-PaLM being the first to exceed a 'passing' score in United States Medical Licensing Examination style questions. However, challenges remain in long-form medical question answering and handling real-world workflows. Here, we present Med-PaLM 2, which bridges these gaps with a combination of base LLM improvements, medical domain fine-tuning and new strategies for improving reasoning and grounding through ensemble refinement and chain of retrieval. Med-PaLM 2 scores up to 86.5% on the MedQA dataset, improving upon Med-PaLM by over 19%, and demonstrates dramatic performance increases across MedMCQA, PubMedQA and MMLU clinical topics datasets. Our detailed human evaluations framework shows that physicians prefer Med-PaLM 2 answers to those from other physicians on eight of nine clinical axes. Med-PaLM 2 also demonstrates significant improvements over its predecessor across all evaluation metrics, particularly on new adversarial datasets designed to probe LLM limitations (P < 0.001). In a pilot study using real-world medical questions, specialists preferred Med-PaLM 2 answers to generalist physician answers 65% of the time. While specialist answers were still preferred overall, both specialists and generalists rated Med-PaLM 2 to be as safe as physician answers, demonstrating its growing potential in real-world medical applications.",
+      "venue": "Nature Medicine",
+      "doi": "10.1038/s41591-024-03423-7",
+      "url": "https://doi.org/10.1038/s41591-024-03423-7",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ02",
+        "IQ04",
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 815,
+        "oa_pdf_url": "https://www.nature.com/articles/s41591-024-03423-7.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4406152279"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1613/jair.5477",
+      "title": "Survey of the State of the Art in Natural Language Generation: Core tasks, applications and evaluation",
+      "authors": [
+        "Albert Gatt",
+        "Emiel Krahmer"
+      ],
+      "year": 2018,
+      "abstract": "This paper surveys the current state of the art in Natural Language Generation (NLG), defined as the task of generating text or speech from non-linguistic input. A survey of NLG is timely in view of the changes that the field has undergone over the past two decades, especially in relation to new (usually data-driven) methods, as well as new applications of NLG technology. This survey therefore aims to (a) give an up-to-date synthesis of research on the core tasks in NLG and the architectures adopted in which such tasks are organised; (b) highlight a number of recent research topics that have arisen partly as a result of growing synergies between NLG and other areas of artificial intelligence; (c) draw attention to the challenges in NLG evaluation, relating them to similar challenges faced in other areas of NLP, with an emphasis on different evaluation methods and the relationships between them.",
+      "venue": "Journal of Artificial Intelligence Research",
+      "doi": "10.1613/jair.5477",
+      "url": "https://doi.org/10.1613/jair.5477",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 763,
+        "oa_pdf_url": "https://jair.org/index.php/jair/article/download/11173/26378",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2604799547"
+        }
+      }
+    },
+    {
+      "paper_id": "10.48550/arxiv.2312.10997",
+      "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+      "authors": [
+        "Yunfan Gao",
+        "Yun Xiong",
+        "Xinyu Gao",
+        "Kangxiang Jia",
+        "Jinliu Pan",
+        "Yuxi Bi",
+        "Yi Dai",
+        "Jiawei Sun",
+        "Wang, Meng",
+        "Wang, Haofen"
+      ],
+      "year": 2023,
+      "abstract": "Large Language Models (LLMs) showcase impressive capabilities but encounter challenges like hallucination, outdated knowledge, and non-transparent, untraceable reasoning processes. Retrieval-Augmented Generation (RAG) has emerged as a promising solution by incorporating knowledge from external databases. This enhances the accuracy and credibility of the generation, particularly for knowledge-intensive tasks, and allows for continuous knowledge updates and integration of domain-specific information. RAG synergistically merges LLMs' intrinsic knowledge with the vast, dynamic repositories of external databases. This comprehensive review paper offers a detailed examination of the progression of RAG paradigms, encompassing the Naive RAG, the Advanced RAG, and the Modular RAG. It meticulously scrutinizes the tripartite foundation of RAG frameworks, which includes the retrieval, the generation and the augmentation techniques. The paper highlights the state-of-the-art technologies embedded in each of these critical components, providing a profound understanding of the advancements in RAG systems. Furthermore, this paper introduces up-to-date evaluation framework and benchmark. At the end, this article delineates the challenges currently faced and points out prospective avenues for research and development.",
+      "venue": "arXiv (Cornell University)",
+      "doi": "10.48550/arxiv.2312.10997",
+      "url": "http://arxiv.org/abs/2312.10997",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ02",
+        "IQ03",
+        "IQ06",
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 694,
+        "oa_pdf_url": "https://arxiv.org/pdf/2312.10997",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4389984066"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1145/3637528.3671470",
+      "title": "A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models",
+      "authors": [
+        "Wenqi Fan",
+        "Yujuan Ding",
+        "Liangbo Ning",
+        "Shijie Wang",
+        "Hengyun Li",
+        "Dawei Yin",
+        "Tat‐Seng Chua",
+        "Qing Li"
+      ],
+      "year": 2024,
+      "abstract": "As one of the most advanced techniques in AI, Retrieval-Augmented Generation (RAG) can offer reliable and up-to-date external knowledge, providing huge convenience for numerous tasks. Particularly in the era of AI-Generated Content (AIGC), the powerful capacity of retrieval in providing additional knowledge enables RAG to assist existing generative AI in producing high-quality outputs. Recently, Large Language Models (LLMs) have demonstrated revolutionary abilities in language understanding and generation, while still facing inherent limitations such as hallucinations and out-of-date internal knowledge. Given the powerful abilities of RAG in providing the latest and helpful auxiliary information, Retrieval-Augmented Large Language Models (RA-LLMs) have emerged to harness external and authoritative knowledge bases, rather than solely relying on the model's internal knowledge, to augment the quality of the generated content of LLMs. In this survey, we comprehensively review existing research studies in RA-LLMs, covering three primary technical perspectives: Furthermore, to deliver deeper insights, we discuss current limitations and several promising directions for future research. Updated information about this survey can be found at: https://advanced-recommender-systems.github.io/RAG-Meets-LLMs/",
+      "venue": null,
+      "doi": "10.1145/3637528.3671470",
+      "url": "https://doi.org/10.1145/3637528.3671470",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ02",
+        "IQ03",
+        "IQ04",
+        "IQ07",
+        "IQ08"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 640,
+        "oa_pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3637528.3671470",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4401857375"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1186/s12859-015-0564-6",
+      "title": "An overview of the BIOASQ large-scale biomedical semantic indexing and question answering competition",
+      "authors": [
+        "George Tsatsaronis",
+        "Georgios Balikas",
+        "Prodromos Malakasiotis",
+        "Ioannis Partalas",
+        "Matthias Zschunke",
+        "Michael R. Alvers",
+        "Dirk Weissenborn",
+        "Anastasia Krithara",
+        "Sergios Petridis",
+        "Dimitris Polychronopoulos",
+        "Yannis Almirantis",
+        "John Pavlopoulos",
+        "Nicolas Baskiotis",
+        "Patrick Gallinari",
+        "Thierry Artières",
+        "Axel-Cyrille Ngonga Ngomo",
+        "Norman Heino",
+        "Éric Gaussier",
+        "Liliana Barrio-Alvers",
+        "Michael Schroeder",
+        "Ion Androutsopoulos",
+        "Γεώργιος Παλιούρας"
+      ],
+      "year": 2015,
+      "abstract": "BACKGROUND: This article provides an overview of the first BIOASQ challenge, a competition on large-scale biomedical semantic indexing and question answering (QA), which took place between March and September 2013. BIOASQ assesses the ability of systems to semantically index very large numbers of biomedical scientific articles, and to return concise and user-understandable answers to given natural language questions by combining information from biomedical articles and ontologies. RESULTS: The 2013 BIOASQ competition comprised two tasks, Task 1a and Task 1b. In Task 1a participants were asked to automatically annotate new PUBMED documents with MESH headings. Twelve teams participated in Task 1a, with a total of 46 system runs submitted, and one of the teams performing consistently better than the MTI indexer used by NLM to suggest MESH headings to curators. Task 1b used benchmark datasets containing 29 development and 282 test English questions, along with gold standard (reference) answers, prepared by a team of biomedical experts from around Europe and participants had to automatically produce answers. Three teams participated in Task 1b, with 11 system runs. The BIOASQ infrastructure, including benchmark datasets, evaluation mechanisms, and the results of the participants and baseline methods, is publicly available. CONCLUSIONS: A publicly available evaluation infrastructure for biomedical semantic indexing and QA has been developed, which includes benchmark datasets, and can be used to evaluate systems that: assign MESH headings to published articles or to English questions; retrieve relevant RDF triples from ontologies, relevant articles and snippets from PUBMED Central; produce \"exact\" and paragraph-sized \"ideal\" answers (summaries). The results of the systems that participated in the 2013 BIOASQ competition are promising. In Task 1a one of the systems performed consistently better from the NLM's MTI indexer. In Task 1b the systems received high scores in the manual evaluation of the \"ideal\" answers; hence, they produced high quality summaries as answers. Overall, BIOASQ helped obtain a unified view of how techniques from text classification, semantic indexing, document and passage retrieval, question answering, and text summarization can be combined to allow biomedical experts to obtain concise, user-understandable answers to questions reflecting their real information needs.",
+      "venue": "BMC Bioinformatics",
+      "doi": "10.1186/s12859-015-0564-6",
+      "url": "https://doi.org/10.1186/s12859-015-0564-6",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 594,
+        "oa_pdf_url": "https://bmcbioinformatics.biomedcentral.com/counter/pdf/10.1186/s12859-015-0564-6",
+        "source_ids": {
+          "openalex": "https://openalex.org/w1981208470"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1007/s40593-019-00186-y",
+      "title": "A Systematic Review of Automatic Question Generation for Educational Purposes",
+      "authors": [
+        "Ghader Kurdi",
+        "Jared Leo",
+        "Bijan Parsia",
+        "Uli Sattler",
+        "Salam Al-E’mari"
+      ],
+      "year": 2019,
+      "abstract": "Abstract While exam-style questions are a fundamental educational tool serving a variety of purposes, manual construction of questions is a complex process that requires training, experience, and resources. This, in turn, hinders and slows down the use of educational activities (e.g. providing practice questions) and new advances (e.g. adaptive testing) that require a large pool of questions. To reduce the expenses associated with manual construction of questions and to satisfy the need for a continuous supply of new questions, automatic question generation (AQG) techniques were introduced. This review extends a previous review on AQG literature that has been published up to late 2014. It includes 93 papers that were between 2015 and early 2019 and tackle the automatic generation of questions for educational purposes. The aims of this review are to: provide an overview of the AQG community and its activities, summarise the current trends and advances in AQG, highlight the changes that the area has undergone in the recent years, and suggest areas for improvement and future opportunities for AQG. Similar to what was found previously, there is little focus in the current literature on generating questions of controlled difficulty, enriching question forms and structures, automating template construction, improving presentation, and generating feedback. Our findings also suggest the need to further improve experimental reporting, harmonise evaluation metrics, and investigate other evaluation methods that are more feasible.",
+      "venue": "International Journal of Artificial Intelligence in Education",
+      "doi": "10.1007/s40593-019-00186-y",
+      "url": "https://doi.org/10.1007/s40593-019-00186-y",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 482,
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s40593-019-00186-y.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2989613245"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.jbi.2015.05.003",
+      "title": "Supporting information retrieval from electronic health records: A report of University of Michigan’s nine-year experience in developing and using the Electronic Medical Record Search Engine (EMERSE)",
+      "authors": [
+        "David A. Hanauer",
+        "Qiaozhu Mei",
+        "James Law",
+        "Ritu Khanna",
+        "Kai Zheng"
+      ],
+      "year": 2015,
+      "abstract": "OBJECTIVE: This paper describes the University of Michigan's nine-year experience in developing and using a full-text search engine designed to facilitate information retrieval (IR) from narrative documents stored in electronic health records (EHRs). The system, called the Electronic Medical Record Search Engine (EMERSE), functions similar to Google but is equipped with special functionalities for handling challenges unique to retrieving information from medical text. MATERIALS AND METHODS: Key features that distinguish EMERSE from general-purpose search engines are discussed, with an emphasis on functions crucial to (1) improving medical IR performance and (2) assuring search quality and results consistency regardless of users' medical background, stage of training, or level of technical expertise. RESULTS: Since its initial deployment, EMERSE has been enthusiastically embraced by clinicians, administrators, and clinical and translational researchers. To date, the system has been used in supporting more than 750 research projects yielding 80 peer-reviewed publications. In several evaluation studies, EMERSE demonstrated very high levels of sensitivity and specificity in addition to greatly improved chart review efficiency. DISCUSSION: Increased availability of electronic data in healthcare does not automatically warrant increased availability of information. The success of EMERSE at our institution illustrates that free-text EHR search engines can be a valuable tool to help practitioners and researchers retrieve information from EHRs more effectively and efficiently, enabling critical tasks such as patient case synthesis and research data abstraction. CONCLUSION: EMERSE, available free of charge for academic use, represents a state-of-the-art medical IR tool with proven effectiveness and user acceptance.",
+      "venue": "Journal of Biomedical Informatics",
+      "doi": "10.1016/j.jbi.2015.05.003",
+      "url": "https://doi.org/10.1016/j.jbi.2015.05.003",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ08"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 449,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S1532046415000829/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w1930458234"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1056/aioa2300068",
+      "title": "Almanac — Retrieval-Augmented Language Models for Clinical Medicine",
+      "authors": [
+        "Cyril Zakka",
+        "Rohan Shad",
+        "Akash Chaurasia",
+        "Alex R. Dalal",
+        "Jennifer L. Kim",
+        "Michael Moor",
+        "Robyn Fong",
+        "C. Phillips",
+        "Kevin Alexander",
+        "Euan A. Ashley",
+        "Jack Boyd",
+        "Kathleen Boyd",
+        "Karen G. Hirsch",
+        "Curt Langlotz",
+        "Rita Lee",
+        "Joanna Melia",
+        "Joanna Nelson",
+        "Karim Sallam",
+        "Stacey Tullis",
+        "Melissa A. Vogelsong",
+        "John P. Cunningham",
+        "William Hiesinger"
+      ],
+      "year": 2024,
+      "abstract": "BACKGROUND: Large language models (LLMs) have recently shown impressive zero-shot capabilities, whereby they can use auxiliary data, without the availability of task-specific training examples, to complete a variety of natural language tasks, such as summarization, dialogue generation, and question answering. However, despite many promising applications of LLMs in clinical medicine, adoption of these models has been limited by their tendency to generate incorrect and sometimes even harmful statements. METHODS: We tasked a panel of eight board-certified clinicians and two health care practitioners with evaluating Almanac, an LLM framework augmented with retrieval capabilities from curated medical resources for medical guideline and treatment recommendations. The panel compared responses from Almanac and standard LLMs (ChatGPT-4, Bing, and Bard) versus a novel data set of 314 clinical questions spanning nine medical specialties. RESULTS: Almanac showed a significant improvement in performance compared with the standard LLMs across axes of factuality, completeness, user preference, and adversarial safety. CONCLUSIONS: Our results show the potential for LLMs with access to domain-specific corpora to be effective in clinical decision-making. The findings also underscore the importance of carefully testing LLMs before deployment to mitigate their shortcomings. (Funded by the National Institutes of Health, National Heart, Lung, and Blood Institute.).",
+      "venue": "NEJM AI",
+      "doi": "10.1056/aioa2300068",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/10857783",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ03",
+        "IQ04",
+        "IQ08"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 364,
+        "oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10857783/pdf/nihms-1962112.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4391221150"
+        }
+      }
+    },
+    {
+      "paper_id": "10.18653/v1/2024.findings-acl.372",
+      "title": "Benchmarking Retrieval-Augmented Generation for Medicine",
+      "authors": [
+        "Guangzhi Xiong",
+        "Qiao Jin",
+        "Zhiyong Lu",
+        "Aidong Zhang"
+      ],
+      "year": 2024,
+      "abstract": "While large language models (LLMs) have achieved state-of-the-art performance on a wide range of medical question answering (QA) tasks, they still face challenges with hallucinations and outdated knowledge.Retrievalaugmented generation (RAG) is a promising solution and has been widely adopted.However, a RAG system can involve multiple flexible components, and there is a lack of best practices regarding the optimal RAG setting for various medical purposes.To systematically evaluate such systems, we propose the Medical Information Retrieval-Augmented Generation Evaluation (MIRAGE), a first-of-its-kind benchmark including 7,663 questions from five medical QA datasets.Using MIRAGE, we conducted large-scale experiments with over 1.8 trillion prompt tokens on 41 combinations of different corpora, retrievers, and backbone LLMs through the MEDRAG toolkit introduced in this work.Overall, MEDRAG improves the accuracy of six different LLMs by up to 18% over chain-of-thought prompting, elevating the performance of GPT-3.5 and Mixtral to GPT-4level.Our results show that the combination of various medical corpora and retrievers achieves the best performance.In addition, we discovered a log-linear scaling property and the \"lostin-the-middle\" effects in medical RAG.We believe our comprehensive evaluations can serve as practical guidelines for implementing RAG systems for medicine 1 .",
+      "venue": null,
+      "doi": "10.18653/v1/2024.findings-acl.372",
+      "url": "https://doi.org/10.18653/v1/2024.findings-acl.372",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ02",
+        "IQ03",
+        "IQ04",
+        "IQ08"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 235,
+        "oa_pdf_url": "https://aclanthology.org/2024.findings-acl.372.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4402670290"
+        }
+      }
+    },
+    {
+      "paper_id": "10.15265/iy-2014-0003",
+      "title": "“Big Data” and the Electronic Health Record",
+      "authors": [
+        "M. K. Ross",
+        "Wei Wei",
+        "Lucila Ohno‐Machado"
+      ],
+      "year": 2014,
+      "abstract": "OBJECTIVES: Implementation of Electronic Health Record (EHR) systems continues to expand. The massive number of patient encounters results in high amounts of stored data. Transforming clinical data into knowledge to improve patient care has been the goal of biomedical informatics professionals for many decades, and this work is now increasingly recognized outside our field. In reviewing the literature for the past three years, we focus on \"big data\" in the context of EHR systems and we report on some examples of how secondary use of data has been put into practice. METHODS: We searched PubMed database for articles from January 1, 2011 to November 1, 2013. We initiated the search with keywords related to \"big data\" and EHR. We identified relevant articles and additional keywords from the retrieved articles were added. Based on the new keywords, more articles were retrieved and we manually narrowed down the set utilizing predefined inclusion and exclusion criteria. RESULTS: Our final review includes articles categorized into the themes of data mining (pharmacovigilance, phenotyping, natural language processing), data application and integration (clinical decision support, personal monitoring, social media), and privacy and security. CONCLUSION: The increasing adoption of EHR systems worldwide makes it possible to capture large amounts of clinical data. There is an increasing number of articles addressing the theme of \"big data\", and the concepts associated with these articles vary. The next step is to transform healthcare big data into actionable knowledge.",
+      "venue": "Yearbook of Medical Informatics",
+      "doi": "10.15265/iy-2014-0003",
+      "url": "https://doi.org/10.15265/iy-2014-0003",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ08"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 197,
+        "oa_pdf_url": "http://www.thieme-connect.de/products/ejournals/pdf/10.15265/IY-2014-0003.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2039691998"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1038/s41746-024-01091-y",
+      "title": "Optimization of hepatological clinical guidelines interpretation by large language models: a retrieval augmented generation-based framework",
+      "authors": [
+        "Simone Kresevic",
+        "Mauro Giuffrè",
+        "Miloš Ajčević",
+        "Agostino Accardo",
+        "Lory Saveria Crocè",
+        "Dennis Shung"
+      ],
+      "year": 2024,
+      "abstract": "Large language models (LLMs) can potentially transform healthcare, particularly in providing the right information to the right provider at the right time in the hospital workflow. This study investigates the integration of LLMs into healthcare, specifically focusing on improving clinical decision support systems (CDSSs) through accurate interpretation of medical guidelines for chronic Hepatitis C Virus infection management. Utilizing OpenAI's GPT-4 Turbo model, we developed a customized LLM framework that incorporates retrieval augmented generation (RAG) and prompt engineering. Our framework involved guideline conversion into the best-structured format that can be efficiently processed by LLMs to provide the most accurate output. An ablation study was conducted to evaluate the impact of different formatting and learning strategies on the LLM's answer generation accuracy. The baseline GPT-4 Turbo model's performance was compared against five experimental setups with increasing levels of complexity: inclusion of in-context guidelines, guideline reformatting, and implementation of few-shot learning. Our primary outcome was the qualitative assessment of accuracy based on expert review, while secondary outcomes included the quantitative measurement of similarity of LLM-generated responses to expert-provided answers using text-similarity scores. The results showed a significant improvement in accuracy from 43 to 99% (p < 0.001), when guidelines were provided as context in a coherent corpus of text and non-text sources were converted into text. In addition, few-shot learning did not seem to improve overall accuracy. The study highlights that structured guideline reformatting and advanced prompt engineering (data quality vs. data quantity) can enhance the efficacy of LLM integrations to CDSSs for guideline delivery.",
+      "venue": "npj Digital Medicine",
+      "doi": "10.1038/s41746-024-01091-y",
+      "url": "https://doi.org/10.1038/s41746-024-01091-y",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02",
+        "IQ03",
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 191,
+        "oa_pdf_url": "https://www.nature.com/articles/s41746-024-01091-y.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4395050972"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3389/frai.2024.1430984",
+      "title": "Vision-language models for medical report generation and visual question answering: a review",
+      "authors": [
+        "Iryna Hartsock",
+        "Ghulam Rasool"
+      ],
+      "year": 2024,
+      "abstract": "Medical vision-language models (VLMs) combine computer vision (CV) and natural language processing (NLP) to analyze visual and textual medical data. Our paper reviews recent advancements in developing VLMs specialized for healthcare, focusing on publicly available models designed for medical report generation and visual question answering (VQA). We provide background on NLP and CV, explaining how techniques from both fields are integrated into VLMs, with visual and language data often fused using Transformer-based architectures to enable effective learning from multimodal data. Key areas we address include the exploration of 18 public medical vision-language datasets, in-depth analyses of the architectures and pre-training strategies of 16 recent noteworthy medical VLMs, and comprehensive discussion on evaluation metrics for assessing VLMs' performance in medical report generation and VQA. We also highlight current challenges facing medical VLM development, including limited data availability, concerns with data privacy, and lack of proper evaluation metrics, among others, while also proposing future directions to address these obstacles. Overall, our review summarizes the recent progress in developing VLMs to harness multimodal medical data for improved healthcare applications.",
+      "venue": "Frontiers in Artificial Intelligence",
+      "doi": "10.3389/frai.2024.1430984",
+      "url": "https://doi.org/10.3389/frai.2024.1430984",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02",
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 186,
+        "oa_pdf_url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2024.1430984/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4404509535"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1371/journal.pdig.0000877",
+      "title": "Retrieval augmented generation for large language models in healthcare: A systematic review",
+      "authors": [
+        "Lameck Mbangula Amugongo",
+        "Pietro Mascheroni",
+        "Steven E. Brooks",
+        "Stefan Doering",
+        "Jan Seidel"
+      ],
+      "year": 2025,
+      "abstract": "Large Language Models (LLMs) have demonstrated promising capabilities to solve complex tasks in critical sectors such as healthcare. However, LLMs are limited by their training data which is often outdated, the tendency to generate inaccurate (\"hallucinated\") content and a lack of transparency in the content they generate. To address these limitations, retrieval augmented generation (RAG) grounds the responses of LLMs by exposing them to external knowledge sources. However, in the healthcare domain there is currently a lack of systematic understanding of which datasets, RAG methodologies and evaluation frameworks are available. This review aims to bridge this gap by assessing RAG-based approaches employed by LLMs in healthcare, focusing on the different steps of retrieval, augmentation and generation. Additionally, we identify the limitations, strengths and gaps in the existing literature. Our synthesis shows that 78.9% of studies used English datasets and 21.1% of the datasets are in Chinese. We find that a range of techniques are employed RAG-based LLMs in healthcare, including Naive RAG, Advanced RAG, and Modular RAG. Surprisingly, proprietary models such as GPT-3.5/4 are the most used for RAG applications in healthcare. We find that there is a lack of standardised evaluation frameworks for RAG-based applications. In addition, the majority of the studies do not assess or address ethical considerations related to RAG in healthcare. It is important to account for ethical challenges that are inherent when AI systems are implemented in the clinical setting. Lastly, we highlight the need for further research and development to ensure responsible and effective adoption of RAG in the medical domain.",
+      "venue": "PLOS Digital Health",
+      "doi": "10.1371/journal.pdig.0000877",
+      "url": "https://doi.org/10.1371/journal.pdig.0000877",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03",
+        "IQ05",
+        "IQ06",
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 175,
+        "oa_pdf_url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4411203672"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/medicina60030445",
+      "title": "Integrating Retrieval-Augmented Generation with Large Language Models in Nephrology: Advancing Practical Applications",
+      "authors": [
+        "Jing Miao",
+        "Charat Thongprayoon",
+        "Supawadee Suppadungsuk",
+        "Oscar A. Garcia Valencia",
+        "Wisit Cheungpasitporn"
+      ],
+      "year": 2024,
+      "abstract": "The integration of large language models (LLMs) into healthcare, particularly in nephrology, represents a significant advancement in applying advanced technology to patient care, medical research, and education. These advanced models have progressed from simple text processors to tools capable of deep language understanding, offering innovative ways to handle health-related data, thus improving medical practice efficiency and effectiveness. A significant challenge in medical applications of LLMs is their imperfect accuracy and/or tendency to produce hallucinations-outputs that are factually incorrect or irrelevant. This issue is particularly critical in healthcare, where precision is essential, as inaccuracies can undermine the reliability of these models in crucial decision-making processes. To overcome these challenges, various strategies have been developed. One such strategy is prompt engineering, like the chain-of-thought approach, which directs LLMs towards more accurate responses by breaking down the problem into intermediate steps or reasoning sequences. Another one is the retrieval-augmented generation (RAG) strategy, which helps address hallucinations by integrating external data, enhancing output accuracy and relevance. Hence, RAG is favored for tasks requiring up-to-date, comprehensive information, such as in clinical decision making or educational applications. In this article, we showcase the creation of a specialized ChatGPT model integrated with a RAG system, tailored to align with the KDIGO 2023 guidelines for chronic kidney disease. This example demonstrates its potential in providing specialized, accurate medical advice, marking a step towards more reliable and efficient nephrology practices.",
+      "venue": "Medicina",
+      "doi": "10.3390/medicina60030445",
+      "url": "https://doi.org/10.3390/medicina60030445",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02",
+        "IQ03",
+        "IQ05",
+        "IQ06",
+        "IQ07",
+        "IQ08"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 157,
+        "oa_pdf_url": "https://www.mdpi.com/1648-9144/60/3/445/pdf?version=1709877206",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4392597393"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1093/jamia/ocaf008",
+      "title": "Improving large language model applications in biomedicine with retrieval-augmented generation: a systematic review, meta-analysis, and clinical development guidelines",
+      "authors": [
+        "Siru Liu",
+        "Allison B. McCoy",
+        "Adam Wright"
+      ],
+      "year": 2025,
+      "abstract": "OBJECTIVE: The objectives of this study are to synthesize findings from recent research of retrieval-augmented generation (RAG) and large language models (LLMs) in biomedicine and provide clinical development guidelines to improve effectiveness. MATERIALS AND METHODS: We conducted a systematic literature review and a meta-analysis. The report was created in adherence to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses 2020 analysis. Searches were performed in 3 databases (PubMed, Embase, PsycINFO) using terms related to \"retrieval augmented generation\" and \"large language model,\" for articles published in 2023 and 2024. We selected studies that compared baseline LLM performance with RAG performance. We developed a random-effect meta-analysis model, using odds ratio as the effect size. RESULTS: Among 335 studies, 20 were included in this literature review. The pooled effect size was 1.35, with a 95% confidence interval of 1.19-1.53, indicating a statistically significant effect (P = .001). We reported clinical tasks, baseline LLMs, retrieval sources and strategies, as well as evaluation methods. DISCUSSION: Building on our literature review, we developed Guidelines for Unified Implementation and Development of Enhanced LLM Applications with RAG in Clinical Settings to inform clinical applications using RAG. CONCLUSION: Overall, RAG implementation showed a 1.35 odds ratio increase in performance compared to baseline LLMs. Future research should focus on (1) system-level enhancement: the combination of RAG and agent, (2) knowledge-level enhancement: deep integration of knowledge into LLM, and (3) integration-level enhancement: integrating RAG systems within electronic health records.",
+      "venue": "Journal of the American Medical Informatics Association",
+      "doi": "10.1093/jamia/ocaf008",
+      "url": "https://doi.org/10.1093/jamia/ocaf008",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 141,
+        "oa_pdf_url": "https://academic.oup.com/jamia/advance-article-pdf/doi/10.1093/jamia/ocaf008/61442713/ocaf008.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4406421570"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1109/access.2023.3295776",
+      "title": "Information Retrieval: Recent Advances and Beyond",
+      "authors": [
+        "Kailash Hambarde",
+        "Hugo Proença"
+      ],
+      "year": 2023,
+      "abstract": "This paper provides an extensive and thorough overview of the models and techniques utilized in the first and second stages of the typical information retrieval processing chain. Our discussion encompasses the current state-of-the-art models, covering a wide range of methods and approaches in the field of information retrieval. We delve into the historical development of these models, analyze the key advancements and breakthroughs, and address the challenges and limitations faced by researchers and practitioners in the domain. By offering a comprehensive understanding of the field, this survey is a valuable resource for researchers, practitioners, and newcomers to the information retrieval domain, fostering knowledge growth, innovation, and the development of novel ideas and techniques.",
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2023.3295776",
+      "url": "https://doi.org/10.1109/access.2023.3295776",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 134,
+        "oa_pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/10005208/10184013.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4384388099"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1038/s41746-025-01519-z",
+      "title": "Retrieval augmented generation for 10 large language models and its generalizability in assessing medical fitness",
+      "authors": [
+        "Yu He Ke",
+        "Liyuan Jin",
+        "Kabilan Elangovan",
+        "Hairil Rizal Abdullah",
+        "Nan Liu",
+        "Alex Tiong Heng Sia",
+        "Chai Rick Soh",
+        "Joshua Yi Min Tung",
+        "Jasmine Chiat Ling Ong",
+        "Chang‐Fu Kuo",
+        "Shaochun Wu",
+        "Vesela Kovacheva",
+        "Daniel Shu Wei Ting"
+      ],
+      "year": 2025,
+      "abstract": "Large Language Models (LLMs) hold promise for medical applications but often lack domain-specific expertise. Retrieval Augmented Generation (RAG) enables customization by integrating specialized knowledge. This study assessed the accuracy, consistency, and safety of LLM-RAG models in determining surgical fitness and delivering preoperative instructions using 35 local and 23 international guidelines. Ten LLMs (e.g., GPT3.5, GPT4, GPT4o, Gemini, Llama2, and Llama3, Claude) were tested across 14 clinical scenarios. A total of 3234 responses were generated and compared to 448 human-generated answers. The GPT4 LLM-RAG model with international guidelines generated answers within 20 s and achieved the highest accuracy, which was significantly better than human-generated responses (96.4% vs. 86.6%, p = 0.016). Additionally, the model exhibited an absence of hallucinations and produced more consistent output than humans. This study underscores the potential of GPT-4-based LLM-RAG models to deliver highly accurate, efficient, and consistent preoperative assessments.",
+      "venue": "npj Digital Medicine",
+      "doi": "10.1038/s41746-025-01519-z",
+      "url": "https://doi.org/10.1038/s41746-025-01519-z",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 117,
+        "oa_pdf_url": "https://www.nature.com/articles/s41746-025-01519-z.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4409157497"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1093/bioinformatics/btae238",
+      "title": "Improving medical reasoning through retrieval and self-reflection with retrieval-augmented large language models",
+      "authors": [
+        "Minbyul Jeong",
+        "Jiwoong Sohn",
+        "Mujeen Sung",
+        "Jaewoo Kang"
+      ],
+      "year": 2024,
+      "abstract": "SUMMARY: Recent proprietary large language models (LLMs), such as GPT-4, have achieved a milestone in tackling diverse challenges in the biomedical domain, ranging from multiple-choice questions to long-form generations. To address challenges that still cannot be handled with the encoded knowledge of LLMs, various retrieval-augmented generation (RAG) methods have been developed by searching documents from the knowledge corpus and appending them unconditionally or selectively to the input of LLMs for generation. However, when applying existing methods to different domain-specific problems, poor generalization becomes apparent, leading to fetching incorrect documents or making inaccurate judgments. In this paper, we introduce Self-BioRAG, a framework reliable for biomedical text that specializes in generating explanations, retrieving domain-specific documents, and self-reflecting generated responses. We utilize 84k filtered biomedical instruction sets to train Self-BioRAG that can assess its generated explanations with customized reflective tokens. Our work proves that domain-specific components, such as a retriever, domain-related document corpus, and instruction sets are necessary for adhering to domain-related instructions. Using three major medical question-answering benchmark datasets, experimental results of Self-BioRAG demonstrate significant performance gains by achieving a 7.2% absolute improvement on average over the state-of-the-art open-foundation model with a parameter size of 7B or less. Similarly, Self-BioRAG outperforms RAG by 8% Rouge-1 score in generating more proficient answers on two long-form question-answering benchmarks on average. Overall, we analyze that Self-BioRAG finds the clues in the question, retrieves relevant documents if needed, and understands how to answer with information from retrieved documents and encoded knowledge as a medical expert does. We release our data and code for training our framework components and model weights (7B and 13B) to enhance capabilities in biomedical and clinical domains. AVAILABILITY AND IMPLEMENTATION: Self-BioRAG is available at https://github.com/dmis-lab/self-biorag.",
+      "venue": "Bioinformatics",
+      "doi": "10.1093/bioinformatics/btae238",
+      "url": "https://doi.org/10.1093/bioinformatics/btae238",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 116,
+        "oa_pdf_url": null,
+        "source_ids": {
+          "openalex": "https://openalex.org/w4400128031"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1038/s44401-024-00004-1",
+      "title": "Retrieval-augmented generation for generative artificial intelligence in health care",
+      "authors": [
+        "Rui Yang",
+        "Yilin Ning",
+        "Emilia Keppo",
+        "Mingxuan Liu",
+        "Chuan Hong",
+        "Danielle S. Bitterman",
+        "Jasmine Chiat Ling Ong",
+        "Daniel Shu Wei Ting",
+        "Nan Liu"
+      ],
+      "year": 2025,
+      "abstract": "Generative artificial intelligence has brought disruptive innovations in health care but faces certain challenges. Retrieval-augmented generation (RAG) enables models to generate more reliable content by leveraging the retrieval of external knowledge. In this perspective, we analyze the possible contributions that RAG could bring to health care in equity, reliability, and personalization. Additionally, we discuss the current limitations and challenges of implementing RAG in medical scenarios.",
+      "venue": "npj Health Systems",
+      "doi": "10.1038/s44401-024-00004-1",
+      "url": "https://doi.org/10.1038/s44401-024-00004-1",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ05",
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 101,
+        "oa_pdf_url": "https://www.nature.com/articles/s44401-024-00004-1.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4406813548"
+        }
+      }
+    },
+    {
+      "paper_id": "10.18653/v1/2024.emnlp-main.981",
+      "title": "Searching for Best Practices in Retrieval-Augmented Generation",
+      "authors": [
+        "Xiaohua Wang",
+        "Zhenhua Wang",
+        "Xuan Gao",
+        "Feiran Zhang",
+        "Yixin Wu",
+        "Zhibo Xu",
+        "Tianyuan Shi",
+        "Zhengyuan Wang",
+        "Shizheng Li",
+        "Qian Qi",
+        "Ruicheng Yin",
+        "Changze Lv",
+        "Xiaoqing Zheng",
+        "Xuanjing Huang"
+      ],
+      "year": 2024,
+      "abstract": "Xiaohua Wang, Zhenghua Wang, Xuan Gao, Feiran Zhang, Yixin Wu, Zhibo Xu, Tianyuan Shi, Zhengyuan Wang, Shizheng Li, Qi Qian, Ruicheng Yin, Changze Lv, Xiaoqing Zheng, Xuanjing Huang. Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing. 2024.",
+      "venue": null,
+      "doi": "10.18653/v1/2024.emnlp-main.981",
+      "url": "https://doi.org/10.18653/v1/2024.emnlp-main.981",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 94,
+        "oa_pdf_url": "https://aclanthology.org/2024.emnlp-main.981.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4404782883"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/app15084234",
+      "title": "Retrieval-Augmented Generation (RAG) Chatbots for Education: A Survey of Applications",
+      "authors": [
+        "Jakub Swacha",
+        "Michał Gracel"
+      ],
+      "year": 2025,
+      "abstract": "Retrieval-Augmented Generation (RAG) overcomes the main barrier for the adoption of LLM-based chatbots in education: hallucinations. The uncomplicated architecture of RAG chatbots makes it relatively easy to implement chatbots that serve specific purposes and thus are capable of addressing various needs in the educational domain. With five years having passed since the introduction of RAG, the time has come to check the progress attained in its adoption in education. This paper identifies 47 papers dedicated to RAG chatbots’ uses for various kinds of educational purposes, which are analyzed in terms of their character, the target of the support provided by the chatbots, the thematic scope of the knowledge accessible via the chatbots, the underlying large language model, and the character of their evaluation.",
+      "venue": "Applied Sciences",
+      "doi": "10.3390/app15084234",
+      "url": "https://doi.org/10.3390/app15084234",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 92,
+        "oa_pdf_url": "https://www.mdpi.com/2076-3417/15/8/4234/pdf?version=1744376329",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4409348640"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1145/3696410.3714782",
+      "title": "MedRAG: Enhancing Retrieval-augmented Generation with Knowledge Graph-Elicited Reasoning for Healthcare Copilot",
+      "authors": [
+        "Xuejiao Zhao",
+        "Siyan Liu",
+        "Su-Yin Yang",
+        "Chunyan Miao"
+      ],
+      "year": 2025,
+      "abstract": "Retrieval-augmented generation (RAG) is a well-suited technique for retrieving privacy-sensitive Electronic Health Records (EHR).It can serve as a key module of the healthcare copilot, helping reduce misdiagnosis for healthcare practitioners and patients.However, the diagnostic accuracy and specificity of existing heuristic-based RAG models used in the medical domain are inadequate, particularly for diseases with similar manifestations.This paper proposes MedRAG, a RAG model enhanced by knowledge graph (KG)-elicited reasoning for the medical domain that retrieves diagnosis and treatment recommendations based on manifestations.MedRAG systematically constructs a comprehensive four-tier hierarchical diagnostic KG encompassing critical diagnostic differences of various diseases.These differences are dynamically integrated with similar EHRs retrieved from an EHR database, and reasoned within a large language model.This process enables more accurate and specific decision support, while also proactively providing follow-up questions to enhance personalized medical decision-making.MedRAG is evaluated on both a public dataset DDXPlus and a private chronic pain diagnostic dataset (CPDD) collected from Tan Tock Seng Hospital, and its performance is compared against various existing RAG methods.Experimental results show that, leveraging the information integration and relational abilities of the KG, our MedRAG provides more specific diagnostic insights and outperforms state-of-the-art models in reducing misdiagnosis rates.Our code will be available at https:// github.com/SNOWTEAM2023/ MedRAG",
+      "venue": null,
+      "doi": "10.1145/3696410.3714782",
+      "url": "https://doi.org/10.1145/3696410.3714782",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 91,
+        "oa_pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3696410.3714782",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4409657176"
+        }
+      }
+    },
+    {
+      "paper_id": "10.48550/arxiv.2402.19473",
+      "title": "Retrieval-Augmented Generation for AI-Generated Content: A Survey",
+      "authors": [
+        "Penghao Zhao",
+        "Hailin Zhang",
+        "Qinhan Yu",
+        "Zhengren Wang",
+        "Yunteng Geng",
+        "Fangcheng Fu",
+        "L. Yang",
+        "Wentao Zhang",
+        "Jiang, Jie",
+        "Cui, Bin"
+      ],
+      "year": 2024,
+      "abstract": "Advancements in model algorithms, the growth of foundational models, and access to high-quality datasets have propelled the evolution of Artificial Intelligence Generated Content (AIGC). Despite its notable successes, AIGC still faces hurdles such as updating knowledge, handling long-tail data, mitigating data leakage, and managing high training and inference costs. Retrieval-Augmented Generation (RAG) has recently emerged as a paradigm to address such challenges. In particular, RAG introduces the information retrieval process, which enhances the generation process by retrieving relevant objects from available data stores, leading to higher accuracy and better robustness. In this paper, we comprehensively review existing efforts that integrate RAG technique into AIGC scenarios. We first classify RAG foundations according to how the retriever augments the generator, distilling the fundamental abstractions of the augmentation methodologies for various retrievers and generators. This unified perspective encompasses all RAG scenarios, illuminating advancements and pivotal technologies that help with potential future progress. We also summarize additional enhancements methods for RAG, facilitating effective engineering and implementation of RAG systems. Then from another view, we survey on practical applications of RAG across different modalities and tasks, offering valuable references for researchers and practitioners. Furthermore, we introduce the benchmarks for RAG, discuss the limitations of current RAG systems, and suggest potential directions for future research. Github: https://github.com/PKU-DAIR/RAG-Survey.",
+      "venue": "arXiv (Cornell University)",
+      "doi": "10.48550/arxiv.2402.19473",
+      "url": "http://arxiv.org/abs/2402.19473",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 83,
+        "oa_pdf_url": "https://arxiv.org/pdf/2402.19473",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4393299232"
+        }
+      }
+    },
+    {
+      "paper_id": "10.18653/v1/2024.findings-acl.267",
+      "title": "The Good and The Bad: Exploring Privacy Issues in Retrieval-Augmented Generation (RAG)",
+      "authors": [
+        "Shenglai Zeng",
+        "Jiankun Zhang",
+        "Pengfei He",
+        "Yiding Liu",
+        "Yue Xing",
+        "Xu Han",
+        "Jie Ren",
+        "Chang Yi",
+        "Shuaiqiang Wang",
+        "Dawei Yin",
+        "Jiliang Tang"
+      ],
+      "year": 2024,
+      "abstract": "Shenglai Zeng, Jiankun Zhang, Pengfei He, Yiding Liu, Yue Xing, Han Xu, Jie Ren, Yi Chang, Shuaiqiang Wang, Dawei Yin, Jiliang Tang. Findings of the Association for Computational Linguistics: ACL 2024. 2024.",
+      "venue": null,
+      "doi": "10.18653/v1/2024.findings-acl.267",
+      "url": "https://doi.org/10.18653/v1/2024.findings-acl.267",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 80,
+        "oa_pdf_url": "https://aclanthology.org/2024.findings-acl.267.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4402670423"
+        }
+      }
+    },
+    {
+      "paper_id": "10.48550/arxiv.2009.13081",
+      "title": "PRAG: Paninian Retrieval-Augmented Generation for Safety-Critical Medical Question Answering",
+      "authors": [
+        "Di Jin",
+        "Eileen Pan",
+        "Nassim Oufattole",
+        "Wei‐Hung Weng",
+        "Hanyi Fang",
+        "Peter Szolovits"
+      ],
+      "year": 2020,
+      "abstract": "Open domain question answering (OpenQA) tasks have been recently attracting more and more attention from the natural language processing (NLP) community. In this work, we present the first free-form multiple-choice OpenQA dataset for solving medical problems, MedQA, collected from the professional medical board exams. It covers three languages: English, simplified Chinese, and traditional Chinese, and contains 12,723, 34,251, and 14,123 questions for the three languages, respectively. We implement both rule-based and popular neural methods by sequentially combining a document retriever and a machine comprehension model. Through experiments, we find that even the current best method can only achieve 36.7\\%, 42.0\\%, and 70.1\\% of test accuracy on the English, traditional Chinese, and simplified Chinese questions, respectively. We expect MedQA to present great challenges to existing OpenQA systems and hope that it can serve as a platform to promote much stronger OpenQA models from the NLP community in the future.",
+      "venue": "arXiv (Cornell University)",
+      "doi": "10.48550/arxiv.2009.13081",
+      "url": "http://arxiv.org/abs/2009.13081",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 63,
+        "oa_pdf_url": "https://arxiv.org/pdf/2009.13081",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3088056511"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/make6040116",
+      "title": "Systematic Analysis of Retrieval-Augmented Generation-Based LLMs for Medical Chatbot Applications",
+      "authors": [
+        "Arunabh Bora",
+        "Heriberto Cuayáhuitl"
+      ],
+      "year": 2024,
+      "abstract": "Artificial Intelligence (AI) has the potential to revolutionise the medical and healthcare sectors. AI and related technologies could significantly address some supply-and-demand challenges in the healthcare system, such as medical AI assistants, chatbots and robots. This paper focuses on tailoring LLMs to medical data utilising a Retrieval-Augmented Generation (RAG) database to evaluate their performance in a computationally resource-constrained environment. Existing studies primarily focus on fine-tuning LLMs on medical data, but this paper combines RAG and fine-tuned models and compares them against base models using RAG or only fine-tuning. Open-source LLMs (Flan-T5-Large, LLaMA-2-7B, and Mistral-7B) are fine-tuned using the medical datasets Meadow-MedQA and MedMCQA. Experiments are reported for response generation and multiple-choice question answering. The latter uses two distinct methodologies: Type A, as standard question answering via direct choice selection; and Type B, as language generation and probability confidence score generation of choices available. Results in the medical domain revealed that Fine-tuning and RAG are crucial for improved performance, and that methodology Type A outperforms Type B.",
+      "venue": "Machine Learning and Knowledge Extraction",
+      "doi": "10.3390/make6040116",
+      "url": "https://doi.org/10.3390/make6040116",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ06",
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 56,
+        "oa_pdf_url": "https://www.mdpi.com/2504-4990/6/4/116/pdf?version=1729764084",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4403646833"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/ai6090226",
+      "title": "Retrieval-Augmented Generation (RAG) in Healthcare: A Comprehensive Review",
+      "authors": [
+        "Fnu Neha",
+        "Deepshikha Bhati",
+        "Deepak Kumar Shukla"
+      ],
+      "year": 2025,
+      "abstract": "Retrieval-Augmented Generation (RAG) enhances large language models (LLMs) by integrating external knowledge retrieval to improve factual consistency and reduce hallucinations. Despite growing interest, its use in healthcare remains fragmented. This paper presents a Systematic Literature Review (SLR) following PRISMA guidelines, synthesizing 30 peer-reviewed studies on RAG in clinical domains, focusing on three of its most prevalent and promising applications in diagnostic support, electronic health record (EHR) summarization, and medical question answering. We synthesize the existing architectural variants (naïve, advanced, and modular) and examine their deployment across these applications. Persistent challenges are identified, including retrieval noise (irrelevant or low-quality retrieved information), domain shift (performance degradation when models are applied to data distributions different from their training set), generation latency, and limited explainability. Evaluation strategies are compared using both standard metrics and clinical-specific metrics, FactScore, RadGraph-F1, and MED-F1, which are particularly critical for ensuring factual accuracy, medical validity, and clinical relevance. This synthesis offers a domain-focused perspective to guide researchers, healthcare providers, and policymakers in developing reliable, interpretable, and clinically aligned AI systems, laying the groundwork for future innovation in RAG-based healthcare solutions.",
+      "venue": "AI",
+      "doi": "10.3390/ai6090226",
+      "url": "https://doi.org/10.3390/ai6090226",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ05",
+        "IQ08"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 55,
+        "oa_pdf_url": "https://www.mdpi.com/2673-2688/6/9/226/pdf?version=1757581602",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4414128336"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1007/s12599-025-00945-3",
+      "title": "Retrieval-Augmented Generation (RAG)",
+      "authors": [
+        "Michael Klesel",
+        "H.F. Wittmann"
+      ],
+      "year": 2025,
+      "abstract": "The necessity for information is a fundamental aspect of human nature, and as such, there are ongoing efforts to enhance information retrieval with information systems (Alavi and Leidner 2001 ; Alavi et al. 2024 ). Companies are particularly affected by this, as they have extensive data at their disposal, and employees need to access it. Unfortunately, current systems are not able to adequately meet employees’ expectations. In fact, studies have shown that 79% of employees are dissatisfied with the user interfaces of enterprise search systems (Cleverley and Burnett 2019 ). This has led to a need for new approaches that can better address the information needs of organizations.",
+      "venue": "Business & Information Systems Engineering",
+      "doi": "10.1007/s12599-025-00945-3",
+      "url": "https://doi.org/10.1007/s12599-025-00945-3",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 55,
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s12599-025-00945-3.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4410929991"
+        }
+      }
+    }
+  ]
+}

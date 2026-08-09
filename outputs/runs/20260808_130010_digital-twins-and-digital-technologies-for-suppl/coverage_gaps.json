@@ -1,0 +1,54 @@
+[
+  {
+    "gap_id": "gap:evidence:theme_twin",
+    "gap_type": "missing_evidence",
+    "description": "3/4 papers in 'Twin: research mechanisms and evidence' lack parsed full text.",
+    "affected_theme_ids": [
+      "theme_twin"
+    ],
+    "severity": "high",
+    "recommended_search_direction": "open access PDF digital twins and digital technologies for supply chain resilience Twin: research mechanisms and evidence"
+  },
+  {
+    "gap_id": "gap:methods:theme_twin",
+    "gap_type": "limited_methods",
+    "description": "Theme 'Twin: research mechanisms and evidence' has at most one extractable method statement.",
+    "affected_theme_ids": [
+      "theme_twin"
+    ],
+    "severity": "medium",
+    "recommended_search_direction": "digital twins and digital technologies for supply chain resilience Twin: research mechanisms and evidence method model survey case study"
+  },
+  {
+    "gap_id": "gap:thin:theme_decision_making",
+    "gap_type": "thin_theme",
+    "description": "Theme 'Decision Making: research mechanisms and evidence' has 0 primary paper(s); the plan requires at least three for reliable synthesis.",
+    "affected_theme_ids": [
+      "theme_decision_making"
+    ],
+    "severity": "high",
+    "recommended_search_direction": "digital twins and digital technologies for supply chain resilience Decision Making: research mechanisms and evidence empirical or analytical study"
+  },
+  {
+    "gap_id": "gap:thin:theme_physical",
+    "gap_type": "thin_theme",
+    "description": "Theme 'Physical: research mechanisms and evidence' has 0 primary paper(s); the plan requires at least three for reliable synthesis.",
+    "affected_theme_ids": [
+      "theme_physical"
+    ],
+    "severity": "high",
+    "recommended_search_direction": "digital twins and digital technologies for supply chain resilience Physical: research mechanisms and evidence empirical or analytical study"
+  },
+  {
+    "gap_id": "gap:recent",
+    "gap_type": "insufficient_recent_work",
+    "description": "Only 1 retained papers are dated 2023 or later.",
+    "affected_theme_ids": [
+      "theme_twin",
+      "theme_decision_making",
+      "theme_physical"
+    ],
+    "severity": "medium",
+    "recommended_search_direction": "digital twins and digital technologies for supply chain resilience 2023 2024 2025"
+  }
+]

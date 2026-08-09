@@ -1,0 +1,236 @@
+[
+  {
+    "theme_id": "theme_application",
+    "consensus": [
+      {
+        "text": "The grouped studies address a shared mechanism, but substantive consensus must be read from the cited findings rather than inferred from retrieval membership.",
+        "supporting_paper_ids": [
+          "10.1038/s41746-022-00640-7",
+          "10.1080/00207543.2023.2179859"
+        ]
+      }
+    ],
+    "disagreements": [
+      {
+        "text": "The available findings should be compared for differences in focal setting, outcome, and stated boundary conditions; the corpus does not justify collapsing them into a single effect.",
+        "supporting_paper_ids": [
+          "10.1038/s41746-022-00640-7",
+          "10.1080/00207543.2023.2179859"
+        ]
+      }
+    ],
+    "method_differences": [
+      {
+        "text": "Method statements are retained to support comparison of how this mechanism has been investigated.",
+        "supporting_paper_ids": [
+          "10.1038/s41746-022-00640-7",
+          "10.1080/00207543.2023.2179859"
+        ]
+      }
+    ],
+    "evolution": [],
+    "limitations": [],
+    "research_gaps": [
+      {
+        "text": "This theme has fewer than three primary studies and needs targeted supplementary retrieval before strong generalisation.",
+        "supporting_paper_ids": [
+          "10.1038/s41746-022-00640-7",
+          "10.1080/00207543.2023.2179859"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "theme_evaluation",
+    "consensus": [
+      {
+        "text": "The grouped studies address a shared mechanism, but substantive consensus must be read from the cited findings rather than inferred from retrieval membership.",
+        "supporting_paper_ids": [
+          "10.1108/scm-01-2021-0053",
+          "10.1007/s42524-021-0186-9",
+          "10.1007/s10669-020-09777-w"
+        ]
+      }
+    ],
+    "disagreements": [
+      {
+        "text": "The available findings should be compared for differences in focal setting, outcome, and stated boundary conditions; the corpus does not justify collapsing them into a single effect.",
+        "supporting_paper_ids": [
+          "10.1108/scm-01-2021-0053",
+          "10.1007/s42524-021-0186-9",
+          "10.1007/s10669-020-09777-w"
+        ]
+      }
+    ],
+    "method_differences": [
+      {
+        "text": "Method statements are retained to support comparison of how this mechanism has been investigated.",
+        "supporting_paper_ids": [
+          "10.1108/scm-01-2021-0053",
+          "10.1007/s42524-021-0186-9",
+          "10.1007/s10669-020-09777-w"
+        ]
+      }
+    ],
+    "evolution": [],
+    "limitations": [
+      {
+        "text": "Some records have abstract-only or incomplete evidence fields, which limits confident cross-study comparison.",
+        "supporting_paper_ids": [
+          "10.1108/scm-01-2021-0053"
+        ]
+      }
+    ],
+    "research_gaps": []
+  },
+  {
+    "theme_id": "theme_governance",
+    "consensus": [
+      {
+        "text": "The grouped studies address a shared mechanism, but substantive consensus must be read from the cited findings rather than inferred from retrieval membership.",
+        "supporting_paper_ids": [
+          "10.1109/access.2023.3295495",
+          "10.3390/su151410908"
+        ]
+      }
+    ],
+    "disagreements": [
+      {
+        "text": "The available findings should be compared for differences in focal setting, outcome, and stated boundary conditions; the corpus does not justify collapsing them into a single effect.",
+        "supporting_paper_ids": [
+          "10.1109/access.2023.3295495",
+          "10.3390/su151410908"
+        ]
+      }
+    ],
+    "method_differences": [],
+    "evolution": [],
+    "limitations": [
+      {
+        "text": "Some records have abstract-only or incomplete evidence fields, which limits confident cross-study comparison.",
+        "supporting_paper_ids": [
+          "10.1109/access.2023.3295495",
+          "10.3390/su151410908"
+        ]
+      }
+    ],
+    "research_gaps": [
+      {
+        "text": "This theme has fewer than three primary studies and needs targeted supplementary retrieval before strong generalisation.",
+        "supporting_paper_ids": [
+          "10.1109/access.2023.3295495",
+          "10.3390/su151410908"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "theme_methodology",
+    "consensus": [
+      {
+        "text": "The grouped studies address a shared mechanism, but substantive consensus must be read from the cited findings rather than inferred from retrieval membership.",
+        "supporting_paper_ids": [
+          "10.1007/s40436-020-00302-5",
+          "10.1016/j.ijpe.2023.108790",
+          "10.3390/asi4020029",
+          "10.1007/s10479-021-03956-x",
+          "10.1007/s10479-020-03912-1",
+          "10.1007/s10479-022-04735-y",
+          "10.1007/s10479-022-04785-2",
+          "10.1007/s10479-022-04765-6"
+        ]
+      }
+    ],
+    "disagreements": [
+      {
+        "text": "The available findings should be compared for differences in focal setting, outcome, and stated boundary conditions; the corpus does not justify collapsing them into a single effect.",
+        "supporting_paper_ids": [
+          "10.1007/s40436-020-00302-5",
+          "10.1016/j.ijpe.2023.108790",
+          "10.3390/asi4020029",
+          "10.1007/s10479-021-03956-x",
+          "10.1007/s10479-020-03912-1",
+          "10.1007/s10479-022-04735-y",
+          "10.1007/s10479-022-04785-2",
+          "10.1007/s10479-022-04765-6"
+        ]
+      }
+    ],
+    "method_differences": [
+      {
+        "text": "Method statements are retained to support comparison of how this mechanism has been investigated.",
+        "supporting_paper_ids": [
+          "10.1007/s40436-020-00302-5",
+          "10.1016/j.ijpe.2023.108790",
+          "10.1007/s10479-021-03956-x",
+          "10.1007/s10479-020-03912-1",
+          "10.1007/s10479-022-04735-y",
+          "10.1007/s10479-022-04785-2",
+          "10.1007/s10479-022-04765-6"
+        ]
+      }
+    ],
+    "evolution": [],
+    "limitations": [
+      {
+        "text": "Some records have abstract-only or incomplete evidence fields, which limits confident cross-study comparison.",
+        "supporting_paper_ids": [
+          "10.1016/j.ijpe.2023.108790",
+          "10.3390/asi4020029"
+        ]
+      }
+    ],
+    "research_gaps": []
+  },
+  {
+    "theme_id": "theme_system_design",
+    "consensus": [
+      {
+        "text": "The grouped studies address a shared mechanism, but substantive consensus must be read from the cited findings rather than inferred from retrieval membership.",
+        "supporting_paper_ids": [
+          "10.1007/s10479-020-03640-6",
+          "10.1007/s10479-020-03685-7",
+          "10.1016/j.crm.2021.100387",
+          "10.1080/09537287.2021.1983661",
+          "10.1016/j.cie.2021.107133",
+          "10.1515/auto-2021-0104"
+        ]
+      }
+    ],
+    "disagreements": [
+      {
+        "text": "The available findings should be compared for differences in focal setting, outcome, and stated boundary conditions; the corpus does not justify collapsing them into a single effect.",
+        "supporting_paper_ids": [
+          "10.1007/s10479-020-03640-6",
+          "10.1007/s10479-020-03685-7",
+          "10.1016/j.crm.2021.100387",
+          "10.1080/09537287.2021.1983661",
+          "10.1016/j.cie.2021.107133",
+          "10.1515/auto-2021-0104"
+        ]
+      }
+    ],
+    "method_differences": [
+      {
+        "text": "Method statements are retained to support comparison of how this mechanism has been investigated.",
+        "supporting_paper_ids": [
+          "10.1007/s10479-020-03640-6",
+          "10.1007/s10479-020-03685-7",
+          "10.1016/j.cie.2021.107133"
+        ]
+      }
+    ],
+    "evolution": [],
+    "limitations": [
+      {
+        "text": "Some records have abstract-only or incomplete evidence fields, which limits confident cross-study comparison.",
+        "supporting_paper_ids": [
+          "10.1016/j.crm.2021.100387",
+          "10.1080/09537287.2021.1983661",
+          "10.1515/auto-2021-0104"
+        ]
+      }
+    ],
+    "research_gaps": []
+  }
+]

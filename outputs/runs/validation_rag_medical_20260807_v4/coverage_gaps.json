@@ -1,0 +1,72 @@
+[
+  {
+    "gap_id": "gap:evidence:theme_retrieval",
+    "gap_type": "missing_evidence",
+    "description": "8/13 papers in 'Retrieval: research mechanisms and evidence' lack parsed full text.",
+    "affected_theme_ids": [
+      "theme_retrieval"
+    ],
+    "severity": "high",
+    "recommended_search_direction": "open access PDF retrieval-augmented generation for medical question answering Retrieval: research mechanisms and evidence"
+  },
+  {
+    "gap_id": "gap:thin:theme_review",
+    "gap_type": "thin_theme",
+    "description": "Theme 'Review: research mechanisms and evidence' has 2 primary paper(s); the plan requires at least three for reliable synthesis.",
+    "affected_theme_ids": [
+      "theme_review"
+    ],
+    "severity": "medium",
+    "recommended_search_direction": "retrieval-augmented generation for medical question answering Review: research mechanisms and evidence empirical or analytical study"
+  },
+  {
+    "gap_id": "gap:evidence:theme_clinical",
+    "gap_type": "missing_evidence",
+    "description": "3/3 papers in 'Clinical: research mechanisms and evidence' lack parsed full text.",
+    "affected_theme_ids": [
+      "theme_clinical"
+    ],
+    "severity": "high",
+    "recommended_search_direction": "open access PDF retrieval-augmented generation for medical question answering Clinical: research mechanisms and evidence"
+  },
+  {
+    "gap_id": "gap:methods:theme_clinical",
+    "gap_type": "limited_methods",
+    "description": "Theme 'Clinical: research mechanisms and evidence' has at most one extractable method statement.",
+    "affected_theme_ids": [
+      "theme_clinical"
+    ],
+    "severity": "medium",
+    "recommended_search_direction": "retrieval-augmented generation for medical question answering Clinical: research mechanisms and evidence method model survey case study"
+  },
+  {
+    "gap_id": "gap:thin:theme_healthcare",
+    "gap_type": "thin_theme",
+    "description": "Theme 'Healthcare: research mechanisms and evidence' has 1 primary paper(s); the plan requires at least three for reliable synthesis.",
+    "affected_theme_ids": [
+      "theme_healthcare"
+    ],
+    "severity": "high",
+    "recommended_search_direction": "retrieval-augmented generation for medical question answering Healthcare: research mechanisms and evidence empirical or analytical study"
+  },
+  {
+    "gap_id": "gap:evidence:theme_healthcare",
+    "gap_type": "missing_evidence",
+    "description": "1/1 papers in 'Healthcare: research mechanisms and evidence' lack parsed full text.",
+    "affected_theme_ids": [
+      "theme_healthcare"
+    ],
+    "severity": "high",
+    "recommended_search_direction": "open access PDF retrieval-augmented generation for medical question answering Healthcare: research mechanisms and evidence"
+  },
+  {
+    "gap_id": "gap:methods:theme_healthcare",
+    "gap_type": "limited_methods",
+    "description": "Theme 'Healthcare: research mechanisms and evidence' has at most one extractable method statement.",
+    "affected_theme_ids": [
+      "theme_healthcare"
+    ],
+    "severity": "medium",
+    "recommended_search_direction": "retrieval-augmented generation for medical question answering Healthcare: research mechanisms and evidence method model survey case study"
+  }
+]

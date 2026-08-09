@@ -1,0 +1,220 @@
+[
+  {
+    "paper_id": "10.1016/j.eng.2019.01.014",
+    "title": "Digital Twins and Cyber–Physical Systems toward Smart Manufacturing and Industry 4.0: Correlation and Comparison",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "State-of-the-art technologies such as the Internet of Things (IoT), cloud computing (CC), big data analytics (BDA), and artificial intelligence (AI) have greatly stimulated the development of smart manufacturing.",
+    "main_findings": [
+      "In order to highlight the differences and correlation between them, this paper reviews and analyzes CPS and DTs from multiple perspectives."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Digital Twins and Cyber–Physical Systems toward Smart Manufacturing and Industry 4.0: Correlation and Comparison",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "State-of-the-art technologies such as the Internet of Things (IoT), cloud computing (CC), big data analytics (BDA), and artificial intelligence (AI) have greatly stimulated the development of smart manufacturing.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.eng.2019.01.014:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "In order to highlight the differences and correlation between them, this paper reviews and analyzes CPS and DTs from multiple perspectives.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.eng.2019.01.014:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Digital Twins and Cyber–Physical Systems toward Smart Manufacturing and Industry 4.0: Correlation and Comparison",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.33889/ijmems.2020.5.6.111",
+    "title": "Concept for a Supply Chain Digital Twin",
+    "research_question": "The combination of both connections makes it possible to optimize a continuous cycle since the possible physical states are predicted in the virtual environment and are optimized for a specific purpose.",
+    "method": "Dynamic simulation and analytical optimization are two dominant technologies for managing risks of the supply chains, which helps to increase their reliability and stability if failures occur.",
+    "data_or_sample": "(vii) Building Up Dynamic Capabilities Data scientists (analytical solutions and algorithms development experts) and digital translators (employees at the interface between business and analytics) are of particular importance.",
+    "main_findings": [
+      "By simulating and planning scenarios, it is possible to observe the impact various failures in the supply chain and recovery policy have on its productivity.",
+      "Acknowledgements This research work was supported by the Academic Excellence Project 5-100 proposed by Peter the Great St.",
+      "New disruption risk management perspectives in supply chains: digital twins, the ripple effect, and resileanness."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Concept for a Supply Chain Digital Twin",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The combination of both connections makes it possible to optimize a continuous cycle since the possible physical states are predicted in the virtual environment and are optimized for a specific purpose.",
+        "section": "introduction",
+        "page_start": 14,
+        "page_end": 14,
+        "chunk_id": "10.33889/ijmems.2020.5.6.111:p14:c149"
+      },
+      {
+        "field": "method",
+        "text": "Dynamic simulation and analytical optimization are two dominant technologies for managing risks of the supply chains, which helps to increase their reliability and stability if failures occur.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.33889/ijmems.2020.5.6.111:metadata_abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "(vii) Building Up Dynamic Capabilities Data scientists (analytical solutions and algorithms development experts) and digital translators (employees at the interface between business and analytics) are of particular importance.",
+        "section": "introduction",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.33889/ijmems.2020.5.6.111:p10:c115"
+      },
+      {
+        "field": "main_finding",
+        "text": "By simulating and planning scenarios, it is possible to observe the impact various failures in the supply chain and recovery policy have on its productivity.",
+        "section": "conclusion",
+        "page_start": 15,
+        "page_end": 15,
+        "chunk_id": "10.33889/ijmems.2020.5.6.111:p15:c155"
+      },
+      {
+        "field": "main_finding",
+        "text": "Acknowledgements This research work was supported by the Academic Excellence Project 5-100 proposed by Peter the Great St.",
+        "section": "conclusion",
+        "page_start": 16,
+        "page_end": 16,
+        "chunk_id": "10.33889/ijmems.2020.5.6.111:p16:c162"
+      },
+      {
+        "field": "main_finding",
+        "text": "New disruption risk management perspectives in supply chains: digital twins, the ripple effect, and resileanness.",
+        "section": "conclusion",
+        "page_start": 17,
+        "page_end": 17,
+        "chunk_id": "10.33889/ijmems.2020.5.6.111:p17:c165"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Concept for a Supply Chain Digital Twin",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/logistics9010022",
+    "title": "State of the Art of Digital Twins in Improving Supply Chain Resilience",
+    "research_question": "Conclusions: This paper aims to provide a comprehensive review of the state of the art in digital twin applications within supply chains, focusing on their role in improving visibility, agility and decision-making.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "This paper explores how digital twins might integrate with emerging technologies such as IoT, AI and blockchain, fostering a more adaptive and robust supply chain ecosystem."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: State of the Art of Digital Twins in Improving Supply Chain Resilience",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Conclusions: This paper aims to provide a comprehensive review of the state of the art in digital twin applications within supply chains, focusing on their role in improving visibility, agility and decision-making.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/logistics9010022:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "This paper explores how digital twins might integrate with emerging technologies such as IoT, AI and blockchain, fostering a more adaptive and robust supply chain ecosystem.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/logistics9010022:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "State of the Art of Digital Twins in Improving Supply Chain Resilience",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.crm.2021.100387",
+    "title": "Digital technologies can enhance climate resilience of critical infrastructure",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "We show how digital technologies will lead to infrastructure of enhanced resilience, by delivering efficient and reliable decision-making, in a proactive and/or reactive manner, prior, during and after hazard occurrences.",
+      "To achieve this we set an agenda, which is aligned with the relevant SDGs and highlights the urgent need to deliver holistic and inclusive standards and legislation, supported by coordinated alliances, to fully utilise emerging digital technologies."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Digital technologies can enhance climate resilience of critical infrastructure",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "main_finding",
+        "text": "We show how digital technologies will lead to infrastructure of enhanced resilience, by delivering efficient and reliable decision-making, in a proactive and/or reactive manner, prior, during and after hazard occurrences.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.crm.2021.100387:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "To achieve this we set an agenda, which is aligned with the relevant SDGs and highlights the urgent need to deliver holistic and inclusive standards and legislation, supported by coordinated alliances, to fully utilise emerging digital technologies.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.crm.2021.100387:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Digital technologies can enhance climate resilience of critical infrastructure",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  }
+]

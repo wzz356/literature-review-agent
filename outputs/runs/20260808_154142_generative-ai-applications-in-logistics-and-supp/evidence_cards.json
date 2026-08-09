@@ -1,0 +1,428 @@
+[
+  {
+    "paper_id": "10.1111/jbl.12364",
+    "title": "Artificial intelligence in logistics and supply chain management: A primer and roadmap for research",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "In doing so, we propose a robust research framework as a primer and roadmap for future research."
+    ],
+    "limitations": [
+      "In doing so, we propose a robust research framework as a primer and roadmap for future research."
+    ],
+    "topic_relation": "Title scope: Artificial intelligence in logistics and supply chain management: A primer and roadmap for research",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "main_finding",
+        "text": "In doing so, we propose a robust research framework as a primer and roadmap for future research.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1111/jbl.12364:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "In doing so, we propose a robust research framework as a primer and roadmap for future research.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1111/jbl.12364:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Artificial intelligence in logistics and supply chain management: A primer and roadmap for research",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1080/00207543.2024.2309309",
+    "title": "Generative artificial intelligence in supply chain and operations management: a capability-based framework for analysis and implementation",
+    "research_question": "This research examines the transformative potential of artificial intelligence (AI) in general and Generative AI (GAI) in particular in supply chain and operations management (SCOM).Through the lens of the resource-based view and based on key AI capabilities such as learning, perception, prediction, interaction, adaptation, and reasoning, we explore how AI and GAI can impact 13 distinct SCOM decision-making areas.These areas include but are not limited to demand forecasting, inventory management, supply chain design, and risk management.With its outcomes, this study provides a comprehensive understanding of AI and GAI's functionality and applications in the SCOM context, offering a practical framework for both practitioners and researchers.The proposed framework systematically identifies where and how AI and GAI can be applied in SCOM, focussing on decision-making enhancement, process optimisation, investment prioritisation, and skills development.Managers can use it as a guidance to evaluate their operational processes and identify areas where AI and GAI can deliver improved efficiency, accuracy, resilience, and overall effectiveness.The research underscores that AI and GAI, with their multifaceted capabilities and applications, open a revolutionary potential and substantial implications for future SCOM practices, innovations, and research.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "This research examines the transformative potential of artificial intelligence (AI) in general and Generative AI (GAI) in particular in supply chain and operations management (SCOM).Through the lens of the resource-based view and based on key AI capabilities such as learning, perception, prediction, interaction, adaptation, and reasoning, we explore how AI and GAI can impact 13 distinct SCOM decision-making areas.These areas include but are not limited to demand forecasting, inventory management, supply chain design, and risk management.With its outcomes, this study provides a comprehensive understanding of AI and GAI's functionality and applications in the SCOM context, offering a practical framework for both practitioners and researchers.The proposed framework systematically identifies where and how AI and GAI can be applied in SCOM, focussing on decision-making enhancement, process optimisation, investment prioritisation, and skills development.Managers can use it as a guidance to evaluate their operational processes and identify areas where AI and GAI can deliver improved efficiency, accuracy, resilience, and overall effectiveness.The research underscores that AI and GAI, with their multifaceted capabilities and applications, open a revolutionary potential and substantial implications for future SCOM practices, innovations, and research."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Generative artificial intelligence in supply chain and operations management: a capability-based framework for analysis and implementation",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This research examines the transformative potential of artificial intelligence (AI) in general and Generative AI (GAI) in particular in supply chain and operations management (SCOM).Through the lens of the resource-based view and based on key AI capabilities such as learning, perception, prediction, interaction, adaptation, and reasoning, we explore how AI and GAI can impact 13 distinct SCOM decision-making areas.These areas include but are not limited to demand forecasting, inventory management, supply chain design, and risk management.With its outcomes, this study provides a comprehensive understanding of AI and GAI's functionality and applications in the SCOM context, offering a practical framework for both practitioners and researchers.The proposed framework systematically identifies where and how AI and GAI can be applied in SCOM, focussing on decision-making enhancement, process optimisation, investment prioritisation, and skills development.Managers can use it as a guidance to evaluate their operational processes and identify areas where AI and GAI can deliver improved efficiency, accuracy, resilience, and overall effectiveness.The research underscores that AI and GAI, with their multifaceted capabilities and applications, open a revolutionary potential and substantial implications for future SCOM practices, innovations, and research.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/00207543.2024.2309309:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "This research examines the transformative potential of artificial intelligence (AI) in general and Generative AI (GAI) in particular in supply chain and operations management (SCOM).Through the lens of the resource-based view and based on key AI capabilities such as learning, perception, prediction, interaction, adaptation, and reasoning, we explore how AI and GAI can impact 13 distinct SCOM decision-making areas.These areas include but are not limited to demand forecasting, inventory management, supply chain design, and risk management.With its outcomes, this study provides a comprehensive understanding of AI and GAI's functionality and applications in the SCOM context, offering a practical framework for both practitioners and researchers.The proposed framework systematically identifies where and how AI and GAI can be applied in SCOM, focussing on decision-making enhancement, process optimisation, investment prioritisation, and skills development.Managers can use it as a guidance to evaluate their operational processes and identify areas where AI and GAI can deliver improved efficiency, accuracy, resilience, and overall effectiveness.The research underscores that AI and GAI, with their multifaceted capabilities and applications, open a revolutionary potential and substantial implications for future SCOM practices, innovations, and research.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/00207543.2024.2309309:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Generative artificial intelligence in supply chain and operations management: a capability-based framework for analysis and implementation",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/su16219145",
+    "title": "Artificial Intelligence in Logistics Optimization with Sustainable Criteria: A Review",
+    "research_question": null,
+    "method": "The discussion covers several techniques, including generative models, machine learning methods, metaheuristic algorithms, and their synergistic combinations with traditional optimization and simulation methods.",
+    "data_or_sample": "Furthermore, the paper explores emerging trends in AI-driven logistics optimization, such as the integration of real-time data analytics, blockchain technology, and autonomous systems, which hold immense potential for enhancing efficiency and sustainability.",
+    "main_findings": [
+      "Finally, the paper outlines future research directions, emphasizing the need for further exploration of hybrid AI approaches, robust optimization frameworks, and scalable solutions that accommodate dynamic and uncertain logistics environments."
+    ],
+    "limitations": [
+      "Finally, the paper outlines future research directions, emphasizing the need for further exploration of hybrid AI approaches, robust optimization frameworks, and scalable solutions that accommodate dynamic and uncertain logistics environments."
+    ],
+    "topic_relation": "Title scope: Artificial Intelligence in Logistics Optimization with Sustainable Criteria: A Review",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "The discussion covers several techniques, including generative models, machine learning methods, metaheuristic algorithms, and their synergistic combinations with traditional optimization and simulation methods.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su16219145:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Furthermore, the paper explores emerging trends in AI-driven logistics optimization, such as the integration of real-time data analytics, blockchain technology, and autonomous systems, which hold immense potential for enhancing efficiency and sustainability.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su16219145:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Finally, the paper outlines future research directions, emphasizing the need for further exploration of hybrid AI approaches, robust optimization frameworks, and scalable solutions that accommodate dynamic and uncertain logistics environments.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su16219145:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "Finally, the paper outlines future research directions, emphasizing the need for further exploration of hybrid AI approaches, robust optimization frameworks, and scalable solutions that accommodate dynamic and uncertain logistics environments.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su16219145:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Artificial Intelligence in Logistics Optimization with Sustainable Criteria: A Review",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/app15052775",
+    "title": "AI Applications in Supply Chain Management: A Survey",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "AI technologies such as Machine Learning, Natural Language Processing and Generative AI offer transformative solutions to streamline logistics, reduce operational risk and improve demand forecasting."
+    ],
+    "limitations": [
+      "This review concludes by confirming the critical role of AI in shaping sustainable, flexible and resilient supply chains while providing a roadmap for future research and application in SCM."
+    ],
+    "topic_relation": "Title scope: AI Applications in Supply Chain Management: A Survey",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "main_finding",
+        "text": "AI technologies such as Machine Learning, Natural Language Processing and Generative AI offer transformative solutions to streamline logistics, reduce operational risk and improve demand forecasting.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app15052775:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "This review concludes by confirming the critical role of AI in shaping sustainable, flexible and resilient supply chains while providing a roadmap for future research and application in SCM.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app15052775:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "AI Applications in Supply Chain Management: A Survey",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.compind.2024.104132",
+    "title": "Artificial intelligence in supply chain management: A systematic literature review of empirical studies and research directions",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "Our analysis clarifies the current technological approaches and application areas, while expounding research themes around four key categories: data and system requirements, technology deployment processes, (inter)organizational integration, and performance implications.",
+    "main_findings": [
+      "Over the past decade, technologies belonging to AI have developed rapidly, reaching a sufficient level of maturity to catalyze transformative changes in business and society."
+    ],
+    "limitations": [
+      "This review lays a solid foundation for future research on AI in SCM."
+    ],
+    "topic_relation": "Title scope: Artificial intelligence in supply chain management: A systematic literature review of empirical studies and research directions",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "Our analysis clarifies the current technological approaches and application areas, while expounding research themes around four key categories: data and system requirements, technology deployment processes, (inter)organizational integration, and performance implications.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.compind.2024.104132:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Over the past decade, technologies belonging to AI have developed rapidly, reaching a sufficient level of maturity to catalyze transformative changes in business and society.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.compind.2024.104132:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "This review lays a solid foundation for future research on AI in SCM.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.compind.2024.104132:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Artificial intelligence in supply chain management: A systematic literature review of empirical studies and research directions",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/logistics5010002",
+    "title": "Food Logistics 4.0: Opportunities and Challenges",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "It focuses primarily on food logistics, including resource planning, warehouse management, transportation management, predictive maintenance, and data security.",
+    "main_findings": [
+      "It states that real-time information and the interconnectivity of things, supplemented with novel technologies will revolutionise and improve the way food logistics is carried out."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Food Logistics 4.0: Opportunities and Challenges",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "It focuses primarily on food logistics, including resource planning, warehouse management, transportation management, predictive maintenance, and data security.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/logistics5010002:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "It states that real-time information and the interconnectivity of things, supplemented with novel technologies will revolutionise and improve the way food logistics is carried out.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/logistics5010002:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Food Logistics 4.0: Opportunities and Challenges",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/app15179402",
+    "title": "AI-Enabled Customised Workflows for Smarter Supply Chain Optimisation: A Feasibility Study",
+    "research_question": "This study investigates the integration of Large Language Models (LLMs) into supply chain workflow automation, with a focus on their technical, operational, financial, and socio-technical implications.",
+    "method": "A detailed analysis of system architecture and data governance highlights critical implementation considerations, including model reliability, data preparation, and infrastructure integration.",
+    "data_or_sample": "A detailed analysis of system architecture and data governance highlights critical implementation considerations, including model reliability, data preparation, and infrastructure integration.",
+    "main_findings": [
+      "Using two developed prototypes, the Q inventory management assistant and the nodeStream© workflow editor, the paper demonstrates the practical potential of GenAI-driven automation in streamlining complex supply chain activities."
+    ],
+    "limitations": [
+      "The paper culminates in a practical roadmap for deploying LLM technologies in logistics settings and offers strategic recommendations for future research and industry adoption."
+    ],
+    "topic_relation": "Title scope: AI-Enabled Customised Workflows for Smarter Supply Chain Optimisation: A Feasibility Study",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This study investigates the integration of Large Language Models (LLMs) into supply chain workflow automation, with a focus on their technical, operational, financial, and socio-technical implications.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app15179402:abstract"
+      },
+      {
+        "field": "method",
+        "text": "A detailed analysis of system architecture and data governance highlights critical implementation considerations, including model reliability, data preparation, and infrastructure integration.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app15179402:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "A detailed analysis of system architecture and data governance highlights critical implementation considerations, including model reliability, data preparation, and infrastructure integration.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app15179402:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Using two developed prototypes, the Q inventory management assistant and the nodeStream© workflow editor, the paper demonstrates the practical potential of GenAI-driven automation in streamlining complex supply chain activities.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app15179402:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "The paper culminates in a practical roadmap for deploying LLM technologies in logistics settings and offers strategic recommendations for future research and industry adoption.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app15179402:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "AI-Enabled Customised Workflows for Smarter Supply Chain Optimisation: A Feasibility Study",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.dcan.2022.03.020",
+    "title": "A blockchain and IoT-based lightweight framework for enabling information transparency in supply chain finance",
+    "research_question": null,
+    "method": "SCF adopts a self-testing and closed-loop credit model to control funds and risks.",
+    "data_or_sample": "Blockchain Technology (BCT), featuring decentralization, tamper-proofing, traceability, which is usually paired with the Internet of Things (IoT) in real-world contexts, has been widely adopted in the field of finance and is perfectly positioned to facilitate innovative collaborations among participants in supply chain networks.",
+    "main_findings": [
+      "In this paper, we propose a BCT and IoT-based information management framework (named BC4Regu), which works as the regulatory to improve the information transparency in the business process of SCF."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: A blockchain and IoT-based lightweight framework for enabling information transparency in supply chain finance",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "SCF adopts a self-testing and closed-loop credit model to control funds and risks.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.dcan.2022.03.020:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Blockchain Technology (BCT), featuring decentralization, tamper-proofing, traceability, which is usually paired with the Internet of Things (IoT) in real-world contexts, has been widely adopted in the field of finance and is perfectly positioned to facilitate innovative collaborations among participants in supply chain networks.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.dcan.2022.03.020:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "In this paper, we propose a BCT and IoT-based information management framework (named BC4Regu), which works as the regulatory to improve the information transparency in the business process of SCF.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.dcan.2022.03.020:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A blockchain and IoT-based lightweight framework for enabling information transparency in supply chain finance",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  }
+]

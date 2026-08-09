@@ -1,0 +1,101 @@
+{
+  "round": 2,
+  "queries": [
+    {
+      "query_id": "SQ01",
+      "query": "open access PDF generative AI in logistics and supply chain management Application contexts and task adaptation",
+      "parent_gap_id": "gap:evidence:theme_application",
+      "purpose": "Address missing_evidence: 2/2 papers in 'Application contexts and task adaptation' lack parsed full text."
+    },
+    {
+      "query_id": "SQ02",
+      "query": "open access PDF generative AI in logistics and supply chain management Research methods and evidence bases",
+      "parent_gap_id": "gap:evidence:theme_methodology",
+      "purpose": "Address missing_evidence: 2/3 papers in 'Research methods and evidence bases' lack parsed full text."
+    },
+    {
+      "query_id": "SQ03",
+      "query": "open access PDF generative AI in logistics and supply chain management System design and core mechanisms",
+      "parent_gap_id": "gap:evidence:theme_system_design",
+      "purpose": "Address missing_evidence: 6/7 papers in 'System design and core mechanisms' lack parsed full text."
+    },
+    {
+      "query_id": "SQ04",
+      "query": "generative AI in logistics and supply chain management Application contexts and task adaptation method model survey case study",
+      "parent_gap_id": "gap:methods:theme_application",
+      "purpose": "Address limited_methods: Theme 'Application contexts and task adaptation' has at most one extractable method statement."
+    }
+  ],
+  "candidate_count_before": 54,
+  "retrieved_unique_count": 29,
+  "candidate_count_after": 56,
+  "new_paper_count": 2,
+  "new_papers": [
+    {
+      "paper_id": "10.1109/access.2024.3365742",
+      "title": "A Review on Large Language Models: Architectures, Applications, Taxonomies, Open Issues and Challenges",
+      "authors": [
+        "Mohaimenul Azam Khan Raiaan",
+        "Md. Saddam Hossain Mukta",
+        "Kaniz Fatema",
+        "Nur Mohammad Fahad",
+        "Sadman Sakib",
+        "Most. Marufatul Jannat Mim",
+        "Jubaer Ahmad",
+        "Mohammed Eunus Ali",
+        "Sami Azam"
+      ],
+      "year": 2024,
+      "abstract": "Large Language Models (LLMs) recently demonstrated extraordinary capability, including natural language processing (NLP), language translation, text generation, question answering, etc. Moreover, LLMs are a new and essential part of computerized language processing, having the ability to understand complex verbal patterns and generate coherent and appropriate replies for the situation. Though this success of LLMs has prompted a substantial increase in research contributions, rapid growth has made it difficult to understand the overall impact of these improvements. Since a lot of new research on LLMs is coming out quickly, it is getting tough to get an overview of all of them in a short note. Consequently, the research community would benefit from a short but thorough review of the recent changes in this area. This article thoroughly overviews LLMs, including their history, architectures, transformers, resources, training methods, applications, impacts, challenges, etc. This paper begins by discussing the fundamental concepts of LLMs with its traditional pipeline of the LLMs training phase. It then provides an overview of the existing works, the history of LLMs, their evolution over time, the architecture of transformers in LLMs, the different resources of LLMs, and the different training methods that have been used to train them. It also demonstrated the datasets utilized in the studies. After that, the paper discusses the wide range of applications of LLMs, including biomedical and healthcare, education, social, business, and agriculture. It also illustrates how LLMs create an impact on society and shape the future of AI and how they can be used to solve real-world problems. Then it also explores open issues and challenges to deploying LLMs in real-world scenario. Our review paper aims to help practitioners, researchers, and experts thoroughly understand the evolution of LLMs, pre-trained architectures, applications, challenges, and future goals.",
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2024.3365742",
+      "url": "https://doi.org/10.1109/access.2024.3365742",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ04"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/10433480.pdf",
+        "parent_gap_id": "gap:methods:theme_application"
+      }
+    },
+    {
+      "paper_id": "10.3390/s21196340",
+      "title": "A Survey on AI-Driven Digital Twins in Industry 4.0: Smart Manufacturing and Advanced Robotics",
+      "authors": [
+        "Ziqi Huang",
+        "Yang Shen",
+        "Jiayi Li",
+        "Marcel Fey",
+        "Christian Brecher"
+      ],
+      "year": 2021,
+      "abstract": "Digital twin (DT) and artificial intelligence (AI) technologies have grown rapidly in recent years and are considered by both academia and industry to be key enablers for Industry 4.0. As a digital replica of a physical entity, the basis of DT is the infrastructure and data, the core is the algorithm and model, and the application is the software and service. The grounding of DT and AI in industrial sectors is even more dependent on the systematic and in-depth integration of domain-specific expertise. This survey comprehensively reviews over 300 manuscripts on AI-driven DT technologies of Industry 4.0 used over the past five years and summarizes their general developments and the current state of AI-integration in the fields of smart manufacturing and advanced robotics. These cover conventional sophisticated metal machining and industrial automation as well as emerging techniques, such as 3D printing and human-robot interaction/cooperation. Furthermore, advantages of AI-driven DTs in the context of sustainable development are elaborated. Practical challenges and development prospects of AI-driven DTs are discussed with a respective focus on different levels. A route for AI-integration in multiscale/fidelity DTs with multiscale/fidelity data sources in Industry 4.0 is outlined.",
+      "venue": "Sensors",
+      "doi": "10.3390/s21196340",
+      "url": "https://doi.org/10.3390/s21196340",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ04"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.mdpi.com/1424-8220/21/19/6340/pdf?version=1632809060",
+        "parent_gap_id": "gap:methods:theme_application"
+      }
+    }
+  ],
+  "selected_paper_count_before_rescreen": 12,
+  "query_errors": []
+}

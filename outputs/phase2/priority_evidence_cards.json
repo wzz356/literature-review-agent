@@ -1,0 +1,273 @@
+[
+  {
+    "paper_id": "10.1007/s10660-023-09718-0",
+    "title": "Live streaming e-commerce supply chain decisions considering dominant streamer under agency selling and reselling formats",
+    "research_question": null,
+    "method": "Using a game-theoretic model, we find that the market demand can be enlarged by dominant streamer, and the dominant streamer tends to set lower price and lower marketing effort.",
+    "data_or_sample": null,
+    "main_findings": [
+      "Using a game-theoretic model, we find that the market demand can be enlarged by dominant streamer, and the dominant streamer tends to set lower price and lower marketing effort."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Live streaming e-commerce supply chain decisions considering dominant streamer under agency selling and reselling formats",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "Using a game-theoretic model, we find that the market demand can be enlarged by dominant streamer, and the dominant streamer tends to set lower price and lower marketing effort.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-023-09718-0:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Using a game-theoretic model, we find that the market demand can be enlarged by dominant streamer, and the dominant streamer tends to set lower price and lower marketing effort.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-023-09718-0:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Live streaming e-commerce supply chain decisions considering dominant streamer under agency selling and reselling formats",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s10660-022-09591-3",
+    "title": "Optimal contract design for live streaming shopping in a manufacturer–retailer–streamer supply chain",
+    "research_question": null,
+    "method": "Therefore, this study develops a theoretical model to investigate the effects of these three contracts on supply chain members’ optimal decisions and profits.",
+    "data_or_sample": null,
+    "main_findings": [
+      "Therefore, this study develops a theoretical model to investigate the effects of these three contracts on supply chain members’ optimal decisions and profits.",
+      "Additionally, the manufacturer, retailer, and high-ability streamer can achieve a win–win–win outcome in certain cases."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Optimal contract design for live streaming shopping in a manufacturer–retailer–streamer supply chain",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "Therefore, this study develops a theoretical model to investigate the effects of these three contracts on supply chain members’ optimal decisions and profits.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-022-09591-3:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Therefore, this study develops a theoretical model to investigate the effects of these three contracts on supply chain members’ optimal decisions and profits.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-022-09591-3:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Additionally, the manufacturer, retailer, and high-ability streamer can achieve a win–win–win outcome in certain cases.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-022-09591-3:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Optimal contract design for live streaming shopping in a manufacturer–retailer–streamer supply chain",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s10660-022-09587-z",
+    "title": "Optimal platform sales mode in live streaming commerce supply chains",
+    "research_question": "Furthermore, we show that hybrid mode may generate higher profits for members, except for the live streaming platform; and we also study the impacts of transferring loss, gift-giving function and streamer’s dual-purpose on results through extensions, examining the robustness of the model, and deriving additional managerial insights.",
+    "method": "Using game-theoretical method, we study how participants choose sales modes with consumer return.",
+    "data_or_sample": "Using game-theoretical method, we study how participants choose sales modes with consumer return.",
+    "main_findings": [
+      "Furthermore, we show that hybrid mode may generate higher profits for members, except for the live streaming platform; and we also study the impacts of transferring loss, gift-giving function and streamer’s dual-purpose on results through extensions, examining the robustness of the model, and deriving additional managerial insights."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Optimal platform sales mode in live streaming commerce supply chains",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Furthermore, we show that hybrid mode may generate higher profits for members, except for the live streaming platform; and we also study the impacts of transferring loss, gift-giving function and streamer’s dual-purpose on results through extensions, examining the robustness of the model, and deriving additional managerial insights.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-022-09587-z:abstract"
+      },
+      {
+        "field": "method",
+        "text": "Using game-theoretical method, we study how participants choose sales modes with consumer return.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-022-09587-z:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Using game-theoretical method, we study how participants choose sales modes with consumer return.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-022-09587-z:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Furthermore, we show that hybrid mode may generate higher profits for members, except for the live streaming platform; and we also study the impacts of transferring loss, gift-giving function and streamer’s dual-purpose on results through extensions, examining the robustness of the model, and deriving additional managerial insights.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-022-09587-z:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Optimal platform sales mode in live streaming commerce supply chains",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s10660-022-09581-5",
+    "title": "Reselling or agency selling? The strategic role of live streaming commerce in distribution contract selection",
+    "research_question": null,
+    "method": "Furthermore, we numerically explore the impacts of the system parameters on the selection of the sales model, profit, and the decision-making of the supply chain members and identify the conditions under which agency selling and reselling are chosen when there is a live streaming sales channel.",
+    "data_or_sample": null,
+    "main_findings": [
+      "The booming live streaming business has increased the number of consumer options for purchase channels, which has had a significant impact on firm sales models and management practices.",
+      "Specifically, we find that under the reselling agreement, the optimal retail price for the platform decreases with an increase in the commission rate, while the retail price for the live streaming channel always increases with an increase in the commission rate, and the relationship between the wholesale price and the commission rate depends on the ratio of the coefficient on the internet celebrity’s effort for the live streaming channel to that for the online platform.",
+      "The impact of the commission rate on pricing strategy on one side of the threshold is opposite that on the other side."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Reselling or agency selling? The strategic role of live streaming commerce in distribution contract selection",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "Furthermore, we numerically explore the impacts of the system parameters on the selection of the sales model, profit, and the decision-making of the supply chain members and identify the conditions under which agency selling and reselling are chosen when there is a live streaming sales channel.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-022-09581-5:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The booming live streaming business has increased the number of consumer options for purchase channels, which has had a significant impact on firm sales models and management practices.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-022-09581-5:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Specifically, we find that under the reselling agreement, the optimal retail price for the platform decreases with an increase in the commission rate, while the retail price for the live streaming channel always increases with an increase in the commission rate, and the relationship between the wholesale price and the commission rate depends on the ratio of the coefficient on the internet celebrity’s effort for the live streaming channel to that for the online platform.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-022-09581-5:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The impact of the commission rate on pricing strategy on one side of the threshold is opposite that on the other side.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-022-09581-5:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Reselling or agency selling? The strategic role of live streaming commerce in distribution contract selection",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s10479-023-05201-z",
+    "title": "Retailer service strategy on livestreaming platforms considering free riding behavior",
+    "research_question": "Using a game-theoretic framework, we investigate a retailer’s optimal livestreaming service strategy that considers free riding between the retailer’s store brand and a manufacturer’s national brand.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "When livestreaming resources are unlimited, it may be unnecessary for the retailer to promote both brands if the store brand has a large base demand."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Retailer service strategy on livestreaming platforms considering free riding behavior",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Using a game-theoretic framework, we investigate a retailer’s optimal livestreaming service strategy that considers free riding between the retailer’s store brand and a manufacturer’s national brand.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10479-023-05201-z:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "When livestreaming resources are unlimited, it may be unnecessary for the retailer to promote both brands if the store brand has a large base demand.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10479-023-05201-z:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Retailer service strategy on livestreaming platforms considering free riding behavior",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  }
+]

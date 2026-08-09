@@ -1,0 +1,26 @@
+[
+  {
+    "query_id": "SQ01",
+    "query": "open access PDF retrieval-augmented generation for medical question answering Applications: research mechanisms and evidence",
+    "parent_gap_id": "gap:evidence:theme_applications",
+    "purpose": "Address missing_evidence: 1/1 papers in 'Applications: research mechanisms and evidence' lack parsed full text."
+  },
+  {
+    "query_id": "SQ02",
+    "query": "open access PDF retrieval-augmented generation for medical question answering Healthcare: research mechanisms and evidence",
+    "parent_gap_id": "gap:evidence:theme_healthcare",
+    "purpose": "Address missing_evidence: 1/1 papers in 'Healthcare: research mechanisms and evidence' lack parsed full text."
+  },
+  {
+    "query_id": "SQ03",
+    "query": "open access PDF retrieval-augmented generation for medical question answering Retrieval: research mechanisms and evidence",
+    "parent_gap_id": "gap:evidence:theme_retrieval",
+    "purpose": "Address missing_evidence: 5/10 papers in 'Retrieval: research mechanisms and evidence' lack parsed full text."
+  },
+  {
+    "query_id": "SQ04",
+    "query": "retrieval-augmented generation for medical question answering Applications: research mechanisms and evidence empirical or analytical study",
+    "parent_gap_id": "gap:thin:theme_applications",
+    "purpose": "Address thin_theme: Theme 'Applications: research mechanisms and evidence' has 1 primary paper(s); the plan requires at least three for reliable synthesis."
+  }
+]

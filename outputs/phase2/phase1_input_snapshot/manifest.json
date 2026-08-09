@@ -1,0 +1,26 @@
+{
+  "purpose": "Frozen Phase 1 inputs required for the retained Phase 2 workflow.",
+  "source_directory": "outputs",
+  "files": [
+    {
+      "name": "phase1_handoff.json",
+      "bytes": 72042,
+      "sha256": "4c00daaca308ff0f2a4acbc8e3e7143ba0b2f2d3b00fa0a8e334bfe0b4641046"
+    },
+    {
+      "name": "screening_included_v1.json",
+      "bytes": 35277,
+      "sha256": "d4ad5cadc73e9174a0fe1f123ee424715e73b1239d740460f85d8b1eb9964674"
+    },
+    {
+      "name": "screening_results_v1.json",
+      "bytes": 141223,
+      "sha256": "3ea7dbdc58d13db2543320e64dd2ceb9d8566296e06067150953d8b47da4043c"
+    },
+    {
+      "name": "followup_queries_v1.json",
+      "bytes": 5960,
+      "sha256": "3634966fc55f9d4f56248d3a57fcce7af6ee1095e6c0c011529aa67e7d042178"
+    }
+  ]
+}

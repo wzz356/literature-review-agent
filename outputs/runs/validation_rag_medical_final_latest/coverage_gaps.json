@@ -1,0 +1,82 @@
+[
+  {
+    "gap_id": "gap:evidence:theme_system_design",
+    "gap_type": "missing_evidence",
+    "description": "8/13 papers in 'System design and core mechanisms' lack parsed full text.",
+    "affected_theme_ids": [
+      "theme_system_design"
+    ],
+    "severity": "high",
+    "recommended_search_direction": "open access PDF retrieval-augmented generation for medical question answering System design and core mechanisms"
+  },
+  {
+    "gap_id": "gap:thin:theme_evaluation",
+    "gap_type": "thin_theme",
+    "description": "Theme 'Evaluation, benchmarking, and performance' has 2 primary paper(s); the plan requires at least three for reliable synthesis.",
+    "affected_theme_ids": [
+      "theme_evaluation"
+    ],
+    "severity": "medium",
+    "recommended_search_direction": "retrieval-augmented generation for medical question answering Evaluation, benchmarking, and performance empirical or analytical study"
+  },
+  {
+    "gap_id": "gap:evidence:theme_evaluation",
+    "gap_type": "missing_evidence",
+    "description": "1/2 papers in 'Evaluation, benchmarking, and performance' lack parsed full text.",
+    "affected_theme_ids": [
+      "theme_evaluation"
+    ],
+    "severity": "high",
+    "recommended_search_direction": "open access PDF retrieval-augmented generation for medical question answering Evaluation, benchmarking, and performance"
+  },
+  {
+    "gap_id": "gap:methods:theme_evaluation",
+    "gap_type": "limited_methods",
+    "description": "Theme 'Evaluation, benchmarking, and performance' has at most one extractable method statement.",
+    "affected_theme_ids": [
+      "theme_evaluation"
+    ],
+    "severity": "medium",
+    "recommended_search_direction": "retrieval-augmented generation for medical question answering Evaluation, benchmarking, and performance method model survey case study"
+  },
+  {
+    "gap_id": "gap:thin:theme_application",
+    "gap_type": "thin_theme",
+    "description": "Theme 'Application contexts and task adaptation' has 1 primary paper(s); the plan requires at least three for reliable synthesis.",
+    "affected_theme_ids": [
+      "theme_application"
+    ],
+    "severity": "high",
+    "recommended_search_direction": "retrieval-augmented generation for medical question answering Application contexts and task adaptation empirical or analytical study"
+  },
+  {
+    "gap_id": "gap:evidence:theme_application",
+    "gap_type": "missing_evidence",
+    "description": "1/1 papers in 'Application contexts and task adaptation' lack parsed full text.",
+    "affected_theme_ids": [
+      "theme_application"
+    ],
+    "severity": "high",
+    "recommended_search_direction": "open access PDF retrieval-augmented generation for medical question answering Application contexts and task adaptation"
+  },
+  {
+    "gap_id": "gap:methods:theme_application",
+    "gap_type": "limited_methods",
+    "description": "Theme 'Application contexts and task adaptation' has at most one extractable method statement.",
+    "affected_theme_ids": [
+      "theme_application"
+    ],
+    "severity": "medium",
+    "recommended_search_direction": "retrieval-augmented generation for medical question answering Application contexts and task adaptation method model survey case study"
+  },
+  {
+    "gap_id": "gap:thin:theme_methodology",
+    "gap_type": "thin_theme",
+    "description": "Theme 'Research methods and evidence bases' has 0 primary paper(s); the plan requires at least three for reliable synthesis.",
+    "affected_theme_ids": [
+      "theme_methodology"
+    ],
+    "severity": "high",
+    "recommended_search_direction": "retrieval-augmented generation for medical question answering Research methods and evidence bases empirical or analytical study"
+  }
+]

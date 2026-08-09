@@ -1,0 +1,61 @@
+{
+  "topic": "blockchain applications in cold chain logistics",
+  "queries": [
+    {
+      "query_id": "IQ01",
+      "query": "blockchain applications in cold chain logistics",
+      "query_type": "broad",
+      "facet": "core concept",
+      "purpose": "Retrieve literature on the core concept facet of the stated topic.",
+      "generator": "deterministic_fallback"
+    },
+    {
+      "query_id": "IQ02",
+      "query": "blockchain applications in cold chain logistics mechanisms determinants pathways",
+      "query_type": "focused",
+      "facet": "mechanisms",
+      "purpose": "Retrieve literature on the mechanisms facet of the stated topic.",
+      "generator": "deterministic_fallback"
+    },
+    {
+      "query_id": "IQ03",
+      "query": "blockchain applications in cold chain logistics empirical study model methodology",
+      "query_type": "focused",
+      "facet": "methods",
+      "purpose": "Retrieve literature on the methods facet of the stated topic.",
+      "generator": "deterministic_fallback"
+    },
+    {
+      "query_id": "IQ04",
+      "query": "blockchain applications in cold chain logistics outcomes effects performance impact",
+      "query_type": "focused",
+      "facet": "outcomes",
+      "purpose": "Retrieve literature on the outcomes facet of the stated topic.",
+      "generator": "deterministic_fallback"
+    },
+    {
+      "query_id": "IQ05",
+      "query": "blockchain applications in cold chain logistics contexts applications case study",
+      "query_type": "targeted",
+      "facet": "contexts",
+      "purpose": "Retrieve literature on the contexts facet of the stated topic.",
+      "generator": "deterministic_fallback"
+    },
+    {
+      "query_id": "IQ06",
+      "query": "blockchain applications in cold chain logistics governance policy ethics limitations",
+      "query_type": "targeted",
+      "facet": "governance and limits",
+      "purpose": "Retrieve literature on the governance and limits facet of the stated topic.",
+      "generator": "deterministic_fallback"
+    },
+    {
+      "query_id": "IQ07",
+      "query": "blockchain applications in cold chain logistics 2023 2024 2025",
+      "query_type": "targeted",
+      "facet": "recent work",
+      "purpose": "Retrieve literature on the recent work facet of the stated topic.",
+      "generator": "deterministic_fallback"
+    }
+  ]
+}

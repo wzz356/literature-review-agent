@@ -1,0 +1,16 @@
+C:\Users\jason\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\langgraph\cache\base\__init__.py:8: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+usage: phase2_cli.py [-h] [--phase1-output-dir PHASE1_OUTPUT_DIR]
+                     [--output-dir OUTPUT_DIR] [--freeze-phase1-input]
+                     [--snapshot-source-dir SNAPSHOT_SOURCE_DIR]
+                     [--topic TOPIC] [--run] [--fetch-fulltext]
+                     [--max-refinement-rounds {0,1,2}]
+                     [--recover-priority-metadata]
+                     [--recover-fulltext-metadata] [--retrieve-supplements]
+                     [--rescreen-evidence]
+                     [--manual-rescreen-csv MANUAL_RESCREEN_CSV]
+                     [--llm-evidence] [--llm-review] [--offline-baseline]
+                     [--prepare-gold] [--gold-csv GOLD_CSV]
+                     [--sample-size SAMPLE_SIZE] [--evaluate-gold]
+                     [--export-mermaid]
+phase2_cli.py: error: unrecognized arguments: generation for medical question answering

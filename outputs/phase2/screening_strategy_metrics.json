@@ -1,0 +1,290 @@
+{
+  "label_count": 36,
+  "human_label_distribution": {
+    "include": 17,
+    "exclude": 13,
+    "borderline": 6
+  },
+  "borderline_policy": "reported separately and treated as non-include for binary metrics",
+  "strategies": {
+    "binary_phase1": {
+      "confusion_matrix": {
+        "fn": 16,
+        "tn": 19,
+        "tp": 1
+      },
+      "precision": 1.0,
+      "recall": 0.058823529411764705,
+      "f1": 0.1111111111111111,
+      "errors": [
+        {
+          "paper_id": "10.1007/s10479-023-05201-z",
+          "title": "Retailer service strategy on livestreaming platforms considering free riding behavior",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1007/s10660-022-09581-5",
+          "title": "Reselling or agency selling? The strategic role of live streaming commerce in distribution contract selection",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1007/s10660-022-09587-z",
+          "title": "Optimal platform sales mode in live streaming commerce supply chains",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1007/s10660-022-09591-3",
+          "title": "Optimal contract design for live streaming shopping in a manufacturer–retailer–streamer supply chain",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1007/s10660-023-09718-0",
+          "title": "Live streaming e-commerce supply chain decisions considering dominant streamer under agency selling and reselling formats",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1016/j.ijinfomgt.2023.102621",
+          "title": "How social media live streams affect online buyers: A uses and gratifications perspective",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1108/ijrdm-12-2022-0505",
+          "title": "Live streaming shopping as a new retail format: insights from a qualitative study of consumers and retailers",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1177/10591478251314455",
+          "title": "Designing E-commerce Livestreams: How Product Presentation Duration Affects Sales?",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.3390/app16052263",
+          "title": "Deep Learning for e-Commerce: Recent Developments in Prediction, Personalization and Decision Intelligence",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.3390/jtaer18020057",
+          "title": "A Multi-Criteria Group Decision-Making Method for Risk Assessment of Live-Streaming E-Commerce Platform",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1007/s11747-022-00837-y",
+          "title": "Consumer resource integration and service innovation in social commerce: the role of social media influencers",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1186/s13731-023-00310-2",
+          "title": "The effect of e-commerce livestreaming services on customer loyalty: a test of the chain mediation model",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1186/s40711-024-00213-z",
+          "title": "Harnessing the stream: algorithmic imaginary and coping strategies for live-streaming e-commerce entrepreneurs on Douyin",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.3390/su17156850",
+          "title": "The Impact of E-Commerce Live Streaming on Purchase Intention for Sustainable Green Agricultural Products: A Study in the Context of Agricultural Tourism Integration",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.3389/fsufs.2025.1685996",
+          "title": "Agricultural products live streaming E-commerce ecosystem dynamics research",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.3390/jtaer19040144",
+          "title": "Signaling Effects in AI Streamers: Optimal Separation Strategy Under Different Market Conditions",
+          "outcome": "fn"
+        }
+      ]
+    },
+    "five_point_score": {
+      "confusion_matrix": {
+        "tp": 7,
+        "tn": 19,
+        "fn": 10
+      },
+      "precision": 1.0,
+      "recall": 0.4117647058823529,
+      "f1": 0.5833333333333334,
+      "errors": [
+        {
+          "paper_id": "10.1016/j.ijinfomgt.2023.102621",
+          "title": "How social media live streams affect online buyers: A uses and gratifications perspective",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1108/ijrdm-12-2022-0505",
+          "title": "Live streaming shopping as a new retail format: insights from a qualitative study of consumers and retailers",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1177/10591478251314455",
+          "title": "Designing E-commerce Livestreams: How Product Presentation Duration Affects Sales?",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.3390/app16052263",
+          "title": "Deep Learning for e-Commerce: Recent Developments in Prediction, Personalization and Decision Intelligence",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.3390/jtaer18020057",
+          "title": "A Multi-Criteria Group Decision-Making Method for Risk Assessment of Live-Streaming E-Commerce Platform",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1007/s11747-022-00837-y",
+          "title": "Consumer resource integration and service innovation in social commerce: the role of social media influencers",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1186/s13731-023-00310-2",
+          "title": "The effect of e-commerce livestreaming services on customer loyalty: a test of the chain mediation model",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1186/s40711-024-00213-z",
+          "title": "Harnessing the stream: algorithmic imaginary and coping strategies for live-streaming e-commerce entrepreneurs on Douyin",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.3390/su17156850",
+          "title": "The Impact of E-Commerce Live Streaming on Purchase Intention for Sustainable Green Agricultural Products: A Study in the Context of Agricultural Tourism Integration",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.3390/jtaer19040144",
+          "title": "Signaling Effects in AI Streamers: Optimal Separation Strategy Under Different Market Conditions",
+          "outcome": "fn"
+        }
+      ]
+    },
+    "ten_point_multidimensional": {
+      "confusion_matrix": {
+        "fn": 15,
+        "tn": 19,
+        "tp": 2
+      },
+      "precision": 1.0,
+      "recall": 0.11764705882352941,
+      "f1": 0.21052631578947367,
+      "errors": [
+        {
+          "paper_id": "10.1007/s10479-023-05201-z",
+          "title": "Retailer service strategy on livestreaming platforms considering free riding behavior",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1007/s10660-022-09581-5",
+          "title": "Reselling or agency selling? The strategic role of live streaming commerce in distribution contract selection",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1007/s10660-022-09587-z",
+          "title": "Optimal platform sales mode in live streaming commerce supply chains",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1007/s10660-022-09591-3",
+          "title": "Optimal contract design for live streaming shopping in a manufacturer–retailer–streamer supply chain",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1007/s10660-023-09718-0",
+          "title": "Live streaming e-commerce supply chain decisions considering dominant streamer under agency selling and reselling formats",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1016/j.ijinfomgt.2023.102621",
+          "title": "How social media live streams affect online buyers: A uses and gratifications perspective",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1108/ijrdm-12-2022-0505",
+          "title": "Live streaming shopping as a new retail format: insights from a qualitative study of consumers and retailers",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1177/10591478251314455",
+          "title": "Designing E-commerce Livestreams: How Product Presentation Duration Affects Sales?",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.3390/app16052263",
+          "title": "Deep Learning for e-Commerce: Recent Developments in Prediction, Personalization and Decision Intelligence",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.3390/jtaer18020057",
+          "title": "A Multi-Criteria Group Decision-Making Method for Risk Assessment of Live-Streaming E-Commerce Platform",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1007/s11747-022-00837-y",
+          "title": "Consumer resource integration and service innovation in social commerce: the role of social media influencers",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1186/s13731-023-00310-2",
+          "title": "The effect of e-commerce livestreaming services on customer loyalty: a test of the chain mediation model",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.1186/s40711-024-00213-z",
+          "title": "Harnessing the stream: algorithmic imaginary and coping strategies for live-streaming e-commerce entrepreneurs on Douyin",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.3390/su17156850",
+          "title": "The Impact of E-Commerce Live Streaming on Purchase Intention for Sustainable Green Agricultural Products: A Study in the Context of Agricultural Tourism Integration",
+          "outcome": "fn"
+        },
+        {
+          "paper_id": "10.3390/jtaer19040144",
+          "title": "Signaling Effects in AI Streamers: Optimal Separation Strategy Under Different Market Conditions",
+          "outcome": "fn"
+        }
+      ]
+    }
+  },
+  "manual_review_queue": [
+    {
+      "paper_id": "10.1007/s11747-024-01073-2",
+      "title": "Influencer marketing unlocked: Understanding the value chains driving the creator economy",
+      "human_reason": "网红营销价值链，与直播电商相关但非供应链核心议题",
+      "notes": ""
+    },
+    {
+      "paper_id": "10.3389/fpsyg.2022.903023",
+      "title": "A Study on the Influencing Factors of Consumers' Purchase Intention During Livestreaming e-Commerce: The Mediating Effect of Emotion",
+      "human_reason": "直播消费者购买意愿情绪中介，消费者心理视角，非供应链管理环节",
+      "notes": ""
+    },
+    {
+      "paper_id": "10.3389/fpsyg.2022.905531",
+      "title": "Research on the Impact of Marketing Strategy on Consumers’ Impulsive Purchase Behavior in Livestreaming E-commerce",
+      "human_reason": "人-货-场营销策略对冲动购买的影响，消费者行为，管理侧沾边",
+      "notes": ""
+    },
+    {
+      "paper_id": "10.3389/fpsyg.2023.1104349",
+      "title": "Understanding consumer impulse buying in livestreaming commerce: The product involvement perspective",
+      "human_reason": "产品涉入视角的直播冲动购买，消费者行为，管理相关性弱",
+      "notes": ""
+    },
+    {
+      "paper_id": "10.3390/jtaer20020086",
+      "title": "Influencing Factors of Consumers’ Impulse Purchase Intentions in Livestream E-Commerce Based on DEMATEL-AISM",
+      "human_reason": "直播冲动购买意愿因素结构建模，消费者行为但方法有参考价值",
+      "notes": ""
+    },
+    {
+      "paper_id": "10.3390/jtaer20040268",
+      "title": "Intergenerational Differences in Impulse Purchasing in Live E-Commerce: A Multi-Dimensional Mechanism of the ASEAN Cross-Border Market",
+      "human_reason": "东盟跨境直播电商代际冲动购买，跨境背景较贴题但仍消费者行为",
+      "notes": ""
+    }
+  ]
+}

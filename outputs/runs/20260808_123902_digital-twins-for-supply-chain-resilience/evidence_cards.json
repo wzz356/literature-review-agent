@@ -1,0 +1,302 @@
+[
+  {
+    "paper_id": "10.1080/09537287.2020.1768450",
+    "title": "A digital supply chain twin for managing the disruption risks and resilience in the era of Industry 4.0",
+    "research_question": "We explore the conditions surrounding the design and implementation of the digital twins when managing disruption risks in SCs.",
+    "method": "We theorize a notion of a digital supply chain (SC) twin – a computerized model that represents network states for any given moment in real time.",
+    "data_or_sample": "The combination of model-based and data-driven approaches allows uncovering the interrelations of risk data, disruption modeling, and performance assessment.",
+    "main_findings": [
+      "The results of this study contribute to the research and practice of SC risk management by enhancing predictive and reactive decisions to utilize the advantages of SC visualization, historical disruption data analysis, and real-time disruption data and ensure end-to-end visibility and business continuity in global companies."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: A digital supply chain twin for managing the disruption risks and resilience in the era of Industry 4.0",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "We explore the conditions surrounding the design and implementation of the digital twins when managing disruption risks in SCs.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/09537287.2020.1768450:abstract"
+      },
+      {
+        "field": "method",
+        "text": "We theorize a notion of a digital supply chain (SC) twin – a computerized model that represents network states for any given moment in real time.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/09537287.2020.1768450:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "The combination of model-based and data-driven approaches allows uncovering the interrelations of risk data, disruption modeling, and performance assessment.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/09537287.2020.1768450:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The results of this study contribute to the research and practice of SC risk management by enhancing predictive and reactive decisions to utilize the advantages of SC visualization, historical disruption data analysis, and real-time disruption data and ensure end-to-end visibility and business continuity in global companies.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/09537287.2020.1768450:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A digital supply chain twin for managing the disruption risks and resilience in the era of Industry 4.0",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/s22145396",
+    "title": "Design, Modeling and Implementation of Digital Twins",
+    "research_question": "We explore the problem into several phases: from functional requirement selection and architecture planning to integration and verification of the final (digital) models.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "We conclude with a discussion and open challenges."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Design, Modeling and Implementation of Digital Twins",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "We explore the problem into several phases: from functional requirement selection and architecture planning to integration and verification of the final (digital) models.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/s22145396:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "We conclude with a discussion and open challenges.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/s22145396:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Design, Modeling and Implementation of Digital Twins",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/app10134482",
+    "title": "A New Concept of Digital Twin Supporting Optimization and Resilience of Factories of the Future",
+    "research_question": null,
+    "method": "In the context of Industry 4.0, a growing use is being made of simulation-based decision-support tools commonly named Digital Twins.",
+    "data_or_sample": null,
+    "main_findings": [
+      "In this paper, we address those limitations and propose innovations for cognitive modeling and co-simulation which may unleash novel uses of Digital Twins in Factories of the Future."
+    ],
+    "limitations": [
+      "In this paper, we address those limitations and propose innovations for cognitive modeling and co-simulation which may unleash novel uses of Digital Twins in Factories of the Future."
+    ],
+    "topic_relation": "Title scope: A New Concept of Digital Twin Supporting Optimization and Resilience of Factories of the Future",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "In the context of Industry 4.0, a growing use is being made of simulation-based decision-support tools commonly named Digital Twins.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app10134482:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "In this paper, we address those limitations and propose innovations for cognitive modeling and co-simulation which may unleash novel uses of Digital Twins in Factories of the Future.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app10134482:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "In this paper, we address those limitations and propose innovations for cognitive modeling and co-simulation which may unleash novel uses of Digital Twins in Factories of the Future.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app10134482:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A New Concept of Digital Twin Supporting Optimization and Resilience of Factories of the Future",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "data_or_sample"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s40684-025-00750-z",
+    "title": "From Simulation to Autonomy: Reviews of the Integration of Artificial Intelligence and Digital Twins",
+    "research_question": "This study investigates the foundational concepts, archi- tectures, and enabling technologies of DTs, explores the challenges and maturity models relevant to their devel- opment, and examines how AI integration advances DTs toward full autonomy and resilience.",
+    "method": "AI plays a central role by introducing advanced techniques for data pre-processing, feature engineering, and model creation.",
+    "data_or_sample": "By employing advanced techniques, such as generative design, predictive analytics, and scenario simulations, this framework enhances DT autonomy and resilience while addressing critical challenges such as interoperability, scalability, and data security.",
+    "main_findings": [
+      "Case studies have demonstrated the transformative impact of AI on DT functionality, including self-optimisation, adaptive scheduling, and risk mitigation.",
+      "[127] emphasised role of AI in virtual prototyping, predic- tive analytics, and simulation-driven insights to improve initial model configurations.",
+      "Industries such as manufacturing, energy, and healthcare have leveraged AI-powered DTs to optimize effi- ciency, reduce operational costs, and improve system resil- ience."
+    ],
+    "limitations": [
+      "For instance, gen- erative adversarial networks (GANs) can generate synthetic datasets for training DT models, improving their generaliz- ability."
+    ],
+    "topic_relation": "Title scope: From Simulation to Autonomy: Reviews of the Integration of Artificial Intelligence and Digital Twins",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This study investigates the foundational concepts, archi- tectures, and enabling technologies of DTs, explores the challenges and maturity models relevant to their devel- opment, and examines how AI integration advances DTs toward full autonomy and resilience.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.1007/s40684-025-00750-z:p1:c2"
+      },
+      {
+        "field": "method",
+        "text": "AI plays a central role by introducing advanced techniques for data pre-processing, feature engineering, and model creation.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s40684-025-00750-z:p10:c34"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "By employing advanced techniques, such as generative design, predictive analytics, and scenario simulations, this framework enhances DT autonomy and resilience while addressing critical challenges such as interoperability, scalability, and data security.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s40684-025-00750-z:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Case studies have demonstrated the transformative impact of AI on DT functionality, including self-optimisation, adaptive scheduling, and risk mitigation.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s40684-025-00750-z:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "[127] emphasised role of AI in virtual prototyping, predic- tive analytics, and simulation-driven insights to improve initial model configurations.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s40684-025-00750-z:p10:c34"
+      },
+      {
+        "field": "main_finding",
+        "text": "Industries such as manufacturing, energy, and healthcare have leveraged AI-powered DTs to optimize effi- ciency, reduce operational costs, and improve system resil- ience.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1007/s40684-025-00750-z:p11:c37"
+      },
+      {
+        "field": "limitation",
+        "text": "For instance, gen- erative adversarial networks (GANs) can generate synthetic datasets for training DT models, improving their generaliz- ability.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1007/s40684-025-00750-z:p11:c37"
+      },
+      {
+        "field": "topic_relation",
+        "text": "From Simulation to Autonomy: Reviews of the Integration of Artificial Intelligence and Digital Twins",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1002/bse.70038",
+    "title": "A Systematic Literature Review on Digital Twins in Circular Supply Chain Management",
+    "research_question": null,
+    "method": "Employing a structured methodology based on the PRISMA protocol and analyzed through the Theory, Context, Characteristics, and Method (TCCM) framework, the review synthesizes 109 peer‐reviewed articles published between 2000 and 2024.",
+    "data_or_sample": "Using bibliographic coupling, the research identifies six thematic clusters: (1) Integration of DT in Supply Chain; (2) DT and Industry 4.0; (3) Big Data, AI, and Circular Economy; (4) Risk Management and Supply Chain Resilience; (5) Additive Manufacturing and Spare Parts Logistics; and (6) Metaverse and Smart Factory Operations.",
+    "main_findings": [
+      "These deeply meaningful findings considerably improve our comprehension of the rapid pace of technological improvement in DT and its significant implications for the development of resilient, sustainable supply chains."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: A Systematic Literature Review on Digital Twins in Circular Supply Chain Management",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "Employing a structured methodology based on the PRISMA protocol and analyzed through the Theory, Context, Characteristics, and Method (TCCM) framework, the review synthesizes 109 peer‐reviewed articles published between 2000 and 2024.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/bse.70038:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Using bibliographic coupling, the research identifies six thematic clusters: (1) Integration of DT in Supply Chain; (2) DT and Industry 4.0; (3) Big Data, AI, and Circular Economy; (4) Risk Management and Supply Chain Resilience; (5) Additive Manufacturing and Spare Parts Logistics; and (6) Metaverse and Smart Factory Operations.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/bse.70038:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "These deeply meaningful findings considerably improve our comprehension of the rapid pace of technological improvement in DT and its significant implications for the development of resilient, sustainable supply chains.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/bse.70038:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A Systematic Literature Review on Digital Twins in Circular Supply Chain Management",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  }
+]

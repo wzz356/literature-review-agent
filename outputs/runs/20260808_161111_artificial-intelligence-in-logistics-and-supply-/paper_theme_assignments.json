@@ -1,0 +1,76 @@
+[
+  {
+    "paper_id": "10.1016/j.ijinfomgt.2019.08.002",
+    "primary_theme_id": "theme_application",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: healthcare, practice.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1016/j.ejor.2014.07.012",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: review.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1080/00207543.2015.1030467",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: review.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1080/00207543.2018.1530476",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: review.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1016/j.jbusres.2020.09.009",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: review.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1186/s40537-020-00329-2",
+    "primary_theme_id": "theme_application",
+    "secondary_theme_ids": [
+      "theme_methodology"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: application.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1111/jbl.12364",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: framework.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.30574/gscarr.2024.18.2.0063",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_system_design",
+      "theme_evaluation",
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: case study, review.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.21275/sr24314073027",
+    "primary_theme_id": "theme_evaluation",
+    "secondary_theme_ids": [
+      "theme_methodology",
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: accuracy, metric, performance.",
+    "confidence": "high"
+  }
+]

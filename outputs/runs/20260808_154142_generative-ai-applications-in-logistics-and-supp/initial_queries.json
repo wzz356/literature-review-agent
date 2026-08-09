@@ -1,0 +1,69 @@
+{
+  "topic": "generative AI applications in logistics and supply chain management",
+  "queries": [
+    {
+      "query_id": "IQ01",
+      "query": "Generative AI applications in logistics and supply chain management",
+      "query_type": "broad",
+      "facet": "Core Concept",
+      "purpose": "Identify the general scope and key areas of generative AI in logistics and supply chain management.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ02",
+      "query": "Mechanisms of generative AI in supply chain optimization",
+      "query_type": "focused",
+      "facet": "Mechanisms",
+      "purpose": "Explore the underlying mechanisms and techniques used in generative AI for supply chain optimization.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ03",
+      "query": "Generative AI methods for demand forecasting in logistics",
+      "query_type": "targeted",
+      "facet": "Methods",
+      "purpose": "Identify specific methods and algorithms used in generative AI for demand forecasting in logistics.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ04",
+      "query": "Outcomes of generative AI in supply chain resilience",
+      "query_type": "focused",
+      "facet": "Outcomes",
+      "purpose": "Investigate the outcomes and impacts of generative AI on supply chain resilience and efficiency.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ05",
+      "query": "Contexts of generative AI implementation in global supply chains",
+      "query_type": "broad",
+      "facet": "Contexts",
+      "purpose": "Understand the contexts and environments where generative AI is applied in global supply chains.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ06",
+      "query": "Limitations and governance of generative AI in logistics",
+      "query_type": "targeted",
+      "facet": "Limitations/Governance",
+      "purpose": "Examine the limitations and governance frameworks for generative AI in logistics and supply chain management.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ07",
+      "query": "Recent developments in generative AI for supply chain automation",
+      "query_type": "focused",
+      "facet": "Recent Developments",
+      "purpose": "Identify recent advancements and trends in generative AI for supply chain automation.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ08",
+      "query": "Ethical considerations in generative AI applications for logistics",
+      "query_type": "targeted",
+      "facet": "Ethical Considerations",
+      "purpose": "Explore the ethical implications and challenges of using generative AI in logistics and supply chain management.",
+      "generator": "llm_structured"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "theme_id": "theme_methodology",
+    "name": "Research methods and evidence bases",
+    "description": "Studies grouped by a shared analytical role in the corpus. Signals: case study, dataset, experiment, interview, review, sample, survey.",
+    "inclusion_rule": "Assign when the evidence card directly addresses one or more of: case study, dataset, experiment, interview, review, sample, survey.",
+    "exclusion_rule": "Do not assign solely because the paper shares a broad topic word or appears in the same search result.",
+    "representative_paper_ids": [
+      "10.1080/00207543.2018.1530476",
+      "10.1016/j.jbusres.2020.09.009",
+      "10.1080/09537287.2021.1882690"
+    ],
+    "distinction": "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+  },
+  {
+    "theme_id": "theme_application",
+    "name": "Application contexts and task adaptation",
+    "description": "Studies grouped by a shared analytical role in the corpus. Signals: application, clinical, deployment, healthcare, patient, practice, setting, task.",
+    "inclusion_rule": "Assign when the evidence card directly addresses one or more of: application, clinical, deployment, healthcare, patient, practice, setting, task.",
+    "exclusion_rule": "Do not assign solely because the paper shares a broad topic word or appears in the same search result.",
+    "representative_paper_ids": [
+      "10.1080/13675560902736537",
+      "10.3390/ijerph20064839",
+      "10.1080/00207543.2024.2309309"
+    ],
+    "distinction": "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+  },
+  {
+    "theme_id": "theme_system_design",
+    "name": "System design and core mechanisms",
+    "description": "Studies grouped by a shared analytical role in the corpus. Signals: architecture, component, framework, mechanism, pipeline, retrieval, rag, workflow.",
+    "inclusion_rule": "Assign when the evidence card directly addresses one or more of: architecture, component, framework, mechanism, pipeline, retrieval, rag, workflow.",
+    "exclusion_rule": "Do not assign solely because the paper shares a broad topic word or appears in the same search result.",
+    "representative_paper_ids": [
+      "10.1108/ijlm-02-2021-0094",
+      "10.1111/jbl.12364",
+      "10.3390/su16219145"
+    ],
+    "distinction": "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+  }
+]

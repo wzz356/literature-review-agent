@@ -1,0 +1,149 @@
+{
+  "topic": "livestream e-commerce supply chain management",
+  "model": "gpt-5.6-luna",
+  "reasoning_effort": "medium",
+  "token_usage": {
+    "input_tokens": 572,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0
+    },
+    "output_tokens": 629,
+    "output_tokens_details": {
+      "reasoning_tokens": 252
+    },
+    "total_tokens": 1201
+  },
+  "selected_facet_ids": [
+    "F1",
+    "F2"
+  ],
+  "selected_facets": [
+    {
+      "facet_id": "F1",
+      "label": "Supply chain contracts, pricing, and channel-format decisions",
+      "relevance": "core",
+      "description": "Search for analytical and managerial studies of manufacturer–retailer–streamer relationships, agency selling, reselling, information disclosure, pricing, livestream-channel introduction, and return-processing implications.",
+      "source_terms": [
+        "supply chain decisions",
+        "agency selling",
+        "reselling formats",
+        "optimal contract design",
+        "manufacturer–retailer–streamer supply chain",
+        "information disclosure",
+        "pricing",
+        "channel selection strategy",
+        "return processing cost"
+      ],
+      "evidence_paper_ids": [
+        "P1",
+        "P8",
+        "P13",
+        "P14"
+      ],
+      "support_count": 4,
+      "rationale": "These papers directly address livestream e-commerce supply-chain decisions through channel formats, contracts, pricing, information disclosure, and returns.",
+      "discovery_relevance": "core",
+      "alignment_score": 3,
+      "alignment_reason": "This facet directly addresses livestream e-commerce supply-chain management through manufacturer–retailer–streamer relationships, agency and reselling formats, contract design, pricing, information disclosure, channel introduction, and return processing. The cited papers explicitly model these supply-chain decisions.",
+      "use_for_followup_search": true
+    },
+    {
+      "facet_id": "F2",
+      "label": "Platform-based and sustainable cross-border supply chain ecosystems",
+      "relevance": "core",
+      "description": "Search for research on how livestreaming platforms organize, coordinate, and assess risks in sustainable, cross-border, agricultural-product, and other supply chain ecosystems.",
+      "source_terms": [
+        "sustainable supply chain development",
+        "cross-border live-streaming e-commerce",
+        "agricultural product supply chains",
+        "digital platforms",
+        "ecosystem",
+        "platform risks",
+        "risk assessment",
+        "capital flow",
+        "public domain traffic"
+      ],
+      "evidence_paper_ids": [
+        "P3",
+        "P12"
+      ],
+      "support_count": 2,
+      "rationale": "Both papers explicitly connect live-streaming e-commerce with platform-mediated supply chains, including sustainable cross-border agricultural products and platform-risk assessment.",
+      "discovery_relevance": "core",
+      "alignment_score": 3,
+      "alignment_reason": "The cited papers explicitly study platform-mediated livestream e-commerce supply chains, including their organization, coordination, sustainability, cross-border agricultural-product operations, and platform-risk assessment. Although focused on particular ecosystem contexts, the facet directly concerns management and evaluation of livestream e-commerce supply chains.",
+      "use_for_followup_search": true
+    }
+  ],
+  "queries": [
+    {
+      "query_id": "Q1",
+      "query": "livestream e-commerce supply chain management",
+      "query_type": "broad",
+      "source_facet_ids": [],
+      "source_terms_used": [
+        "supply chain decisions",
+        "digital platforms"
+      ],
+      "purpose": "Retain the original research scope while covering core supply chain management and platform contexts."
+    },
+    {
+      "query_id": "Q2",
+      "query": "pricing and contract design in manufacturer–retailer–streamer supply chains",
+      "query_type": "facet_focused",
+      "source_facet_ids": [
+        "F1"
+      ],
+      "source_terms_used": [
+        "pricing",
+        "optimal contract design",
+        "manufacturer–retailer–streamer supply chain"
+      ],
+      "purpose": "Examine pricing and contractual relationships across livestream e-commerce supply chains."
+    },
+    {
+      "query_id": "Q3",
+      "query": "agency selling, reselling formats, and channel selection strategy in livestream e-commerce",
+      "query_type": "facet_focused",
+      "source_facet_ids": [
+        "F1"
+      ],
+      "source_terms_used": [
+        "agency selling",
+        "reselling formats",
+        "channel selection strategy"
+      ],
+      "purpose": "Study channel-format and selling-model decisions in livestream e-commerce."
+    },
+    {
+      "query_id": "Q4",
+      "query": "digital platforms and ecosystem coordination in sustainable cross-border livestream e-commerce supply chains",
+      "query_type": "facet_focused",
+      "source_facet_ids": [
+        "F2"
+      ],
+      "source_terms_used": [
+        "digital platforms",
+        "ecosystem",
+        "sustainable supply chain development",
+        "cross-border live-streaming e-commerce"
+      ],
+      "purpose": "Investigate platform-based coordination in sustainable and cross-border supply chain ecosystems."
+    },
+    {
+      "query_id": "Q5",
+      "query": "platform risks and risk assessment in agricultural product livestream e-commerce supply chains",
+      "query_type": "facet_focused",
+      "source_facet_ids": [
+        "F2"
+      ],
+      "source_terms_used": [
+        "platform risks",
+        "risk assessment",
+        "agricultural product supply chains"
+      ],
+      "purpose": "Examine risks and assessment approaches in platform-based agricultural-product supply chains."
+    }
+  ]
+}

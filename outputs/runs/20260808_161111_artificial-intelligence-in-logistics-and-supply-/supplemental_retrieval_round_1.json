@@ -1,0 +1,61 @@
+{
+  "round": 1,
+  "queries": [
+    {
+      "query_id": "SQ01",
+      "query": "open access PDF artificial intelligence in logistics and supply chain management Application contexts and task adaptation",
+      "parent_gap_id": "gap:evidence:theme_application",
+      "purpose": "Address missing_evidence: 1/2 papers in 'Application contexts and task adaptation' lack parsed full text."
+    },
+    {
+      "query_id": "SQ02",
+      "query": "open access PDF artificial intelligence in logistics and supply chain management Research methods and evidence bases",
+      "parent_gap_id": "gap:evidence:theme_methodology",
+      "purpose": "Address missing_evidence: 3/5 papers in 'Research methods and evidence bases' lack parsed full text."
+    },
+    {
+      "query_id": "SQ03",
+      "query": "open access PDF artificial intelligence in logistics and supply chain management System design and core mechanisms",
+      "parent_gap_id": "gap:evidence:theme_system_design",
+      "purpose": "Address missing_evidence: 1/1 papers in 'System design and core mechanisms' lack parsed full text."
+    },
+    {
+      "query_id": "SQ04",
+      "query": "artificial intelligence in logistics and supply chain management Evaluation, benchmarking, and performance empirical or analytical study",
+      "parent_gap_id": "gap:thin:theme_evaluation",
+      "purpose": "Address thin_theme: Theme 'Evaluation, benchmarking, and performance' has 1 primary paper(s); the plan requires at least three for reliable synthesis."
+    }
+  ],
+  "candidate_count_before": 34,
+  "retrieved_unique_count": 0,
+  "candidate_count_after": 34,
+  "new_paper_count": 0,
+  "new_papers": [],
+  "selected_paper_count_before_rescreen": 9,
+  "query_errors": [
+    {
+      "query_id": "SQ01",
+      "query": "open access PDF artificial intelligence in logistics and supply chain management Application contexts and task adaptation",
+      "attempts": 3,
+      "message": "Client error '429 Too Many Requests' for url 'https://api.openalex.org/works?search=open+access+PDF+artificial+intelligence+in+logistics+and+supply+chain+management+Application+contexts+and+task+adaptation&per-page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "query_id": "SQ02",
+      "query": "open access PDF artificial intelligence in logistics and supply chain management Research methods and evidence bases",
+      "attempts": 3,
+      "message": "Client error '429 Too Many Requests' for url 'https://api.openalex.org/works?search=open+access+PDF+artificial+intelligence+in+logistics+and+supply+chain+management+Research+methods+and+evidence+bases&per-page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "query_id": "SQ03",
+      "query": "open access PDF artificial intelligence in logistics and supply chain management System design and core mechanisms",
+      "attempts": 3,
+      "message": "Client error '429 Too Many Requests' for url 'https://api.openalex.org/works?search=open+access+PDF+artificial+intelligence+in+logistics+and+supply+chain+management+System+design+and+core+mechanisms&per-page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "query_id": "SQ04",
+      "query": "artificial intelligence in logistics and supply chain management Evaluation, benchmarking, and performance empirical or analytical study",
+      "attempts": 3,
+      "message": "Client error '429 Too Many Requests' for url 'https://api.openalex.org/works?search=artificial+intelligence+in+logistics+and+supply+chain+management+Evaluation%2C+benchmarking%2C+and+performance+empirical+or+analytical+study&per-page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    }
+  ]
+}

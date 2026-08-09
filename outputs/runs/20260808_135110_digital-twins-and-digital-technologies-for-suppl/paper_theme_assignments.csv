@@ -1,0 +1,8 @@
+﻿paper_id,primary_theme_id,secondary_theme_ids,reason,confidence
+10.1016/j.eng.2019.01.014,theme_methodology,,Assigned through title/question/finding around the analytical signals: review.,medium
+10.1016/j.crm.2021.100387,theme_system_design,,Assigned through corpus-level contextual fit around the analytical signals: architecture.,low
+10.3390/asi4020029,theme_methodology,,Assigned through title/question/finding around the analytical signals: review.,medium
+10.1108/bij-04-2024-0286,theme_methodology,,Assigned through title/question/finding around the analytical signals: review.,medium
+10.51137/wrp.ijarbm.2025.mmtt.45812,theme_methodology,theme_system_design,Assigned through title/question/finding around the analytical signals: review.,high
+10.59261/jequi.v8i2.331,theme_system_design,theme_methodology,Assigned through title/question/finding around the analytical signals: framework.,high
+10.62643/ijerst.2025.v21.n4.3595,theme_methodology,theme_system_design,Assigned through title/question/finding around the analytical signals: review.,high

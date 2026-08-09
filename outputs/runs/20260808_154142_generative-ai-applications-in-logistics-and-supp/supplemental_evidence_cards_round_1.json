@@ -1,0 +1,1389 @@
+[
+  {
+    "paper_id": "10.1016/j.autcon.2022.104440",
+    "title": "Artificial intelligence and smart vision for building and construction 4.0: Machine and deep learning methods and applications",
+    "research_question": null,
+    "method": "This article presents a state-of-the-art review of the applications of Artificial Intelligence (AI), Machine Learning (ML), and Deep Learning (DL) in building and construction industry 4.0 in the facets of architectural design and visualization; material design and optimization; structural design and analysis; offsite manufacturing and automation; construction management, progress monitoring, and safety; smart operation, building management and health monitoring; and durability, life cycle analysis, and circular economy.",
+    "data_or_sample": "Furthermore, data collection strategies using smart vision and sensors, data cleaning methods (post-processing), data storage for developing these models are discussed, and the challenges in model development and strategies to overcome these challenges are elaborated.",
+    "main_findings": [
+      "Future trends in these domains and possible research avenues are also presented."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Artificial intelligence and smart vision for building and construction 4.0: Machine and deep learning methods and applications",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "This article presents a state-of-the-art review of the applications of Artificial Intelligence (AI), Machine Learning (ML), and Deep Learning (DL) in building and construction industry 4.0 in the facets of architectural design and visualization; material design and optimization; structural design and analysis; offsite manufacturing and automation; construction management, progress monitoring, and safety; smart operation, building management and health monitoring; and durability, life cycle analysis, and circular economy.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.autcon.2022.104440:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Furthermore, data collection strategies using smart vision and sensors, data cleaning methods (post-processing), data storage for developing these models are discussed, and the challenges in model development and strategies to overcome these challenges are elaborated.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.autcon.2022.104440:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Future trends in these domains and possible research avenues are also presented.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.autcon.2022.104440:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Artificial intelligence and smart vision for building and construction 4.0: Machine and deep learning methods and applications",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.compind.2024.104132",
+    "title": "Artificial intelligence in supply chain management: A systematic literature review of empirical studies and research directions",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "Our analysis clarifies the current technological approaches and application areas, while expounding research themes around four key categories: data and system requirements, technology deployment processes, (inter)organizational integration, and performance implications.",
+    "main_findings": [
+      "Over the past decade, technologies belonging to AI have developed rapidly, reaching a sufficient level of maturity to catalyze transformative changes in business and society."
+    ],
+    "limitations": [
+      "This review lays a solid foundation for future research on AI in SCM."
+    ],
+    "topic_relation": "Title scope: Artificial intelligence in supply chain management: A systematic literature review of empirical studies and research directions",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "Our analysis clarifies the current technological approaches and application areas, while expounding research themes around four key categories: data and system requirements, technology deployment processes, (inter)organizational integration, and performance implications.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.compind.2024.104132:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Over the past decade, technologies belonging to AI have developed rapidly, reaching a sufficient level of maturity to catalyze transformative changes in business and society.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.compind.2024.104132:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "This review lays a solid foundation for future research on AI in SCM.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.compind.2024.104132:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Artificial intelligence in supply chain management: A systematic literature review of empirical studies and research directions",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.im.2021.103434",
+    "title": "Artificial intelligence capability: Conceptualization, measurement calibration, and empirical study on its impact on organizational creativity and firm performance",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "Grounded on the resource-based theory of the firm and on recent work on AI at the organizational context, this study (1) identifies the AI-specific resources that jointly create an AI capability and provides a definition, (2) develops an instrument to capture the AI capability of the firms, and (3) examines the relationship between an AI capability and organizational creativity and performance."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Artificial intelligence capability: Conceptualization, measurement calibration, and empirical study on its impact on organizational creativity and firm performance",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "main_finding",
+        "text": "Grounded on the resource-based theory of the firm and on recent work on AI at the organizational context, this study (1) identifies the AI-specific resources that jointly create an AI capability and provides a definition, (2) develops an instrument to capture the AI capability of the firms, and (3) examines the relationship between an AI capability and organizational creativity and performance.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.im.2021.103434:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Artificial intelligence capability: Conceptualization, measurement calibration, and empirical study on its impact on organizational creativity and firm performance",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.heliyon.2023.e22601",
+    "title": "Application of digital technologies for ensuring agricultural productivity",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "Integrating different sub-branches of DA technologies such as artificial intelligence, automation and robotics, sensors, Internet of Things (IoT) and data analytics into agriculture practices to reduce waste, optimize farming inputs and enhance crop production.",
+    "main_findings": [
+      "Analyzing the results achieved by DA can help agricultural producers and scholars make better decisions to increase yields, improve efficiency, reduce costs, and manage resources."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Application of digital technologies for ensuring agricultural productivity",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "Integrating different sub-branches of DA technologies such as artificial intelligence, automation and robotics, sensors, Internet of Things (IoT) and data analytics into agriculture practices to reduce waste, optimize farming inputs and enhance crop production.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.heliyon.2023.e22601:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Analyzing the results achieved by DA can help agricultural producers and scholars make better decisions to increase yields, improve efficiency, reduce costs, and manage resources.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.heliyon.2023.e22601:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Application of digital technologies for ensuring agricultural productivity",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/logistics5010002",
+    "title": "Food Logistics 4.0: Opportunities and Challenges",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "It focuses primarily on food logistics, including resource planning, warehouse management, transportation management, predictive maintenance, and data security.",
+    "main_findings": [
+      "It states that real-time information and the interconnectivity of things, supplemented with novel technologies will revolutionise and improve the way food logistics is carried out."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Food Logistics 4.0: Opportunities and Challenges",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "It focuses primarily on food logistics, including resource planning, warehouse management, transportation management, predictive maintenance, and data security.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/logistics5010002:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "It states that real-time information and the interconnectivity of things, supplemented with novel technologies will revolutionise and improve the way food logistics is carried out.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/logistics5010002:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Food Logistics 4.0: Opportunities and Challenges",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/fi17090404",
+    "title": "The Rise of Agentic AI: A Review of Definitions, Frameworks, Architectures, Applications, Evaluation Metrics, and Challenges",
+    "research_question": "These findings aim to help researchers and developers build better, clearer, and more adaptable systems that support responsible deployment in different domains.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "These findings aim to help researchers and developers build better, clearer, and more adaptable systems that support responsible deployment in different domains."
+    ],
+    "limitations": [
+      "This study also highlights the main challenges and limitations of agentic AI, covering technical, architectural, coordination, ethical, and security issues."
+    ],
+    "topic_relation": "Title scope: The Rise of Agentic AI: A Review of Definitions, Frameworks, Architectures, Applications, Evaluation Metrics, and Challenges",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "These findings aim to help researchers and developers build better, clearer, and more adaptable systems that support responsible deployment in different domains.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/fi17090404:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "These findings aim to help researchers and developers build better, clearer, and more adaptable systems that support responsible deployment in different domains.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/fi17090404:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "This study also highlights the main challenges and limitations of agentic AI, covering technical, architectural, coordination, ethical, and security issues.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/fi17090404:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The Rise of Agentic AI: A Review of Definitions, Frameworks, Architectures, Applications, Evaluation Metrics, and Challenges",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1109/access.2020.2970143",
+    "title": "Digital Twin: Values, Challenges and Enablers From a Modeling Perspective",
+    "research_question": "Our aim is to provide a detailed coverage of the current challenges and enabling technologies along with recommendations and reflections for various stakeholders.",
+    "method": null,
+    "data_or_sample": "Digital twin can be defined as a virtual representation of a physical asset enabled through data and simulators for real-time prediction, optimization, monitoring, controlling, and improved decision making.",
+    "main_findings": [
+      "Digital twin can be defined as a virtual representation of a physical asset enabled through data and simulators for real-time prediction, optimization, monitoring, controlling, and improved decision making.",
+      "Recent advances in computational pipelines, multiphysics solvers, artificial intelligence, big data cybernetics, data processing and management tools bring the promise of digital twins and their impact on society closer to reality."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Digital Twin: Values, Challenges and Enablers From a Modeling Perspective",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Our aim is to provide a detailed coverage of the current challenges and enabling technologies along with recommendations and reflections for various stakeholders.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/access.2020.2970143:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Digital twin can be defined as a virtual representation of a physical asset enabled through data and simulators for real-time prediction, optimization, monitoring, controlling, and improved decision making.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/access.2020.2970143:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Digital twin can be defined as a virtual representation of a physical asset enabled through data and simulators for real-time prediction, optimization, monitoring, controlling, and improved decision making.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/access.2020.2970143:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Recent advances in computational pipelines, multiphysics solvers, artificial intelligence, big data cybernetics, data processing and management tools bring the promise of digital twins and their impact on society closer to reality.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/access.2020.2970143:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Digital Twin: Values, Challenges and Enablers From a Modeling Perspective",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/buildings14072137",
+    "title": "A Systematic Review of the Applications of AI in a Sustainable Building’s Lifecycle",
+    "research_question": null,
+    "method": "The findings reveal AI’s capabilities in optimising energy efficiency, enabling predictive maintenance, and aiding in design simulation.",
+    "data_or_sample": "Advanced machine learning algorithms facilitate data-driven analysis, while digital twins provide real-time insights for decision-making.",
+    "main_findings": [
+      "While AI offers innovative solutions for energy optimisation and environmentally conscious practices, addressing technical and practical challenges is crucial for its successful integration in sustainable building practices."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: A Systematic Review of the Applications of AI in a Sustainable Building’s Lifecycle",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "The findings reveal AI’s capabilities in optimising energy efficiency, enabling predictive maintenance, and aiding in design simulation.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/buildings14072137:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Advanced machine learning algorithms facilitate data-driven analysis, while digital twins provide real-time insights for decision-making.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/buildings14072137:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "While AI offers innovative solutions for energy optimisation and environmentally conscious practices, addressing technical and practical challenges is crucial for its successful integration in sustainable building practices.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/buildings14072137:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A Systematic Review of the Applications of AI in a Sustainable Building’s Lifecycle",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s42979-021-00765-8",
+    "title": "Data Science and Analytics: An Overview from Data-Driven Smart Computing, Decision-Making and Applications Perspective",
+    "research_question": "Overall, the purpose of clus- ter analysis is to sort various data points into groups (or clusters) that are homogeneous internally and heterogene- ous externally [105].",
+    "method": "[105], we have summarized this based on several perspec- tives, such as partitioning methods, density-based meth- ods, hierarchical-based methods, model-based methods, etc.",
+    "data_or_sample": "SN Computer Science (2021) 2:377 377 Page 10 of 22 SN Computer Science techniques search for the structures inside a dataset and, if the classification is not previously identified, classify homo- geneous groups of cases.",
+    "main_findings": [
+      "Many clustering algorithms with the ability to group data have been proposed in machine learning and data science literature [98, 138, 141].",
+      "[111] proposed a hierarchical clustering method, BOTS [111] based on bottom-up agglomerative technique for capturing user’s similar behavioral characteristics over time.",
+      "Several types of association rules have been proposed in the area, such as frequent pattern based [4, 47, 73], logic- based [31], tree-based [39], fuzzy-rules [126], belief rule [148] etc."
+    ],
+    "limitations": [
+      "Restricted Boltzmann machines (RBM) can be used for dimensionality reduction, classification, regression, collaborative filtering, feature learning, and topic modeling, according to [46]."
+    ],
+    "topic_relation": "Title scope: Data Science and Analytics: An Overview from Data-Driven Smart Computing, Decision-Making and Applications Perspective",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Overall, the purpose of clus- ter analysis is to sort various data points into groups (or clusters) that are homogeneous internally and heterogene- ous externally [105].",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s42979-021-00765-8:p10:c24"
+      },
+      {
+        "field": "method",
+        "text": "[105], we have summarized this based on several perspec- tives, such as partitioning methods, density-based meth- ods, hierarchical-based methods, model-based methods, etc.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s42979-021-00765-8:p10:c24"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "SN Computer Science (2021) 2:377 377 Page 10 of 22 SN Computer Science techniques search for the structures inside a dataset and, if the classification is not previously identified, classify homo- geneous groups of cases.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s42979-021-00765-8:p10:c24"
+      },
+      {
+        "field": "main_finding",
+        "text": "Many clustering algorithms with the ability to group data have been proposed in machine learning and data science literature [98, 138, 141].",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s42979-021-00765-8:p10:c24"
+      },
+      {
+        "field": "main_finding",
+        "text": "[111] proposed a hierarchical clustering method, BOTS [111] based on bottom-up agglomerative technique for capturing user’s similar behavioral characteristics over time.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s42979-021-00765-8:p10:c24"
+      },
+      {
+        "field": "main_finding",
+        "text": "Several types of association rules have been proposed in the area, such as frequent pattern based [4, 47, 73], logic- based [31], tree-based [39], fuzzy-rules [126], belief rule [148] etc.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s42979-021-00765-8:p10:c25"
+      },
+      {
+        "field": "limitation",
+        "text": "Restricted Boltzmann machines (RBM) can be used for dimensionality reduction, classification, regression, collaborative filtering, feature learning, and topic modeling, according to [46].",
+        "section": "unknown",
+        "page_start": 13,
+        "page_end": 13,
+        "chunk_id": "10.1007/s42979-021-00765-8:p13:c34"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Data Science and Analytics: An Overview from Data-Driven Smart Computing, Decision-Making and Applications Perspective",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/app11125725",
+    "title": "Industry 4.0 Technologies for Manufacturing Sustainability: A Systematic Review and Future Research Directions",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "Industry 4.0 can be considered as a broad domain which includes: data management, manufacturing competitiveness, production processes and efficiency.",
+    "main_findings": [
+      "Sustainability can be considered as the core of business strategy which is highlighted in the United Nations (UN) Sustainability 2030 agenda and includes smart manufacturing, energy efficient buildings and low-impact industrialization.",
+      "Industry 4.0 technologies help to achieve sustainability in business practices.",
+      "This study uses a systematic literature review approach to find out the current research progress and future research potential of Industry 4.0 technologies to achieve manufacturing sustainability."
+    ],
+    "limitations": [
+      "This study uses a systematic literature review approach to find out the current research progress and future research potential of Industry 4.0 technologies to achieve manufacturing sustainability."
+    ],
+    "topic_relation": "Title scope: Industry 4.0 Technologies for Manufacturing Sustainability: A Systematic Review and Future Research Directions",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "Industry 4.0 can be considered as a broad domain which includes: data management, manufacturing competitiveness, production processes and efficiency.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app11125725:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Sustainability can be considered as the core of business strategy which is highlighted in the United Nations (UN) Sustainability 2030 agenda and includes smart manufacturing, energy efficient buildings and low-impact industrialization.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app11125725:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Industry 4.0 technologies help to achieve sustainability in business practices.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app11125725:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "This study uses a systematic literature review approach to find out the current research progress and future research potential of Industry 4.0 technologies to achieve manufacturing sustainability.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app11125725:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "This study uses a systematic literature review approach to find out the current research progress and future research potential of Industry 4.0 technologies to achieve manufacturing sustainability.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app11125725:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Industry 4.0 Technologies for Manufacturing Sustainability: A Systematic Review and Future Research Directions",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1155/2023/8676366",
+    "title": "Artificial Intelligence in the Military: An Overview of the Capabilities, Applications, and Challenges",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "Military AI systems can process more data more effectively than traditional systems.",
+    "main_findings": [
+      "Artificial intelligence is used in almost every military application, and increased research and development support from military research agencies to develop new and advanced AI technologies is expected to drive the widespread demand for AI‐driven systems in the military."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Artificial Intelligence in the Military: An Overview of the Capabilities, Applications, and Challenges",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "Military AI systems can process more data more effectively than traditional systems.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1155/2023/8676366:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Artificial intelligence is used in almost every military application, and increased research and development support from military research agencies to develop new and advanced AI technologies is expected to drive the widespread demand for AI‐driven systems in the military.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1155/2023/8676366:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Artificial Intelligence in the Military: An Overview of the Capabilities, Applications, and Challenges",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1787/cb6d9eca-en",
+    "title": "OECD Framework for the Classification of AI systems",
+    "research_question": null,
+    "method": "It can be applied to the widest range of AI systems across the following dimensions: People &amp; Planet; Economic Context; Data &amp; Input; AI model; and Task &amp; Output.",
+    "data_or_sample": "It can be applied to the widest range of AI systems across the following dimensions: People &amp; Planet; Economic Context; Data &amp; Input; AI model; and Task &amp; Output.",
+    "main_findings": [
+      "To help policy makers, regulators, legislators and others characterise AI systems deployed in specific contexts, the OECD has developed a user-friendly tool to evaluate AI systems from a policy perspective."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: OECD Framework for the Classification of AI systems",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "It can be applied to the widest range of AI systems across the following dimensions: People &amp; Planet; Economic Context; Data &amp; Input; AI model; and Task &amp; Output.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1787/cb6d9eca-en:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "It can be applied to the widest range of AI systems across the following dimensions: People &amp; Planet; Economic Context; Data &amp; Input; AI model; and Task &amp; Output.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1787/cb6d9eca-en:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "To help policy makers, regulators, legislators and others characterise AI systems deployed in specific contexts, the OECD has developed a user-friendly tool to evaluate AI systems from a policy perspective.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1787/cb6d9eca-en:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "OECD Framework for the Classification of AI systems",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/su15129625",
+    "title": "Bus Bunching and Bus Bridging: What Can We Learn from Generative AI Tools like ChatGPT?",
+    "research_question": "In this paper, we explore the use of generative AI tools within this domain.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "Generative AI tools seem to be able to provide meaningful entries and a lot of food for thought while the academic use may still be classified as limited."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Bus Bunching and Bus Bridging: What Can We Learn from Generative AI Tools like ChatGPT?",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "In this paper, we explore the use of generative AI tools within this domain.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su15129625:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Generative AI tools seem to be able to provide meaningful entries and a lot of food for thought while the academic use may still be classified as limited.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su15129625:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Bus Bunching and Bus Bridging: What Can We Learn from Generative AI Tools like ChatGPT?",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1108/jmh-01-2025-0002",
+    "title": "Surfing the AI waves: the historical evolution of artificial intelligence in management and organizational studies and practices",
+    "research_question": "Purpose This paper aims to explore the historical evolution of artificial intelligence (AI) in management and organizational studies and practices, highlighting the cyclical patterns of technological advancements, scholarly contributions and organizational adoptions.",
+    "method": "Design/methodology/approach This paper proposes a wave metaphor and related framework to capture the dynamic and cyclical nature of AI’s evolution into theory and practice.",
+    "data_or_sample": "Findings This study uncovers the recurring misalignments between technological advancements, scholarly contributions and organizational adoptions by identifying five distinct waves in AI history – symbolic AI, the AI Winter, the machine learning renaissance, the big data era and the emerging phase of human–AI collaboration.",
+    "main_findings": [
+      "Design/methodology/approach This paper proposes a wave metaphor and related framework to capture the dynamic and cyclical nature of AI’s evolution into theory and practice."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Surfing the AI waves: the historical evolution of artificial intelligence in management and organizational studies and practices",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Purpose This paper aims to explore the historical evolution of artificial intelligence (AI) in management and organizational studies and practices, highlighting the cyclical patterns of technological advancements, scholarly contributions and organizational adoptions.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/jmh-01-2025-0002:abstract"
+      },
+      {
+        "field": "method",
+        "text": "Design/methodology/approach This paper proposes a wave metaphor and related framework to capture the dynamic and cyclical nature of AI’s evolution into theory and practice.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/jmh-01-2025-0002:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Findings This study uncovers the recurring misalignments between technological advancements, scholarly contributions and organizational adoptions by identifying five distinct waves in AI history – symbolic AI, the AI Winter, the machine learning renaissance, the big data era and the emerging phase of human–AI collaboration.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/jmh-01-2025-0002:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Design/methodology/approach This paper proposes a wave metaphor and related framework to capture the dynamic and cyclical nature of AI’s evolution into theory and practice.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/jmh-01-2025-0002:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Surfing the AI waves: the historical evolution of artificial intelligence in management and organizational studies and practices",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/app15179402",
+    "title": "AI-Enabled Customised Workflows for Smarter Supply Chain Optimisation: A Feasibility Study",
+    "research_question": "This study investigates the integration of Large Language Models (LLMs) into supply chain workflow automation, with a focus on their technical, operational, financial, and socio-technical implications.",
+    "method": "A detailed analysis of system architecture and data governance highlights critical implementation considerations, including model reliability, data preparation, and infrastructure integration.",
+    "data_or_sample": "A detailed analysis of system architecture and data governance highlights critical implementation considerations, including model reliability, data preparation, and infrastructure integration.",
+    "main_findings": [
+      "Using two developed prototypes, the Q inventory management assistant and the nodeStream© workflow editor, the paper demonstrates the practical potential of GenAI-driven automation in streamlining complex supply chain activities."
+    ],
+    "limitations": [
+      "The paper culminates in a practical roadmap for deploying LLM technologies in logistics settings and offers strategic recommendations for future research and industry adoption."
+    ],
+    "topic_relation": "Title scope: AI-Enabled Customised Workflows for Smarter Supply Chain Optimisation: A Feasibility Study",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This study investigates the integration of Large Language Models (LLMs) into supply chain workflow automation, with a focus on their technical, operational, financial, and socio-technical implications.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app15179402:abstract"
+      },
+      {
+        "field": "method",
+        "text": "A detailed analysis of system architecture and data governance highlights critical implementation considerations, including model reliability, data preparation, and infrastructure integration.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app15179402:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "A detailed analysis of system architecture and data governance highlights critical implementation considerations, including model reliability, data preparation, and infrastructure integration.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app15179402:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Using two developed prototypes, the Q inventory management assistant and the nodeStream© workflow editor, the paper demonstrates the practical potential of GenAI-driven automation in streamlining complex supply chain activities.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app15179402:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "The paper culminates in a practical roadmap for deploying LLM technologies in logistics settings and offers strategic recommendations for future research and industry adoption.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app15179402:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "AI-Enabled Customised Workflows for Smarter Supply Chain Optimisation: A Feasibility Study",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.technovation.2021.102256",
+    "title": "Building digitally-enabled process innovation in the process industries: A dynamic capabilities approach",
+    "research_question": "Hence, this study aims to understand how process industry firms develop and implement new process innovations today and identify improvement opportunities through the better adoption and implementation of digitalization.",
+    "method": "The study adopted a multiple case study design in two steel manufacturing firms and developed a framework for building digitally-enabled process innovation using dynamic capabilities.",
+    "data_or_sample": "The study found four key challenges in process innovation (i.e., poor data strategy and readiness, lack of standardisation practices for change, competence and culture gaps, and ad-hoc problem solving) and four key enablers for digitally-enabled process innovation (i.e., infrastructure and methodological definition, preparation for predictive and analytical readiness, proactive management practices, and plan for a digital matureness for each function and department).",
+    "main_findings": [
+      "Digitalization and industry 4.0 technologies promise to provide many novel opportunities and benefits to industrial firms, such as increased product quality, process reliability, and improved flexibility and productivity.",
+      "Hence, this study aims to understand how process industry firms develop and implement new process innovations today and identify improvement opportunities through the better adoption and implementation of digitalization.",
+      "The study adopted a multiple case study design in two steel manufacturing firms and developed a framework for building digitally-enabled process innovation using dynamic capabilities."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Building digitally-enabled process innovation in the process industries: A dynamic capabilities approach",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Hence, this study aims to understand how process industry firms develop and implement new process innovations today and identify improvement opportunities through the better adoption and implementation of digitalization.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.technovation.2021.102256:abstract"
+      },
+      {
+        "field": "method",
+        "text": "The study adopted a multiple case study design in two steel manufacturing firms and developed a framework for building digitally-enabled process innovation using dynamic capabilities.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.technovation.2021.102256:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "The study found four key challenges in process innovation (i.e., poor data strategy and readiness, lack of standardisation practices for change, competence and culture gaps, and ad-hoc problem solving) and four key enablers for digitally-enabled process innovation (i.e., infrastructure and methodological definition, preparation for predictive and analytical readiness, proactive management practices, and plan for a digital matureness for each function and department).",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.technovation.2021.102256:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Digitalization and industry 4.0 technologies promise to provide many novel opportunities and benefits to industrial firms, such as increased product quality, process reliability, and improved flexibility and productivity.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.technovation.2021.102256:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Hence, this study aims to understand how process industry firms develop and implement new process innovations today and identify improvement opportunities through the better adoption and implementation of digitalization.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.technovation.2021.102256:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The study adopted a multiple case study design in two steel manufacturing firms and developed a framework for building digitally-enabled process innovation using dynamic capabilities.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.technovation.2021.102256:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Building digitally-enabled process innovation in the process industries: A dynamic capabilities approach",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3389/fenvs.2021.619092",
+    "title": "The Applicability of Big Data in Climate Change Research: The Importance of System of Systems Thinking",
+    "research_question": "The aim of this paper is to provide an overview of the interrelationship between data science and climate studies, as well as describes how sustainability climate issues can be managed using the Big Data tools.",
+    "method": "The article also introduce a developed data lifecycle model as part of a novel categorization approach for the analyzed solutions.",
+    "data_or_sample": "Big Data in Climate Change Research TABLE 3 | Overview of articles analysing Big Data usage with climate change issues categorized into the domains of Agriculture, Cleaner production, and Climate resilience.",
+    "main_findings": [
+      "Data and systems science enables a large amount of heterogeneous data to be integrated and simulation models developed, while considering socio-environmental interrelations in parallel.",
+      "The improved knowledge integration offered by the System of Systems thinking or climate computing has been demonstrated by analysing the possible inter-linkages of the latest Big Data application papers.",
+      "Data and systems science enables a large amount of heterogeneous data to be integrated and simulation models developed, while considering socio-environmental interrelations in parallel."
+    ],
+    "limitations": [
+      "Based on the overview, from the new climate-related research ﬁndings, a speciﬁc SoS framework is presented in section 4.4 and the intertwining of the SoS and SDGs are discussed in section 5, where the suggestions for future research directions and applications"
+    ],
+    "topic_relation": "Title scope: The Applicability of Big Data in Climate Change Research: The Importance of System of Systems Thinking",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The aim of this paper is to provide an overview of the interrelationship between data science and climate studies, as well as describes how sustainability climate issues can be managed using the Big Data tools.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3389/fenvs.2021.619092:metadata_abstract"
+      },
+      {
+        "field": "method",
+        "text": "The article also introduce a developed data lifecycle model as part of a novel categorization approach for the analyzed solutions.",
+        "section": "method",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.3389/fenvs.2021.619092:p10:c30"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Big Data in Climate Change Research TABLE 3 | Overview of articles analysing Big Data usage with climate change issues categorized into the domains of Agriculture, Cleaner production, and Climate resilience.",
+        "section": "method",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.3389/fenvs.2021.619092:p10:c29"
+      },
+      {
+        "field": "main_finding",
+        "text": "Data and systems science enables a large amount of heterogeneous data to be integrated and simulation models developed, while considering socio-environmental interrelations in parallel.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3389/fenvs.2021.619092:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The improved knowledge integration offered by the System of Systems thinking or climate computing has been demonstrated by analysing the possible inter-linkages of the latest Big Data application papers.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3389/fenvs.2021.619092:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Data and systems science enables a large amount of heterogeneous data to be integrated and simulation models developed, while considering socio-environmental interrelations in parallel.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.3389/fenvs.2021.619092:p1:c1"
+      },
+      {
+        "field": "limitation",
+        "text": "Based on the overview, from the new climate-related research ﬁndings, a speciﬁc SoS framework is presented in section 4.4 and the intertwining of the SoS and SDGs are discussed in section 5, where the suggestions for future research directions and applications",
+        "section": "unknown",
+        "page_start": 2,
+        "page_end": 2,
+        "chunk_id": "10.3389/fenvs.2021.619092:p2:c5"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The Applicability of Big Data in Climate Change Research: The Importance of System of Systems Thinking",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1080/08874417.2025.2554850",
+    "title": "Reimagining Automotive Manufacturing with Generative AI: A Technology-Organization-Environment Perspective",
+    "research_question": "This study investigates the determinants of Gen-AI adoption in AutoCM firms using the Technology-Organization-Environment framework.",
+    "method": "A model was developed and tested through survey data from 490 managers, validated via PLS-SEM.",
+    "data_or_sample": "A model was developed and tested through survey data from 490 managers, validated via PLS-SEM.",
+    "main_findings": [
+      "A model was developed and tested through survey data from 490 managers, validated via PLS-SEM."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Reimagining Automotive Manufacturing with Generative AI: A Technology-Organization-Environment Perspective",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This study investigates the determinants of Gen-AI adoption in AutoCM firms using the Technology-Organization-Environment framework.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/08874417.2025.2554850:abstract"
+      },
+      {
+        "field": "method",
+        "text": "A model was developed and tested through survey data from 490 managers, validated via PLS-SEM.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/08874417.2025.2554850:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "A model was developed and tested through survey data from 490 managers, validated via PLS-SEM.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/08874417.2025.2554850:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "A model was developed and tested through survey data from 490 managers, validated via PLS-SEM.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/08874417.2025.2554850:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Reimagining Automotive Manufacturing with Generative AI: A Technology-Organization-Environment Perspective",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.dcan.2022.03.020",
+    "title": "A blockchain and IoT-based lightweight framework for enabling information transparency in supply chain finance",
+    "research_question": null,
+    "method": "SCF adopts a self-testing and closed-loop credit model to control funds and risks.",
+    "data_or_sample": "Blockchain Technology (BCT), featuring decentralization, tamper-proofing, traceability, which is usually paired with the Internet of Things (IoT) in real-world contexts, has been widely adopted in the field of finance and is perfectly positioned to facilitate innovative collaborations among participants in supply chain networks.",
+    "main_findings": [
+      "In this paper, we propose a BCT and IoT-based information management framework (named BC4Regu), which works as the regulatory to improve the information transparency in the business process of SCF."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: A blockchain and IoT-based lightweight framework for enabling information transparency in supply chain finance",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "SCF adopts a self-testing and closed-loop credit model to control funds and risks.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.dcan.2022.03.020:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Blockchain Technology (BCT), featuring decentralization, tamper-proofing, traceability, which is usually paired with the Internet of Things (IoT) in real-world contexts, has been widely adopted in the field of finance and is perfectly positioned to facilitate innovative collaborations among participants in supply chain networks.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.dcan.2022.03.020:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "In this paper, we propose a BCT and IoT-based information management framework (named BC4Regu), which works as the regulatory to improve the information transparency in the business process of SCF.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.dcan.2022.03.020:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A blockchain and IoT-based lightweight framework for enabling information transparency in supply chain finance",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/s22145396",
+    "title": "Design, Modeling and Implementation of Digital Twins",
+    "research_question": "We explore the problem into several phases: from functional requirement selection and architecture planning to integration and verification of the final (digital) models.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "We conclude with a discussion and open challenges."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Design, Modeling and Implementation of Digital Twins",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "We explore the problem into several phases: from functional requirement selection and architecture planning to integration and verification of the final (digital) models.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/s22145396:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "We conclude with a discussion and open challenges.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/s22145396:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Design, Modeling and Implementation of Digital Twins",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.jdec.2024.01.005",
+    "title": "Exploring the current status and future opportunities of blockchain technology adoption and application in supply chain management",
+    "research_question": null,
+    "method": "This transition process is explained by two theories: the Technology Acceptance Model and the Diffusion of Innovation Theory.",
+    "data_or_sample": null,
+    "main_findings": [
+      "Based on an extensive review of 133 articles from highly-regarded journals, we developed a framework where we highlight the integration of the transition from blockchain technology adoption to its application."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Exploring the current status and future opportunities of blockchain technology adoption and application in supply chain management",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "This transition process is explained by two theories: the Technology Acceptance Model and the Diffusion of Innovation Theory.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.jdec.2024.01.005:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Based on an extensive review of 133 articles from highly-regarded journals, we developed a framework where we highlight the integration of the transition from blockchain technology adoption to its application.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.jdec.2024.01.005:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Exploring the current status and future opportunities of blockchain technology adoption and application in supply chain management",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1109/access.2024.3365742",
+    "title": "A Review on Large Language Models: Architectures, Applications, Taxonomies, Open Issues and Challenges",
+    "research_question": "Our review paper aims to help practitioners, researchers, and experts thoroughly understand the evolution of LLMs, pre-trained architectures, applications, challenges, and future goals.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "Though this success of LLMs has prompted a substantial increase in research contributions, rapid growth has made it difficult to understand the overall impact of these improvements.",
+      "It also illustrates how LLMs create an impact on society and shape the future of AI and how they can be used to solve real-world problems."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: A Review on Large Language Models: Architectures, Applications, Taxonomies, Open Issues and Challenges",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Our review paper aims to help practitioners, researchers, and experts thoroughly understand the evolution of LLMs, pre-trained architectures, applications, challenges, and future goals.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/access.2024.3365742:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Though this success of LLMs has prompted a substantial increase in research contributions, rapid growth has made it difficult to understand the overall impact of these improvements.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/access.2024.3365742:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "It also illustrates how LLMs create an impact on society and shape the future of AI and how they can be used to solve real-world problems.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/access.2024.3365742:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A Review on Large Language Models: Architectures, Applications, Taxonomies, Open Issues and Challenges",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/make4020020",
+    "title": "Machine Learning in Disaster Management: Recent Developments in Methods and Applications",
+    "research_question": "This paper aims to provide an overview of the research studies, presented since 2017, focusing on ML and DL developed methods for disaster management.",
+    "method": "Recent developments in artificial intelligence (AI) and especially in machine learning (ML) and deep learning (DL) have been used to better cope with the severe and often catastrophic impacts of disasters.",
+    "data_or_sample": "Recent years include the world’s hottest year, while they have been marked mainly, besides the COVID-19 pandemic, by climate-related disasters, based on data collected by the Emergency Events Database (EM-DAT).",
+    "main_findings": [
+      "This paper aims to provide an overview of the research studies, presented since 2017, focusing on ML and DL developed methods for disaster management.",
+      "Furthermore, some recently developed ML and DL applications for disaster management have been analyzed."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Machine Learning in Disaster Management: Recent Developments in Methods and Applications",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This paper aims to provide an overview of the research studies, presented since 2017, focusing on ML and DL developed methods for disaster management.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/make4020020:abstract"
+      },
+      {
+        "field": "method",
+        "text": "Recent developments in artificial intelligence (AI) and especially in machine learning (ML) and deep learning (DL) have been used to better cope with the severe and often catastrophic impacts of disasters.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/make4020020:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Recent years include the world’s hottest year, while they have been marked mainly, besides the COVID-19 pandemic, by climate-related disasters, based on data collected by the Emergency Events Database (EM-DAT).",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/make4020020:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "This paper aims to provide an overview of the research studies, presented since 2017, focusing on ML and DL developed methods for disaster management.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/make4020020:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Furthermore, some recently developed ML and DL applications for disaster management have been analyzed.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/make4020020:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Machine Learning in Disaster Management: Recent Developments in Methods and Applications",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.inffus.2025.103599",
+    "title": "AI Agents vs. Agentic AI: A Conceptual taxonomy, applications and challenges",
+    "research_question": "This work aims to provide a roadmap for developing robust, scalable, and explainable AI-driven systems.",
+    "method": null,
+    "data_or_sample": "Application domains enabled by AI Agents such as customer support, scheduling, and data summarization are then contrasted with Agentic AI deployments in research automation, robotic coordination, and medical decision support.",
+    "main_findings": [
+      "We further examine unique challenges in each paradigm including hallucination, brittleness, emergent behavior, and coordination failure, and propose targeted solutions such as ReAct loops, retrieval-augmented generation (RAG), automation coordination layers, and causal modeling."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: AI Agents vs. Agentic AI: A Conceptual taxonomy, applications and challenges",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This work aims to provide a roadmap for developing robust, scalable, and explainable AI-driven systems.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.inffus.2025.103599:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Application domains enabled by AI Agents such as customer support, scheduling, and data summarization are then contrasted with Agentic AI deployments in research automation, robotic coordination, and medical decision support.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.inffus.2025.103599:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "We further examine unique challenges in each paradigm including hallucination, brittleness, emergent behavior, and coordination failure, and propose targeted solutions such as ReAct loops, retrieval-augmented generation (RAG), automation coordination layers, and causal modeling.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.inffus.2025.103599:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "AI Agents vs. Agentic AI: A Conceptual taxonomy, applications and challenges",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  }
+]

@@ -1,0 +1,806 @@
+{
+  "round": 1,
+  "queries": [
+    {
+      "query_id": "SQ01",
+      "query": "open access PDF digital twins and digital technologies for supply chain resilience Research methods and evidence bases",
+      "parent_gap_id": "gap:evidence:theme_methodology",
+      "purpose": "Address missing_evidence: 3/5 papers in 'Research methods and evidence bases' lack parsed full text."
+    },
+    {
+      "query_id": "SQ02",
+      "query": "open access PDF digital twins and digital technologies for supply chain resilience System design and core mechanisms",
+      "parent_gap_id": "gap:evidence:theme_system_design",
+      "purpose": "Address missing_evidence: 1/2 papers in 'System design and core mechanisms' lack parsed full text."
+    },
+    {
+      "query_id": "SQ03",
+      "query": "digital twins and digital technologies for supply chain resilience Evaluation, benchmarking, and performance empirical or analytical study",
+      "parent_gap_id": "gap:thin:theme_evaluation",
+      "purpose": "Address thin_theme: Theme 'Evaluation, benchmarking, and performance' has 0 primary paper(s); the plan requires at least three for reliable synthesis."
+    },
+    {
+      "query_id": "SQ04",
+      "query": "digital twins and digital technologies for supply chain resilience System design and core mechanisms method model survey case study",
+      "parent_gap_id": "gap:methods:theme_system_design",
+      "purpose": "Address limited_methods: Theme 'System design and core mechanisms' has at most one extractable method statement."
+    }
+  ],
+  "candidate_count_before": 36,
+  "retrieved_unique_count": 32,
+  "candidate_count_after": 62,
+  "new_paper_count": 26,
+  "new_papers": [
+    {
+      "paper_id": "10.1007/s11069-021-05190-x",
+      "title": "Digital twin-driven intelligence disaster prevention and mitigation for infrastructure: advances, challenges, and opportunities",
+      "authors": [
+        "Dianyou Yu",
+        "Zheng He"
+      ],
+      "year": 2022,
+      "abstract": "Natural hazards, which have the potential to cause catastrophic damage and loss to infrastructure, have increased significantly in recent decades. Thus, the construction demand for disaster prevention and mitigation for infrastructure (DPMI) systems is increasing. Many studies have applied intelligence technologies to solve key aspects of infrastructure, such as design, construction, disaster prevention and mitigation, and rescue and recovery; however, systematic construction is still lacking. Digital twin (DT) is one of the most promising technologies for multi-stage management which has great potential to solve the above challenges. This paper initially puts forward a scientific concept, in which DT drives the construction of intelligent disaster prevention and mitigation for infrastructure (IDPMI) systematically. To begin with, a scientific review of DT and IDPMI is performed, where the development of DT is summarized and a DT-based life cycle of infrastructures is defined. In addition, the intelligence technologies used in disaster management are key reviewed and their relative merits are illustrated. Furthermore, the development and technical feasibility of DT-driven IDPMI are illustrated by reviewing the relevant practice of DT in infrastructure. In conclusion, a scientific framework of DT-IDPMI is programmed, which not only provides some guidance for the deep integration between DT and IDPMI but also identifies the challenges that inspire the professional community to advance these techniques to address them in future research.",
+      "venue": "Natural Hazards",
+      "doi": "10.1007/s11069-021-05190-x",
+      "url": "https://doi.org/10.1007/s11069-021-05190-x",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s11069-021-05190-x.pdf",
+        "parent_gap_id": "gap:evidence:theme_methodology"
+      }
+    },
+    {
+      "paper_id": "10.3390/jmse11051021",
+      "title": "Digital Twin in the Maritime Domain: A Review and Emerging Trends",
+      "authors": [
+        "Nuwan Sri Madusanka",
+        "Yijie Fan",
+        "Shaolong Yang",
+        "Xianbo Xiang"
+      ],
+      "year": 2023,
+      "abstract": "This paper highlights the development of Digital Twin (DT) technology and its admittance to a variety of applications within the maritime domain in general and surface ships in particular. The conceptual theory behind the evolution of DT is highlighted along with the development of the technology and current progress in practical applications with an exploration of the key milestones in the extension from the electrification of the shipping sector towards the realization of a definitive DT-based system. Existing DT-based applications within the maritime sector are surveyed along with the comprehension of ongoing research work. The development strategy for a formidable DT architecture is discussed, culminating in a proposal of a four-layered DT framework. Considering the importance of DT, an extensive and methodical literature survey has also been carried out, along with a comprehensive scientometric analysis to unveil the methodical footprint of DT in the marine sector, thus leading the way for future work on the design, development and operation of surface vessels using DT applications.",
+      "venue": "Journal of Marine Science and Engineering",
+      "doi": "10.3390/jmse11051021",
+      "url": "https://doi.org/10.3390/jmse11051021",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.mdpi.com/2077-1312/11/5/1021/pdf?version=1683788415",
+        "parent_gap_id": "gap:evidence:theme_methodology"
+      }
+    },
+    {
+      "paper_id": "10.1007/s12063-022-00326-z",
+      "title": "Digital supply chain transformation: effect of firm’s knowledge creation capabilities under COVID-19 supply chain disruption risk",
+      "authors": [
+        "Vu Minh Ngo",
+        "Huan Huu Nguyen",
+        "Hiep Pham",
+        "Hung Nguyen",
+        "Phuc Vinh Dang Truong"
+      ],
+      "year": 2022,
+      "abstract": null,
+      "venue": "Operations Management Research",
+      "doi": "10.1007/s12063-022-00326-z",
+      "url": "https://doi.org/10.1007/s12063-022-00326-z",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s12063-022-00326-z.pdf",
+        "parent_gap_id": "gap:evidence:theme_methodology"
+      }
+    },
+    {
+      "paper_id": "10.1007/s13132-021-00854-2",
+      "title": "The Futures of Europe: Society 5.0 and Industry 5.0 as Driving Forces of Future Universities",
+      "authors": [
+        "Elias G. Carayannis",
+        "Joanna Morawska"
+      ],
+      "year": 2022,
+      "abstract": "The concept of Society 5.0 and Industry 5.0 is not a simple chronological continuation or alternative to Industry 4.0 paradigm. Society 5.0 aims to place human beings at the midpoint of innovation, exploiting the impact of technology and Industry 4.0 results with the technological integration to improve quality of life, social responsibility and sustainability. This ground-breaking perspective has common points with the objectives of the United Nations Sustainable Development Goals. It also has major implication for universities transformations. Universities are called upon producing knowledge for new technologies and social innovation. In our paper, we argue that digitalisation opens new perspectives for universities and can become one of the main drivers of their change. Incorporating the assumptions of Society 5.0 and Industry 5.0 into the universities practices and policies will allow both universities and societies to fully benefit from digital transformation. Making the human-oriented innovation as the universities trademark and developing new cooperative models will also help to achieve sustainable priorities. The use of the Quintuple Helix Model (QHM) might foster the process of necessary transformations capacities as it integrates different perspectives and sets the stage for sustainability priorities and considerations. As far as the practical goal is concerned, the paper proposes a set of recommendations for universities aiming at developing new forms and channels of distribution of education, research and innovation within in the context of QHM and Society 5.0. We call them socially and digitally engaged model.",
+      "venue": "Journal of the Knowledge Economy",
+      "doi": "10.1007/s13132-021-00854-2",
+      "url": "https://doi.org/10.1007/s13132-021-00854-2",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s13132-021-00854-2.pdf",
+        "parent_gap_id": "gap:evidence:theme_methodology"
+      }
+    },
+    {
+      "paper_id": "10.1108/scm-01-2023-0020",
+      "title": "Resilience in global supply chains: analysis of responses, recovery actions and strategic changes triggered by major disruptions",
+      "authors": [
+        "Maria Holgado",
+        "Alexander Niess"
+      ],
+      "year": 2023,
+      "abstract": "Purpose Are major and frequent disruptions transforming global supply chains? This study aims to investigate how multinational companies (MNCs) are responding to the phenomenon of accumulated major disruptions in recent years and plausible new paradigm of unstable conditions and environmental uncertainty from a supply chain resilience (SCRES) perspective. Design/methodology/approach Following an inductive interpretivist approach based on interpretive phenomenology, this study gathers insights from ten MNCs supply chain managers and international consultants who participated as key informants via semi-structured interviews, sharing their experience of the phenomenon. Additionally, secondary sources such as press releases, media articles and industry reports were used for data collection. Findings Findings include five categories of recovery actions, i.e. levelling, rationing, buffering, bridging and boundary redefining, key strategic changes in competitive priorities, internal organisation and coordination structures, and a hierarchy between SCRES characteristics, integrated in an empirically derived conceptual framework connecting these constructs. This contributes to middle-range theories within SCRES body of knowledge. The authors also identify a set of areas for future SCRES research. Practical implications Findings can support MNCs’ supply chain professionals in designing and managing resilient global supply chains, based on learnings from the recent highly disruptive environment, particularly, regarding recovery actions and resilience-building strategic changes contributing to agility and robustness in global supply chains. Originality/value Non-positivist interpretive and inductive works are scarce in SCRES research. By adopting this novel approach for this field, the authors broadened the categorisation of responses used in previous works and identified prominent strategic changes and SCRES characteristics and relations among constructs, thus bringing conceptual clarity to SCRES research within the context of the study.",
+      "venue": "Supply Chain Management An International Journal",
+      "doi": "10.1108/scm-01-2023-0020",
+      "url": "http://sro.sussex.ac.uk/id/eprint/112495/3/Holgado%20and%20Niess%2C%202023%20-%20AAM%20version.pdf",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://sussex.figshare.com/articles/journal_contribution/Resilience_in_global_supply_chains_analysis_of_responses_recovery_actions_and_strategic_changes_triggered_by_major_disruptions/23496539/2/files/41204891.pdf",
+        "parent_gap_id": "gap:evidence:theme_methodology"
+      }
+    },
+    {
+      "paper_id": "10.58440/ihr-29-a04",
+      "title": "Digital Twins of the Ocean can foster a sustainable blue economy in a protected marine environment",
+      "authors": [
+        "Ute Brönner",
+        "Maike Sonnewald",
+        "Martin Visbeck"
+      ],
+      "year": 2023,
+      "abstract": "While the field of hydrography is crucial for maritime navigation and other maritime applications, oceanography is the field that provides the relevant data and knowledge for predicting climate change, monitoring marine resources, and exploring marine life. Digital ocean twins combine these two exciting fields and combine ocean observations and ocean models to establish virtual representations of a real world system, in this case the ocean or an ocean area, as well as assets in the ocean and processes within ocean industries or the natural environment. They have the potential to play a critical role in optimising and supporting sustainable ocean development. Digital Twins are synchronised with their real-world counterparts at a specific frequency and fidelity. They can provide valuable insights into the ocean's state and its evolution over time, which can be used to support decision-making in ocean governance and various ocean-related industries. Digital ocean twins can transform human ocean interactions by accelerating holistic understanding, optimal decision-making, and effective interventions. Digital twins of the ocean use ocean observations, historical and forecast data to represent the past and present and simulate possible future scenarios. They are motivated by outcomes, tailored to use cases, powered by integration, built on data, guided by domain knowledge, and implemented in IT systems. In this article, we explore the benefits of digital twins for the ocean, the challenges in developing them, and the current state of the art in ocean digital twin technology. One of the main benefits of digital ocean twins is their ability to provide accurate predictions of ocean conditions under expected interventions. Their information can be used to support decision- making in various applications including ocean-related industries, such as fishing, shipping, and offshore energy production. Additionally, digital twins can help to improve our understanding of the ocean's complex processes and their interactions with human activities, such as climate change, pollution, resource extraction and overfishing. Researchers and IT companies are combining various technologies and data sources, such as the Internet of Things for ocean observations, state of the art data science, artificial intelligence and machine learning, data spaces and vocabularies into digital ocean twins to contextualise data, improve the accuracy of ocean models and make ocean knowledge more accessible to a wide range of users.",
+      "venue": "The International Hydrographic Review",
+      "doi": "10.58440/ihr-29-a04",
+      "url": "https://doi.org/10.58440/ihr-29-a04",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.feri.de/media/nmsjlhkk/fcfi_blue_economy.pdf",
+        "parent_gap_id": "gap:evidence:theme_methodology"
+      }
+    },
+    {
+      "paper_id": "10.3389/fpubh.2022.831549",
+      "title": "Has COVID-19 Changed China's Digital Trade?—Implications for Health Economics",
+      "authors": [
+        "Feng Hu",
+        "Liping Qiu",
+        "Xun Xi",
+        "Haiyan Zhou",
+        "Haiyan Zhou",
+        "Tianyu Hu",
+        "Ning Su",
+        "Haitao Zhou",
+        "Haitao Zhou",
+        "Xiaolei Li",
+        "Yang Shao-bo",
+        "Zhigang Duan",
+        "Zenan Dong",
+        "Zongjian Wu",
+        "Haibo Zhou",
+        "Haibo Zhou",
+        "Zeng Ming",
+        "Ting Wan",
+        "Shaobin Wei"
+      ],
+      "year": 2022,
+      "abstract": "Digital technologies have played a significant role in the defense against the COVID-19 pandemic. This development raises the question of whether digital technologies have helped Chinese exports recover quickly and even grow. To answer this question, we study monthly data on Chinese exports to 40 countries/regions from January 2019 to June 2020 and covering 97 product categories. The study takes the COVID-19 outbreak as a natural experiment and treats digital trade products as the treatment group. Using a generalized difference-in-differences (DID) approach, we empirically investigate how this major global public health crisis and digital trade have influenced Chinese exports. Our empirical analysis reveals that the COVID-19 pandemic has inhibited China's export trade overall, digital trade has significantly promoted trade, and the supply mechanism has played a significant role in promoting the recovery of exports. Heterogeneity tests on destination countries/regions reveal that digital trade has significantly promoted exports to countries/regions with different income levels, with a more significant effect on low-risk destinations than on high-risk destinations. The sector heterogeneity test demonstrates that digital trade has enhanced the export recovery of sectors dealing in necessities for pandemic prevention. Other robustness tests, including parallel trend and placebo tests, support the above conclusions. Finally, we extend the research conclusions and discuss their implication for health economics and the practice of fighting COVID-19.",
+      "venue": "Frontiers in Public Health",
+      "doi": "10.3389/fpubh.2022.831549",
+      "url": "https://doi.org/10.3389/fpubh.2022.831549",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.frontiersin.org/articles/10.3389/fpubh.2022.831549/pdf",
+        "parent_gap_id": "gap:evidence:theme_methodology"
+      }
+    },
+    {
+      "paper_id": "10.1007/s44265-023-00016-z",
+      "title": "Rise of digital fashion and metaverse: influence on sustainability",
+      "authors": [
+        "Aravin Prince Periyasamy",
+        "Saravanan Periyasami"
+      ],
+      "year": 2023,
+      "abstract": "Abstract The fashion industry is a lucrative market that generates revenue in the trillions through the production and distribution of clothing, footwear, and various accessories. The apparel industry has experienced a remarkable expansion in the past few years, evidenced by a 100% increase in output between 2000 and 2023. The apparel industry makes a substantial contribution to the negative impacts of biodiversity loss and climate change. The fashion industry’s expansion and social and environmental sustainability concerns, catalyzed by digitalization, are propelling it toward a sustainable trajectory. The present review article centers on the primary issues faced by the fashion industry and the utilization of metaverse technologies to tackle sustainability challenges within this sector. The metaverse refers to the amalgamation of physical and digital space within a virtual world, commonly referred to as the meta-universe. The metaverse is a strategy that is anticipated to be employed in fashion e-commerce and retailing, aiming to facilitate consumer decision-making processes, ranging from user experience to customer experience. This approach is expected to confer considerable competitive benefits. This review paper aims to analyze the sustainable impact of the metaverse on the fashion industry and foster discourse among researchers and industry professionals.",
+      "venue": "Digital Economy and Sustainable Development",
+      "doi": "10.1007/s44265-023-00016-z",
+      "url": "https://doi.org/10.1007/s44265-023-00016-z",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s44265-023-00016-z.pdf",
+        "parent_gap_id": "gap:evidence:theme_methodology"
+      }
+    },
+    {
+      "paper_id": "10.3390/asi6060114",
+      "title": "Reshaping the Digital Twin Construct with Levels of Digital Twinning (LoDT)",
+      "authors": [
+        "João Vieira",
+        "João Poças Martins",
+        "N. Almeida",
+        "Hugo Patrício",
+        "João Morgado"
+      ],
+      "year": 2023,
+      "abstract": "While digital twins (DTs) have achieved significant visibility, they continue to face a problem of lack of harmonisation regarding their interpretation and definition. This diverse and interchangeable use of terms makes it challenging for scientific activities to take place and for organisations to grasp the existing opportunities and how can these benefit their businesses. This article aims to shift the focus away from debating a definition for a DT. Instead, it proposes a conceptual approach to the digital twinning of engineering physical assets as an ongoing process with variable complexity and evolutionary capacity over time. To accomplish this, the article presents a functional architecture of digital twinning, grounded in the foundational elements of the DT, to reflect the various forms and levels of digital twinning (LoDT) of physical assets throughout their life cycles. Furthermore, this work presents UNI-TWIN—a unified model to assist organisations in assessing the LoDT of their assets and to support investment planning decisions. Three case studies from the road and rail sector validate its applicability. UNI-TWIN helps to redirect the discussion around DTs and emphasise the opportunities and challenges presented by the diverse realities of digital twinning, namely in the context of engineering asset management.",
+      "venue": "Applied System Innovation",
+      "doi": "10.3390/asi6060114",
+      "url": "https://doi.org/10.3390/asi6060114",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.mdpi.com/2571-5577/6/6/114/pdf?version=1701311304",
+        "parent_gap_id": "gap:evidence:theme_methodology"
+      }
+    },
+    {
+      "paper_id": "10.3390/su151612478",
+      "title": "Demoethical Model of Sustainable Development of Society: A Roadmap towards Digital Transformation",
+      "authors": [
+        "Rinat Zhanbayev",
+        "Muhammad Irfan",
+        "Anna Shutaleva",
+        "D.G. Maksimov",
+        "Rimma Abdykadyrkyzy",
+        "Şahin Filiz"
+      ],
+      "year": 2023,
+      "abstract": "This study aims to explore a demoethical model for sustainable development in modern society. It proposes an approach that focuses on organizing activities to improve sustainable development. Specifically, it presents a demoethical model relevant to Society 5.0 and Industry 5.0 organizations. The objective is to identify demoethical values that can drive sustainable development in the era of digitalization. Through a literature review and analysis, this study identifies key components of the demoethical model and provides practical recommendations for stakeholders involved in digital transformation. The analysis of demoethical norms and phenomena, such as education, nurturing, mind, knowledge, science, and honest work, has enabled the identification of values that align with sustainable development in society. The results of the study demonstrate that the notion of a demoethical foundation for sustainability is rooted in the concept of spirituality as the basis for a new societal development scenario and its relationship with nature. The study shows that ideas about the demoethical basis of sustainability are based on the priority of spirituality as the basis of a new scenario for the development of society, as well as the integration of demographic, socio-economical, and ecological components in system-wide modeling.",
+      "venue": "Sustainability",
+      "doi": "10.3390/su151612478",
+      "url": "https://doi.org/10.3390/su151612478",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": null,
+        "parent_gap_id": "gap:evidence:theme_methodology"
+      }
+    },
+    {
+      "paper_id": "10.3390/s22145396",
+      "title": "Design, Modeling and Implementation of Digital Twins",
+      "authors": [
+        "Mariana Segovia",
+        "Joaquín García-Alfaro"
+      ],
+      "year": 2022,
+      "abstract": "A Digital Twin (DT) is a set of computer-generated models that map a physical object into a virtual space. Both physical and virtual elements exchange information to monitor, simulate, predict, diagnose and control the state and behavior of the physical object within the virtual space. DTs supply a system with information and operating status, providing capabilities to create new business models. In this paper, we focus on the construction of DTs. More specifically, we focus on determining (methodologically) how to design, create and connect physical objects with their virtual counterpart. We explore the problem into several phases: from functional requirement selection and architecture planning to integration and verification of the final (digital) models. We address as well how physical components exchange real-time information with DTs, as well as experimental platforms to build DTs (including protocols and standards). We conclude with a discussion and open challenges.",
+      "venue": "Sensors",
+      "doi": "10.3390/s22145396",
+      "url": "https://doi.org/10.3390/s22145396",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ02"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.mdpi.com/1424-8220/22/14/5396/pdf?version=1658279232",
+        "parent_gap_id": "gap:evidence:theme_system_design"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.compind.2022.103763",
+      "title": "Digital twins: An analysis framework and open issues",
+      "authors": [
+        "Hugh Boyes",
+        "Tim Watson"
+      ],
+      "year": 2022,
+      "abstract": "The concept of twinning an operational physical system with a functional replica is not new, having been practiced in the space sector for over 50 years. Advances in digitalisation have created opportunities to extract data, obtain insights and achieve greater situational awareness of a physical system’s performance. Increasing interest in the concept has led to a proliferation of digital twin definitions, which are used to frame discussions about specific digital twins. Consequentially comparison of the capabilities of specific digital twins is difficult as they are analysed using different definitions. This paper proposes an analysis framework that enables the characteristics of all digital twins to be matched to this framework. Using this framework, a digital twin may be characterised, or two or more digital twins may be compared. By establishing a framework that contains common functional characteristics, we aim to reduce the confusion caused by the plethora of digital twin definitions and their interpretation by suppliers. By focusing only on functionality and not addressing non-functional requirements the analysis allows comparison of different physical and logical instantiations of digital twins.",
+      "venue": "Computers in Industry",
+      "doi": "10.1016/j.compind.2022.103763",
+      "url": "https://doi.org/10.1016/j.compind.2022.103763",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ02"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S0166361522001609/pdf",
+        "parent_gap_id": "gap:evidence:theme_system_design"
+      }
+    },
+    {
+      "paper_id": "10.1109/access.2021.3136458",
+      "title": "Digital Twin in Aerospace Industry: A Gentle Introduction",
+      "authors": [
+        "Luning Li",
+        "Sohaib Aslam",
+        "Andrew Wileman",
+        "Suresh Perinpanayagam"
+      ],
+      "year": 2021,
+      "abstract": "Digital twin (DT), primarily a virtual replica of any conceivable physical entity, is a highly transformative technology with profound implications. Whether it be product development, design optimisation, performance improvement, or predictive maintenance, digital twins are changing the ways work is undertaken in various industries with multifarious business applications. Aerospace industry, including its manufacturing base, is one such keen adopter of digital twins with an unprecedented interest in their bespoke design, development, and implementation across wider operations and critical functions. This, however, comes with some misconceptions about the digital twin technology and lack of understanding with respect to its optimal implementation. For instance, equating a digital twin to an intelligent model while ignoring the essential components of data acquisition and visualisation, misleads the creators into building digital shadow or digital models, instead of the actual digital twin. This paper unfolds such intricacies of digital twin technology for the aerospace community in particular and others in general so as to remove the fallacies that affect their effective realisation for safety-critical systems. It comprises a comprehensive survey of digital twins and their constituent elements. Elaborating their characteristic state-of-the-art composition along with corresponding limitations, three dimensions of the future digital twins for the aerospace sector, termed as aero-Digital Twins (aero-DTs), are proposed as an outcome of this survey. These include the interactive, standardisation, and cognitive dimensions of digital twins, which if leveraged diligently could help the aero-DT research and development community quadruple the efficiency of existing and future aerospace systems as well as their associated processes.",
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2021.3136458",
+      "url": "https://doi.org/10.1109/access.2021.3136458",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ02"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/9668973/09656111.pdf",
+        "parent_gap_id": "gap:evidence:theme_system_design"
+      }
+    },
+    {
+      "paper_id": "10.3390/app10134482",
+      "title": "A New Concept of Digital Twin Supporting Optimization and Resilience of Factories of the Future",
+      "authors": [
+        "Adrien Bécue",
+        "Eva Maia",
+        "Linda Feeken",
+        "Philipp Borchers",
+        "Isabel Praça"
+      ],
+      "year": 2020,
+      "abstract": "In the context of Industry 4.0, a growing use is being made of simulation-based decision-support tools commonly named Digital Twins. Digital Twins are replicas of the physical manufacturing assets, providing means for the monitoring and control of individual assets. Although extensive research on Digital Twins and their applications has been carried out, the majority of existing approaches are asset specific. Little consideration is made of human factors and interdependencies between different production assets are commonly ignored. In this paper, we address those limitations and propose innovations for cognitive modeling and co-simulation which may unleash novel uses of Digital Twins in Factories of the Future. We introduce a holistic Digital Twin approach, in which the factory is not represented by a set of separated Digital Twins but by a comprehensive modeling and simulation capacity embracing the full manufacturing process including external network dependencies. Furthermore, we introduce novel approaches for integrating models of human behavior and capacities for security testing with Digital Twins and show how the holistic Digital Twin can enable new services for the optimization and resilience of Factories of the Future. To illustrate this approach, we introduce a specific use-case implemented in field of Aerospace System Manufacturing.",
+      "venue": "Applied Sciences",
+      "doi": "10.3390/app10134482",
+      "url": "https://doi.org/10.3390/app10134482",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ02"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.mdpi.com/2076-3417/10/13/4482/pdf?version=1593522157",
+        "parent_gap_id": "gap:evidence:theme_system_design"
+      }
+    },
+    {
+      "paper_id": "10.3390/en14082338",
+      "title": "Cyber-Physical Systems Improving Building Energy Management: Digital Twin and Artificial Intelligence",
+      "authors": [
+        "Sofia Agostinelli",
+        "Fabrizio Cumo",
+        "Giambattista Guidi",
+        "Claudio Tomazzoli"
+      ],
+      "year": 2021,
+      "abstract": "The research explores the potential of digital-twin-based methods and approaches aimed at achieving an intelligent optimization and automation system for energy management of a residential district through the use of three-dimensional data model integrated with Internet of Things, artificial intelligence and machine learning. The case study is focused on Rinascimento III in Rome, an area consisting of 16 eight-floor buildings with 216 apartment units powered by 70% of self-renewable energy. The combined use of integrated dynamic analysis algorithms has allowed the evaluation of different scenarios of energy efficiency intervention aimed at achieving a virtuous energy management of the complex, keeping the actual internal comfort and climate conditions. Meanwhile, the objective is also to plan and deploy a cost-effective IT (information technology) infrastructure able to provide reliable data using edge-computing paradigm. Therefore, the developed methodology led to the evaluation of the effectiveness and efficiency of integrative systems for renewable energy production from solar energy necessary to raise the threshold of self-produced energy, meeting the nZEB (near zero energy buildings) requirements.",
+      "venue": "Energies",
+      "doi": "10.3390/en14082338",
+      "url": "https://doi.org/10.3390/en14082338",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ02"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.mdpi.com/1996-1073/14/8/2338/pdf?version=1618982653",
+        "parent_gap_id": "gap:evidence:theme_system_design"
+      }
+    },
+    {
+      "paper_id": "10.3390/rs13112119",
+      "title": "Digital Ecosystems for Developing Digital Twins of the Earth: The Destination Earth Case",
+      "authors": [
+        "Stefano Nativi",
+        "P. Mazzetti",
+        "Max Craglia"
+      ],
+      "year": 2021,
+      "abstract": "This manuscript discusses the key characteristics of the Digital Ecosystems (DEs) model, which, we argue, is particularly appropriate for connecting and orchestrating the many heterogeneous and autonomous online systems, infrastructures, and platforms that constitute the bedrock of a digitally transformed society. Big Data and AI systems have enabled the implementation of the Digital Twin paradigm (introduced first in the manufacturing sector) in all the sectors of society. DEs promise to be a flexible and operative framework that allow the development of local, national, and international Digital Twins. In particular, the “Digital Twins of the Earth” may generate the actionable intelligence that is necessary to address global change challenges, facilitate the European Green transition, and contribute to realizing the UN Sustainable Development Goals (SDG) agenda. The case of the Destination Earth initiative and system is discussed in the manuscript as an example to address the broader DE concepts. In respect to the more traditional data and information infrastructural philosophy, DE solutions present important advantages as to flexibility and viability. However, designing and implementing an effective collaborative DE is far more difficult than a traditional digital system. DEs require the definition and the governance of a metasystemic level, which is not necessary for a traditional information system. The manuscript discusses the principles, patterns, and architectural viewpoints characterizing a thriving DE supporting the generation and operation of “Digital Twins of the Earth”. The conclusions present a set of conditions, best practices, and base capabilities for building a knowledge framework, which makes use of the Digital Twin paradigm and the DE approach to support decision makers with the SDG agenda implementation.",
+      "venue": "Remote Sensing",
+      "doi": "10.3390/rs13112119",
+      "url": "https://doi.org/10.3390/rs13112119",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ02"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.mdpi.com/2072-4292/13/11/2119/pdf?version=1622447216",
+        "parent_gap_id": "gap:evidence:theme_system_design"
+      }
+    },
+    {
+      "paper_id": "10.1080/09537287.2023.2252376",
+      "title": "Industry 4.0 digital transformation and opportunities for supply chain resilience: a comprehensive review and a strategic roadmap",
+      "authors": [
+        "Morteza Ghobakhloo",
+        "Mohammad Iranmanesh",
+        "Behzad Foroughi",
+        "Ming‐Lang Tseng",
+        "Davoud Nikbin",
+        "Ahmad A. Khanfar"
+      ],
+      "year": 2023,
+      "abstract": "Despite interest in opportunities that Industry 4.0 offers for Supply Chain Resilience (SCR), little is known about the underlying mechanisms for such contributions. The study develops a roadmap that explains how supply chains can capitalize on Industry 4.0 SCR functions. The study conducted a content-centric literature review and identified 16 functions through which Industry 4.0 enhances SCR. Results reveal that the Industry 4.0 SCR functions identified are highly interrelated, and supply chain members should align their digitalization strategies with the sequence in which Industry 4.0 delivers these functions. Industry 4.0 contribution to SCR first involves delivering data-centric functions such as supply chain automation, information and communication quality, process monitoring, and visibility. Industry 4.0 further allows supply chain partners to collaborate better on improving supply chain mapping, complexity management, and innovation capabilities. Through these functions and by increasing transparency, flexibility, and agility of supply chain operations, Industry 4.0 delivers more dependent but consequential resilience functions such as supply chain responsiveness, adaptive capability, and continuity management. The roadmap further explains how each pair of Industry 4.0 SCR functions mutually interact while contributing to the overall resilience of the supply chain. The study discusses possible implications and outlines important avenues for future research.",
+      "venue": "Production Planning & Control",
+      "doi": "10.1080/09537287.2023.2252376",
+      "url": "https://doi.org/10.1080/09537287.2023.2252376",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ02"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/09537287.2023.2252376?needAccess=true&role=button",
+        "parent_gap_id": "gap:evidence:theme_system_design"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.heliyon.2023.e22601",
+      "title": "Application of digital technologies for ensuring agricultural productivity",
+      "authors": [
+        "Rambod Abiri",
+        "Nastaran Rizan",
+        "Siva K. Balasundram",
+        "Arash Bayat Shahbazi",
+        "Hazandy Abdul Hamid"
+      ],
+      "year": 2023,
+      "abstract": "Over the decades, agri-food security has become one of the most critical concerns in the world. Sustainable agri-food production technologies have been reliable in mitigating poverty caused by high demands for food. Recently, the applications of agri-food system technologies have been meaningfully changing the worldwide scene due to both external strengths and internal forces. Digital agriculture (DA) is a pioneering technology helping to meet the growing global demand for sustainable food production. Integrating different sub-branches of DA technologies such as artificial intelligence, automation and robotics, sensors, Internet of Things (IoT) and data analytics into agriculture practices to reduce waste, optimize farming inputs and enhance crop production. This can help shift from tedious operations to continuously automated processes, resulting in increasing agricultural production by enabling the traceability of products and processes. The application of DA provides agri-food producers with accurate and real-time observations regarding different features influencing their productivity, such as plant health, soil quality, weather conditions, and pest and disease pressure. Analyzing the results achieved by DA can help agricultural producers and scholars make better decisions to increase yields, improve efficiency, reduce costs, and manage resources. The core focus of the current work is to clarify the benefits of some sub-branches of DA in increasing agricultural production efficiency, discuss the challenges of practical DA in the field, and highlight the future perspectives of DA. This review paper can open new directions to speed up the DA application on the farm and link traditional agriculture with modern farming technologies.",
+      "venue": "Heliyon",
+      "doi": "10.1016/j.heliyon.2023.e22601",
+      "url": "https://doi.org/10.1016/j.heliyon.2023.e22601",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ02"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "http://www.cell.com/article/S2405844023098092/pdf",
+        "parent_gap_id": "gap:evidence:theme_system_design"
+      }
+    },
+    {
+      "paper_id": "10.1109/access.2019.2896108",
+      "title": "A Survey on Consensus Mechanisms and Mining Strategy Management in Blockchain Networks",
+      "authors": [
+        "Wenbo Wang",
+        "Dinh Thai Hoang",
+        "Peizhao Hu",
+        "Zehui Xiong",
+        "Dusit Niyato",
+        "Ping Wang",
+        "Yonggang Wen",
+        "Dong In Kim"
+      ],
+      "year": 2019,
+      "abstract": "The past decade has witnessed the rapid evolution in blockchain technologies, which has attracted tremendous interests from both the research communities and industries. The blockchain network was originated from the Internet financial sector as a decentralized, immutable ledger system for transactional data ordering. Nowadays, it is envisioned as a powerful backbone/framework for decentralized data processing and data-driven self-organization in flat, open-access networks. In particular, the plausible characteristics of decentralization, immutability, and self-organization are primarily owing to the unique decentralized consensus mechanisms introduced by blockchain networks. This survey is motivated by the lack of a comprehensive literature review on the development of decentralized consensus mechanisms in blockchain networks. In this paper, we provide a systematic vision of the organization of blockchain networks. By emphasizing the unique characteristics of decentralized consensus in blockchain networks, our in-depth review of the state-of-the-art consensus protocols is focused on both the perspective of distributed consensus system design and the perspective of incentive mechanism design. From a game-theoretic point of view, we also provide a thorough review of the strategy adopted for self-organization by the individual nodes in the blockchain backbone networks. Consequently, we provide a comprehensive survey of the emerging applications of blockchain networks in a broad area of telecommunication. We highlight our special interest in how the consensus mechanisms impact these applications. Finally, we discuss several open issues in the protocol design for blockchain consensus and the related potential research directions.",
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2019.2896108",
+      "url": "https://doi.org/10.1109/access.2019.2896108",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ02"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/8600701/08629877.pdf",
+        "parent_gap_id": "gap:evidence:theme_system_design"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.techfore.2020.120447",
+      "title": "Manufacturing and service supply chain resilience to the COVID-19 outbreak: Lessons learned from the automobile and airline industries",
+      "authors": [
+        "Amine Belhadi",
+        "Sachin Kamble",
+        "Charbel José Chiappetta Jabbour",
+        "Angappa Gunasekaran",
+        "Nelson Oly Ndubisi",
+        "Mani Venkatesh"
+      ],
+      "year": 2020,
+      "abstract": null,
+      "venue": "Technological Forecasting and Social Change",
+      "doi": "10.1016/j.techfore.2020.120447",
+      "url": "http://hdl.handle.net/10576/43053",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ03"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "http://hdl.handle.net/10576/43053",
+        "parent_gap_id": "gap:thin:theme_evaluation"
+      }
+    },
+    {
+      "paper_id": "10.1007/s10669-020-09777-w",
+      "title": "Trends and applications of resilience analytics in supply chain modeling: systematic literature review in the context of the COVID-19 pandemic",
+      "authors": [
+        "Maureen S. Golan",
+        "Laura H. Jernegan",
+        "Igor Linkov"
+      ],
+      "year": 2020,
+      "abstract": null,
+      "venue": "Environment Systems & Decisions",
+      "doi": "10.1007/s10669-020-09777-w",
+      "url": "https://doi.org/10.1007/s10669-020-09777-w",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ03"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s10669-020-09777-w.pdf",
+        "parent_gap_id": "gap:thin:theme_evaluation"
+      }
+    },
+    {
+      "paper_id": "10.3390/su13031530",
+      "title": "Digital Transformation and Environmental Sustainability: A Review and Research Agenda",
+      "authors": [
+        "A. Karim Feroz",
+        "Hangjung Zo",
+        "Ananth Chiravuri"
+      ],
+      "year": 2021,
+      "abstract": "Digital transformation refers to the unprecedented disruptions in society, industry, and organizations stimulated by advances in digital technologies such as artificial intelligence, big data analytics, cloud computing, and the Internet of Things (IoT). Presently, there is a lack of studies to map digital transformation in the environmental sustainability domain. This paper identifies the disruptions driven by digital transformation in the environmental sustainability domain through a systematic literature review. The results present a framework that outlines the transformations in four key areas: pollution control, waste management, sustainable production, and urban sustainability. The transformations in each key area are divided into further sub-categories. This study proposes an agenda for future research in terms of organizational capabilities, performance, and digital transformation strategy regarding environmental sustainability.",
+      "venue": "Sustainability",
+      "doi": "10.3390/su13031530",
+      "url": "https://doi.org/10.3390/su13031530",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ03"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.mdpi.com/2071-1050/13/3/1530/pdf?version=1612245681",
+        "parent_gap_id": "gap:thin:theme_evaluation"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.cie.2023.109113",
+      "title": "Leveraging digital capabilities toward a circular economy: Reinforcing sustainable supply chain management with Industry 4.0 technologies",
+      "authors": [
+        "Lingdi Liu",
+        "Wenyan Song",
+        "Yang Liu"
+      ],
+      "year": 2023,
+      "abstract": "Facing the challenges of globalisation and unpredictable shocks, manufacturers seek novel methods to maintain the sustainability of their supply chains. Adopting Industry 4.0 (I4.0) technologies facilitates sustainable supply chain management (SSCM) with the precise decision-making of supply chain activities and the realisation of circular development. However, according to the bibliometric analysis and systematic literature review of articles related to “SSCM”, few frameworks with I4.0 technologies are found to empower SSCM under circular economy (CE) logic. Thus, this article proposes a conceptual framework of I4.0 technologies-embedded SSCM, which takes advantage of five kinds of emerging digital technologies, including cloud services, artificial intelligence (AI), big data analytics (BDA), blockchain technology (BT), and internet of things (IoT). The CAB2IN framework is based on the technologies mentioned above alongside the design, manufacturing, delivering, using, and end-of-life stages of products and services to meet the requirements of reducing material usage, remanufacturing, reusing, and recycling. This paper's contribution lies in indicating the trends of SSCM in the era of Industry 4.0 and proposing CAB2IN to creatively establish the virtual side of circular SSCM, which leverages the data generated in each stage to assist sustainable decision-making. CAB2IN illuminates several research directions for future studies of digitalised SSCM under the perspective of CE. The case of Company S illustrates the application of CAB2IN in the healthcare supply chain. This paper also summarises insightful directions of digitalised SSCM under the proposed circular framework.",
+      "venue": "Computers & Industrial Engineering",
+      "doi": "10.1016/j.cie.2023.109113",
+      "url": "https://doi.org/10.1016/j.cie.2023.109113",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ03"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": null,
+        "parent_gap_id": "gap:thin:theme_evaluation"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.ijpe.2022.108618",
+      "title": "Impact of artificial intelligence-driven big data analytics culture on agility and resilience in humanitarian supply chain: A practice-based view",
+      "authors": [
+        "Rameshwar Dubey",
+        "David Bryde",
+        "Yogesh K. Dwivedi",
+        "Gary Graham",
+        "Cyril Foropon"
+      ],
+      "year": 2022,
+      "abstract": "This study attempts to understand the role of artificial intelligence-driven big data analytics capability in humanitarian relief operations. These disasters play an important role in mobilizing several organizations to counteract them, but the organizations often find it hard to strike a fine balance between agility and resilience. Operations Management Scholars’ opinion remains divided between responsiveness and efficiency. However, to manage unexpected events like disasters, organizations need to be agile and resilient. In previous studies, scholars have adopted the resource-based view or dynamic capability view to explain the combination of resources and capabilities (i.e., technology, agility, and resilience) to explain their performance. However, following some recent scholarly debates, we argue that organizational theories like the resource-based view or dynamic capability view are not suitable enough to explain humanitarian supply chain performance. As the underlying assumptions of the commercial supply chain do not hold true in the case of the humanitarian supply chain. We note this as a potential research gap in the existing literature. Moreover, humanitarian organizations remain sceptical regarding the adoption of artificial intelligence-driven big data analytics capability (AI-BDAC) in the decision-making process. To address these potential gaps, we grounded our theoretical model in the practice-based view which is proposed as an appropriate lens to examine the role of practices that are not rare and are easy to imitate in performance. We used Partial Least Squares (PLS) to test our theoretical model and research hypotheses, using 171 useable responses gathered through a web survey of international non-governmental organizations (NGOs). The findings of our study suggest that AI-BDAC is a significant determinant of agility, resilience, and performance of the humanitarian supply chain. Furthermore, the reduction of the level of information complexity (IC) on the paths joining agility, resilience, and performance in the humanitarian supply chain. These results offer some useful theoretical contributions to the contingent view of the practice-based view. In a way, we have tried to establish empirically that the humanitarian supply chain designs are quite different from their commercial counterparts. Hence, the use of a resource-based view or dynamic capability view as theoretical lenses may not help capture true perspectives. Thus, the use of a practice-based view as an alternative theoretical lens provides a better understanding of humanitarian supply chains. We have further outlined the limitations and the future research directions of the study.",
+      "venue": "International Journal of Production Economics",
+      "doi": "10.1016/j.ijpe.2022.108618",
+      "url": "https://doi.org/10.1016/j.ijpe.2022.108618",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ03"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S0925527322002018/pdf",
+        "parent_gap_id": "gap:thin:theme_evaluation"
+      }
+    },
+    {
+      "paper_id": "10.1007/s10479-022-04735-y",
+      "title": "Investigating the relationship between digital technologies, supply chain integration and firm resilience in the context of COVID-19",
+      "authors": [
+        "Li Cui",
+        "Hao Wu",
+        "Lin Wu",
+        "Ajay Kumar",
+        "Kim Hua Tan"
+      ],
+      "year": 2022,
+      "abstract": null,
+      "venue": "Annals of Operations Research",
+      "doi": "10.1007/s10479-022-04735-y",
+      "url": "https://doi.org/10.1007/s10479-022-04735-y",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ03"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s10479-022-04735-y.pdf",
+        "parent_gap_id": "gap:thin:theme_evaluation"
+      }
+    },
+    {
+      "paper_id": "10.3390/s21196340",
+      "title": "A Survey on AI-Driven Digital Twins in Industry 4.0: Smart Manufacturing and Advanced Robotics",
+      "authors": [
+        "Ziqi Huang",
+        "Yang Shen",
+        "Jiayi Li",
+        "Marcel Fey",
+        "Christian Brecher"
+      ],
+      "year": 2021,
+      "abstract": "Digital twin (DT) and artificial intelligence (AI) technologies have grown rapidly in recent years and are considered by both academia and industry to be key enablers for Industry 4.0. As a digital replica of a physical entity, the basis of DT is the infrastructure and data, the core is the algorithm and model, and the application is the software and service. The grounding of DT and AI in industrial sectors is even more dependent on the systematic and in-depth integration of domain-specific expertise. This survey comprehensively reviews over 300 manuscripts on AI-driven DT technologies of Industry 4.0 used over the past five years and summarizes their general developments and the current state of AI-integration in the fields of smart manufacturing and advanced robotics. These cover conventional sophisticated metal machining and industrial automation as well as emerging techniques, such as 3D printing and human-robot interaction/cooperation. Furthermore, advantages of AI-driven DTs in the context of sustainable development are elaborated. Practical challenges and development prospects of AI-driven DTs are discussed with a respective focus on different levels. A route for AI-integration in multiscale/fidelity DTs with multiscale/fidelity data sources in Industry 4.0 is outlined.",
+      "venue": "Sensors",
+      "doi": "10.3390/s21196340",
+      "url": "https://doi.org/10.3390/s21196340",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ04"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.mdpi.com/1424-8220/21/19/6340/pdf?version=1632809060",
+        "parent_gap_id": "gap:methods:theme_system_design"
+      }
+    }
+  ],
+  "selected_paper_count_before_rescreen": 7,
+  "query_errors": []
+}

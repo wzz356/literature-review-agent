@@ -1,0 +1,61 @@
+{
+  "topic": "retrieval-augmented generation for medical question answering",
+  "queries": [
+    {
+      "query_id": "IQ01",
+      "query": "retrieval-augmented generation for medical question answering",
+      "query_type": "broad",
+      "facet": "core concept",
+      "purpose": "Define the fundamental scope and definition of retrieval-augmented generation in medical Q&A",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ02",
+      "query": "mechanisms of retrieval-augmented generation in medical question answering systems",
+      "query_type": "focused",
+      "facet": "mechanisms",
+      "purpose": "Identify key technical mechanisms and architectures",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ03",
+      "query": "impact of retrieval accuracy on medical question answering performance",
+      "query_type": "focused",
+      "facet": "determinants",
+      "purpose": "Assess how retrieval accuracy influences Q&A outcomes",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ04",
+      "query": "evaluation metrics for retrieval-augmented medical question answering",
+      "query_type": "focused",
+      "facet": "methods",
+      "purpose": "Determine standard evaluation techniques and metrics",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ05",
+      "query": "clinical implementation challenges in retrieval-augmented medical Q&A systems",
+      "query_type": "targeted",
+      "facet": "contexts",
+      "purpose": "Identify real-world deployment barriers in clinical settings",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ06",
+      "query": "limitations of retrieval-augmented generation for medical question answering",
+      "query_type": "targeted",
+      "facet": "limitations/governance",
+      "purpose": "Analyze constraints and regulatory considerations",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ07",
+      "query": "recent advances in retrieval-augmented medical question answering",
+      "query_type": "broad",
+      "facet": "recent developments",
+      "purpose": "Capture the latest innovations and trends",
+      "generator": "llm_structured"
+    }
+  ]
+}

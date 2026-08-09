@@ -1,0 +1,126 @@
+[
+  {
+    "paper_id": "10.1080/00207543.2018.1530476",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: review.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1016/j.jbusres.2020.09.009",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: review.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1108/ijlm-02-2021-0094",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [
+      "theme_methodology"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: framework, mechanism.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1080/13675560902736537",
+    "primary_theme_id": "theme_application",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: application.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1080/09537287.2021.1882690",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: case study.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1111/jbl.12364",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: framework.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3390/su16219145",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [
+      "theme_methodology"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: framework.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.30574/gscarr.2024.18.2.0063",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_system_design",
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: case study, review.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.3390/ijerph20064839",
+    "primary_theme_id": "theme_application",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: application.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1007/s10479-021-03956-x",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: survey.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1080/00207543.2024.2309309",
+    "primary_theme_id": "theme_application",
+    "secondary_theme_ids": [
+      "theme_system_design"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: application, practice.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1007/s10479-022-04785-2",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_system_design"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: case study, review.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.3390/su12093760",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_system_design"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: review.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1016/j.compind.2024.104132",
+    "primary_theme_id": "theme_application",
+    "secondary_theme_ids": [
+      "theme_methodology"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: application, deployment.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1007/s10479-022-04983-y",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: review.",
+    "confidence": "high"
+  }
+]

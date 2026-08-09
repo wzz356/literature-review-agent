@@ -1,0 +1,49 @@
+{
+  "title": "Literature review: digital twins for supply chain resilience",
+  "introduction_points": [
+    "Scope and retained-paper basis",
+    "Theme-led analytical structure",
+    "Evidence qualifications"
+  ],
+  "theme_sections": [
+    {
+      "theme_id": "theme_integration",
+      "heading": "Integration: research mechanisms and evidence",
+      "key_points": [
+        "Studies whose extracted questions, methods, or findings repeatedly foreground 'Integration'.",
+        "This theme is induced from repeated evidence-card language for the current topic, not from a fixed domain taxonomy."
+      ],
+      "paper_ids": [
+        "10.1007/s40684-025-00750-z"
+      ]
+    },
+    {
+      "theme_id": "theme_twin",
+      "heading": "Twin: research mechanisms and evidence",
+      "key_points": [
+        "Studies whose extracted questions, methods, or findings repeatedly foreground 'Twin'.",
+        "This theme is induced from repeated evidence-card language for the current topic, not from a fixed domain taxonomy."
+      ],
+      "paper_ids": [
+        "10.1080/09537287.2020.1768450",
+        "10.3390/s22145396",
+        "10.3390/app10134482",
+        "10.1002/bse.70038"
+      ]
+    },
+    {
+      "theme_id": "theme_modeling",
+      "heading": "Modeling: research mechanisms and evidence",
+      "key_points": [
+        "Studies whose extracted questions, methods, or findings repeatedly foreground 'Modeling'.",
+        "This theme is induced from repeated evidence-card language for the current topic, not from a fixed domain taxonomy."
+      ],
+      "paper_ids": []
+    }
+  ],
+  "conclusion_points": [
+    "Cross-theme synthesis",
+    "Evidence-bounded gaps",
+    "Research agenda"
+  ]
+}

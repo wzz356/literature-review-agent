@@ -1,0 +1,69 @@
+{
+  "topic": "retrieval-augmented generation for medical question answering",
+  "queries": [
+    {
+      "query_id": "IQ01",
+      "query": "retrieval-augmented generation for medical question answering",
+      "query_type": "broad",
+      "facet": "core concept",
+      "purpose": "Define the fundamental scope and definition of retrieval-augmented generation in medical Q&A",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ02",
+      "query": "medical question answering systems using retrieval augmented generation",
+      "query_type": "focused",
+      "facet": "mechanisms",
+      "purpose": "Identify specific technical mechanisms in RAG for medical Q&A",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ03",
+      "query": "impact of retrieval quality on accuracy in medical RAG systems",
+      "query_type": "targeted",
+      "facet": "outcomes",
+      "purpose": "Assess how retrieval quality affects performance metrics",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ04",
+      "query": "real-time medical question answering with retrieval augmented generation",
+      "query_type": "broad",
+      "facet": "contexts",
+      "purpose": "Explore applications requiring real-time performance in medical settings",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ05",
+      "query": "limitations of retrieval augmented generation in clinical decision support",
+      "query_type": "focused",
+      "facet": "limitations/governance",
+      "purpose": "Identify constraints and regulatory challenges in clinical deployment",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ06",
+      "query": "recent advances in embedding models for medical RAG",
+      "query_type": "targeted",
+      "facet": "recent developments",
+      "purpose": "Track the latest improvements in embedding techniques for medical RAG",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ07",
+      "query": "evaluation metrics for medical retrieval augmented generation systems",
+      "query_type": "broad",
+      "facet": "methods",
+      "purpose": "Determine standard evaluation approaches for medical RAG",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ08",
+      "query": "data privacy considerations in medical RAG question answering",
+      "query_type": "focused",
+      "facet": "limitations/governance",
+      "purpose": "Address privacy and compliance issues in medical RAG implementations",
+      "generator": "llm_structured"
+    }
+  ]
+}

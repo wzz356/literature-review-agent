@@ -1,0 +1,131 @@
+[
+  {
+    "theme_id": "theme_application",
+    "consensus": [],
+    "disagreements": [],
+    "method_differences": [],
+    "evolution": [],
+    "limitations": [
+      {
+        "text": "Some records have abstract-only or incomplete evidence fields, which limits confident cross-study comparison.",
+        "supporting_paper_ids": [
+          "10.1056/aioa2300068"
+        ]
+      }
+    ],
+    "research_gaps": [
+      {
+        "text": "This theme has fewer than three primary studies and needs targeted supplementary retrieval before strong generalisation.",
+        "supporting_paper_ids": [
+          "10.1056/aioa2300068"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "theme_evaluation",
+    "consensus": [
+      {
+        "text": "The grouped studies address a shared mechanism, but substantive consensus must be read from the cited findings rather than inferred from retrieval membership.",
+        "supporting_paper_ids": [
+          "10.18653/v1/2024.findings-acl.372",
+          "10.1016/j.artmed.2024.102938"
+        ]
+      }
+    ],
+    "disagreements": [
+      {
+        "text": "The available findings should be compared for differences in focal setting, outcome, and stated boundary conditions; the corpus does not justify collapsing them into a single effect.",
+        "supporting_paper_ids": [
+          "10.18653/v1/2024.findings-acl.372",
+          "10.1016/j.artmed.2024.102938"
+        ]
+      }
+    ],
+    "method_differences": [
+      {
+        "text": "Method statements are retained to support comparison of how this mechanism has been investigated.",
+        "supporting_paper_ids": [
+          "10.18653/v1/2024.findings-acl.372"
+        ]
+      }
+    ],
+    "evolution": [],
+    "limitations": [
+      {
+        "text": "Some records have abstract-only or incomplete evidence fields, which limits confident cross-study comparison.",
+        "supporting_paper_ids": [
+          "10.1016/j.artmed.2024.102938"
+        ]
+      }
+    ],
+    "research_gaps": [
+      {
+        "text": "This theme has fewer than three primary studies and needs targeted supplementary retrieval before strong generalisation.",
+        "supporting_paper_ids": [
+          "10.18653/v1/2024.findings-acl.372",
+          "10.1016/j.artmed.2024.102938"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "theme_system_design",
+    "consensus": [
+      {
+        "text": "The grouped studies address a shared mechanism, but substantive consensus must be read from the cited findings rather than inferred from retrieval membership.",
+        "supporting_paper_ids": [
+          "10.1093/bioinformatics/btae238",
+          "10.48550/arxiv.2009.13081",
+          "10.1038/s41746-025-01651-w",
+          "10.48550/arxiv.2411.00300",
+          "10.48550/arxiv.2309.16035",
+          "10.3390/make6040116",
+          "10.3390/ai6090226"
+        ]
+      }
+    ],
+    "disagreements": [
+      {
+        "text": "The available findings should be compared for differences in focal setting, outcome, and stated boundary conditions; the corpus does not justify collapsing them into a single effect.",
+        "supporting_paper_ids": [
+          "10.1093/bioinformatics/btae238",
+          "10.48550/arxiv.2009.13081",
+          "10.1038/s41746-025-01651-w",
+          "10.48550/arxiv.2411.00300",
+          "10.48550/arxiv.2309.16035",
+          "10.3390/make6040116",
+          "10.3390/ai6090226"
+        ]
+      }
+    ],
+    "method_differences": [
+      {
+        "text": "Method statements are retained to support comparison of how this mechanism has been investigated.",
+        "supporting_paper_ids": [
+          "10.1093/bioinformatics/btae238",
+          "10.48550/arxiv.2009.13081",
+          "10.1038/s41746-025-01651-w",
+          "10.48550/arxiv.2411.00300",
+          "10.48550/arxiv.2309.16035",
+          "10.3390/make6040116"
+        ]
+      }
+    ],
+    "evolution": [],
+    "limitations": [
+      {
+        "text": "Some records have abstract-only or incomplete evidence fields, which limits confident cross-study comparison.",
+        "supporting_paper_ids": [
+          "10.1093/bioinformatics/btae238",
+          "10.48550/arxiv.2009.13081",
+          "10.1038/s41746-025-01651-w",
+          "10.48550/arxiv.2309.16035",
+          "10.3390/make6040116",
+          "10.3390/ai6090226"
+        ]
+      }
+    ],
+    "research_gaps": []
+  }
+]

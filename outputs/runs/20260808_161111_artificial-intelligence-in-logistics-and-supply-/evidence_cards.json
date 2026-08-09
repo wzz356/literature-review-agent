@@ -1,0 +1,583 @@
+[
+  {
+    "paper_id": "10.1016/j.ijinfomgt.2019.08.002",
+    "title": "Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "The impact of AI could be significant, with industries ranging from: finance , healthcare, manufacturing, retail, supply chain , logistics and utilities, all potentially disrupted by the onset of AI technologies.",
+      "The study brings together the collective insight from a number of leading expert contributors to highlight the significant opportunities, realistic assessment of impact, challenges and potential research agenda posed by the rapid emergence of AI within a number of domains: business and management, government, public sector, and science and technology .",
+      "This research offers significant and timely insight to AI technology and its impact on the future of industry and society in general, whilst recognising the societal and industrial influence on pace and direction of AI development."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "main_finding",
+        "text": "The impact of AI could be significant, with industries ranging from: finance , healthcare, manufacturing, retail, supply chain , logistics and utilities, all potentially disrupted by the onset of AI technologies.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.ijinfomgt.2019.08.002:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The study brings together the collective insight from a number of leading expert contributors to highlight the significant opportunities, realistic assessment of impact, challenges and potential research agenda posed by the rapid emergence of AI within a number of domains: business and management, government, public sector, and science and technology .",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.ijinfomgt.2019.08.002:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "This research offers significant and timely insight to AI technology and its impact on the future of industry and society in general, whilst recognising the societal and industrial influence on pace and direction of AI development.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.ijinfomgt.2019.08.002:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.ejor.2014.07.012",
+    "title": "Reverse logistics and closed-loop supply chain: A comprehensive review to explore the future",
+    "research_question": "The aim of this paper is to review recently published papers in reverse logistic and closed-loop supply chain in scientific journals.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "Finally, gaps in the literature are identified to clarify and to suggest future research opportunities."
+    ],
+    "limitations": [
+      "Finally, gaps in the literature are identified to clarify and to suggest future research opportunities."
+    ],
+    "topic_relation": "Title scope: Reverse logistics and closed-loop supply chain: A comprehensive review to explore the future",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The aim of this paper is to review recently published papers in reverse logistic and closed-loop supply chain in scientific journals.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.ejor.2014.07.012:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Finally, gaps in the literature are identified to clarify and to suggest future research opportunities.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.ejor.2014.07.012:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "Finally, gaps in the literature are identified to clarify and to suggest future research opportunities.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.ejor.2014.07.012:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Reverse logistics and closed-loop supply chain: A comprehensive review to explore the future",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1080/00207543.2015.1030467",
+    "title": "Supply chain risk management: a literature review",
+    "research_question": "The purpose of this paper is threefold.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "Third, we analyse the SCRM literature in exploring potential gaps."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Supply chain risk management: a literature review",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The purpose of this paper is threefold.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/00207543.2015.1030467:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Third, we analyse the SCRM literature in exploring potential gaps.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/00207543.2015.1030467:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Supply chain risk management: a literature review",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1080/00207543.2018.1530476",
+    "title": "Supply chain risk management and artificial intelligence: state of the art and future research directions",
+    "research_question": "The aim of this paper is to provide a comprehensive review of supply chain literature that addresses problems relevant to SCRM using approaches that fall within the AI spectrum.",
+    "method": "Then, a mapping study is performed to categorise existing literature according to the AI methodology used, ranging from mathematical programming to Machine Learning and Big Data Analytics, and the specific SCRM task they address (identification, assessment or response).",
+    "data_or_sample": "SCRM strategies often depend on rapid and adaptive decision-making based on potentially large, multidimensional data sources.",
+    "main_findings": [
+      "Supply chain risk management (SCRM) encompasses a wide variety of strategies aiming to identify, assess, mitigate and monitor unexpected events or conditions which might have an impact, mostly adverse, on any part of a supply chain.",
+      "Finally, a comprehensive analysis of each category is provided to identify missing aspects and unexplored areas and propose directions for future research at the confluence of SCRM and AI.",
+      "Classiﬁcation of reviewed studies In this section, the reviewed studies are classiﬁed according to the following charac- teristics: (1) year of publication, (2) venue (journal or conference) where the study is published and (6) the approach used to achieve SCRM-related goals."
+    ],
+    "limitations": [
+      "Finally, a comprehensive analysis of each category is provided to identify missing aspects and unexplored areas and propose directions for future research at the confluence of SCRM and AI."
+    ],
+    "topic_relation": "Title scope: Supply chain risk management and artificial intelligence: state of the art and future research directions",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The aim of this paper is to provide a comprehensive review of supply chain literature that addresses problems relevant to SCRM using approaches that fall within the AI spectrum.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/00207543.2018.1530476:metadata_abstract"
+      },
+      {
+        "field": "method",
+        "text": "Then, a mapping study is performed to categorise existing literature according to the AI methodology used, ranging from mathematical programming to Machine Learning and Big Data Analytics, and the specific SCRM task they address (identification, assessment or response).",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/00207543.2018.1530476:metadata_abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "SCRM strategies often depend on rapid and adaptive decision-making based on potentially large, multidimensional data sources.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/00207543.2018.1530476:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Supply chain risk management (SCRM) encompasses a wide variety of strategies aiming to identify, assess, mitigate and monitor unexpected events or conditions which might have an impact, mostly adverse, on any part of a supply chain.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/00207543.2018.1530476:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Finally, a comprehensive analysis of each category is provided to identify missing aspects and unexplored areas and propose directions for future research at the confluence of SCRM and AI.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/00207543.2018.1530476:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Classiﬁcation of reviewed studies In this section, the reviewed studies are classiﬁed according to the following charac- teristics: (1) year of publication, (2) venue (journal or conference) where the study is published and (6) the approach used to achieve SCRM-related goals.",
+        "section": "abstract",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1080/00207543.2018.1530476:p10:c19"
+      },
+      {
+        "field": "limitation",
+        "text": "Finally, a comprehensive analysis of each category is provided to identify missing aspects and unexplored areas and propose directions for future research at the confluence of SCRM and AI.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/00207543.2018.1530476:metadata_abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Supply chain risk management and artificial intelligence: state of the art and future research directions",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.jbusres.2020.09.009",
+    "title": "Artificial intelligence in supply chain management: A systematic literature review",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "More specifically, the following four aspects were covered: (1) the most prevalent AI techniques in SCM; (2) the potential AI techniques for employment in SCM; (3) the current AI-improved SCM subfields; and (4) the subfields that have high potential to be enhanced by AI."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Artificial intelligence in supply chain management: A systematic literature review",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "main_finding",
+        "text": "More specifically, the following four aspects were covered: (1) the most prevalent AI techniques in SCM; (2) the potential AI techniques for employment in SCM; (3) the current AI-improved SCM subfields; and (4) the subfields that have high potential to be enhanced by AI.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.jbusres.2020.09.009:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Artificial intelligence in supply chain management: A systematic literature review",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1186/s40537-020-00329-2",
+    "title": "Predictive big data analytics for supply chain demand forecasting: methods, applications, and research opportunities",
+    "research_question": "A possibilistic solution to configure a battery closed-loop supply chain: multi-objective approach.",
+    "method": "In this survey, we investigate the predictive BDA applications in supply chain demand forecasting to propose a classification of these applications, identify the gaps, and provide insights for future research.",
+    "data_or_sample": "Abstract Big data analytics (BDA) in supply chain management (SCM) is receiving a growing attention.",
+    "main_findings": [
+      "In this survey, we investigate the predictive BDA applications in supply chain demand forecasting to propose a classification of these applications, identify the gaps, and provide insights for future research.",
+      "[71] proposed and developed a demand trend-mining algorithm for predictive life cycle design.",
+      "Demand forecasting has been achieved through time-series models using exponential smoothing with covariates (ESCov) to provide predictions for short-term, mid-term, and long-term demand trends in the chemical industry SCs [7]."
+    ],
+    "limitations": [
+      "In this survey, we investigate the predictive BDA applications in supply chain demand forecasting to propose a classification of these applications, identify the gaps, and provide insights for future research."
+    ],
+    "topic_relation": "Title scope: Predictive big data analytics for supply chain demand forecasting: methods, applications, and research opportunities",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "A possibilistic solution to configure a battery closed-loop supply chain: multi-objective approach.",
+        "section": "introduction",
+        "page_start": 18,
+        "page_end": 18,
+        "chunk_id": "10.1186/s40537-020-00329-2:p18:c47"
+      },
+      {
+        "field": "method",
+        "text": "In this survey, we investigate the predictive BDA applications in supply chain demand forecasting to propose a classification of these applications, identify the gaps, and provide insights for future research.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1186/s40537-020-00329-2:metadata_abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Abstract Big data analytics (BDA) in supply chain management (SCM) is receiving a growing attention.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1186/s40537-020-00329-2:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "In this survey, we investigate the predictive BDA applications in supply chain demand forecasting to propose a classification of these applications, identify the gaps, and provide insights for future research.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1186/s40537-020-00329-2:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "[71] proposed and developed a demand trend-mining algorithm for predictive life cycle design.",
+        "section": "introduction",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1186/s40537-020-00329-2:p11:c24"
+      },
+      {
+        "field": "main_finding",
+        "text": "Demand forecasting has been achieved through time-series models using exponential smoothing with covariates (ESCov) to provide predictions for short-term, mid-term, and long-term demand trends in the chemical industry SCs [7].",
+        "section": "introduction",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1186/s40537-020-00329-2:p11:c24"
+      },
+      {
+        "field": "limitation",
+        "text": "In this survey, we investigate the predictive BDA applications in supply chain demand forecasting to propose a classification of these applications, identify the gaps, and provide insights for future research.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1186/s40537-020-00329-2:metadata_abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Predictive big data analytics for supply chain demand forecasting: methods, applications, and research opportunities",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1111/jbl.12364",
+    "title": "Artificial intelligence in logistics and supply chain management: A primer and roadmap for research",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "In doing so, we propose a robust research framework as a primer and roadmap for future research."
+    ],
+    "limitations": [
+      "In doing so, we propose a robust research framework as a primer and roadmap for future research."
+    ],
+    "topic_relation": "Title scope: Artificial intelligence in logistics and supply chain management: A primer and roadmap for research",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "main_finding",
+        "text": "In doing so, we propose a robust research framework as a primer and roadmap for future research.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1111/jbl.12364:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "In doing so, we propose a robust research framework as a primer and roadmap for future research.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1111/jbl.12364:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Artificial intelligence in logistics and supply chain management: A primer and roadmap for research",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.30574/gscarr.2024.18.2.0063",
+    "title": "AI-driven warehouse automation: A comprehensive review of systems",
+    "research_question": "The purpose of this review is to provide a comprehensive analysis of AI-driven warehouse automation systems, exploring the latest advancements, emerging trends, and best practices in the field (Sarker, 2022).",
+    "method": "Leveraging autonomous mobile robots for Industry 4.0 warehouses: a multiple case study analysis.",
+    "data_or_sample": "Edge computing solutions empower these systems to process data locally, reducing latency and enhancing real-time decision-making.",
+    "main_findings": [
+      "This comprehensive review explores the profound impact of artificial intelligence (AI) on warehouse automation, providing an in-depth examination of various AI-driven systems.",
+      "A study on role of artificial intelligence to improve inventory management system.",
+      "GSC Advanced Research and Reviews, 2024, 18(02), 272–282 Publication history: Received on 03 January 2024; revised on 11 February 2024; accepted on 13 February 2024 Article DOI: https://doi.org/10.30574/gscarr.2024.18.2.0063 Abstract This comprehensive review explores the profound impact of artificial intelligence (AI) on warehouse automation, providing an in-depth examination of various AI-driven systems."
+    ],
+    "limitations": [
+      "By providing a holistic view of the capabilities and limitations of AI in warehouse automation, this review seeks to inform decision-makers, practitioners, and researchers about the opportunities and challenges associated with adopting AI-driven solutions in"
+    ],
+    "topic_relation": "Title scope: AI-driven warehouse automation: A comprehensive review of systems",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The purpose of this review is to provide a comprehensive analysis of AI-driven warehouse automation systems, exploring the latest advancements, emerging trends, and best practices in the field (Sarker, 2022).",
+        "section": "unknown",
+        "page_start": 2,
+        "page_end": 2,
+        "chunk_id": "10.30574/gscarr.2024.18.2.0063:p2:c3"
+      },
+      {
+        "field": "method",
+        "text": "Leveraging autonomous mobile robots for Industry 4.0 warehouses: a multiple case study analysis.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.30574/gscarr.2024.18.2.0063:p10:c26"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Edge computing solutions empower these systems to process data locally, reducing latency and enhancing real-time decision-making.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.30574/gscarr.2024.18.2.0063:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "This comprehensive review explores the profound impact of artificial intelligence (AI) on warehouse automation, providing an in-depth examination of various AI-driven systems.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.30574/gscarr.2024.18.2.0063:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "A study on role of artificial intelligence to improve inventory management system.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.30574/gscarr.2024.18.2.0063:p10:c27"
+      },
+      {
+        "field": "main_finding",
+        "text": "GSC Advanced Research and Reviews, 2024, 18(02), 272–282 Publication history: Received on 03 January 2024; revised on 11 February 2024; accepted on 13 February 2024 Article DOI: https://doi.org/10.30574/gscarr.2024.18.2.0063 Abstract This comprehensive review explores the profound impact of artificial intelligence (AI) on warehouse automation, providing an in-depth examination of various AI-driven systems.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.30574/gscarr.2024.18.2.0063:p1:c1"
+      },
+      {
+        "field": "limitation",
+        "text": "By providing a holistic view of the capabilities and limitations of AI in warehouse automation, this review seeks to inform decision-makers, practitioners, and researchers about the opportunities and challenges associated with adopting AI-driven solutions in",
+        "section": "unknown",
+        "page_start": 2,
+        "page_end": 2,
+        "chunk_id": "10.30574/gscarr.2024.18.2.0063:p2:c3"
+      },
+      {
+        "field": "topic_relation",
+        "text": "AI-driven warehouse automation: A comprehensive review of systems",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.21275/sr24314073027",
+    "title": "AI - Driven Supply Chain Optimization: Enhancing Inventory Management, Demand Forecasting, and Logistics within ERP Systems",
+    "research_question": "The primary objective is to explore the extent to which integrating AI into ERP systems can enhance supply chain performance metrics.",
+    "method": "Employing a quantitative research design, the study gathered data through a comprehensive survey targeting supply chain managers and IT professionals across various industries in India.",
+    "data_or_sample": "Employing a quantitative research design, the study gathered data through a comprehensive survey targeting supply chain managers and IT professionals across various industries in India.",
+    "main_findings": [
+      "Key findings from the SEM analysis reveal a significant positive impact of AI integration on inventory management efficiency, demand forecasting accuracy, and logistics operations.",
+      "The results indicate that higher levels of AI integration correlate with substantial improvements in these supply chain performance metrics, underscoring the scalability of AI benefits in supply chain optimization.",
+      "These findings have broad implications for supply chain management practices, suggesting that businesses can achieve considerable gains in efficiency and effectiveness by adopting AI -driven ERP solutions."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: AI - Driven Supply Chain Optimization: Enhancing Inventory Management, Demand Forecasting, and Logistics within ERP Systems",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The primary objective is to explore the extent to which integrating AI into ERP systems can enhance supply chain performance metrics.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.21275/sr24314073027:metadata_abstract"
+      },
+      {
+        "field": "method",
+        "text": "Employing a quantitative research design, the study gathered data through a comprehensive survey targeting supply chain managers and IT professionals across various industries in India.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.21275/sr24314073027:metadata_abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Employing a quantitative research design, the study gathered data through a comprehensive survey targeting supply chain managers and IT professionals across various industries in India.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.21275/sr24314073027:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Key findings from the SEM analysis reveal a significant positive impact of AI integration on inventory management efficiency, demand forecasting accuracy, and logistics operations.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.21275/sr24314073027:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The results indicate that higher levels of AI integration correlate with substantial improvements in these supply chain performance metrics, underscoring the scalability of AI benefits in supply chain optimization.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.21275/sr24314073027:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "These findings have broad implications for supply chain management practices, suggesting that businesses can achieve considerable gains in efficiency and effectiveness by adopting AI -driven ERP solutions.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.21275/sr24314073027:metadata_abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "AI - Driven Supply Chain Optimization: Enhancing Inventory Management, Demand Forecasting, and Logistics within ERP Systems",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  }
+]

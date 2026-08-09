@@ -1,0 +1,562 @@
+{
+  "round": 1,
+  "queries": [
+    {
+      "query_id": "SQ01",
+      "query": "open access PDF artificial intelligence in logistics and supply chain management Application contexts and task adaptation",
+      "parent_gap_id": "gap:evidence:theme_application",
+      "purpose": "Address missing_evidence: 2/2 papers in 'Application contexts and task adaptation' lack parsed full text."
+    },
+    {
+      "query_id": "SQ02",
+      "query": "open access PDF artificial intelligence in logistics and supply chain management System design and core mechanisms",
+      "parent_gap_id": "gap:evidence:theme_system_design",
+      "purpose": "Address missing_evidence: 3/3 papers in 'System design and core mechanisms' lack parsed full text."
+    },
+    {
+      "query_id": "SQ03",
+      "query": "artificial intelligence in logistics and supply chain management Application contexts and task adaptation method model survey case study",
+      "parent_gap_id": "gap:methods:theme_application",
+      "purpose": "Address limited_methods: Theme 'Application contexts and task adaptation' has at most one extractable method statement."
+    },
+    {
+      "query_id": "SQ04",
+      "query": "artificial intelligence in logistics and supply chain management Application contexts and task adaptation empirical or analytical study",
+      "parent_gap_id": "gap:thin:theme_application",
+      "purpose": "Address thin_theme: Theme 'Application contexts and task adaptation' has 2 primary paper(s); the plan requires at least three for reliable synthesis."
+    }
+  ],
+  "candidate_count_before": 36,
+  "retrieved_unique_count": 24,
+  "candidate_count_after": 54,
+  "new_paper_count": 18,
+  "new_papers": [
+    {
+      "paper_id": "10.1080/00207543.2024.2309309",
+      "title": "Generative artificial intelligence in supply chain and operations management: a capability-based framework for analysis and implementation",
+      "authors": [
+        "Ilya Jackson",
+        "Dmitry Ivanov",
+        "Alexandre Dolgui",
+        "Jafar Namdar"
+      ],
+      "year": 2024,
+      "abstract": "This research examines the transformative potential of artificial intelligence (AI) in general and Generative AI (GAI) in particular in supply chain and operations management (SCOM).Through the lens of the resource-based view and based on key AI capabilities such as learning, perception, prediction, interaction, adaptation, and reasoning, we explore how AI and GAI can impact 13 distinct SCOM decision-making areas.These areas include but are not limited to demand forecasting, inventory management, supply chain design, and risk management.With its outcomes, this study provides a comprehensive understanding of AI and GAI's functionality and applications in the SCOM context, offering a practical framework for both practitioners and researchers.The proposed framework systematically identifies where and how AI and GAI can be applied in SCOM, focussing on decision-making enhancement, process optimisation, investment prioritisation, and skills development.Managers can use it as a guidance to evaluate their operational processes and identify areas where AI and GAI can deliver improved efficiency, accuracy, resilience, and overall effectiveness.The research underscores that AI and GAI, with their multifaceted capabilities and applications, open a revolutionary potential and substantial implications for future SCOM practices, innovations, and research.",
+      "venue": "International Journal of Production Research",
+      "doi": "10.1080/00207543.2024.2309309",
+      "url": "https://doi.org/10.1080/00207543.2024.2309309",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/00207543.2024.2309309?needAccess=true",
+        "parent_gap_id": "gap:evidence:theme_application"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.im.2021.103434",
+      "title": "Artificial intelligence capability: Conceptualization, measurement calibration, and empirical study on its impact on organizational creativity and firm performance",
+      "authors": [
+        "Patrick Mikalef",
+        "Manjul Gupta"
+      ],
+      "year": 2021,
+      "abstract": "Artificial intelligence (AI) has been heralded by many as the next source of business value. Grounded on the resource-based theory of the firm and on recent work on AI at the organizational context, this study (1) identifies the AI-specific resources that jointly create an AI capability and provides a definition, (2) develops an instrument to capture the AI capability of the firms, and (3) examines the relationship between an AI capability and organizational creativity and performance. Findings empirically support the suggested theoretical framework and corresponding instrument and provide evidence that an AI capability results in increased organizational creativity and performance.",
+      "venue": "Information & Management",
+      "doi": "10.1016/j.im.2021.103434",
+      "url": "https://doi.org/10.1016/j.im.2021.103434",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S0378720621000082/pdf",
+        "parent_gap_id": "gap:evidence:theme_application"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.adhoc.2012.02.016",
+      "title": "Internet of things: Vision, applications and research challenges",
+      "authors": [
+        "Daniele Miorandi",
+        "Sabrina Sicari",
+        "Francesco De Pellegrini",
+        "Imrich Chlamtac"
+      ],
+      "year": 2012,
+      "abstract": null,
+      "venue": "Ad Hoc Networks",
+      "doi": "10.1016/j.adhoc.2012.02.016",
+      "url": "https://doi.org/10.1016/j.adhoc.2012.02.016",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S1570870512000674",
+        "parent_gap_id": "gap:evidence:theme_application"
+      }
+    },
+    {
+      "paper_id": "10.1007/s10479-022-04785-2",
+      "title": "Artificial intelligence and blockchain implementation in supply chains: a pathway to sustainability and data monetisation?",
+      "authors": [
+        "Naoum Tsolakis",
+        "Roman Schumacher",
+        "Manoj Dora",
+        "Mukesh Kumar"
+      ],
+      "year": 2022,
+      "abstract": "Digitalisation is expected to transform end-to-end supply chain operations by leveraging the technical capabilities of advanced technology applications. Notwithstanding the operations-wise merits associated with the implementation of digital technologies, individually, their combined effect has been overlooked owing to limited real-world evidence. In this regard, this research explores the joint implementation of Artificial Intelligence (AI) and Blockchain Technology (BCT) in supply chains for extending operations performance boundaries and fostering sustainable development and data monetisation. Specifically, this study empirically studied the tuna fish supply chain in Thailand to identify respective end-to-end operations, observe material and data-handling processes, and envision the implementation of AI and BCT. Therefore, we first mapped the business processes and the system-level interactions to understand the governing material, data, and information flows that could be facilitated through the combined implementation of AI and BCT in the respective supply chain. The mapping results illustrate the central role of AI and BCT in digital supply chains' management, while the associated sustainability and data monetisation impact depends on the parameters and objectives set by the involved system stakeholders. Afterwards, we proposed a unified framework that captures the key data elements that need to be digitally handled in AI and BCT enabled food supply chains for driving value delivery. Overall, the empirically-driven modelling approach is anticipated to support academics and practitioners' decision-making in studying and introducing digital interventions toward sustainability and data monetisation.",
+      "venue": "Annals of Operations Research",
+      "doi": "10.1007/s10479-022-04785-2",
+      "url": "https://doi.org/10.1007/s10479-022-04785-2",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s10479-022-04785-2.pdf",
+        "parent_gap_id": "gap:evidence:theme_application"
+      }
+    },
+    {
+      "paper_id": "10.1007/s10479-020-03685-7",
+      "title": "Impacts of epidemic outbreaks on supply chains: mapping a research agenda amid the COVID-19 pandemic through a structured literature review",
+      "authors": [
+        "Maciel M. Queiroz",
+        "Dmitry Ivanov",
+        "Alexandre Dolgui",
+        "Samuel Fosso Wamba"
+      ],
+      "year": 2020,
+      "abstract": "The coronavirus (COVID-19) outbreak shows that pandemics and epidemics can seriously wreak havoc on supply chains (SC) around the globe. Humanitarian logistics literature has extensively studied epidemic impacts; however, there exists a research gap in understanding of pandemic impacts in commercial SCs. To progress in this direction, we present a systematic analysis of the impacts of epidemic outbreaks on SCs guided by a structured literature review that collated a unique set of publications. The literature review findings suggest that influenza was the most visible epidemic outbreak reported, and that optimization of resource allocation and distribution emerged as the most popular topic. The streamlining of the literature helps us to reveal several new research tensions and novel categorizations/classifications. Most centrally, we propose a framework for operations and supply chain management at the times of COVID-19 pandemic spanning six perspectives, i.e., adaptation, digitalization, preparedness, recovery, ripple effect, and sustainability. Utilizing the outcomes of our analysis, we tease out a series of open research questions that would not be observed otherwise. Our study also emphasizes the need and offers directions to advance the literature on the impacts of the epidemic outbreaks on SCs framing a research agenda for scholars and practitioners working on this emerging research stream.",
+      "venue": "Annals of Operations Research",
+      "doi": "10.1007/s10479-020-03685-7",
+      "url": "https://doi.org/10.1007/s10479-020-03685-7",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s10479-020-03685-7.pdf",
+        "parent_gap_id": "gap:evidence:theme_application"
+      }
+    },
+    {
+      "paper_id": "10.3390/su12093760",
+      "title": "A Review of Further Directions for Artificial Intelligence, Machine Learning, and Deep Learning in Smart Logistics",
+      "authors": [
+        "Manuel Woschank",
+        "Erwin Rauch",
+        "Helmut Zsifkovits"
+      ],
+      "year": 2020,
+      "abstract": "Industry 4.0 concepts and technologies ensure the ongoing development of micro- and macro-economic entities by focusing on the principles of interconnectivity, digitalization, and automation. In this context, artificial intelligence is seen as one of the major enablers for Smart Logistics and Smart Production initiatives. This paper systematically analyzes the scientific literature on artificial intelligence, machine learning, and deep learning in the context of Smart Logistics management in industrial enterprises. Furthermore, based on the results of the systematic literature review, the authors present a conceptual framework, which provides fruitful implications based on recent research findings and insights to be used for directing and starting future research initiatives in the field of artificial intelligence (AI), machine learning (ML), and deep learning (DL) in Smart Logistics.",
+      "venue": "Sustainability",
+      "doi": "10.3390/su12093760",
+      "url": "https://doi.org/10.3390/su12093760",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.mdpi.com/2071-1050/12/9/3760/pdf?version=1589265068",
+        "parent_gap_id": "gap:evidence:theme_application"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.egyr.2021.11.256",
+      "title": "Energetics Systems and artificial intelligence: Applications of industry 4.0",
+      "authors": [
+        "Tanveer Ahmad",
+        "Hongyu Zhu",
+        "Dongdong Zhang",
+        "Rasikh Tariq",
+        "A. Bassam",
+        "Fasee Ullah",
+        "Ahmed Saeed AlGhamdi",
+        "Sultan S. Alshamrani"
+      ],
+      "year": 2021,
+      "abstract": "Industrial development with the growth, strengthening, stability, technical advancement, reliability, selection, and dynamic response of the power system is essential. Governments and companies invest billions of dollars in technologies to convert, harvest, rising demand, changing demand and supply patterns, efficiency, lack of analytics required for optimal energy planning, and store energy. In this scenario, artificial intelligence (AI) is starting to play a major role in the energy market. Recognizing the importance of AI, this study was conducted on seven different energetics systems and their variety of applications, including: i) electricity production; ii) power delivery; iii) electric distribution networks; iv) energy storage; v) energy saving, new energy materials, and devices; vi) energy efficiency and nanotechnology; and vii) energy policy, and economics. The main drivers are the four key techniques used in current AI technologies, including: i) fuzzy logic systems; ii) artificial neural networks; iii) genetic algorithms; and iv) expert systems. In developed countries, the power industry has started using AI to connect with smart meters, smart grids, and the Internet of Things devices. These AI technologies will lead to the improvement of efficiency, energy management, transparency, and the usage of renewable energies. In recent decades/years, new AI technology has brought significant improvements to how power system devices monitor data, communicate with the system, analyze input–output, and display data in unprecedented ways. New applications in the energy system become feasible when these new AI developments are incorporated into the energy industry. But on the contrary, much more investment is needed in global research into AI and data-driven models. In terms of power supply, AI can help utilities provide customers with renewable and affordable electricity from complex sources in a secure manner, while at the same time providing these customers with the opportunity to use their own energy more efficiently. Moreover, policy recommendations, research opportunities, and how industry 4.0 will improve sustainability have been briefly described.",
+      "venue": "Energy Reports",
+      "doi": "10.1016/j.egyr.2021.11.256",
+      "url": "https://doi.org/10.1016/j.egyr.2021.11.256",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S2352484721014037/pdf",
+        "parent_gap_id": "gap:evidence:theme_application"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.compind.2024.104132",
+      "title": "Artificial intelligence in supply chain management: A systematic literature review of empirical studies and research directions",
+      "authors": [
+        "Giovanna Culot",
+        "Matteo Podrecca",
+        "Guido Nassimbeni"
+      ],
+      "year": 2024,
+      "abstract": "This article presents a systematic literature review (SLR) of empirical studies concerning Artificial Intelligence (AI) in the field of Supply Chain Management (SCM). Over the past decade, technologies belonging to AI have developed rapidly, reaching a sufficient level of maturity to catalyze transformative changes in business and society. Within the SCM community, there are high expectations about disruptive impacts on current practices. However, this is not the first instance where AI has sparked business excitement, often falling short of the hype. It is thus important to examine both opportunities and challenges emerging from its actual implementation. Our analysis clarifies the current technological approaches and application areas, while expounding research themes around four key categories: data and system requirements, technology deployment processes, (inter)organizational integration, and performance implications. We also present the contextual factors identified in the literature. This review lays a solid foundation for future research on AI in SCM. By exclusively considering empirical contributions, our analysis minimizes the current buzz and underscores relevant opportunities for future studies intersecting AI, organizations, and supply chains (SCs). Our effort is also meant to consolidate existing research insights for a managerial audience.",
+      "venue": "Computers in Industry",
+      "doi": "10.1016/j.compind.2024.104132",
+      "url": "https://doi.org/10.1016/j.compind.2024.104132",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": null,
+        "parent_gap_id": "gap:evidence:theme_application"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.tele.2018.11.006",
+      "title": "A systematic literature review of blockchain-based applications: Current status, classification and open issues",
+      "authors": [
+        "Fran Casino",
+        "Thomas K. Dasaklis",
+        "Constantinos Patsakis"
+      ],
+      "year": 2018,
+      "abstract": "This work provides a systematic literature review of blockchain-based applications across multiple domains. The aim is to investigate the current state of blockchain technology and its applications and to highlight how specific characteristics of this disruptive technology can revolutionise “business-as-usual” practices. To this end, the theoretical underpinnings of numerous research papers published in high ranked scientific journals during the last decade, along with several reports from grey literature as a means of streamlining our assessment and capturing the continuously expanding blockchain domain, are included in this review. Based on a structured, systematic review and thematic content analysis of the discovered literature, we present a comprehensive classification of blockchain-enabled applications across diverse sectors such as supply chain, business, healthcare, IoT, privacy, and data management, and we establish key themes, trends and emerging areas for research. We also point to the shortcomings identified in the relevant literature, particularly limitations the blockchain technology presents and how these limitations spawn across different sectors and industries. Building on these findings, we identify various research gaps and future exploratory directions that are anticipated to be of significant value both for academics and practitioners.",
+      "venue": "Telematics and Informatics",
+      "doi": "10.1016/j.tele.2018.11.006",
+      "url": "https://doi.org/10.1016/j.tele.2018.11.006",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ02"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S0736585318306324/pdf",
+        "parent_gap_id": "gap:evidence:theme_system_design"
+      }
+    },
+    {
+      "paper_id": "10.3390/su11041185",
+      "title": "Blockchain Technology Implementation in Logistics",
+      "authors": [
+        "Edvard Tijan",
+        "Saša Aksentijević",
+        "Katarina Ivanić",
+        "Mladen Jardas"
+      ],
+      "year": 2019,
+      "abstract": "This paper researches decentralized data storage represented by blockchain technology and the possibility of its development in sustainable logistics and supply chain management. Although the benefits of blockchain technology have been most widely researched in the financial sector, major challenges in logistics, such as order delay, damage to goods, errors, and multiple data entry can also be minimized by introducing blockchain technology. This paper presents a comprehensive review of the current and rising trends of blockchain technology usage in logistics and supply chain management.",
+      "venue": "Sustainability",
+      "doi": "10.3390/su11041185",
+      "url": "https://doi.org/10.3390/su11041185",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ02"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.mdpi.com/2071-1050/11/4/1185/pdf?version=1550914617",
+        "parent_gap_id": "gap:evidence:theme_system_design"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.techfore.2022.122264",
+      "title": "Artificial intelligence and corporate innovation: A review and research agenda",
+      "authors": [
+        "Salman Bahoo",
+        "Marco Cucculelli",
+        "Dawood Qamar"
+      ],
+      "year": 2022,
+      "abstract": null,
+      "venue": "Technological Forecasting and Social Change",
+      "doi": "10.1016/j.techfore.2022.122264",
+      "url": "https://hdl.handle.net/11566/310174",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ02"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://iris.univpm.it/bitstream/11566/310174/6/Bahoo_Artificial-intelligence-and-corporate_2022.pdf",
+        "parent_gap_id": "gap:evidence:theme_system_design"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.aac.2022.10.001",
+      "title": "Understanding the potential applications of Artificial Intelligence in Agriculture Sector",
+      "authors": [
+        "Mohd Javaid",
+        "Abid Haleem",
+        "Ibrahim Haleem Khan",
+        "Rajiv Suman"
+      ],
+      "year": 2022,
+      "abstract": "Artificial Intelligence (AI) has been extensively applied in farming recently. To cultivate healthier crops, manage pests, monitor soil and growing conditions, analyse data for farmers, and enhance other management activities of the food supply chain, the agriculture sector is turning to AI technology. It makes it challenging for farmers to choose the ideal time to plant seeds. AI helps farmers choose the optimum seed for a particular weather scenario. It also offers data on weather forecasts. AI-powered solutions will help farmers produce more with fewer resources, increase crop quality, and hasten product time to reach the market. AI aids in understanding soil qualities. AI helps farmers by suggesting the nutrients they should apply to increase the quality of the soil. AI can help farmers choose the optimal time to plant their seeds. Intelligent equipment can calculate the spacing between seeds and the maximum planting depth. An AI-powered system known as a health monitoring system provides farmers with information on the health of their crops and the nutrients that need to be given to enhance yield quality and quantity. This study identifies and analyses relevant articles on AI for Agriculture. Using AI, farmers can now access advanced data and analytics tools that will foster better farming, improve efficiencies, and reduce waste in biofuel and food production while minimising the negative environmental impacts. AI and Machine Learning (ML) have transformed various industries, and the AI wave has now reached the agriculture sector. Companies are developing several technologies to make monitoring farmers' crop and soil health easier. Hyperspectral imaging and 3D laser scanning are the leading AI-based technologies that can help ensure crop health. These AI-powered technologies collect precise data on the health of the crops in greater volume for analysis. This paper studied AI and its need in Agriculture. The process of AI in Agriculture and some Agriculture parameters monitored by AI are briefed. Finally, we identified and discussed the significant applications of AI in agriculture.",
+      "venue": "Advanced Agrochem",
+      "doi": "10.1016/j.aac.2022.10.001",
+      "url": "https://doi.org/10.1016/j.aac.2022.10.001",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ03"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S277323712200020X/pdf",
+        "parent_gap_id": "gap:methods:theme_application"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.compind.2020.103187",
+      "title": "Agri-food 4.0: A survey of the supply chains and technologies for the future agriculture",
+      "authors": [
+        "Mario Lezoche",
+        "Jorge E. Hernández",
+        "M. M. E. Alemany",
+        "Hervé Panetto",
+        "Janusz Kacprzyk"
+      ],
+      "year": 2020,
+      "abstract": null,
+      "venue": "Computers in Industry",
+      "doi": "10.1016/j.compind.2020.103187",
+      "url": "https://doi.org/10.1016/j.compind.2020.103187",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ03"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S0166361519307584",
+        "parent_gap_id": "gap:methods:theme_application"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.ijpe.2023.108817",
+      "title": "Impact of supply chain digitalization on supply chain resilience and performance: A multi-mediation model",
+      "authors": [
+        "Nanyang Zhao",
+        "Jiangtao Hong",
+        "Kwok Hung Lau"
+      ],
+      "year": 2023,
+      "abstract": null,
+      "venue": "International Journal of Production Economics",
+      "doi": "10.1016/j.ijpe.2023.108817",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/9946879",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ03"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9946879/pdf/main.pdf",
+        "parent_gap_id": "gap:methods:theme_application"
+      }
+    },
+    {
+      "paper_id": "10.1007/s10479-022-04983-y",
+      "title": "Artificial intelligence and big data analytics for supply chain resilience: a systematic literature review",
+      "authors": [
+        "Efpraxia D. Zamani",
+        "Conn Smyth",
+        "Samrat Gupta",
+        "Denis Dennehy"
+      ],
+      "year": 2022,
+      "abstract": null,
+      "venue": "Annals of Operations Research",
+      "doi": "10.1007/s10479-022-04983-y",
+      "url": "https://doi.org/10.1007/s10479-022-04983-y",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ03"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s10479-022-04983-y.pdf",
+        "parent_gap_id": "gap:methods:theme_application"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.ijin.2022.08.005",
+      "title": "Artificial intelligence (AI) applications for marketing: A literature-based study",
+      "authors": [
+        "Abid Haleem",
+        "Mohd Javaid",
+        "Mohammad Asim Qadri",
+        "Ravi Pratap Singh",
+        "Rajiv Suman"
+      ],
+      "year": 2022,
+      "abstract": "Artificial Intelligence (AI) has vast potential in marketing. It aids in proliferating information and data sources, improving software's data management capabilities, and designing intricate and advanced algorithms. AI is changing the way brands and users interact with one another. The application of this technology is highly dependent on the nature of the website and the type of business. Marketers can now focus more on the customer and meet their needs in real time. By using AI, they can quickly determine what content to target customers and which channel to employ at what moment, thanks to the data collected and generated by its algorithms. Users feel at ease and are more inclined to buy what is offered when AI is used to personalise their experiences. AI tools can also be used to analyse the performance of a competitor's campaigns and reveal their customers' expectations. Machine Learning (ML) is a subset of AI that allows computers to analyse and interpret data without being explicitly programmed. Furthermore, ML assists humans in solving problems efficiently. The algorithm learns and improves performance and accuracy as more data is fed into the algorithm. For this research, relevant articles on AI in marketing are identified from Scopus, Google scholar, researchGate and other platforms. Then these articles were read, and the theme of the paper was developed. This paper attempts to review the role of AI in marketing. The specific applications of AI in various marketing segments and their transformations for marketing sectors are examined. Finally, critical applications of AI for marketing are recognised and analysed.",
+      "venue": "International Journal of Intelligent Networks",
+      "doi": "10.1016/j.ijin.2022.08.005",
+      "url": "https://doi.org/10.1016/j.ijin.2022.08.005",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ04"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S2666603022000136/pdf",
+        "parent_gap_id": "gap:thin:theme_application"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.ijpe.2019.107599",
+      "title": "Big data analytics and artificial intelligence pathway to operational performance under the effects of entrepreneurial orientation and environmental dynamism: A study of manufacturing organisations",
+      "authors": [
+        "Rameshwar Dubey",
+        "Angappa Gunasekaran",
+        "Stephen J. Childe",
+        "David Bryde",
+        "Mihalis Giannakis",
+        "Cyril Foropon",
+        "David Roubaud",
+        "Benjamin T. Hazen"
+      ],
+      "year": 2019,
+      "abstract": null,
+      "venue": "International Journal of Production Economics",
+      "doi": "10.1016/j.ijpe.2019.107599",
+      "url": "http://hdl.handle.net/10026.1/16028",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ04"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "http://hdl.handle.net/10026.1/16028",
+        "parent_gap_id": "gap:thin:theme_application"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.jbusres.2016.08.001",
+      "title": "Critical analysis of Big Data challenges and analytical methods",
+      "authors": [
+        "Uthayasankar Sivarajah",
+        "Muhammad Mustafa Kamal",
+        "Zahir Irani",
+        "Vishanth Weerakkody"
+      ],
+      "year": 2016,
+      "abstract": "Big Data (BD), with their potential to ascertain valued insights for enhanced decision-making process, have recently attracted substantial interest from both academics and practitioners. Big Data Analytics (BDA) is increasingly becoming a trending practice that many organizations are adopting with the purpose of constructing valuable information from BD. The analytics process, including the deployment and use of BDA tools, is seen by organizations as a tool to improve operational efficiency though it has strategic potential, drive new revenue streams and gain competitive advantages over business rivals. However, there are different types of analytic applications to consider. Therefore, prior to hasty use and buying costly BD tools, there is a need for organizations to first understand the BDA landscape. Given the significant nature of the BD and BDA, this paper presents a state-of-the-art review that presents a holistic view of the BD challenges and BDA methods theorized/proposed/employed by organizations to help others understand this landscape with the objective of making robust investment decisions. In doing so, systematically analysing and synthesizing the extant research published on BD and BDA area. More specifically, the authors seek to answer the following two principal questions: Q1 – What are the different types of BD challenges theorized/proposed/confronted by organizations? and Q2 – What are the different types of BDA methods theorized/proposed/employed to overcome BD challenges? . This systematic literature review (SLR) is carried out through observing and understanding the past trends and extant patterns/themes in the BDA research area, evaluating contributions, summarizing knowledge, thereby identifying limitations, implications and potential further research avenues to support the academic community in exploring research themes/patterns. Thus, to trace the implementation of BD strategies, a profiling method is employed to analyze articles (published in English-speaking peer-reviewed journals between 1996 and 2015) extracted from the Scopus database. The analysis presented in this paper has identified relevant BD research studies that have contributed both conceptually and empirically to the expansion and accrual of intellectual wealth to the BDA in technology and organizational resource management discipline.",
+      "venue": "Journal of Business Research",
+      "doi": "10.1016/j.jbusres.2016.08.001",
+      "url": "https://doi.org/10.1016/j.jbusres.2016.08.001",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ04"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S014829631630488X/pdf",
+        "parent_gap_id": "gap:thin:theme_application"
+      }
+    }
+  ],
+  "selected_paper_count_before_rescreen": 10,
+  "query_errors": []
+}

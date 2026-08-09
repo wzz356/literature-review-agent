@@ -1,0 +1,1251 @@
+{
+  "topic": "artificial intelligence in logistics and supply chain management",
+  "queries": [
+    {
+      "query_id": "IQ01",
+      "query": "Artificial intelligence in logistics and supply chain management",
+      "query_type": "broad",
+      "facet": "Core Concept",
+      "purpose": "Identify general applications and scope of AI in logistics and supply chain management.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ02",
+      "query": "Machine learning applications in supply chain optimization",
+      "query_type": "focused",
+      "facet": "Mechanisms",
+      "purpose": "Explore specific machine learning techniques used for optimizing supply chain operations.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ03",
+      "query": "AI-driven demand forecasting in logistics",
+      "query_type": "targeted",
+      "facet": "Methods",
+      "purpose": "Investigate how AI is used for demand forecasting in logistics systems.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ04",
+      "query": "Impact of AI on supply chain efficiency and cost reduction",
+      "query_type": "focused",
+      "facet": "Outcomes",
+      "purpose": "Assess the effects of AI implementation on supply chain efficiency and cost.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ05",
+      "query": "AI in real-time supply chain monitoring and decision-making",
+      "query_type": "targeted",
+      "facet": "Contexts",
+      "purpose": "Analyze the role of AI in real-time monitoring and decision-making within supply chains.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ06",
+      "query": "Challenges and limitations of AI in supply chain management",
+      "query_type": "focused",
+      "facet": "Limitations",
+      "purpose": "Identify challenges and limitations in the adoption of AI in supply chain management.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ07",
+      "query": "Recent advancements in AI for sustainable supply chain practices",
+      "query_type": "targeted",
+      "facet": "Recent Developments",
+      "purpose": "Explore recent innovations in AI that support sustainable supply chain practices.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ08",
+      "query": "AI integration in global supply chain networks",
+      "query_type": "focused",
+      "facet": "Contexts",
+      "purpose": "Investigate how AI is integrated into global supply chain networks for improved coordination.",
+      "generator": "llm_structured"
+    }
+  ],
+  "candidate_count": 34,
+  "statistics": {
+    "query_count": 8,
+    "raw_source_counts": {
+      "openalex": 40,
+      "semantic_scholar": 0
+    },
+    "deduplicated_candidate_count": 34,
+    "returned_candidate_count": 34
+  },
+  "query_errors": [
+    {
+      "source": "semantic_scholar",
+      "query_id": "IQ01",
+      "query": "Artificial intelligence in logistics and supply chain management",
+      "message": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=Artificial+intelligence+in+logistics+and+supply+chain+management&limit=10&fields=paperId%2Ctitle%2Cauthors%2Cyear%2Cabstract%2Cvenue%2CcitationCount%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source": "semantic_scholar",
+      "query_id": "IQ02",
+      "query": "Machine learning applications in supply chain optimization",
+      "message": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=Machine+learning+applications+in+supply+chain+optimization&limit=10&fields=paperId%2Ctitle%2Cauthors%2Cyear%2Cabstract%2Cvenue%2CcitationCount%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source": "semantic_scholar",
+      "query_id": "IQ03",
+      "query": "AI-driven demand forecasting in logistics",
+      "message": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=AI-driven+demand+forecasting+in+logistics&limit=10&fields=paperId%2Ctitle%2Cauthors%2Cyear%2Cabstract%2Cvenue%2CcitationCount%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source": "semantic_scholar",
+      "query_id": "IQ04",
+      "query": "Impact of AI on supply chain efficiency and cost reduction",
+      "message": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=Impact+of+AI+on+supply+chain+efficiency+and+cost+reduction&limit=10&fields=paperId%2Ctitle%2Cauthors%2Cyear%2Cabstract%2Cvenue%2CcitationCount%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source": "openalex",
+      "query_id": "IQ05",
+      "query": "AI in real-time supply chain monitoring and decision-making",
+      "message": "Client error '429 Too Many Requests' for url 'https://api.openalex.org/works?search=AI+in+real-time+supply+chain+monitoring+and+decision-making&per-page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source": "openalex",
+      "query_id": "IQ06",
+      "query": "Challenges and limitations of AI in supply chain management",
+      "message": "Client error '429 Too Many Requests' for url 'https://api.openalex.org/works?search=Challenges+and+limitations+of+AI+in+supply+chain+management&per-page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source": "openalex",
+      "query_id": "IQ07",
+      "query": "Recent advancements in AI for sustainable supply chain practices",
+      "message": "Client error '429 Too Many Requests' for url 'https://api.openalex.org/works?search=Recent+advancements+in+AI+for+sustainable+supply+chain+practices&per-page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source": "openalex",
+      "query_id": "IQ08",
+      "query": "AI integration in global supply chain networks",
+      "message": "Client error '429 Too Many Requests' for url 'https://api.openalex.org/works?search=AI+integration+in+global+supply+chain+networks&per-page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "10.1613/jair.301",
+      "title": "Reinforcement Learning: A Survey",
+      "authors": [
+        "Leslie Pack Kaelbling",
+        "Michael L. Littman",
+        "Andrew Moore"
+      ],
+      "year": 1996,
+      "abstract": "This paper surveys the field of reinforcement learning from a computer-science perspective. It is written to be accessible to researchers familiar with machine learning. Both the historical basis of the field and a broad selection of current work are summarized. Reinforcement learning is the problem faced by an agent that learns behavior through trial-and-error interactions with a dynamic environment. The work described here has a resemblance to work in psychology, but differs considerably in the details and in the use of the word ``reinforcement.'' The paper discusses central issues of reinforcement learning, including trading off exploration and exploitation, establishing the foundations of the field via Markov decision theory, learning from delayed reinforcement, constructing empirical models to accelerate learning, making use of generalization and hierarchy, and coping with hidden state. It concludes with a survey of some implemented systems and an assessment of the practical utility of current methods for reinforcement learning.",
+      "venue": "Journal of Artificial Intelligence Research",
+      "doi": "10.1613/jair.301",
+      "url": "https://doi.org/10.1613/jair.301",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 8894,
+        "oa_pdf_url": "https://www.jair.org/index.php/jair/article/download/10166/24110",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2107726111"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1109/comst.2015.2444095",
+      "title": "Internet of Things: A Survey on Enabling Technologies, Protocols, and Applications",
+      "authors": [
+        "Ala Al‐Fuqaha",
+        "Mohsen Guizani",
+        "Mehdi Mohammadi",
+        "Mohammed Aledhari",
+        "Moussa Ayyash"
+      ],
+      "year": 2015,
+      "abstract": "This paper provides an overview of the Internet of Things (IoT) with emphasis on enabling technologies, protocols, and application issues. The IoT is enabled by the latest developments in RFID, smart sensors, communication technologies, and Internet protocols. The basic premise is to have smart sensors collaborate directly without human involvement to deliver a new class of applications. The current revolution in Internet, mobile, and machine-to-machine (M2M) technologies can be seen as the first phase of the IoT. In the coming years, the IoT is expected to bridge diverse technologies to enable new applications by connecting physical objects together in support of intelligent decision making. This paper starts by providing a horizontal overview of the IoT. Then, we give an overview of some technical details that pertain to the IoT enabling technologies, protocols, and applications. Compared to other survey papers in the field, our objective is to provide a more thorough summary of the most relevant protocols and application issues to enable researchers and application developers to get up to speed quickly on how the different protocols fit together to deliver desired functionalities without having to go through RFCs and the standards specifications. We also provide an overview of some of the key IoT challenges presented in the recent literature and provide a summary of related research work. Moreover, we explore the relation between the IoT and other emerging technologies including big data analytics and cloud and fog computing. We also present the need for better horizontal integration among IoT services. Finally, we present detailed service use-cases to illustrate how the different protocols presented in the paper fit together to deliver desired IoT services.",
+      "venue": "IEEE Communications Surveys & Tutorials",
+      "doi": "10.1109/comst.2015.2444095",
+      "url": "https://doi.org/10.1109/comst.2015.2444095",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 8414,
+        "oa_pdf_url": "https://ieeexplore.ieee.org/ielx7/9739/7331734/07123563.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2134295053"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1186/s40537-016-0043-6",
+      "title": "A survey of transfer learning",
+      "authors": [
+        "Karl R. Weiss",
+        "Taghi M. Khoshgoftaar",
+        "Dingding Wang"
+      ],
+      "year": 2016,
+      "abstract": "Machine learning and data mining techniques have been used in numerous real-world applications. An assumption of traditional machine learning methodologies is the training data and testing data are taken from the same domain, such that the input feature space and data distribution characteristics are the same. However, in some real-world machine learning scenarios, this assumption does not hold. There are cases where training data is expensive or difficult to collect. Therefore, there is a need to create high-performance learners trained with more easily obtained data from different domains. This methodology is referred to as transfer learning. This survey paper formally defines transfer learning, presents information on current solutions, and reviews applications applied to transfer learning. Lastly, there is information listed on software downloads for various transfer learning solutions and a discussion of possible future research work. The transfer learning solutions surveyed are independent of data size and can be applied to big data environments.",
+      "venue": "Journal Of Big Data",
+      "doi": "10.1186/s40537-016-0043-6",
+      "url": "https://doi.org/10.1186/s40537-016-0043-6",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 6234,
+        "oa_pdf_url": "https://journalofbigdata.springeropen.com/track/pdf/10.1186/s40537-016-0043-6",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2395579298"
+        }
+      }
+    },
+    {
+      "paper_id": "10.7551/mitpress/9780262033589.001.0001",
+      "title": "Semi-Supervised Learning",
+      "authors": [
+        "Olivier Chapelle",
+        "Schölkopf, Bernhard 1968-",
+        "Alexander Zien"
+      ],
+      "year": 2006,
+      "abstract": "A comprehensive review of an area of machine learning that deals with the use of unlabeled data in classification problems: state-of-the-art algorithms, a taxonomy of the field, applications, benchmark experiments, and directions for future research. In the field of machine learning, semi-supervised learning (SSL) occupies the middle ground, between supervised learning (in which all training examples are labeled) and unsupervised learning (in which no label data are given). Interest in SSL has increased in recent years, particularly because of application domains in which unlabeled data are plentiful, such as images, text, and bioinformatics. This first comprehensive overview of SSL presents state-of-the-art algorithms, a taxonomy of the field, selected applications, benchmark experiments, and perspectives on ongoing and future research.Semi-Supervised Learning first presents the key assumptions and ideas underlying the field: smoothness, cluster or low-density separation, manifold structure, and transduction. The core of the book is the presentation of SSL methods, organized according to algorithmic strategies. After an examination of generative models, the book describes algorithms that implement the low-density separation assumption, graph-based methods, and algorithms that perform two-step learning. The book then discusses SSL applications and offers guidelines for SSL practitioners by analyzing the results of extensive benchmark experiments. Finally, the book looks at interesting directions for SSL research. The book closes with a discussion of the relationship between semi-supervised learning and transduction.",
+      "venue": "The MIT Press eBooks",
+      "doi": "10.7551/mitpress/9780262033589.001.0001",
+      "url": "http://hdl.handle.net/11858/00-001M-0000-0013-D029-E",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 4325,
+        "oa_pdf_url": "http://hdl.handle.net/11858/00-001M-0000-0013-D029-E",
+        "source_ids": {
+          "openalex": "https://openalex.org/w1479807131"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.ijinfomgt.2019.08.002",
+      "title": "Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy",
+      "authors": [
+        "Yogesh K. Dwivedi",
+        "Laurie Hughes",
+        "Elvira Ismagilova",
+        "Gert Aarts",
+        "Crispin Coombs",
+        "Tom Crick",
+        "Yanqing Duan",
+        "Rohita Dwivedi",
+        "John S. Edwards",
+        "Aled Eirug",
+        "Vassilis Galanos",
+        "P. Vigneswara Ilavarasan",
+        "Marijn Janssen",
+        "Paul Jones",
+        "Arpan Kumar Kar",
+        "Hatice Kizgin",
+        "Bianca Kronemann",
+        "Banita Lal",
+        "Biagio Lucini",
+        "Rony Medaglia",
+        "Kenneth Le Meunier‐FitzHugh",
+        "Leslie Caroline Le Meunier-FitzHugh",
+        "Santosh K. Misra",
+        "Emmanuel Mogaji",
+        "Sujeet Kumar Sharma",
+        "Jang Bahadur Singh",
+        "Vishnupriya Raghavan",
+        "Ramakrishnan Raman",
+        "Nripendra P. Rana",
+        "Spyridon Samothrakis",
+        "Jak Spencer",
+        "Kuttimani Tamilmani",
+        "Annie Tubadji",
+        "Paul Walton",
+        "Michael D. Williams"
+      ],
+      "year": 2019,
+      "abstract": "As far back as the industrial revolution, significant development in technical innovation has succeeded in transforming numerous manual tasks and processes that had been in existence for decades where humans had reached the limits of physical capacity. Artificial Intelligence (AI) offers this same transformative potential for the augmentation and potential replacement of human tasks and activities within a wide range of industrial, intellectual and social applications. The pace of change for this new AI technological age is staggering, with new breakthroughs in algorithmic machine learning and autonomous decision-making, engendering new opportunities for continued innovation. The impact of AI could be significant, with industries ranging from: finance , healthcare, manufacturing, retail, supply chain , logistics and utilities, all potentially disrupted by the onset of AI technologies. The study brings together the collective insight from a number of leading expert contributors to highlight the significant opportunities, realistic assessment of impact, challenges and potential research agenda posed by the rapid emergence of AI within a number of domains: business and management, government, public sector, and science and technology . This research offers significant and timely insight to AI technology and its impact on the future of industry and society in general, whilst recognising the societal and industrial influence on pace and direction of AI development.",
+      "venue": "International Journal of Information Management",
+      "doi": "10.1016/j.ijinfomgt.2019.08.002",
+      "url": "https://doi.org/10.1016/j.ijinfomgt.2019.08.002",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ03",
+        "IQ04"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 4183,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S026840121930917X",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2969625533"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1371/journal.pdig.0000198",
+      "title": "Performance of ChatGPT on USMLE: Potential for AI-assisted medical education using large language models",
+      "authors": [
+        "Tiffany H. Kung",
+        "Morgan Cheatham",
+        "Arielle Medenilla",
+        "Czarina Sillos",
+        "Lorie De Leon",
+        "Camille Elepaño",
+        "Maria Madriaga",
+        "Rimel Aggabao",
+        "Giezel Diaz-Candido",
+        "James Maningo",
+        "Victor Tseng"
+      ],
+      "year": 2023,
+      "abstract": "We evaluated the performance of a large language model called ChatGPT on the United States Medical Licensing Exam (USMLE), which consists of three exams: Step 1, Step 2CK, and Step 3. ChatGPT performed at or near the passing threshold for all three exams without any specialized training or reinforcement. Additionally, ChatGPT demonstrated a high level of concordance and insight in its explanations. These results suggest that large language models may have the potential to assist with medical education, and potentially, clinical decision-making.",
+      "venue": "PLOS Digital Health",
+      "doi": "10.1371/journal.pdig.0000198",
+      "url": "https://doi.org/10.1371/journal.pdig.0000198",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ04"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 3691,
+        "oa_pdf_url": "https://journals.plos.org/digitalhealth/article/file?id=10.1371/journal.pdig.0000198&type=printable",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4319662928"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1108/09574090410700275",
+      "title": "Building the Resilient Supply Chain",
+      "authors": [
+        "Martin Christopher",
+        "Helen Peck"
+      ],
+      "year": 2004,
+      "abstract": "In today's uncertain and turbulent markets, supply chain vulnerability has become an issue of significance for many companies. As supply chains become more complex as a result of global sourcing and the continued trend to “leaning‐down”, supply chain risk increases. The challenge to business today is to manage and mitigate that risk through creating more resilient supply chains.",
+      "venue": "The International Journal of Logistics Management",
+      "doi": "10.1108/09574090410700275",
+      "url": "http://hdl.handle.net/1826/2666",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 3514,
+        "oa_pdf_url": "https://dspace.lib.cranfield.ac.uk/bitstreams/6ce1ceca-e8c6-4b37-8f26-6fdbe3c08a8a/download",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2131223556"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.inffus.2021.05.008",
+      "title": "A review of uncertainty quantification in deep learning: Techniques, applications and challenges",
+      "authors": [
+        "Moloud Abdar",
+        "Farhad Pourpanah",
+        "Sadiq Hussain",
+        "Dana Rezazadegan",
+        "Li Liu",
+        "Mohammad Ghavamzadeh",
+        "Paul Fieguth",
+        "Xiaochun Cao",
+        "Abbas Khosravi",
+        "U. Rajendra Acharya",
+        "Vladimir Makarenkov",
+        "Saeid Nahavandi"
+      ],
+      "year": 2021,
+      "abstract": "Uncertainty quantification (UQ) methods play a pivotal role in reducing the impact of uncertainties during both optimization and decision making processes. They have been applied to solve a variety of real-world problems in science and engineering. Bayesian approximation and ensemble learning techniques are two widely-used types of uncertainty quantification (UQ) methods. In this regard, researchers have proposed different UQ methods and examined their performance in a variety of applications such as computer vision (e.g., self-driving cars and object detection), image processing (e.g., image restoration), medical image analysis (e.g., medical image classification and segmentation), natural language processing (e.g., text classification, social media texts and recidivism risk-scoring), bioinformatics, etc. This study reviews recent advances in UQ methods used in deep learning, investigates the application of these methods in reinforcement learning, and highlights fundamental research challenges and directions associated with UQ.",
+      "venue": "Information Fusion",
+      "doi": "10.1016/j.inffus.2021.05.008",
+      "url": "https://doi.org/10.1016/j.inffus.2021.05.008",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 2542,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S1566253521001081/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3102100346"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1007/s10915-022-01939-z",
+      "title": "Scientific Machine Learning Through Physics–Informed Neural Networks: Where we are and What’s Next",
+      "authors": [
+        "Salvatore Cuomo",
+        "Vincenzo Schiano Di Cola",
+        "Fabio Giampaolo",
+        "Gianluigi Rozza",
+        "Maziar Raissi",
+        "Francesco Piccialli"
+      ],
+      "year": 2022,
+      "abstract": "Abstract Physics-Informed Neural Networks (PINN) are neural networks (NNs) that encode model equations, like Partial Differential Equations (PDE), as a component of the neural network itself. PINNs are nowadays used to solve PDEs, fractional equations, integral-differential equations, and stochastic PDEs. This novel methodology has arisen as a multi-task learning framework in which a NN must fit observed data while reducing a PDE residual. This article provides a comprehensive review of the literature on PINNs: while the primary goal of the study was to characterize these networks and their related advantages and disadvantages. The review also attempts to incorporate publications on a broader range of collocation-based physics informed neural networks, which stars form the vanilla PINN, as well as many other variants, such as physics-constrained neural networks (PCNN), variational hp-VPINN, and conservative PINN (CPINN). The study indicates that most research has focused on customizing the PINN through different activation functions, gradient optimization techniques, neural network structures, and loss function structures. Despite the wide range of applications for which PINNs have been used, by demonstrating their ability to be more feasible in some contexts than classical numerical techniques like Finite Element Method (FEM), advancements are still possible, most notably theoretical issues that remain unresolved.",
+      "venue": "Journal of Scientific Computing",
+      "doi": "10.1007/s10915-022-01939-z",
+      "url": "https://doi.org/10.1007/s10915-022-01939-z",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 2484,
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s10915-022-01939-z.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4288039037"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.ejor.2014.07.012",
+      "title": "Reverse logistics and closed-loop supply chain: A comprehensive review to explore the future",
+      "authors": [
+        "Kannan Govindan",
+        "Hamed Soleimani",
+        "Devika Kannan"
+      ],
+      "year": 2014,
+      "abstract": "Based on environmental, legal, social, and economic factors, reverse logistics and closed-loop supply chain issues have attracted attention among both academia and practitioners. This attention is evident by the vast number of publications in scientific journals which have been published in recent years. Hence, a comprehensive literature review of recent and state-of-the-art papers is vital to draw a framework of the past, and to shed light on future directions. The aim of this paper is to review recently published papers in reverse logistic and closed-loop supply chain in scientific journals. A total of 382 papers published between January 2007 and March 2013 are selected and reviewed. The papers are then analyzed and categorized to construct a useful foundation of past research. Finally, gaps in the literature are identified to clarify and to suggest future research opportunities.",
+      "venue": "European Journal of Operational Research",
+      "doi": "10.1016/j.ejor.2014.07.012",
+      "url": "https://doi.org/10.1016/j.ejor.2014.07.012",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1926,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S0377221714005633/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2020833085"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1257/jep.9.4.119",
+      "title": "Tightening Environmental Standards: The Benefit-Cost or the No-Cost Paradigm?",
+      "authors": [
+        "Karen Palmer",
+        "Wallace E. Oates",
+        "Paul R. Portney"
+      ],
+      "year": 1995,
+      "abstract": "This paper takes issue with the Porter-van der Linde claim that traditional benefit-cost analysis is a fundamental misrepresentation of the environmental problem. They contend that stringent environmental measures induce innovative efforts leading to improvements in abatement and production technologies that offset the costs of the regulations. Drawing both on basic economic theory and existing data on control costs, the authors argue that such offsets are special cases. The data indicate offsets are minuscule relative to control costs. There is no free lunch here: environmental programs must justify their costs by the benefits that improved environmental quality provides to society.",
+      "venue": "The Journal of Economic Perspectives",
+      "doi": "10.1257/jep.9.4.119",
+      "url": "https://doi.org/10.1257/jep.9.4.119",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ04"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1719,
+        "oa_pdf_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.9.4.119",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2146006314"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1007/s11747-020-00749-9",
+      "title": "A strategic framework for artificial intelligence in marketing",
+      "authors": [
+        "Ming‐Hui Huang",
+        "Roland T. Rust"
+      ],
+      "year": 2020,
+      "abstract": "Abstract The authors develop a three-stage framework for strategic marketing planning, incorporating multiple artificial intelligence (AI) benefits: mechanical AI for automating repetitive marketing functions and activities, thinking AI for processing data to arrive at decisions, and feeling AI for analyzing interactions and human emotions. This framework lays out the ways that AI can be used for marketing research, strategy (segmentation, targeting, and positioning, STP), and actions. At the marketing research stage, mechanical AI can be used for data collection, thinking AI for market analysis, and feeling AI for customer understanding. At the marketing strategy (STP) stage, mechanical AI can be used for segmentation (segment recognition), thinking AI for targeting (segment recommendation), and feeling AI for positioning (segment resonance). At the marketing action stage, mechanical AI can be used for standardization, thinking AI for personalization, and feeling AI for relationalization. We apply this framework to various areas of marketing, organized by marketing 4Ps/4Cs, to illustrate the strategic use of AI.",
+      "venue": "Journal of the Academy of Marketing Science",
+      "doi": "10.1007/s11747-020-00749-9",
+      "url": "https://doi.org/10.1007/s11747-020-00749-9",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1669,
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s11747-020-00749-9.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3094793347"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1007/978-3-030-05318-5",
+      "title": "Automated Machine Learning",
+      "authors": [
+        "Frank Hutter",
+        "Lars Kotthoff",
+        "Joaquin Vanschoren"
+      ],
+      "year": 2019,
+      "abstract": "This open access book gives the first comprehensive overview of general methods in Automatic Machine Learning, AutoML, collects descriptions of existing AutoML systems based on these methods, and discusses the first international challenge of AutoML systems.",
+      "venue": "The Springer series on challenges in machine learning",
+      "doi": "10.1007/978-3-030-05318-5",
+      "url": "https://doi.org/10.1007/978-3-030-05318-5",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1433,
+        "oa_pdf_url": null,
+        "source_ids": {
+          "openalex": "https://openalex.org/w4213308398"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1080/00207543.2015.1030467",
+      "title": "Supply chain risk management: a literature review",
+      "authors": [
+        "William Ho",
+        "Tian Zheng",
+        "Hakan Yildiz",
+        "Srinivas Talluri"
+      ],
+      "year": 2015,
+      "abstract": "Risk management plays a vital role in effectively operating supply chains in the presence of a variety of uncertainties. Over the years, many researchers have focused on supply chain risk management (SCRM) by contributing in the areas of defining, operationalising and mitigating risks. In this paper, we review and synthesise the extant literature in SCRM in the past decade in a comprehensive manner. The purpose of this paper is threefold. First, we present and categorise SCRM research appearing between 2003 and 2013. Second, we undertake a detailed review associated with research developments in supply chain risk definitions, risk types, risk factors and risk management/mitigation strategies. Third, we analyse the SCRM literature in exploring potential gaps.",
+      "venue": "International Journal of Production Research",
+      "doi": "10.1080/00207543.2015.1030467",
+      "url": "http://hdl.handle.net/11343/118650",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1339,
+        "oa_pdf_url": "http://hdl.handle.net/11343/118650",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2034717186"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1080/21693277.2016.1192517",
+      "title": "Machine learning in manufacturing: advantages, challenges, and applications",
+      "authors": [
+        "Thorsten Wuest",
+        "D. R. Weimer",
+        "Christopher Irgens",
+        "Klaus‐Dieter Thoben"
+      ],
+      "year": 2016,
+      "abstract": "The nature of manufacturing systems faces ever more complex, dynamic and at times even chaotic behaviors. In order to being able to satisfy the demand for high-quality products in an efficient manner, it is essential to utilize all means available. One area, which saw fast pace developments in terms of not only promising results but also usability, is machine learning. Promising an answer to many of the old and new challenges of manufacturing, machine learning is widely discussed by researchers and practitioners alike. However, the field is very broad and even confusing which presents a challenge and a barrier hindering wide application. Here, this paper contributes in presenting an overview of available machine learning techniques and structuring this rather complicated area. A special focus is laid on the potential benefit, and examples of successful applications in a manufacturing environment.",
+      "venue": "Production & Manufacturing Research",
+      "doi": "10.1080/21693277.2016.1192517",
+      "url": "https://doi.org/10.1080/21693277.2016.1192517",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1271,
+        "oa_pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/21693277.2016.1192517?needAccess=true",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2464234006"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1109/access.2018.2890507",
+      "title": "Blockchain for AI: Review and Open Research Challenges",
+      "authors": [
+        "Khaled Salah",
+        "Muhammad Habib ur Rehman",
+        "Nishara Nizamuddin",
+        "Ala Al‐Fuqaha"
+      ],
+      "year": 2019,
+      "abstract": "Recently, artificial intelligence (AI) and blockchain have become two of the most trending and disruptive technologies. Blockchain technology has the ability to automate payment in cryptocurrency and to provide access to a shared ledger of data, transactions, and logs in a decentralized, secure, and trusted manner. Also with smart contracts, blockchain has the ability to govern interactions among participants with no intermediary or a trusted third party. AI, on the other hand, offers intelligence and decision-making capabilities for machines similar to humans. In this paper, we present a detailed survey on blockchain applications for AI. We review the literature, tabulate, and summarize the emerging blockchain applications, platforms, and protocols specifically targeting AI area. We also identify and discuss open research challenges of utilizing blockchain technologies for AI.",
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2018.2890507",
+      "url": "https://doi.org/10.1109/access.2018.2890507",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 992,
+        "oa_pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/8600701/08598784.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2907683311"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1080/00207543.2018.1530476",
+      "title": "Supply chain risk management and artificial intelligence: state of the art and future research directions",
+      "authors": [
+        "George Baryannis",
+        "Sahar Validi",
+        "Samir Dani",
+        "Grigoris Antoniou"
+      ],
+      "year": 2018,
+      "abstract": "Supply chain risk management (SCRM) encompasses a wide variety of strategies aiming to identify, assess, mitigate and monitor unexpected events or conditions which might have an impact, mostly adverse, on any part of a supply chain. SCRM strategies often depend on rapid and adaptive decision-making based on potentially large, multidimensional data sources. These characteristics make SCRM a suitable application area for artificial intelligence (AI) techniques. The aim of this paper is to provide a comprehensive review of supply chain literature that addresses problems relevant to SCRM using approaches that fall within the AI spectrum. To that end, an investigation is conducted on the various definitions and classifications of supply chain risk and related notions such as uncertainty. Then, a mapping study is performed to categorise existing literature according to the AI methodology used, ranging from mathematical programming to Machine Learning and Big Data Analytics, and the specific SCRM task they address (identification, assessment or response). Finally, a comprehensive analysis of each category is provided to identify missing aspects and unexplored areas and propose directions for future research at the confluence of SCRM and AI.",
+      "venue": "International Journal of Production Research",
+      "doi": "10.1080/00207543.2018.1530476",
+      "url": "https://pure.hud.ac.uk/en/publications/dc5e9493-d5b6-404f-b574-40328fdf51d3",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ04"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 958,
+        "oa_pdf_url": "https://pure.hud.ac.uk/ws/files/14514165/2018_IJPR.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2893740026"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.jbusres.2020.09.009",
+      "title": "Artificial intelligence in supply chain management: A systematic literature review",
+      "authors": [
+        "Reza Toorajipour",
+        "Vahid Sohrabpour",
+        "Ali Nazarpour",
+        "Pejvak Oghazi",
+        "Maria Fischl"
+      ],
+      "year": 2020,
+      "abstract": "This paper seeks to identify the contributions of artificial intelligence (AI) to supply chain management (SCM) through a systematic review of the existing literature. To address the current scientific gap of AI in SCM, this study aimed to determine the current and potential AI techniques that can enhance both the study and practice of SCM. Gaps in the literature that need to be addressed through scientific research were also identified. More specifically, the following four aspects were covered: (1) the most prevalent AI techniques in SCM; (2) the potential AI techniques for employment in SCM; (3) the current AI-improved SCM subfields; and (4) the subfields that have high potential to be enhanced by AI. A specific set of inclusion and exclusion criteria are used to identify and examine papers from four SCM fields: logistics, marketing, supply chain and production. This paper provides insights through systematic analysis and synthesis.",
+      "venue": "Journal of Business Research",
+      "doi": "10.1016/j.jbusres.2020.09.009",
+      "url": "https://doi.org/10.1016/j.jbusres.2020.09.009",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ04"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 940,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S014829632030583X/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3089252064"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.ijin.2022.08.005",
+      "title": "Artificial intelligence (AI) applications for marketing: A literature-based study",
+      "authors": [
+        "Abid Haleem",
+        "Mohd Javaid",
+        "Mohammad Asim Qadri",
+        "Ravi Pratap Singh",
+        "Rajiv Suman"
+      ],
+      "year": 2022,
+      "abstract": "Artificial Intelligence (AI) has vast potential in marketing. It aids in proliferating information and data sources, improving software's data management capabilities, and designing intricate and advanced algorithms. AI is changing the way brands and users interact with one another. The application of this technology is highly dependent on the nature of the website and the type of business. Marketers can now focus more on the customer and meet their needs in real time. By using AI, they can quickly determine what content to target customers and which channel to employ at what moment, thanks to the data collected and generated by its algorithms. Users feel at ease and are more inclined to buy what is offered when AI is used to personalise their experiences. AI tools can also be used to analyse the performance of a competitor's campaigns and reveal their customers' expectations. Machine Learning (ML) is a subset of AI that allows computers to analyse and interpret data without being explicitly programmed. Furthermore, ML assists humans in solving problems efficiently. The algorithm learns and improves performance and accuracy as more data is fed into the algorithm. For this research, relevant articles on AI in marketing are identified from Scopus, Google scholar, researchGate and other platforms. Then these articles were read, and the theme of the paper was developed. This paper attempts to review the role of AI in marketing. The specific applications of AI in various marketing segments and their transformations for marketing sectors are examined. Finally, critical applications of AI for marketing are recognised and analysed.",
+      "venue": "International Journal of Intelligent Networks",
+      "doi": "10.1016/j.ijin.2022.08.005",
+      "url": "https://doi.org/10.1016/j.ijin.2022.08.005",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 874,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S2666603022000136/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4294647307"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1609/aaai.v33i01.33013656",
+      "title": "Spatiotemporal Multi-Graph Convolution Network for Ride-Hailing Demand Forecasting",
+      "authors": [
+        "Geng Xu",
+        "Yaguang Li",
+        "Leye Wang",
+        "Lingyu Zhang",
+        "Qiang Yang",
+        "Jieping Ye",
+        "Yan Liu"
+      ],
+      "year": 2019,
+      "abstract": "Region-level demand forecasting is an essential task in ridehailing services. Accurate ride-hailing demand forecasting can guide vehicle dispatching, improve vehicle utilization, reduce the wait-time, and mitigate traffic congestion. This task is challenging due to the complicated spatiotemporal dependencies among regions. Existing approaches mainly focus on modeling the Euclidean correlations among spatially adjacent regions while we observe that non-Euclidean pair-wise correlations among possibly distant regions are also critical for accurate forecasting. In this paper, we propose the spatiotemporal multi-graph convolution network (ST-MGCN), a novel deep learning model for ride-hailing demand forecasting. We first encode the non-Euclidean pair-wise correlations among regions into multiple graphs and then explicitly model these correlations using multi-graph convolution. To utilize the global contextual information in modeling the temporal correlation, we further propose contextual gated recurrent neural network which augments recurrent neural network with a contextual-aware gating mechanism to re-weights different historical observations. We evaluate the proposed model on two real-world large scale ride-hailing demand datasets and observe consistent improvement of more than 10% over stateof-the-art baselines.",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "doi": "10.1609/aaai.v33i01.33013656",
+      "url": "https://doi.org/10.1609/aaai.v33i01.33013656",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 868,
+        "oa_pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/4247/4125",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2904832339"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/bioengineering11040337",
+      "title": "The Role of AI in Hospitals and Clinics: Transforming Healthcare in the 21st Century",
+      "authors": [
+        "Shiva Maleki Varnosfaderani",
+        "Mohamad Forouzanfar"
+      ],
+      "year": 2024,
+      "abstract": "As healthcare systems around the world face challenges such as escalating costs, limited access, and growing demand for personalized care, artificial intelligence (AI) is emerging as a key force for transformation. This review is motivated by the urgent need to harness AI's potential to mitigate these issues and aims to critically assess AI's integration in different healthcare domains. We explore how AI empowers clinical decision-making, optimizes hospital operation and management, refines medical image analysis, and revolutionizes patient care and monitoring through AI-powered wearables. Through several case studies, we review how AI has transformed specific healthcare domains and discuss the remaining challenges and possible solutions. Additionally, we will discuss methodologies for assessing AI healthcare solutions, ethical challenges of AI deployment, and the importance of data privacy and bias mitigation for responsible technology use. By presenting a critical assessment of AI's transformative potential, this review equips researchers with a deeper understanding of AI's current and future impact on healthcare. It encourages an interdisciplinary dialogue between researchers, clinicians, and technologists to navigate the complexities of AI implementation, fostering the development of AI-driven solutions that prioritize ethical standards, equity, and a patient-centered approach.",
+      "venue": "Bioengineering",
+      "doi": "10.3390/bioengineering11040337",
+      "url": "https://doi.org/10.3390/bioengineering11040337",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 834,
+        "oa_pdf_url": "https://www.mdpi.com/2306-5354/11/4/337/pdf?version=1711712822",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4393353064"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1186/s40537-020-00329-2",
+      "title": "Predictive big data analytics for supply chain demand forecasting: methods, applications, and research opportunities",
+      "authors": [
+        "Mahya Seyedan",
+        "Fereshteh Mafakheri"
+      ],
+      "year": 2020,
+      "abstract": "Abstract Big data analytics (BDA) in supply chain management (SCM) is receiving a growing attention. This is due to the fact that BDA has a wide range of applications in SCM, including customer behavior analysis, trend analysis, and demand prediction. In this survey, we investigate the predictive BDA applications in supply chain demand forecasting to propose a classification of these applications, identify the gaps, and provide insights for future research. We classify these algorithms and their applications in supply chain management into time-series forecasting, clustering, K-nearest-neighbors, neural networks, regression analysis, support vector machines, and support vector regression. This survey also points to the fact that the literature is particularly lacking on the applications of BDA for demand forecasting in the case of closed-loop supply chains (CLSCs) and accordingly highlights avenues for future research.",
+      "venue": "Journal Of Big Data",
+      "doi": "10.1186/s40537-020-00329-2",
+      "url": "https://doi.org/10.1186/s40537-020-00329-2",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 479,
+        "oa_pdf_url": "https://journalofbigdata.springeropen.com/track/pdf/10.1186/s40537-020-00329-2",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3044719873"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1111/jbl.12364",
+      "title": "Artificial intelligence in logistics and supply chain management: A primer and roadmap for research",
+      "authors": [
+        "R. Glenn Richey",
+        "Soumyadeb Chowdhury",
+        "Beth Davis‐Sramek",
+        "Mihalis Giannakis",
+        "Yogesh K. Dwivedi"
+      ],
+      "year": 2023,
+      "abstract": "Abstract The dawn of generative artificial intelligence (AI) has the potential to transform logistics and supply chain management radically. However, this promising innovation is met with a scholarly discourse grappling with an interplay between the promising capabilities and potential drawbacks. This conversation frequently includes dystopian forecasts of mass unemployment and detrimental repercussions concerning academic research integrity. Despite the current hype, existing research exploring the intersection between AI and the logistics and supply chain management (L&amp;SCM) sector remains limited. Therefore, this editorial seeks to fill this void, synthesizing the potential applications of AI within the L&amp;SCM domain alongside an analysis of the implementation challenges. In doing so, we propose a robust research framework as a primer and roadmap for future research. This will give researchers and organizations comprehensive insights and strategies to navigate the complex yet promising landscape of AI integration within the L&amp;SCM domain.",
+      "venue": "Journal of Business Logistics",
+      "doi": "10.1111/jbl.12364",
+      "url": "https://doi.org/10.1111/jbl.12364",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 418,
+        "oa_pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jbl.12364",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4387163553"
+        }
+      }
+    },
+    {
+      "paper_id": "10.30574/gscarr.2024.18.2.0063",
+      "title": "AI-driven warehouse automation: A comprehensive review of systems",
+      "authors": [
+        "Enoch Oluwademilade Sodiya",
+        "Uchenna Joseph Umoga",
+        "Olukunle Oladipupo Amoo",
+        "Akoh Atadoga"
+      ],
+      "year": 2024,
+      "abstract": "This comprehensive review explores the profound impact of artificial intelligence (AI) on warehouse automation, providing an in-depth examination of various AI-driven systems. As industries increasingly embrace automation to enhance efficiency and streamline operations, the integration of AI technologies into warehouse management systems has become pivotal, reshaping the landscape of logistics and supply chain management. AI-driven warehouse automation systems leverage advanced algorithms to optimize various aspects of warehouse operations, from inventory management to order fulfillment. Machine learning algorithms play a key role in demand forecasting, allowing warehouses to predict and adapt to changing customer needs. Computer vision technologies enhance robotic vision, facilitating tasks such as item recognition, pick-and-place operations, and quality control. These advancements significantly contribute to increased accuracy, speed, and cost-effectiveness in warehouse processes. The review provides a detailed examination of the applications of AI in warehouse automation, encompassing autonomous mobile robots (AMRs), robotic arms, and automated guided vehicles (AGVs). AMRs equipped with AI algorithms navigate warehouse environments autonomously, optimizing pick routes and adapting to changes in the warehouse layout. Robotic arms, enhanced by AI, enable precise and adaptable material handling, contributing to the efficiency of tasks like packing and palletizing. AGVs, guided by AI, ensure seamless material transport within warehouses, enhancing overall operational agility. Recent trends in AI-driven warehouse automation systems underscore the dynamic evolution of this field. Edge computing solutions empower these systems to process data locally, reducing latency and enhancing real-time decision-making. Reinforcement learning algorithms enable robotic systems to learn and adapt their behavior based on changing environmental conditions, contributing to continuous improvement and efficiency gains. In conclusion, this review illuminates the pivotal role of AI in transforming warehouse automation systems, revolutionizing the way logistics and supply chain operations are conducted. The collaborative synergy between AI and warehouse automation promises to drive unprecedented advancements in efficiency, accuracy, and adaptability within the evolving landscape of modern warehouses.",
+      "venue": "GSC Advanced Research and Reviews",
+      "doi": "10.30574/gscarr.2024.18.2.0063",
+      "url": "https://doi.org/10.30574/gscarr.2024.18.2.0063",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 138,
+        "oa_pdf_url": "https://gsconlinepress.com/journals/gscarr/sites/default/files/GSCARR-2024-0063.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4391977257"
+        }
+      }
+    },
+    {
+      "paper_id": "10.21275/sr24314073027",
+      "title": "AI - Driven Supply Chain Optimization: Enhancing Inventory Management, Demand Forecasting, and Logistics within ERP Systems",
+      "authors": [
+        "Saurabh Suman Choudhuri"
+      ],
+      "year": 2024,
+      "abstract": "This research paper delves into the realm of AI -driven supply chain optimization within ERP systems, with a specific focus on inventory management, demand forecasting, and logistics operations in the Indian context. The primary objective is to explore the extent to which integrating AI into ERP systems can enhance supply chain performance metrics. Employing a quantitative research design, the study gathered data through a comprehensive survey targeting supply chain managers and IT professionals across various industries in India. Structural Equation Modeling (SEM) was utilized to analyze the collected data, providing a robust framework to assess the relationships between AI integration and supply chain performance indicators. Key findings from the SEM analysis reveal a significant positive impact of AI integration on inventory management efficiency, demand forecasting accuracy, and logistics operations. The results indicate that higher levels of AI integration correlate with substantial improvements in these supply chain performance metrics, underscoring the scalability of AI benefits in supply chain optimization. The study fills a critical gap in the literature by offering empirical evidence on the effectiveness of AI -driven ERP systems in the Indian supply chain context, thereby contributing actionable insights for businesses operating in or with India. These findings have broad implications for supply chain management practices, suggesting that businesses can achieve considerable gains in efficiency and effectiveness by adopting AI -driven ERP solutions. The research underscores the transformative potential of AI in supply chain optimization and highlights the need for businesses to embrace these technologies to remain competitive in the rapidly evolving global market.",
+      "venue": "International Journal of Science and Research (IJSR)",
+      "doi": "10.21275/sr24314073027",
+      "url": "https://doi.org/10.21275/sr24314073027",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 13,
+        "oa_pdf_url": "https://doi.org/10.21275/sr24314073027",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4396862808"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.future.2013.01.010",
+      "title": "Internet of Things (IoT): A vision, architectural elements, and future directions",
+      "authors": [
+        "Jayavardhana Gubbi",
+        "Rajkumar Buyya",
+        "Slaven Marusic",
+        "Marimuthu Palaniswami"
+      ],
+      "year": 2013,
+      "abstract": null,
+      "venue": "Future Generation Computer Systems",
+      "doi": "10.1016/j.future.2013.01.010",
+      "url": "http://hdl.handle.net/11343/197439",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_only",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 12068,
+        "oa_pdf_url": "http://hdl.handle.net/11343/197439",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2111619626"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1007/s42979-021-00592-x",
+      "title": "Machine Learning: Algorithms, Real-World Applications and Research Directions",
+      "authors": [
+        "Iqbal H. Sarker"
+      ],
+      "year": 2021,
+      "abstract": null,
+      "venue": "SN Computer Science",
+      "doi": "10.1007/s42979-021-00592-x",
+      "url": "https://doi.org/10.1007/s42979-021-00592-x",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_only",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 5245,
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s42979-021-00592-x.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3135028703"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.ijinfomgt.2017.12.005",
+      "title": "1 Blockchain’s roles in meeting key supply chain management objectives",
+      "authors": [
+        "Nir Kshetri"
+      ],
+      "year": 2017,
+      "abstract": null,
+      "venue": "International Journal of Information Management",
+      "doi": "10.1016/j.ijinfomgt.2017.12.005",
+      "url": "https://doi.org/10.1016/j.ijinfomgt.2017.12.005",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_only",
+      "matched_queries": [
+        "IQ01",
+        "IQ04"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 2084,
+        "oa_pdf_url": "http://libres.uncg.edu/ir/uncg/f/N_Kshetri_Blockchains_Roles_2018.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2773929027"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.compind.2020.103187",
+      "title": "Agri-food 4.0: A survey of the supply chains and technologies for the future agriculture",
+      "authors": [
+        "Mario Lezoche",
+        "Jorge E. Hernández",
+        "M. M. E. Alemany",
+        "Hervé Panetto",
+        "Janusz Kacprzyk"
+      ],
+      "year": 2020,
+      "abstract": null,
+      "venue": "Computers in Industry",
+      "doi": "10.1016/j.compind.2020.103187",
+      "url": "https://doi.org/10.1016/j.compind.2020.103187",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_only",
+      "matched_queries": [
+        "IQ04"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 817,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S0166361519307584",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2995946162"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.techfore.2020.120557",
+      "title": "The impact of big data analytics and artificial intelligence on green supply chain process integration and hospital environmental performance",
+      "authors": [
+        "Smaïl Benzidia",
+        "Naouel Makaoui",
+        "Omar Bentahar"
+      ],
+      "year": 2021,
+      "abstract": null,
+      "venue": "Technological Forecasting and Social Change",
+      "doi": "10.1016/j.techfore.2020.120557",
+      "url": "https://doi.org/10.1016/j.techfore.2020.120557",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_only",
+      "matched_queries": [
+        "IQ04"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 679,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S0040162520313834",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3118651707"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1007/s10479-020-03912-1",
+      "title": "Supply chain disruptions and resilience: a major review and future research agenda",
+      "authors": [
+        "Korina Katsaliaki",
+        "Panagiota Galetsi⁠",
+        "Sameer Kumar"
+      ],
+      "year": 2021,
+      "abstract": null,
+      "venue": "Annals of Operations Research",
+      "doi": "10.1007/s10479-020-03912-1",
+      "url": "https://doi.org/10.1007/s10479-020-03912-1",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_only",
+      "matched_queries": [
+        "IQ04"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 618,
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s10479-020-03912-1.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3118822426"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.ijpe.2023.108817",
+      "title": "Impact of supply chain digitalization on supply chain resilience and performance: A multi-mediation model",
+      "authors": [
+        "Nanyang Zhao",
+        "Jiangtao Hong",
+        "Kwok Hung Lau"
+      ],
+      "year": 2023,
+      "abstract": null,
+      "venue": "International Journal of Production Economics",
+      "doi": "10.1016/j.ijpe.2023.108817",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/9946879",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_only",
+      "matched_queries": [
+        "IQ04"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 577,
+        "oa_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9946879/pdf/main.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4321599671"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1007/978-981-13-8461-5_98",
+      "title": "Applications of Machine Learning Techniques in Supply Chain Optimization",
+      "authors": [
+        "Sandhya Makkar",
+        "G. Naga Rama Devi",
+        "Vijender Kumar Solanki"
+      ],
+      "year": 2019,
+      "abstract": null,
+      "venue": null,
+      "doi": "10.1007/978-981-13-8461-5_98",
+      "url": "https://doi.org/10.1007/978-981-13-8461-5_98",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_only",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 45,
+        "oa_pdf_url": null,
+        "source_ids": {
+          "openalex": "https://openalex.org/w2954822564"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1007/978-3-031-08954-1_106",
+      "title": "Artificial Intelligence in Logistics and Supply Chain Management: A Perspective on Research Trends and Challenges",
+      "authors": [
+        "Hasan Balfaqih"
+      ],
+      "year": 2022,
+      "abstract": null,
+      "venue": "Lecture notes in networks and systems",
+      "doi": "10.1007/978-3-031-08954-1_106",
+      "url": "https://doi.org/10.1007/978-3-031-08954-1_106",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_only",
+      "matched_queries": [
+        "IQ01"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 9,
+        "oa_pdf_url": null,
+        "source_ids": {
+          "openalex": "https://openalex.org/w4285040658"
+        }
+      }
+    }
+  ]
+}

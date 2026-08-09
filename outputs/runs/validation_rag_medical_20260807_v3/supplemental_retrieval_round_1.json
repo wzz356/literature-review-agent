@@ -1,0 +1,774 @@
+{
+  "round": 1,
+  "queries": [
+    {
+      "query_id": "SQ01",
+      "query": "open access PDF retrieval-augmented generation for medical question answering Applications: research mechanisms and evidence",
+      "parent_gap_id": "gap:evidence:theme_applications",
+      "purpose": "Address missing_evidence: 1/1 papers in 'Applications: research mechanisms and evidence' lack parsed full text."
+    },
+    {
+      "query_id": "SQ02",
+      "query": "open access PDF retrieval-augmented generation for medical question answering Healthcare: research mechanisms and evidence",
+      "parent_gap_id": "gap:evidence:theme_healthcare",
+      "purpose": "Address missing_evidence: 1/1 papers in 'Healthcare: research mechanisms and evidence' lack parsed full text."
+    },
+    {
+      "query_id": "SQ03",
+      "query": "open access PDF retrieval-augmented generation for medical question answering Retrieval: research mechanisms and evidence",
+      "parent_gap_id": "gap:evidence:theme_retrieval",
+      "purpose": "Address missing_evidence: 5/10 papers in 'Retrieval: research mechanisms and evidence' lack parsed full text."
+    },
+    {
+      "query_id": "SQ04",
+      "query": "retrieval-augmented generation for medical question answering Applications: research mechanisms and evidence empirical or analytical study",
+      "parent_gap_id": "gap:thin:theme_applications",
+      "purpose": "Address thin_theme: Theme 'Applications: research mechanisms and evidence' has 1 primary paper(s); the plan requires at least three for reliable synthesis."
+    }
+  ],
+  "candidate_count_before": 36,
+  "retrieved_unique_count": 22,
+  "candidate_count_after": 52,
+  "new_paper_count": 16,
+  "new_papers": [
+    {
+      "paper_id": "10.1016/j.tele.2018.11.006",
+      "title": "A systematic literature review of blockchain-based applications: Current status, classification and open issues",
+      "authors": [
+        "Fran Casino",
+        "Thomas K. Dasaklis",
+        "Constantinos Patsakis"
+      ],
+      "year": 2018,
+      "abstract": "This work provides a systematic literature review of blockchain-based applications across multiple domains. The aim is to investigate the current state of blockchain technology and its applications and to highlight how specific characteristics of this disruptive technology can revolutionise “business-as-usual” practices. To this end, the theoretical underpinnings of numerous research papers published in high ranked scientific journals during the last decade, along with several reports from grey literature as a means of streamlining our assessment and capturing the continuously expanding blockchain domain, are included in this review. Based on a structured, systematic review and thematic content analysis of the discovered literature, we present a comprehensive classification of blockchain-enabled applications across diverse sectors such as supply chain, business, healthcare, IoT, privacy, and data management, and we establish key themes, trends and emerging areas for research. We also point to the shortcomings identified in the relevant literature, particularly limitations the blockchain technology presents and how these limitations spawn across different sectors and industries. Building on these findings, we identify various research gaps and future exploratory directions that are anticipated to be of significant value both for academics and practitioners.",
+      "venue": "Telematics and Informatics",
+      "doi": "10.1016/j.tele.2018.11.006",
+      "url": "https://doi.org/10.1016/j.tele.2018.11.006",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S0736585318306324/pdf",
+        "parent_gap_id": "gap:evidence:theme_applications"
+      }
+    },
+    {
+      "paper_id": "10.1186/1472-6947-12-67",
+      "title": "A Systematic Review of Healthcare Applications for Smartphones",
+      "authors": [
+        "Abu Saleh Mohammad Mosa",
+        "Illhoi Yoo",
+        "Lincoln Sheets"
+      ],
+      "year": 2012,
+      "abstract": "BACKGROUND: Advanced mobile communications and portable computation are now combined in handheld devices called \"smartphones\", which are also capable of running third-party software. The number of smartphone users is growing rapidly, including among healthcare professionals. The purpose of this study was to classify smartphone-based healthcare technologies as discussed in academic literature according to their functionalities, and summarize articles in each category. METHODS: In April 2011, MEDLINE was searched to identify articles that discussed the design, development, evaluation, or use of smartphone-based software for healthcare professionals, medical or nursing students, or patients. A total of 55 articles discussing 83 applications were selected for this study from 2,894 articles initially obtained from the MEDLINE searches. RESULTS: A total of 83 applications were documented: 57 applications for healthcare professionals focusing on disease diagnosis (21), drug reference (6), medical calculators (8), literature search (6), clinical communication (3), Hospital Information System (HIS) client applications (4), medical training (2) and general healthcare applications (7); 11 applications for medical or nursing students focusing on medical education; and 15 applications for patients focusing on disease management with chronic illness (6), ENT-related (4), fall-related (3), and two other conditions (2). The disease diagnosis, drug reference, and medical calculator applications were reported as most useful by healthcare professionals and medical or nursing students. CONCLUSIONS: Many medical applications for smartphones have been developed and widely used by health professionals and patients. The use of smartphones is getting more attention in healthcare day by day. Medical applications make smartphones useful tools in the practice of evidence-based medicine at the point of care, in addition to their use in mobile clinical communication. Also, smartphones can play a very important role in patient education, disease self-management, and remote monitoring of patients.",
+      "venue": "BMC Medical Informatics and Decision Making",
+      "doi": "10.1186/1472-6947-12-67",
+      "url": "https://doi.org/10.1186/1472-6947-12-67",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://bmcmedinformdecismak.biomedcentral.com/counter/pdf/10.1186/1472-6947-12-67",
+        "parent_gap_id": "gap:evidence:theme_applications"
+      }
+    },
+    {
+      "paper_id": "10.1007/s40593-019-00186-y",
+      "title": "A Systematic Review of Automatic Question Generation for Educational Purposes",
+      "authors": [
+        "Ghader Kurdi",
+        "Jared Leo",
+        "Bijan Parsia",
+        "Uli Sattler",
+        "Salam Al-E’mari"
+      ],
+      "year": 2019,
+      "abstract": "Abstract While exam-style questions are a fundamental educational tool serving a variety of purposes, manual construction of questions is a complex process that requires training, experience, and resources. This, in turn, hinders and slows down the use of educational activities (e.g. providing practice questions) and new advances (e.g. adaptive testing) that require a large pool of questions. To reduce the expenses associated with manual construction of questions and to satisfy the need for a continuous supply of new questions, automatic question generation (AQG) techniques were introduced. This review extends a previous review on AQG literature that has been published up to late 2014. It includes 93 papers that were between 2015 and early 2019 and tackle the automatic generation of questions for educational purposes. The aims of this review are to: provide an overview of the AQG community and its activities, summarise the current trends and advances in AQG, highlight the changes that the area has undergone in the recent years, and suggest areas for improvement and future opportunities for AQG. Similar to what was found previously, there is little focus in the current literature on generating questions of controlled difficulty, enriching question forms and structures, automating template construction, improving presentation, and generating feedback. Our findings also suggest the need to further improve experimental reporting, harmonise evaluation metrics, and investigate other evaluation methods that are more feasible.",
+      "venue": "International Journal of Artificial Intelligence in Education",
+      "doi": "10.1007/s40593-019-00186-y",
+      "url": "https://doi.org/10.1007/s40593-019-00186-y",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s40593-019-00186-y.pdf",
+        "parent_gap_id": "gap:evidence:theme_applications"
+      }
+    },
+    {
+      "paper_id": "10.1109/comst.2019.2962586",
+      "title": "A Survey on the Internet of Things (IoT) Forensics: Challenges, Approaches, and Open Issues",
+      "authors": [
+        "Maria Stoyanova",
+        "Yannis Nikoloudakis",
+        "Spyros Panagiotakis",
+        "Evangelos Pallis",
+        "Evangelos Markakis"
+      ],
+      "year": 2020,
+      "abstract": "Today is the era of the Internet of Things (IoT). The recent advances in hardware and information technology have accelerated the deployment of billions of interconnected, smart and adaptive devices in critical infrastructures like health, transportation, environmental control, and home automation. Transferring data over a network without requiring any kind of human-to-computer or human-to-human interaction, brings reliability and convenience to consumers, but also opens a new world of opportunity for intruders, and introduces a whole set of unique and complicated questions to the field of Digital Forensics. Although IoT data could be a rich source of evidence, forensics professionals cope with diverse problems, starting from the huge variety of IoT devices and non-standard formats, to the multi-tenant cloud infrastructure and the resulting multi-jurisdictional litigations. A further challenge is the end-to-end encryption which represents a trade-off between users' right to privacy and the success of the forensics investigation. Due to its volatile nature, digital evidence has to be acquired and analyzed using validated tools and techniques that ensure the maintenance of the Chain of Custody. Therefore, the purpose of this paper is to identify and discuss the main issues involved in the complex process of IoT-based investigations, particularly all legal, privacy and cloud security challenges. Furthermore, this work provides an overview of the past and current theoretical models in the digital forensics science. Special attention is paid to frameworks that aim to extract data in a privacy-preserving manner or secure the evidence integrity using decentralized blockchain-based solutions. In addition, the present paper addresses the ongoing Forensics-as-a-Service (FaaS) paradigm, as well as some promising cross-cutting data reduction and forensics intelligence techniques. Finally, several other research trends and open issues are presented, with emphasis on the need for proactive Forensics Readiness strategies and generally agreed-upon standards.",
+      "venue": "IEEE Communications Surveys & Tutorials",
+      "doi": "10.1109/comst.2019.2962586",
+      "url": "https://doi.org/10.1109/comst.2019.2962586",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://ieeexplore.ieee.org/ielx7/9739/9102343/08950109.pdf",
+        "parent_gap_id": "gap:evidence:theme_applications"
+      }
+    },
+    {
+      "paper_id": "10.1093/nar/gkv1290",
+      "title": "Database resources of the National Center for Biotechnology Information",
+      "authors": [
+        "NCBI Resource Coordinators"
+      ],
+      "year": 2015,
+      "abstract": "The National Center for Biotechnology Information (NCBI) provides a large suite of online resources for biological information and data, including the GenBank(®) nucleic acid sequence database and the PubMed database of citations and abstracts for published life science journals. Additional NCBI resources focus on literature (PubMed Central (PMC), Bookshelf and PubReader), health (ClinVar, dbGaP, dbMHC, the Genetic Testing Registry, HIV-1/Human Protein Interaction Database and MedGen), genomes (BioProject, Assembly, Genome, BioSample, dbSNP, dbVar, Epigenomics, the Map Viewer, Nucleotide, Probe, RefSeq, Sequence Read Archive, the Taxonomy Browser and the Trace Archive), genes (Gene, Gene Expression Omnibus (GEO), HomoloGene, PopSet and UniGene), proteins (Protein, the Conserved Domain Database (CDD), COBALT, Conserved Domain Architecture Retrieval Tool (CDART), the Molecular Modeling Database (MMDB) and Protein Clusters) and chemicals (Biosystems and the PubChem suite of small molecule databases). The Entrez system provides search and retrieval operations for most of these databases. Augmenting many of the web applications are custom implementations of the BLAST program optimized to search specialized datasets. All of these resources can be accessed through the NCBI home page at www.ncbi.nlm.nih.gov.",
+      "venue": "Nucleic Acids Research",
+      "doi": "10.1093/nar/gkv1290",
+      "url": "https://doi.org/10.1093/nar/gkv1290",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://academic.oup.com/nar/article-pdf/44/D1/D7/9483860/gkv1290.pdf",
+        "parent_gap_id": "gap:evidence:theme_applications"
+      }
+    },
+    {
+      "paper_id": "10.1016/s1474-4422(22)00309-x",
+      "title": "Traumatic brain injury: progress and challenges in prevention, clinical care, and research",
+      "authors": [
+        "Andrew I.R. Maas",
+        "David Menon",
+        "Geoffrey T. Manley",
+        "Mathew Abrams",
+        "Cecilia Åkerlund",
+        "Nada Anđelić",
+        "Marcel Aries",
+        "Tom Bashford",
+        "Michael J. Bell",
+        "Yelena G. Bodien",
+        "Benjamin L. Brett",
+        "András Büki",
+        "Randall M. Chesnut",
+        "Giuseppe Citerio",
+        "David Clark",
+        "Betony Clasby",
+        "D. James Cooper",
+        "Endre Czeiter",
+        "Marek Czosnyka",
+        "Kristen Dams-O’Connor",
+        "Véronique De Keyser",
+        "Ramon Diaz‐Arrastia",
+        "Ari Ercole",
+        "Thomas A. van Essen",
+        "Éanna Falvey",
+        "Adam R. Ferguson",
+        "Anthony Figaji",
+        "Melinda Fitzgerald",
+        "Brandon Foreman",
+        "Dashiell Gantner",
+        "Guoyi Gao",
+        "Joseph T. Giacino",
+        "Benjamin Gravesteijn",
+        "Fabián Güiza",
+        "Deepak Gupta",
+        "Mark Gurnell",
+        "Juanita A. Haagsma",
+        "Flora M. Hammond",
+        "Gregory W. J. Hawryluk",
+        "Peter J. Hutchinson",
+        "Mathieu van der Jagt",
+        "Sonia Jain",
+        "Swati Jain",
+        "Jiyao Jiang",
+        "Hope Kent",
+        "Angelos G. Kolias",
+        "Erwin J. O. Kompanje",
+        "Fiona Lecky",
+        "Hester F. Lingsma",
+        "Marc Maegele",
+        "Marek Majdán",
+        "Amy J. Markowitz",
+        "Michael McCrea",
+        "Geert Meyfroidt",
+        "Ana Mikolić",
+        "Stefania Mondello",
+        "Pratik Mukherjee",
+        "David Nelson",
+        "Lindsay D. Nelson",
+        "Virginia Newcombe",
+        "David O. Okonkwo",
+        "Matej Orešič",
+        "Wilco C. Peul",
+        "Dana Pisică",
+        "Suzanne Polinder",
+        "Jennie Ponsford",
+        "Louis Puybasset",
+        "Rahul Raj",
+        "Chiara Robba",
+        "Cecilie Røe",
+        "Jonathan Rosand",
+        "Peter Schueler",
+        "David Sharp",
+        "Peter Smielewski",
+        "Murray B. Stein",
+        "Nicole von Steinbüchel",
+        "William Stewart",
+        "Ewout W. Steyerberg",
+        "Nino Stocchetti",
+        "Nancy Temkin",
+        "Olli Tenovuo",
+        "Alice Theadom",
+        "Ilias Thomas",
+        "Abel Torres‐Espín",
+        "Alexis F. Turgeon",
+        "Andreas Unterberg",
+        "Dominique Van Praag",
+        "Ernest van Veen",
+        "Jan Verheyden",
+        "Thijs Vande Vyvere",
+        "Kevin Wang",
+        "Eveline Wiegers",
+        "W. Huw Williams",
+        "Lindsay Wilson",
+        "Stephen R. Wisniewski",
+        "Alexander Younsi",
+        "John K. Yue",
+        "Esther L. Yuh",
+        "Frederick A. Zeiler",
+        "Marina Zeldovich"
+      ],
+      "year": 2022,
+      "abstract": null,
+      "venue": "The Lancet Neurology",
+      "doi": "10.1016/s1474-4422(22)00309-x",
+      "url": "https://doi.org/10.1016/s1474-4422(22)00309-x",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "http://www.thelancet.com/article/S147444222200309X/pdf",
+        "parent_gap_id": "gap:evidence:theme_applications"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.xgen.2021.100029",
+      "title": "GA4GH: International policies and standards for data sharing across genomic research and healthcare",
+      "authors": [
+        "Heidi L. Rehm",
+        "Angela Page",
+        "Lindsay Smith",
+        "Jeremy Adams",
+        "Gil Alterovitz",
+        "Lawrence Babb",
+        "Maxmillian P. Barkley",
+        "Michael Baudis",
+        "Michael J. S. Beauvais",
+        "Tim Beck",
+        "J. Beckmann",
+        "Sergi Beltrán",
+        "David L. Bernick",
+        "Alexander Bernier",
+        "James Bonfield",
+        "Tiffany Boughtwood",
+        "Guillaume Bourque",
+        "Sarion R. Bowers",
+        "Anthony J. Brookes",
+        "Michael Brudno",
+        "Matthew Brush",
+        "David Bujold",
+        "Tony Burdett",
+        "Orion J. Buske",
+        "Moran N. Cabili",
+        "Daniel Cameron",
+        "Robert J. Carroll",
+        "Esmeralda Casas-Silva",
+        "Debyani Chakravarty",
+        "Bimal P. Chaudhari",
+        "Shu Hui Chen",
+        "J. Michael Cherry",
+        "Justina Chung",
+        "Melissa Cline",
+        "Hayley Clissold",
+        "Robert Cook‐Deegan",
+        "Mélanie Courtot",
+        "Fiona Cunningham",
+        "Miro Cupak",
+        "Robert M. Davies",
+        "Danielle Denisko",
+        "Megan Doerr",
+        "Lena Dolman",
+        "Edward S. Dove",
+        "Lewis Jonathan Dursi",
+        "Stephanie O. M. Dyke",
+        "James A. Eddy",
+        "Karen Eilbeck",
+        "Kyle Ellrott",
+        "Susan Fairley",
+        "Khalid A. Fakhro",
+        "Helen V. Firth",
+        "Michael Fitzsimons",
+        "Marc Fiume",
+        "Paul Flicek",
+        "Ian Fore",
+        "Mallory Freeberg",
+        "Robert R. Freimuth",
+        "Lauren A. Fromont",
+        "Jonathan Fuerth",
+        "Clara Gaff",
+        "Weiniu Gan",
+        "Elena M. Ghanaim",
+        "David Glazer",
+        "Robert C. Green",
+        "Malachi Griffith",
+        "Obi L. Griffith",
+        "Robert L. Grossman",
+        "Tudor Groza",
+        "Jaime M. Guidry Auvil",
+        "Roderic Guigó",
+        "Dipayan Gupta",
+        "Melissa Haendel",
+        "Ada Hamosh",
+        "David Hansen",
+        "Reece K. Hart",
+        "Dean M. Hartley",
+        "David Haussler",
+        "Rachele Hendricks‐Sturrup",
+        "Calvin Wai-Loon Ho",
+        "Ashley E. Hobb",
+        "Michael M. Hoffman",
+        "Oliver Hofmann",
+        "Petr Holub",
+        "Jacob Shujui Hsu",
+        "Jean‐Pierre Hubaux",
+        "Sarah Hunt",
+        "Ammar Husami",
+        "Julius O.B. Jacobsen",
+        "Saumya S. Jamuar",
+        "Elizabeth Janes",
+        "Francis Jeanson",
+        "Aina Jené",
+        "Amber L. Johns",
+        "Yann Joly",
+        "Steven J.M. Jones",
+        "Alexander Kanitz",
+        "Yoshihiro Kato",
+        "Thomas Keane",
+        "Kristina Kekesi-Lafrance"
+      ],
+      "year": 2021,
+      "abstract": "The Global Alliance for Genomics and Health (GA4GH) aims to accelerate biomedical advances by enabling the responsible sharing of clinical and genomic data through both harmonized data aggregation and federated approaches. The decreasing cost of genomic sequencing (along with other genome-wide molecular assays) and increasing evidence of its clinical utility will soon drive the generation of sequence data from tens of millions of humans, with increasing levels of diversity. In this perspective, we present the GA4GH strategies for addressing the major challenges of this data revolution. We describe the GA4GH organization, which is fueled by the development efforts of eight Work Streams and informed by the needs of 24 Driver Projects and other key stakeholders. We present the GA4GH suite of secure, interoperable technical standards and policy frameworks and review the current status of standards, their relevance to key domains of research and clinical care, and future plans of GA4GH. Broad international participation in building, adopting, and deploying GA4GH standards and frameworks will catalyze an unprecedented effort in data sharing that will be critical to advancing genomic medicine and ensuring that all populations can access its benefits.",
+      "venue": "Cell Genomics",
+      "doi": "10.1016/j.xgen.2021.100029",
+      "url": "https://doi.org/10.1016/j.xgen.2021.100029",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ02"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S2666979X21000367/pdf",
+        "parent_gap_id": "gap:evidence:theme_healthcare"
+      }
+    },
+    {
+      "paper_id": "10.1186/s13643-016-0249-x",
+      "title": "Searching for qualitative research for inclusion in systematic reviews: a structured methodological review",
+      "authors": [
+        "Andrew Booth"
+      ],
+      "year": 2016,
+      "abstract": "BACKGROUND: Qualitative systematic reviews or qualitative evidence syntheses (QES) are increasingly recognised as a way to enhance the value of systematic reviews (SRs) of clinical trials. They can explain the mechanisms by which interventions, evaluated within trials, might achieve their effect. They can investigate differences in effects between different population groups. They can identify which outcomes are most important to patients, carers, health professionals and other stakeholders. QES can explore the impact of acceptance, feasibility, meaningfulness and implementation-related factors within a real world setting and thus contribute to the design and further refinement of future interventions. To produce valid, reliable and meaningful QES requires systematic identification of relevant qualitative evidence. Although the methodologies of QES, including methods for information retrieval, are well-documented, little empirical evidence exists to inform their conduct and reporting. METHODS: This structured methodological overview examines papers on searching for qualitative research identified from the Cochrane Qualitative and Implementation Methods Group Methodology Register and from citation searches of 15 key papers. RESULTS: A single reviewer reviewed 1299 references. Papers reporting methodological guidance, use of innovative methodologies or empirical studies of retrieval methods were categorised under eight topical headings: overviews and methodological guidance, sampling, sources, structured questions, search procedures, search strategies and filters, supplementary strategies and standards. CONCLUSIONS: This structured overview presents a contemporaneous view of information retrieval for qualitative research and identifies a future research agenda. This review concludes that poor empirical evidence underpins current information practice in information retrieval of qualitative research. A trend towards improved transparency of search methods and further evaluation of key search procedures offers the prospect of rapid development of search methods.",
+      "venue": "Systematic Reviews",
+      "doi": "10.1186/s13643-016-0249-x",
+      "url": "https://doi.org/10.1186/s13643-016-0249-x",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ02"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-016-0249-x",
+        "parent_gap_id": "gap:evidence:theme_healthcare"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.inffus.2021.05.008",
+      "title": "A review of uncertainty quantification in deep learning: Techniques, applications and challenges",
+      "authors": [
+        "Moloud Abdar",
+        "Farhad Pourpanah",
+        "Sadiq Hussain",
+        "Dana Rezazadegan",
+        "Li Liu",
+        "Mohammad Ghavamzadeh",
+        "Paul Fieguth",
+        "Xiaochun Cao",
+        "Abbas Khosravi",
+        "U. Rajendra Acharya",
+        "Vladimir Makarenkov",
+        "Saeid Nahavandi"
+      ],
+      "year": 2021,
+      "abstract": "Uncertainty quantification (UQ) methods play a pivotal role in reducing the impact of uncertainties during both optimization and decision making processes. They have been applied to solve a variety of real-world problems in science and engineering. Bayesian approximation and ensemble learning techniques are two widely-used types of uncertainty quantification (UQ) methods. In this regard, researchers have proposed different UQ methods and examined their performance in a variety of applications such as computer vision (e.g., self-driving cars and object detection), image processing (e.g., image restoration), medical image analysis (e.g., medical image classification and segmentation), natural language processing (e.g., text classification, social media texts and recidivism risk-scoring), bioinformatics, etc. This study reviews recent advances in UQ methods used in deep learning, investigates the application of these methods in reinforcement learning, and highlights fundamental research challenges and directions associated with UQ.",
+      "venue": "Information Fusion",
+      "doi": "10.1016/j.inffus.2021.05.008",
+      "url": "https://doi.org/10.1016/j.inffus.2021.05.008",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ04"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S1566253521001081/pdf",
+        "parent_gap_id": "gap:thin:theme_applications"
+      }
+    },
+    {
+      "paper_id": "10.1109/access.2014.2332453",
+      "title": "Toward Scalable Systems for Big Data Analytics: A Technology Tutorial",
+      "authors": [
+        "Han Hu",
+        "Yonggang Wen",
+        "Tat‐Seng Chua",
+        "Xuelong Li"
+      ],
+      "year": 2014,
+      "abstract": "Recent technological advancements have led to a deluge of data from distinctive domains (e.g., health care and scientific sensors, user-generated data, Internet and financial companies, and supply chain systems) over the past two decades. The term big data was coined to capture the meaning of this emerging trend. In addition to its sheer volume, big data also exhibits other unique characteristics as compared with traditional data. For instance, big data is commonly unstructured and require more real-time analysis. This development calls for new system architectures for data acquisition, transmission, storage, and large-scale data processing mechanisms. In this paper, we present a literature survey and system tutorial for big data analytics platforms, aiming to provide an overall picture for nonexpert readers and instill a do-it-yourself spirit for advanced audiences to customize their own big-data solutions. First, we present the definition of big data and discuss big data challenges. Next, we present a systematic framework to decompose big data systems into four sequential modules, namely data generation, data acquisition, data storage, and data analytics. These four modules form a big data value chain. Following that, we present a detailed survey of numerous approaches and mechanisms from research and industry communities. In addition, we present the prevalent Hadoop framework for addressing big data challenges. Finally, we outline several evaluation benchmarks and potential research directions for big data systems.",
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2014.2332453",
+      "url": "https://doi.org/10.1109/access.2014.2332453",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ04"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/6705689/06842585.pdf",
+        "parent_gap_id": "gap:thin:theme_applications"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.ijinfomgt.2023.102642",
+      "title": "Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy",
+      "authors": [
+        "Yogesh K. Dwivedi",
+        "Nir Kshetri",
+        "Laurie Hughes",
+        "Emma Slade",
+        "Anand Jeyaraj",
+        "Arpan Kumar Kar",
+        "Abdullah M. Baabdullah",
+        "Alex Koohang",
+        "Vishnupriya Raghavan",
+        "Manju Ahuja",
+        "Hanaa Albanna",
+        "Mousa Ahmad Albashrawi",
+        "Adil S. Al-Busaidi",
+        "Janarthanan Balakrishnan",
+        "Yves Barlette",
+        "Sriparna Basu",
+        "Indranil Bose",
+        "Laurence Brooks",
+        "Dimitrios Buhalis",
+        "Lemuria Carter",
+        "Soumyadeb Chowdhury",
+        "Tom Crick",
+        "Scott W. Cunningham",
+        "Gareth H. Davies",
+        "Robert M. Davison",
+        "Rahul Dé",
+        "Denis Dennehy",
+        "Yanqing Duan",
+        "Rameshwar Dubey",
+        "Rohita Dwivedi",
+        "John S. Edwards",
+        "Carlos Flavián",
+        "Robin Gauld",
+        "Varun Grover",
+        "Mei‐Chih Hu",
+        "Marijn Janssen",
+        "Paul Jones",
+        "Iris Junglas",
+        "Sangeeta Khorana",
+        "Sascha Kraus",
+        "Kai R. Larsen",
+        "Paul Latreille",
+        "Sven Laumer",
+        "Tegwen Malik",
+        "Abbas Mardani",
+        "Marcello Mariani",
+        "Sunil Mithas",
+        "Emmanuel Mogaji",
+        "Jeretta Horn Nord",
+        "Siobhán O’Connor",
+        "Fevzi Okumus",
+        "Margherita Pagani",
+        "Neeraj Pandey",
+        "Savvas Papagiannidis",
+        "Ilias O. Pappas",
+        "Nishith Pathak",
+        "Jan Pries‐Heje",
+        "Ramakrishnan Raman",
+        "Nripendra P. Rana",
+        "Sven‐Volker Rehm",
+        "Samuel Ribeiro‐Navarrete",
+        "Alexander Richter",
+        "Frantz Rowe",
+        "Suprateek Sarker",
+        "Bernd Carsten Stahl",
+        "Manoj Tiwari",
+        "Wil van der Aalst",
+        "Viswanath Venkatesh",
+        "Giampaolo Viglia",
+        "Michael Wade",
+        "Paul Walton",
+        "Jochen Wirtz",
+        "Ryan Wright"
+      ],
+      "year": 2023,
+      "abstract": "Transformative artificially intelligent tools, such as ChatGPT, designed to generate sophisticated text indistinguishable from that produced by a human, are applicable across a wide range of contexts. The technology presents opportunities as well as, often ethical and legal, challenges, and has the potential for both positive and negative impacts for organisations, society, and individuals. Offering multi-disciplinary insight into some of these, this article brings together 43 contributions from experts in fields such as computer science, marketing, information systems, education, policy, hospitality and tourism, management, publishing, and nursing. The contributors acknowledge ChatGPT’s capabilities to enhance productivity and suggest that it is likely to offer significant gains in the banking, hospitality and tourism, and information technology industries, and enhance business activities, such as management and marketing. Nevertheless, they also consider its limitations, disruptions to practices, threats to privacy and security, and consequences of biases, misuse, and misinformation. However, opinion is split on whether ChatGPT’s use should be restricted or legislated. Drawing on these contributions, the article identifies questions requiring further research across three thematic areas: knowledge, transparency, and ethics; digital transformation of organisations and societies; and teaching, learning, and scholarly research. The avenues for further research include: identifying skills, resources, and capabilities needed to handle generative AI; examining biases of generative AI attributable to training datasets and processes; exploring business and societal contexts best suited for generative AI implementation; determining optimal combinations of human and generative AI for various tasks; identifying ways to assess accuracy of text produced by generative AI; and uncovering the ethical and legal issues in using generative AI across different contexts.",
+      "venue": "International Journal of Information Management",
+      "doi": "10.1016/j.ijinfomgt.2023.102642",
+      "url": "https://doi.org/10.1016/j.ijinfomgt.2023.102642",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ04"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://linkinghub.elsevier.com/science/article/pii/S0268401223000233/pdfft?md5=492895056a2fa29b1cb81876a1c57544&pid=1-s2.0-S0268401223000233-main.pdf",
+        "parent_gap_id": "gap:thin:theme_applications"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.ijinfomgt.2018.10.013",
+      "title": "The rise of motivational information systems: A review of gamification research",
+      "authors": [
+        "Jonna Koivisto",
+        "Juho Hamari"
+      ],
+      "year": 2018,
+      "abstract": "Today, our reality and lives are increasingly game-like, not only because games have become a pervasive part of our lives, but also because activities, systems and services are increasingly gamified. Gamification refers to designing information systems to afford similar experiences and motivations as games do, and consequently, attempting to affect user behavior. In recent years, popularity of gamification has skyrocketed and manifested in growing numbers of gamified applications, as well as a rapidly increasing amount of research. However, this vein of research has mainly advanced without an agenda, theoretical guidance or a clear picture of the field. To make the picture more coherent, we provide a comprehensive review of the gamification research (N = 819 studies) and analyze the research models and results in empirical studies on gamification. While the results in general lean towards positive findings about the effectiveness of gamification, the amount of mixed results is remarkable. Furthermore, education, health and crowdsourcing as well as points, badges and leaderboards persist as the most common contexts and ways of implementing gamification. Concurrently, gamification research still lacks coherence in research models, and a consistency in the variables and theoretical foundations. As a final contribution of the review, we provide a comprehensive discussion, consisting of 15 future research trajectories, on future agenda for the growing vein of literature on gamification and gameful systems within the information system science field.",
+      "venue": "International Journal of Information Management",
+      "doi": "10.1016/j.ijinfomgt.2018.10.013",
+      "url": "https://doi.org/10.1016/j.ijinfomgt.2018.10.013",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ04"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S0268401217305169/pdf",
+        "parent_gap_id": "gap:thin:theme_applications"
+      }
+    },
+    {
+      "paper_id": "10.1007/s11042-022-13428-4",
+      "title": "Natural language processing: state of the art, current trends and challenges",
+      "authors": [
+        "Diksha Khurana",
+        "Aditya Koli",
+        "Kiran Khatter",
+        "Sukhdev Singh"
+      ],
+      "year": 2022,
+      "abstract": null,
+      "venue": "Multimedia Tools and Applications",
+      "doi": "10.1007/s11042-022-13428-4",
+      "url": "https://doi.org/10.1007/s11042-022-13428-4",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ04"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s11042-022-13428-4.pdf",
+        "parent_gap_id": "gap:thin:theme_applications"
+      }
+    },
+    {
+      "paper_id": "10.1007/s10462-022-10144-1",
+      "title": "A survey on sentiment analysis methods, applications, and challenges",
+      "authors": [
+        "Mayur Wankhade",
+        "Annavarapu Chandra Sekhara Rao",
+        "Chaitanya Kulkarni"
+      ],
+      "year": 2022,
+      "abstract": null,
+      "venue": "Artificial Intelligence Review",
+      "doi": "10.1007/s10462-022-10144-1",
+      "url": "https://doi.org/10.1007/s10462-022-10144-1",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ04"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s10462-022-10144-1.pdf",
+        "parent_gap_id": "gap:thin:theme_applications"
+      }
+    },
+    {
+      "paper_id": "10.1109/access.2024.3365742",
+      "title": "A Review on Large Language Models: Architectures, Applications, Taxonomies, Open Issues and Challenges",
+      "authors": [
+        "Mohaimenul Azam Khan Raiaan",
+        "Md. Saddam Hossain Mukta",
+        "Kaniz Fatema",
+        "Nur Mohammad Fahad",
+        "Sadman Sakib",
+        "Most. Marufatul Jannat Mim",
+        "Jubaer Ahmad",
+        "Mohammed Eunus Ali",
+        "Sami Azam"
+      ],
+      "year": 2024,
+      "abstract": "Large Language Models (LLMs) recently demonstrated extraordinary capability, including natural language processing (NLP), language translation, text generation, question answering, etc. Moreover, LLMs are a new and essential part of computerized language processing, having the ability to understand complex verbal patterns and generate coherent and appropriate replies for the situation. Though this success of LLMs has prompted a substantial increase in research contributions, rapid growth has made it difficult to understand the overall impact of these improvements. Since a lot of new research on LLMs is coming out quickly, it is getting tough to get an overview of all of them in a short note. Consequently, the research community would benefit from a short but thorough review of the recent changes in this area. This article thoroughly overviews LLMs, including their history, architectures, transformers, resources, training methods, applications, impacts, challenges, etc. This paper begins by discussing the fundamental concepts of LLMs with its traditional pipeline of the LLMs training phase. It then provides an overview of the existing works, the history of LLMs, their evolution over time, the architecture of transformers in LLMs, the different resources of LLMs, and the different training methods that have been used to train them. It also demonstrated the datasets utilized in the studies. After that, the paper discusses the wide range of applications of LLMs, including biomedical and healthcare, education, social, business, and agriculture. It also illustrates how LLMs create an impact on society and shape the future of AI and how they can be used to solve real-world problems. Then it also explores open issues and challenges to deploying LLMs in real-world scenario. Our review paper aims to help practitioners, researchers, and experts thoroughly understand the evolution of LLMs, pre-trained architectures, applications, challenges, and future goals.",
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2024.3365742",
+      "url": "https://doi.org/10.1109/access.2024.3365742",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ04"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/10433480.pdf",
+        "parent_gap_id": "gap:thin:theme_applications"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.inffus.2019.12.012",
+      "title": "Explainable Artificial Intelligence (XAI): Concepts, taxonomies, opportunities and challenges toward responsible AI",
+      "authors": [
+        "Alejandro Barredo Arrieta",
+        "Natalia Díaz-Rodríguez",
+        "Javier Del Ser",
+        "Adrien Bennetot",
+        "Siham Tabik",
+        "Alberto Barbado",
+        "Salvador García",
+        "Sergio Gil-López",
+        "Daniel Molina",
+        "Richard Benjamins",
+        "Raja Chatila",
+        "Francisco Herrera"
+      ],
+      "year": 2019,
+      "abstract": null,
+      "venue": "Information Fusion",
+      "doi": "10.1016/j.inffus.2019.12.012",
+      "url": "http://arxiv.org/abs/1910.10045",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ04"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://arxiv.org/pdf/1910.10045",
+        "parent_gap_id": "gap:thin:theme_applications"
+      }
+    }
+  ],
+  "selected_paper_count_before_rescreen": 19,
+  "query_errors": []
+}

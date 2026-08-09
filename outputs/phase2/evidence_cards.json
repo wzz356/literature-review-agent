@@ -1,0 +1,2194 @@
+[
+  {
+    "paper_id": "10.3390/foods12173323",
+    "title": "Research on the Influencing Factors of Sustainable Supply Chain Development of Agri-Food Products Based on Cross-Border Live-Streaming E-Commerce in China",
+    "research_question": null,
+    "method": "However, despite the growing importance of this integration model in the market, there are still numerous unresolved issues from a supply chain perspective, and existing research provides relatively limited guidance on the effective operation of this integrated supply chain model.",
+    "data_or_sample": null,
+    "main_findings": [
+      "Secondly, employing grounded theory as the primary research method and combining platform theory and ecosystem theory, an influencing factor system and an impact model for the development of sustainable cross-border agricultural product supply chains in the context of live streaming are constructed to gain a more comprehensive understanding of the complexity of this integrated supply chain model.",
+      "Finally, from the perspectives of government agencies and practitioners, development pathways for sustainable cross-border agricultural product supply chains in the context of live-streaming e-commerce are proposed, aiming to enhance existing research and provide decision-making support for relevant stakeholders in formulating development strategies."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Research on the Influencing Factors of Sustainable Supply Chain Development of Agri-Food Products Based on Cross-Border Live-Streaming E-Commerce in China",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "However, despite the growing importance of this integration model in the market, there are still numerous unresolved issues from a supply chain perspective, and existing research provides relatively limited guidance on the effective operation of this integrated supply chain model.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/foods12173323:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Secondly, employing grounded theory as the primary research method and combining platform theory and ecosystem theory, an influencing factor system and an impact model for the development of sustainable cross-border agricultural product supply chains in the context of live streaming are constructed to gain a more comprehensive understanding of the complexity of this integrated supply chain model.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/foods12173323:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Finally, from the perspectives of government agencies and practitioners, development pathways for sustainable cross-border agricultural product supply chains in the context of live-streaming e-commerce are proposed, aiming to enhance existing research and provide decision-making support for relevant stakeholders in formulating development strategies.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/foods12173323:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Research on the Influencing Factors of Sustainable Supply Chain Development of Agri-Food Products Based on Cross-Border Live-Streaming E-Commerce in China",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.5267/j.uscm.2024.4.003",
+    "title": "Drivers and performance impacts of live streaming commerce adoption: Revolutionizing the e-commerce supply chain",
+    "research_question": "This study explores the factors that drive the adoption of live streaming commerce and its effects on business performance.",
+    "method": "The theories that have been used in conjunction with the TOE framework include the Diffusion of Innovation (DOI) theory, the Technology Acceptance Model (TAM), the Resource-Based View (RBV) theory, and the Institutional Theory (Ali Abbasi et al., 2022; Al-Sharafi et al., 2023; Hmoud et al., 2023; Pejić Bach et al., 2023; Salimon et al., 2023; Stamenkov & Zhaku-Hani., 2023; Yakubu et al., 2023)",
+    "data_or_sample": "Industrial Management & Data Systems, 115(3), 570-588.",
+    "main_findings": [
+      "It has been shown that live streaming commerce has a positive impact on a variety of aspects of organizational performance, including both non-financial and financial metrics.",
+      "Based on these studies, it is apparent that live streaming commerce has a positive impact on business outcomes, which is consistent with the findings of current research.",
+      "Non-financial Performance: According to Wongkitrungrueng and Assarut (2020), live streaming commerce increases customer engagement and builds trust, leading to improved customer satisfaction and loyalty."
+    ],
+    "limitations": [
+      "However, the TOE framework has limitations in addressing entrepreneurs' characteristics, such as their technical knowledge, funding, and training, which can impact technology adoption and performance (Amornkitvikai et al., 2021; Hung et al., 2018; Qalati et al., 2021b)."
+    ],
+    "topic_relation": "Title scope: Drivers and performance impacts of live streaming commerce adoption: Revolutionizing the e-commerce supply chain",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This study explores the factors that drive the adoption of live streaming commerce and its effects on business performance.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.5267/j.uscm.2024.4.003:p1:c10"
+      },
+      {
+        "field": "method",
+        "text": "The theories that have been used in conjunction with the TOE framework include the Diffusion of Innovation (DOI) theory, the Technology Acceptance Model (TAM), the Resource-Based View (RBV) theory, and the Institutional Theory (Ali Abbasi et al., 2022; Al-Sharafi et al., 2023; Hmoud et al., 2023; Pejić Bach et al., 2023; Salimon et al., 2023; Stamenkov & Zhaku-Hani., 2023; Yakubu et al., 2023)",
+        "section": "unknown",
+        "page_start": 3,
+        "page_end": 3,
+        "chunk_id": "10.5267/j.uscm.2024.4.003:p3:c26"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Industrial Management & Data Systems, 115(3), 570-588.",
+        "section": "results",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.5267/j.uscm.2024.4.003:p10:c144"
+      },
+      {
+        "field": "main_finding",
+        "text": "It has been shown that live streaming commerce has a positive impact on a variety of aspects of organizational performance, including both non-financial and financial metrics.",
+        "section": "results",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.5267/j.uscm.2024.4.003:p10:c140"
+      },
+      {
+        "field": "main_finding",
+        "text": "Based on these studies, it is apparent that live streaming commerce has a positive impact on business outcomes, which is consistent with the findings of current research.",
+        "section": "results",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.5267/j.uscm.2024.4.003:p10:c140"
+      },
+      {
+        "field": "main_finding",
+        "text": "Non-financial Performance: According to Wongkitrungrueng and Assarut (2020), live streaming commerce increases customer engagement and builds trust, leading to improved customer satisfaction and loyalty.",
+        "section": "results",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.5267/j.uscm.2024.4.003:p10:c140"
+      },
+      {
+        "field": "limitation",
+        "text": "However, the TOE framework has limitations in addressing entrepreneurs' characteristics, such as their technical knowledge, funding, and training, which can impact technology adoption and performance (Amornkitvikai et al., 2021; Hung et al., 2018; Qalati et al., 2021b).",
+        "section": "unknown",
+        "page_start": 2,
+        "page_end": 2,
+        "chunk_id": "10.5267/j.uscm.2024.4.003:p2:c17"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Drivers and performance impacts of live streaming commerce adoption: Revolutionizing the e-commerce supply chain",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1002/mde.4339",
+    "title": "Information disclosure strategies of live‐streaming supply chains in the digi‐economy era",
+    "research_question": null,
+    "method": "One model revolves around the agency framework, wherein the manufacturer determines the price while the streamer decides the level of information disclosure.",
+    "data_or_sample": null,
+    "main_findings": [
+      "We propose two pricing models to examine the strategies of information disclosure and pricing within the live‐streaming supply chain."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Information disclosure strategies of live‐streaming supply chains in the digi‐economy era",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "One model revolves around the agency framework, wherein the manufacturer determines the price while the streamer decides the level of information disclosure.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/mde.4339:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "We propose two pricing models to examine the strategies of information disclosure and pricing within the live‐streaming supply chain.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/mde.4339:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Information disclosure strategies of live‐streaming supply chains in the digi‐economy era",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1002/mde.4299",
+    "title": "Channel selection strategy with consumer impulse purchase in livestream selling",
+    "research_question": null,
+    "method": "Considering consumer impulse purchase, this paper conducts an analytical model to investigate the conditions for a firm to introduce a livestream channel and whether the firm should adopt a low or moderate livestream price strategy when introducing a livestream channel.",
+    "data_or_sample": null,
+    "main_findings": [
+      "Our results show that, when return processing cost is small enough, the firm benefits from the livestream strategies as long as the streamer's fan effect is larger than a threshold.",
+      "Specifically, a firm prefers to adopt the low livestream price strategy when cooperating with a large fan effect streamer and a moderate livestream price strategy with a small fan effect streamer.",
+      "Furthermore, we make several extensions (i.e., different impulse utility on different livestream price, impact of positive impulse utility of low impulsive consumers, different online return rates of different types of consumers, the costs of introducing the livestream channel, and consumer return processing cost) to verify the robustness of the model, and the main conclusions remain unchanged."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Channel selection strategy with consumer impulse purchase in livestream selling",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "Considering consumer impulse purchase, this paper conducts an analytical model to investigate the conditions for a firm to introduce a livestream channel and whether the firm should adopt a low or moderate livestream price strategy when introducing a livestream channel.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/mde.4299:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Our results show that, when return processing cost is small enough, the firm benefits from the livestream strategies as long as the streamer's fan effect is larger than a threshold.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/mde.4299:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Specifically, a firm prefers to adopt the low livestream price strategy when cooperating with a large fan effect streamer and a moderate livestream price strategy with a small fan effect streamer.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/mde.4299:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Furthermore, we make several extensions (i.e., different impulse utility on different livestream price, impact of positive impulse utility of low impulsive consumers, different online return rates of different types of consumers, the costs of introducing the livestream channel, and consumer return processing cost) to verify the robustness of the model, and the main conclusions remain unchanged.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/mde.4299:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Channel selection strategy with consumer impulse purchase in livestream selling",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1002/mde.4102",
+    "title": "Manufacturer's channel strategy in live streaming E‐commerce supply chain",
+    "research_question": "Abstract This study investigates the manufacturer's live streaming sales strategy.",
+    "method": "Considering the vertical differences in products, we build a live streaming sales model for an e‐commerce supply chain.",
+    "data_or_sample": null,
+    "main_findings": [
+      "We solve the solutions under different scenarios, comparing the equilibrium solutions and discussing the impact of live streaming under different channel models.",
+      "We find that live streaming channel encroachment by the manufacturer can achieve a win–win situation for both the manufacturer and e‐commerce platform, and the encroachment of a low‐quality product can achieve a larger win–win situation.",
+      "In the extended model, we analyze the spillover effect of live streaming sales."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Manufacturer's channel strategy in live streaming E‐commerce supply chain",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Abstract This study investigates the manufacturer's live streaming sales strategy.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/mde.4102:abstract"
+      },
+      {
+        "field": "method",
+        "text": "Considering the vertical differences in products, we build a live streaming sales model for an e‐commerce supply chain.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/mde.4102:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "We solve the solutions under different scenarios, comparing the equilibrium solutions and discussing the impact of live streaming under different channel models.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/mde.4102:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "We find that live streaming channel encroachment by the manufacturer can achieve a win–win situation for both the manufacturer and e‐commerce platform, and the encroachment of a low‐quality product can achieve a larger win–win situation.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/mde.4102:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "In the extended model, we analyze the spillover effect of live streaming sales.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/mde.4102:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Manufacturer's channel strategy in live streaming E‐commerce supply chain",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/systems13050397",
+    "title": "Livestream Scheme Selection in the E-Commerce Supply Chain: Under Agency and Resale Sales Modes",
+    "research_question": "This study investigates an e-commerce supply chain comprising a single brand and platform, examining how AI and KOL livestream influence supply chain decisions across different sales modes and identifying optimal strategies for the brand and platform.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "Results show that when the platform’s revenue sharing rate is low, the agency mode consistently yields a Pareto improvement over resale, regardless of the livestream scheme."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Livestream Scheme Selection in the E-Commerce Supply Chain: Under Agency and Resale Sales Modes",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This study investigates an e-commerce supply chain comprising a single brand and platform, examining how AI and KOL livestream influence supply chain decisions across different sales modes and identifying optimal strategies for the brand and platform.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/systems13050397:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Results show that when the platform’s revenue sharing rate is low, the agency mode consistently yields a Pareto improvement over resale, regardless of the livestream scheme.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/systems13050397:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Livestream Scheme Selection in the E-Commerce Supply Chain: Under Agency and Resale Sales Modes",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1002/mde.70055",
+    "title": "Manufacturer's Channel Strategy in Live Streaming Commerce: Two Business Models",
+    "research_question": "This study investigates two strategic models for manufacturers: vertically integrating an MCN or collaborating with one.",
+    "method": "Considering the herd effect and the risk of consumer–product mismatch in livestream shopping, we formulate a Stackelberg game model that includes a manufacturer, a retailer, and an MCN.",
+    "data_or_sample": null,
+    "main_findings": [
+      "Considering the herd effect and the risk of consumer–product mismatch in livestream shopping, we formulate a Stackelberg game model that includes a manufacturer, a retailer, and an MCN.",
+      "The results show that the effect of the return rate and commission rate on the manufacturer's profit is nonmonotonic.",
+      "A key finding is that the manufacturer may lack the incentive to integrate the MCN, even when it incurs no cost."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Manufacturer's Channel Strategy in Live Streaming Commerce: Two Business Models",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This study investigates two strategic models for manufacturers: vertically integrating an MCN or collaborating with one.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/mde.70055:abstract"
+      },
+      {
+        "field": "method",
+        "text": "Considering the herd effect and the risk of consumer–product mismatch in livestream shopping, we formulate a Stackelberg game model that includes a manufacturer, a retailer, and an MCN.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/mde.70055:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Considering the herd effect and the risk of consumer–product mismatch in livestream shopping, we formulate a Stackelberg game model that includes a manufacturer, a retailer, and an MCN.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/mde.70055:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The results show that the effect of the return rate and commission rate on the manufacturer's profit is nonmonotonic.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/mde.70055:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "A key finding is that the manufacturer may lack the incentive to integrate the MCN, even when it incurs no cost.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/mde.70055:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Manufacturer's Channel Strategy in Live Streaming Commerce: Two Business Models",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1371/journal.pone.0309371",
+    "title": "Pricing and service effort strategy in live streaming commerce supply chain under the equal proportion settlement mode",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "We also develop the pricing and live streaming service effort decision models under the equal proportion settlement mode of pit fee for the brand retailer and anchor.",
+      "The research results show that under certain conditions, there is an optimal joint decision on price discount and live streaming service effort.",
+      "Finally, through numerical analysis, we presented the impact of key parameters on the optimal decisions, demand, and profits of brand retailers and anchors."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Pricing and service effort strategy in live streaming commerce supply chain under the equal proportion settlement mode",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "main_finding",
+        "text": "We also develop the pricing and live streaming service effort decision models under the equal proportion settlement mode of pit fee for the brand retailer and anchor.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1371/journal.pone.0309371:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The research results show that under certain conditions, there is an optimal joint decision on price discount and live streaming service effort.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1371/journal.pone.0309371:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Finally, through numerical analysis, we presented the impact of key parameters on the optimal decisions, demand, and profits of brand retailers and anchors.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1371/journal.pone.0309371:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Pricing and service effort strategy in live streaming commerce supply chain under the equal proportion settlement mode",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1057/s41599-026-07251-7",
+    "title": "Cooperation mode selection of competitive brands in the live streaming E-commerce supply chain with information sharing and traffic investment",
+    "research_question": null,
+    "method": "To address this challenge, this study develops a three-party Stackelberg game model involving a competitive brand merchant, an incumbent brand merchant, and a platform with an advantage in demand information.",
+    "data_or_sample": null,
+    "main_findings": [
+      "To address this challenge, this study develops a three-party Stackelberg game model involving a competitive brand merchant, an incumbent brand merchant, and a platform with an advantage in demand information.",
+      "The results show that: (1) Traffic cost and commission rate are the core constraints of cooperation mode choice.",
+      "(3) Supply chain members achieve win–win outcomes under different conditions."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Cooperation mode selection of competitive brands in the live streaming E-commerce supply chain with information sharing and traffic investment",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "To address this challenge, this study develops a three-party Stackelberg game model involving a competitive brand merchant, an incumbent brand merchant, and a platform with an advantage in demand information.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1057/s41599-026-07251-7:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "To address this challenge, this study develops a three-party Stackelberg game model involving a competitive brand merchant, an incumbent brand merchant, and a platform with an advantage in demand information.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1057/s41599-026-07251-7:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The results show that: (1) Traffic cost and commission rate are the core constraints of cooperation mode choice.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1057/s41599-026-07251-7:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "(3) Supply chain members achieve win–win outcomes under different conditions.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1057/s41599-026-07251-7:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Cooperation mode selection of competitive brands in the live streaming E-commerce supply chain with information sharing and traffic investment",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.54254/2754-1169/122/20242368",
+    "title": "Multi-Channel Supply Chains Considering Live Streaming Sales and Spillover Effects",
+    "research_question": null,
+    "method": "In recent years, a new e-commerce model, live streaming sales, has emerged.",
+    "data_or_sample": "To overcome these challenges, recommendations include integrating channel resources, optimizing channel experience, establishing cross-channel data analysis systems, strengthening supply chain coordination, continuous innovation and improvement, and strengthening brand building.",
+    "main_findings": [
+      "These effects are crucial parameters for exploring the impact of seller profits in the multi-channel supply chain under live streaming conditions.",
+      "The display of products provides consumers with timely visual impact, enabling them to gain stronger sensory experiences and more confidence, thereby increasing sales conversion rates.",
+      "In this case, KOLs can have a positive impact on other channels, known as positive spillover effects, to increase sales volume."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Multi-Channel Supply Chains Considering Live Streaming Sales and Spillover Effects",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "In recent years, a new e-commerce model, live streaming sales, has emerged.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.54254/2754-1169/122/20242368:p1:c1"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "To overcome these challenges, recommendations include integrating channel resources, optimizing channel experience, establishing cross-channel data analysis systems, strengthening supply chain coordination, continuous innovation and improvement, and strengthening brand building.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.54254/2754-1169/122/20242368:p1:c1"
+      },
+      {
+        "field": "main_finding",
+        "text": "These effects are crucial parameters for exploring the impact of seller profits in the multi-channel supply chain under live streaming conditions.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.54254/2754-1169/122/20242368:p1:c1"
+      },
+      {
+        "field": "main_finding",
+        "text": "The display of products provides consumers with timely visual impact, enabling them to gain stronger sensory experiences and more confidence, thereby increasing sales conversion rates.",
+        "section": "unknown",
+        "page_start": 2,
+        "page_end": 2,
+        "chunk_id": "10.54254/2754-1169/122/20242368:p2:c3"
+      },
+      {
+        "field": "main_finding",
+        "text": "In this case, KOLs can have a positive impact on other channels, known as positive spillover effects, to increase sales volume.",
+        "section": "unknown",
+        "page_start": 2,
+        "page_end": 2,
+        "chunk_id": "10.54254/2754-1169/122/20242368:p2:c4"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Multi-Channel Supply Chains Considering Live Streaming Sales and Spillover Effects",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1038/s41598-024-71379-2",
+    "title": "Livestream sales prediction based on an interpretable deep-learning model",
+    "research_question": null,
+    "method": "Practically, because various factors can significantly impact sales results, the development of a powerful, interpretable model is crucial for accurate sales prediction.",
+    "data_or_sample": "Our model achieved correct prediction results on our private, real operating data.",
+    "main_findings": [
+      "Practically, because various factors can significantly impact sales results, the development of a powerful, interpretable model is crucial for accurate sales prediction.",
+      "In this study, we propose SaleNet, a deep-learning model designed for sales-volume prediction.",
+      "Our model achieved correct prediction results on our private, real operating data."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Livestream sales prediction based on an interpretable deep-learning model",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "Practically, because various factors can significantly impact sales results, the development of a powerful, interpretable model is crucial for accurate sales prediction.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41598-024-71379-2:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Our model achieved correct prediction results on our private, real operating data.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41598-024-71379-2:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Practically, because various factors can significantly impact sales results, the development of a powerful, interpretable model is crucial for accurate sales prediction.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41598-024-71379-2:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "In this study, we propose SaleNet, a deep-learning model designed for sales-volume prediction.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41598-024-71379-2:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Our model achieved correct prediction results on our private, real operating data.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41598-024-71379-2:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Livestream sales prediction based on an interpretable deep-learning model",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s10660-023-09718-0",
+    "title": "Live streaming e-commerce supply chain decisions considering dominant streamer under agency selling and reselling formats",
+    "research_question": null,
+    "method": "Using a game-theoretic model, we find that the market demand can be enlarged by dominant streamer, and the dominant streamer tends to set lower price and lower marketing effort.",
+    "data_or_sample": null,
+    "main_findings": [
+      "Using a game-theoretic model, we find that the market demand can be enlarged by dominant streamer, and the dominant streamer tends to set lower price and lower marketing effort."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Live streaming e-commerce supply chain decisions considering dominant streamer under agency selling and reselling formats",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "Using a game-theoretic model, we find that the market demand can be enlarged by dominant streamer, and the dominant streamer tends to set lower price and lower marketing effort.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-023-09718-0:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Using a game-theoretic model, we find that the market demand can be enlarged by dominant streamer, and the dominant streamer tends to set lower price and lower marketing effort.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-023-09718-0:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Live streaming e-commerce supply chain decisions considering dominant streamer under agency selling and reselling formats",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s10660-022-09591-3",
+    "title": "Optimal contract design for live streaming shopping in a manufacturer–retailer–streamer supply chain",
+    "research_question": null,
+    "method": "Therefore, this study develops a theoretical model to investigate the effects of these three contracts on supply chain members’ optimal decisions and profits.",
+    "data_or_sample": null,
+    "main_findings": [
+      "Therefore, this study develops a theoretical model to investigate the effects of these three contracts on supply chain members’ optimal decisions and profits.",
+      "Additionally, the manufacturer, retailer, and high-ability streamer can achieve a win–win–win outcome in certain cases."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Optimal contract design for live streaming shopping in a manufacturer–retailer–streamer supply chain",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "Therefore, this study develops a theoretical model to investigate the effects of these three contracts on supply chain members’ optimal decisions and profits.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-022-09591-3:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Therefore, this study develops a theoretical model to investigate the effects of these three contracts on supply chain members’ optimal decisions and profits.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-022-09591-3:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Additionally, the manufacturer, retailer, and high-ability streamer can achieve a win–win–win outcome in certain cases.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-022-09591-3:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Optimal contract design for live streaming shopping in a manufacturer–retailer–streamer supply chain",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s10660-022-09587-z",
+    "title": "Optimal platform sales mode in live streaming commerce supply chains",
+    "research_question": "Furthermore, we show that hybrid mode may generate higher profits for members, except for the live streaming platform; and we also study the impacts of transferring loss, gift-giving function and streamer’s dual-purpose on results through extensions, examining the robustness of the model, and deriving additional managerial insights.",
+    "method": "Using game-theoretical method, we study how participants choose sales modes with consumer return.",
+    "data_or_sample": "Using game-theoretical method, we study how participants choose sales modes with consumer return.",
+    "main_findings": [
+      "Furthermore, we show that hybrid mode may generate higher profits for members, except for the live streaming platform; and we also study the impacts of transferring loss, gift-giving function and streamer’s dual-purpose on results through extensions, examining the robustness of the model, and deriving additional managerial insights."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Optimal platform sales mode in live streaming commerce supply chains",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Furthermore, we show that hybrid mode may generate higher profits for members, except for the live streaming platform; and we also study the impacts of transferring loss, gift-giving function and streamer’s dual-purpose on results through extensions, examining the robustness of the model, and deriving additional managerial insights.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-022-09587-z:abstract"
+      },
+      {
+        "field": "method",
+        "text": "Using game-theoretical method, we study how participants choose sales modes with consumer return.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-022-09587-z:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Using game-theoretical method, we study how participants choose sales modes with consumer return.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-022-09587-z:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Furthermore, we show that hybrid mode may generate higher profits for members, except for the live streaming platform; and we also study the impacts of transferring loss, gift-giving function and streamer’s dual-purpose on results through extensions, examining the robustness of the model, and deriving additional managerial insights.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-022-09587-z:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Optimal platform sales mode in live streaming commerce supply chains",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s10660-022-09581-5",
+    "title": "Reselling or agency selling? The strategic role of live streaming commerce in distribution contract selection",
+    "research_question": null,
+    "method": "Furthermore, we numerically explore the impacts of the system parameters on the selection of the sales model, profit, and the decision-making of the supply chain members and identify the conditions under which agency selling and reselling are chosen when there is a live streaming sales channel.",
+    "data_or_sample": null,
+    "main_findings": [
+      "The booming live streaming business has increased the number of consumer options for purchase channels, which has had a significant impact on firm sales models and management practices.",
+      "Specifically, we find that under the reselling agreement, the optimal retail price for the platform decreases with an increase in the commission rate, while the retail price for the live streaming channel always increases with an increase in the commission rate, and the relationship between the wholesale price and the commission rate depends on the ratio of the coefficient on the internet celebrity’s effort for the live streaming channel to that for the online platform.",
+      "The impact of the commission rate on pricing strategy on one side of the threshold is opposite that on the other side."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Reselling or agency selling? The strategic role of live streaming commerce in distribution contract selection",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "Furthermore, we numerically explore the impacts of the system parameters on the selection of the sales model, profit, and the decision-making of the supply chain members and identify the conditions under which agency selling and reselling are chosen when there is a live streaming sales channel.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-022-09581-5:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The booming live streaming business has increased the number of consumer options for purchase channels, which has had a significant impact on firm sales models and management practices.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-022-09581-5:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Specifically, we find that under the reselling agreement, the optimal retail price for the platform decreases with an increase in the commission rate, while the retail price for the live streaming channel always increases with an increase in the commission rate, and the relationship between the wholesale price and the commission rate depends on the ratio of the coefficient on the internet celebrity’s effort for the live streaming channel to that for the online platform.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-022-09581-5:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The impact of the commission rate on pricing strategy on one side of the threshold is opposite that on the other side.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10660-022-09581-5:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Reselling or agency selling? The strategic role of live streaming commerce in distribution contract selection",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s10479-023-05201-z",
+    "title": "Retailer service strategy on livestreaming platforms considering free riding behavior",
+    "research_question": "Using a game-theoretic framework, we investigate a retailer’s optimal livestreaming service strategy that considers free riding between the retailer’s store brand and a manufacturer’s national brand.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "When livestreaming resources are unlimited, it may be unnecessary for the retailer to promote both brands if the store brand has a large base demand."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Retailer service strategy on livestreaming platforms considering free riding behavior",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Using a game-theoretic framework, we investigate a retailer’s optimal livestreaming service strategy that considers free riding between the retailer’s store brand and a manufacturer’s national brand.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10479-023-05201-z:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "When livestreaming resources are unlimited, it may be unnecessary for the retailer to promote both brands if the store brand has a large base demand.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10479-023-05201-z:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Retailer service strategy on livestreaming platforms considering free riding behavior",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.jbusres.2021.09.062",
+    "title": "The impact of the COVID-19 pandemic on the creative industries: A literature review and future research agenda",
+    "research_question": "Our objective is to identify the literature on the impact of the COVID-19 pandemic on the creative industries and to suggest directions for future research.",
+    "method": "The distribution of reviewed papers among themes with the key findings and research gaps Theme No of Papers Methodology Country of Research Key Findings Research Gaps Cultural entrepreneurs and economy 12 Qualitative The UK, Germany, Australia, Argentina, South Africa, African continent, Latin America, China, New Zealand, the Netherlands Employment in the creative sector collapsed due to venue closures and social distancing rules.",
+    "data_or_sample": "The most recent examples include the creation of library consortia, which allow all consortia members to access and share digital technologies (e.g., cloud technology, big data, websites, marketing) in order to reduce costs and provide broader access to digital infrastructure.",
+    "main_findings": [
+      "Having considered the unique characteristics of this sector, Archer (2009) developed a resilience model for creative workers, which for the first time introduced two main characteristics describing creative workers and the context they work in: a) sustainability and b) challenging the current system in order to satisfy customer demand without major disruption.",
+      "The COVID-19 pandemic has pushed many businesses, including those within the creative industries, to operate rapidly and develop new, more resilient ways of functioning (Eggers, 2020; Ivanov, 2020).",
+      "In this study, we were guided by the TCCM-based review protocol (Paul and Rosado-Serrano, 2019, Rosado-Serrano et al., 2018) in order to develop an agenda for future research, thus narrowing down the literature review approach (Chen, Mandler, and Meyer-Waarden, 2021)."
+    ],
+    "limitations": [
+      "The COVID-19 pandemic has changed the way social capital is created and maintained, because it significantly restricted the traditional forms of networking between the creative workers and the communities (Dahles and Susilowati, 2015; Torres, Marshall, and Sydnor, 2019) and created the demand for new business models for creative industries."
+    ],
+    "topic_relation": "Title scope: The impact of the COVID-19 pandemic on the creative industries: A literature review and future research agenda",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Our objective is to identify the literature on the impact of the COVID-19 pandemic on the creative industries and to suggest directions for future research.",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.1016/j.jbusres.2021.09.062:p12:c61"
+      },
+      {
+        "field": "method",
+        "text": "The distribution of reviewed papers among themes with the key findings and research gaps Theme No of Papers Methodology Country of Research Key Findings Research Gaps Cultural entrepreneurs and economy 12 Qualitative The UK, Germany, Australia, Argentina, South Africa, African continent, Latin America, China, New Zealand, the Netherlands Employment in the creative sector collapsed due to venue closures and social distancing rules.",
+        "section": "method",
+        "page_start": 20,
+        "page_end": 20,
+        "chunk_id": "10.1016/j.jbusres.2021.09.062:p20:c94"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "The most recent examples include the creation of library consortia, which allow all consortia members to access and share digital technologies (e.g., cloud technology, big data, websites, marketing) in order to reduce costs and provide broader access to digital infrastructure.",
+        "section": "method",
+        "page_start": 23,
+        "page_end": 23,
+        "chunk_id": "10.1016/j.jbusres.2021.09.062:p23:c108"
+      },
+      {
+        "field": "main_finding",
+        "text": "Having considered the unique characteristics of this sector, Archer (2009) developed a resilience model for creative workers, which for the first time introduced two main characteristics describing creative workers and the context they work in: a) sustainability and b) challenging the current system in order to satisfy customer demand without major disruption.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1016/j.jbusres.2021.09.062:p10:c50"
+      },
+      {
+        "field": "main_finding",
+        "text": "The COVID-19 pandemic has pushed many businesses, including those within the creative industries, to operate rapidly and develop new, more resilient ways of functioning (Eggers, 2020; Ivanov, 2020).",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1016/j.jbusres.2021.09.062:p10:c51"
+      },
+      {
+        "field": "main_finding",
+        "text": "In this study, we were guided by the TCCM-based review protocol (Paul and Rosado-Serrano, 2019, Rosado-Serrano et al., 2018) in order to develop an agenda for future research, thus narrowing down the literature review approach (Chen, Mandler, and Meyer-Waarden, 2021).",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.1016/j.jbusres.2021.09.062:p12:c60"
+      },
+      {
+        "field": "limitation",
+        "text": "The COVID-19 pandemic has changed the way social capital is created and maintained, because it significantly restricted the traditional forms of networking between the creative workers and the communities (Dahles and Susilowati, 2015; Torres, Marshall, and Sydnor, 2019) and created the demand for new business models for creative industries.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1016/j.jbusres.2021.09.062:p11:c54"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The impact of the COVID-19 pandemic on the creative industries: A literature review and future research agenda",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.33096/jmb.v10i1.485",
+    "title": "Covid-19 Pandemic as a Catalyst for Digital Transformation: A Bibliometric Analysis using Vosviewer",
+    "research_question": "This research aims to examine 446 articles related to Covid-19 as a catalyst for digital transformation in various fields that have received the researchers’ attention.",
+    "method": "By using a systematic literature review methodology and a bibliometric analysis approach, the results of the Vosviewer software analysis divide the emergence of keywords in both article titles and abstracts as many as 14 clusters which are divided into three subject areas of concern to researchers, namely psychology and health, socio- economics, and education.",
+    "data_or_sample": "Fluctuation of public interest in COVID-19 in the United States: retrospective analysis of google trends search data.",
+    "main_findings": [
+      "Of the three fields, various digital technologies are utilized for digital transformation purposes, such as the internet of things, artificial intelligence, biosensors, digital health, e-learning, and others that can be further developed for the benefit of more specific fields.",
+      "Impact of COVID-19 Pandemic on Dental Education, Research, and Students.",
+      "A Comprehensive Review of the COVID- 19 Pandemic and the Role of IoT, Drones, AI, Blockchain, and 5G in Managing its Impact."
+    ],
+    "limitations": [
+      "Digital Transformation : A Literature Review and Guidelines for Future Research."
+    ],
+    "topic_relation": "Title scope: Covid-19 Pandemic as a Catalyst for Digital Transformation: A Bibliometric Analysis using Vosviewer",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This research aims to examine 446 articles related to Covid-19 as a catalyst for digital transformation in various fields that have received the researchers’ attention.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.33096/jmb.v10i1.485:p1:c7"
+      },
+      {
+        "field": "method",
+        "text": "By using a systematic literature review methodology and a bibliometric analysis approach, the results of the Vosviewer software analysis divide the emergence of keywords in both article titles and abstracts as many as 14 clusters which are divided into three subject areas of concern to researchers, namely psychology and health, socio- economics, and education.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.33096/jmb.v10i1.485:p1:c7"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Fluctuation of public interest in COVID-19 in the United States: retrospective analysis of google trends search data.",
+        "section": "results",
+        "page_start": 14,
+        "page_end": 14,
+        "chunk_id": "10.33096/jmb.v10i1.485:p14:c45"
+      },
+      {
+        "field": "main_finding",
+        "text": "Of the three fields, various digital technologies are utilized for digital transformation purposes, such as the internet of things, artificial intelligence, biosensors, digital health, e-learning, and others that can be further developed for the benefit of more specific fields.",
+        "section": "results",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.33096/jmb.v10i1.485:p10:c37"
+      },
+      {
+        "field": "main_finding",
+        "text": "Impact of COVID-19 Pandemic on Dental Education, Research, and Students.",
+        "section": "results",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.33096/jmb.v10i1.485:p10:c38"
+      },
+      {
+        "field": "main_finding",
+        "text": "A Comprehensive Review of the COVID- 19 Pandemic and the Role of IoT, Drones, AI, Blockchain, and 5G in Managing its Impact.",
+        "section": "results",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.33096/jmb.v10i1.485:p12:c41"
+      },
+      {
+        "field": "limitation",
+        "text": "Digital Transformation : A Literature Review and Guidelines for Future Research.",
+        "section": "results",
+        "page_start": 20,
+        "page_end": 20,
+        "chunk_id": "10.33096/jmb.v10i1.485:p20:c57"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Covid-19 Pandemic as a Catalyst for Digital Transformation: A Bibliometric Analysis using Vosviewer",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.2478/ijmbr-2023-0005",
+    "title": "Sustaining Innovation: Digital Live Music Models in a Post-COVID-19 Trinidad and Tobago",
+    "research_question": "Research question Tests RQ1: What are the customer profiles for online concerts emerging out of the COVID-19 pandemic in T&T?",
+    "method": "The Research Approach This study adopted a quantitative approach, executed through a cross-sectional survey design.",
+    "data_or_sample": "This enabled an initial examination of associations among variables of the wider population of live music fans, by studying a sample of the population (Creswell and David Creswell, 2017).",
+    "main_findings": [
+      "We therefore fail to reject the null hypothesis and conclude that there was no statistically significant difference in mean maximum expenditure for the four payment methods.",
+      "In addition to outlining the demographic, technographic, psychographic and behavioural features, it followed up on core aspects of the potential model for digital live music showcase and monetisation (Figure 1) as proposed by Joseph (2021).",
+      "This serves to improve the reach and awareness of local live music by diminishing barriers to international distribution and can be integral to connecting the diaspora to local live music in an increasingly digital-centric live music sector."
+    ],
+    "limitations": [
+      "Limitations One of the challenges of working during the COVID-19 stay-at-home period was finding creative ways to conduct research on fan behaviour."
+    ],
+    "topic_relation": "Title scope: Sustaining Innovation: Digital Live Music Models in a Post-COVID-19 Trinidad and Tobago",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Research question Tests RQ1: What are the customer profiles for online concerts emerging out of the COVID-19 pandemic in T&T?",
+        "section": "method",
+        "page_start": 8,
+        "page_end": 8,
+        "chunk_id": "10.2478/ijmbr-2023-0005:p8:c21"
+      },
+      {
+        "field": "method",
+        "text": "The Research Approach This study adopted a quantitative approach, executed through a cross-sectional survey design.",
+        "section": "method",
+        "page_start": 7,
+        "page_end": 7,
+        "chunk_id": "10.2478/ijmbr-2023-0005:p7:c17"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "This enabled an initial examination of associations among variables of the wider population of live music fans, by studying a sample of the population (Creswell and David Creswell, 2017).",
+        "section": "method",
+        "page_start": 7,
+        "page_end": 7,
+        "chunk_id": "10.2478/ijmbr-2023-0005:p7:c17"
+      },
+      {
+        "field": "main_finding",
+        "text": "We therefore fail to reject the null hypothesis and conclude that there was no statistically significant difference in mean maximum expenditure for the four payment methods.",
+        "section": "results",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.2478/ijmbr-2023-0005:p10:c24"
+      },
+      {
+        "field": "main_finding",
+        "text": "In addition to outlining the demographic, technographic, psychographic and behavioural features, it followed up on core aspects of the potential model for digital live music showcase and monetisation (Figure 1) as proposed by Joseph (2021).",
+        "section": "discussion",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.2478/ijmbr-2023-0005:p12:c27"
+      },
+      {
+        "field": "main_finding",
+        "text": "This serves to improve the reach and awareness of local live music by diminishing barriers to international distribution and can be integral to connecting the diaspora to local live music in an increasingly digital-centric live music sector.",
+        "section": "discussion",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.2478/ijmbr-2023-0005:p12:c29"
+      },
+      {
+        "field": "limitation",
+        "text": "Limitations One of the challenges of working during the COVID-19 stay-at-home period was finding creative ways to conduct research on fan behaviour.",
+        "section": "discussion",
+        "page_start": 13,
+        "page_end": 13,
+        "chunk_id": "10.2478/ijmbr-2023-0005:p13:c31"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Sustaining Innovation: Digital Live Music Models in a Post-COVID-19 Trinidad and Tobago",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.54254/2754-1169/2025.ld29513",
+    "title": "The Strategic Role of Alibaba’s Cross-Border E-Commerce in Facilitating the U.S. Market Expansion of Small-Scale Chinese Manufacturers",
+    "research_question": "This study investigates the contribution of Alibaba’s cross-border e-commerce platform in supporting small Chinese manufacturing enterprises in entering the U.S.",
+    "method": "Through case studies, the paper illustrates how Alibaba’s platform contributes to export growth, based on data and interview insights from selected enterprises, while examining the actual challenges and potential future trends confronting these enterprises.",
+    "data_or_sample": "In addition, it further analyzes how the platform can utilize resource advantages to help small manufacturers accurately reach international customers through big data and overseas marketing tools.",
+    "main_findings": [
+      "The results show that Alibaba can not only reduce the transaction barriers of small and medium-sized enterprises and improve resource access but also play an active role in promoting the sustainable growth of exports.",
+      "For instance, Grey Electronics in Yiwu utilized Alibaba’s big data platform to find U.S.",
+      "After integrating these services, user retention and platform stickiness improve significantly, and SMEs experience higher repeat order rates, thus reflecting the overall value of the platform’s comprehensive support [4]."
+    ],
+    "limitations": [
+      "market necessitates that Chinese small and medium-sized manufacturing enterprises address common challenges, including high transaction costs, limited overseas market awareness, and restricted marketing resources."
+    ],
+    "topic_relation": "Title scope: The Strategic Role of Alibaba’s Cross-Border E-Commerce in Facilitating the U.S. Market Expansion of Small-Scale Chinese Manufacturers",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This study investigates the contribution of Alibaba’s cross-border e-commerce platform in supporting small Chinese manufacturing enterprises in entering the U.S.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.54254/2754-1169/2025.ld29513:p1:c1"
+      },
+      {
+        "field": "method",
+        "text": "Through case studies, the paper illustrates how Alibaba’s platform contributes to export growth, based on data and interview insights from selected enterprises, while examining the actual challenges and potential future trends confronting these enterprises.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.54254/2754-1169/2025.ld29513:p1:c1"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "In addition, it further analyzes how the platform can utilize resource advantages to help small manufacturers accurately reach international customers through big data and overseas marketing tools.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.54254/2754-1169/2025.ld29513:p1:c1"
+      },
+      {
+        "field": "main_finding",
+        "text": "The results show that Alibaba can not only reduce the transaction barriers of small and medium-sized enterprises and improve resource access but also play an active role in promoting the sustainable growth of exports.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.54254/2754-1169/2025.ld29513:p1:c1"
+      },
+      {
+        "field": "main_finding",
+        "text": "For instance, Grey Electronics in Yiwu utilized Alibaba’s big data platform to find U.S.",
+        "section": "unknown",
+        "page_start": 3,
+        "page_end": 3,
+        "chunk_id": "10.54254/2754-1169/2025.ld29513:p3:c5"
+      },
+      {
+        "field": "main_finding",
+        "text": "After integrating these services, user retention and platform stickiness improve significantly, and SMEs experience higher repeat order rates, thus reflecting the overall value of the platform’s comprehensive support [4].",
+        "section": "unknown",
+        "page_start": 3,
+        "page_end": 3,
+        "chunk_id": "10.54254/2754-1169/2025.ld29513:p3:c6"
+      },
+      {
+        "field": "limitation",
+        "text": "market necessitates that Chinese small and medium-sized manufacturing enterprises address common challenges, including high transaction costs, limited overseas market awareness, and restricted marketing resources.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.54254/2754-1169/2025.ld29513:p1:c1"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The Strategic Role of Alibaba’s Cross-Border E-Commerce in Facilitating the U.S. Market Expansion of Small-Scale Chinese Manufacturers",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.54394/qiqe7255",
+    "title": "Partenariats entre les syndicats et l'économie sociale et solidaire pour soutenir les travailleurs de l'économie informelle",
+    "research_question": "The objective of this paper is to provide a panoramic description and analysis of the diversi­ ty of the new forms of employment that have been emerging in China, with the focus on their background, the main types, the status quo of labour rights protection, and the government's responses to the challenges of labour regulations brought by NFE.",
+    "method": "06 ILO Working Paper 103 List of Boxes Box 1: The historical evolution of employment forms in China \b 10 Box 2: case study: Quhuo Technology company \b 30 Box 3: Implementation measures to safeguard the labour rights and interests of workers in new employment forms in Zhejiang province \b 40 Box 4: Platform companies listen to workers with new employment forms and improve their algorithms \b 44",
+    "data_or_sample": "Particularly, the new forms of employment have the advantages of flexible time arrangement and free market access, showing the inclusiveness of the digital economy and low employment threshold; as a result, it has furthermore provided job opportunities with relatively higher income for China's secondary labour market participants including urban migrants, young people, wom­ en, the low-skilled, and the long-term unemployed, and thus contributing to the inclusive growth of the Chinese economy.",
+    "main_findings": [
+      "06 ILO Working Paper 103 List of Boxes Box 1: The historical evolution of employment forms in China \b 10 Box 2: case study: Quhuo Technology company \b 30 Box 3: Implementation measures to safeguard the labour rights and interests of workers in new employment forms in Zhejiang province \b 40 Box 4: Platform companies listen to workers with new employment forms and improve their algorithms \b 44",
+      "Compared to developed economies, the scale of the new forms of employment in China is much larger and most associated with digital platforms.",
+      "Finally, on the basis of the above, the paper puts forward corresponding policy recommendations on how to improve work­ ers' protection in NFE."
+    ],
+    "limitations": [
+      "However, the turnover rate within such teams also remains high.30 In terms of motivation, economic factors play an important role in micro-task crowdsourcing workers' career decisions, with around 27.4 per cent of them working for extra income, and 15.7 per working to earn the tuition.31 The remote, home-based nature of micro-tasking is also a key attraction for workers, with around 15.3 per cent of workers choosing the job because they pre­ fer to work from home or they are restricted to working from home."
+    ],
+    "topic_relation": "Title scope: Partenariats entre les syndicats et l'économie sociale et solidaire pour soutenir les travailleurs de l'économie informelle",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The objective of this paper is to provide a panoramic description and analysis of the diversi­ ty of the new forms of employment that have been emerging in China, with the focus on their background, the main types, the status quo of labour rights protection, and the government's responses to the challenges of labour regulations brought by NFE.",
+        "section": "abstract",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.54394/qiqe7255:p12:c18"
+      },
+      {
+        "field": "method",
+        "text": "06 ILO Working Paper 103 List of Boxes Box 1: The historical evolution of employment forms in China \b 10 Box 2: case study: Quhuo Technology company \b 30 Box 3: Implementation measures to safeguard the labour rights and interests of workers in new employment forms in Zhejiang province \b 40 Box 4: Platform companies listen to workers with new employment forms and improve their algorithms \b 44",
+        "section": "abstract",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.54394/qiqe7255:p10:c15"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Particularly, the new forms of employment have the advantages of flexible time arrangement and free market access, showing the inclusiveness of the digital economy and low employment threshold; as a result, it has furthermore provided job opportunities with relatively higher income for China's secondary labour market participants including urban migrants, young people, wom­ en, the low-skilled, and the long-term unemployed, and thus contributing to the inclusive growth of the Chinese economy.",
+        "section": "abstract",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.54394/qiqe7255:p12:c18"
+      },
+      {
+        "field": "main_finding",
+        "text": "06 ILO Working Paper 103 List of Boxes Box 1: The historical evolution of employment forms in China \b 10 Box 2: case study: Quhuo Technology company \b 30 Box 3: Implementation measures to safeguard the labour rights and interests of workers in new employment forms in Zhejiang province \b 40 Box 4: Platform companies listen to workers with new employment forms and improve their algorithms \b 44",
+        "section": "abstract",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.54394/qiqe7255:p10:c15"
+      },
+      {
+        "field": "main_finding",
+        "text": "Compared to developed economies, the scale of the new forms of employment in China is much larger and most associated with digital platforms.",
+        "section": "abstract",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.54394/qiqe7255:p12:c17"
+      },
+      {
+        "field": "main_finding",
+        "text": "Finally, on the basis of the above, the paper puts forward corresponding policy recommendations on how to improve work­ ers' protection in NFE.",
+        "section": "abstract",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.54394/qiqe7255:p12:c18"
+      },
+      {
+        "field": "limitation",
+        "text": "However, the turnover rate within such teams also remains high.30 In terms of motivation, economic factors play an important role in micro-task crowdsourcing workers' career decisions, with around 27.4 per cent of them working for extra income, and 15.7 per working to earn the tuition.31 The remote, home-based nature of micro-tasking is also a key attraction for workers, with around 15.3 per cent of workers choosing the job because they pre­ fer to work from home or they are restricted to working from home.",
+        "section": "abstract",
+        "page_start": 29,
+        "page_end": 29,
+        "chunk_id": "10.54394/qiqe7255:p29:c60"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Partenariats entre les syndicats et l'économie sociale et solidaire pour soutenir les travailleurs de l'économie informelle",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.5817/cz.muni.p280-0231-2022",
+    "title": "COFOLA International 2022. Current Challenges of Resolution of International (Cross-Border) Disputes",
+    "research_question": "COFOLA INTERNATIONAL 2022 132 significance and made abstract or academic” 30, thus “any adjudication is devoid of purpose” 31.",
+    "method": "However, it is not a frequently used method in ASEAN.",
+    "data_or_sample": "As such, the Compendium gives a snapshot on the rules of recognition and enforcement of foreign judgments which were in effect in 2017 in each of the surveyed fifteen jurisdictions.",
+    "main_findings": [
+      "The finding in the doctrine that the Tribunal and the Court have broad powers in granting temporary legal protection under Article 279 TFEU37 should be confirmed, while the judge hearing an application for interim measures is more powerful than the Court in the main case, since it is for the parties to a case to draw the necessary consequences from a judgment, whereas the judge hearing an application for interim measures may determine how the ordered measure needs to be executed.38 Commenting on Poland’s failure to implement interim measures, the doctrine rightly argued that: “It was the time of a unique accumulation of multifarious events which, when put together, may be considered a continuation towards even deeper crisis of the rule of law in Poland and our country’s further divergence from European standards […] If the general impression of this review leaves one with a sense of chaos and uncertainty, and at times even of amazement and disbelief, rest assured that these feelings are fully justified.” 39 On the other hand, the very admissibility of their application in the realities of this case raises numerous doubts in the doctrine.",
+      "Courts of certain jurisdictions had been put in a position where they seemingly could have accepted the set-aside decision as having stripped an international arbitral award of its legal effect.",
+      "In this light, one can find it easier to navigate within the possibilities that the discretion granted by the Article V para."
+    ],
+    "limitations": [
+      "COFOLA INTERNATIONAL 2022 314 a limitation to confidentiality, it is far from the award being publicly available for a factual precedent-like coherent decision-making system to be built upon it."
+    ],
+    "topic_relation": "Title scope: COFOLA International 2022. Current Challenges of Resolution of International (Cross-Border) Disputes",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "COFOLA INTERNATIONAL 2022 132 significance and made abstract or academic” 30, thus “any adjudication is devoid of purpose” 31.",
+        "section": "introduction",
+        "page_start": 134,
+        "page_end": 134,
+        "chunk_id": "10.5817/cz.muni.p280-0231-2022:p134:c223"
+      },
+      {
+        "field": "method",
+        "text": "However, it is not a frequently used method in ASEAN.",
+        "section": "abstract",
+        "page_start": 101,
+        "page_end": 101,
+        "chunk_id": "10.5817/cz.muni.p280-0231-2022:p101:c165"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "As such, the Compendium gives a snapshot on the rules of recognition and enforcement of foreign judgments which were in effect in 2017 in each of the surveyed fifteen jurisdictions.",
+        "section": "abstract",
+        "page_start": 103,
+        "page_end": 103,
+        "chunk_id": "10.5817/cz.muni.p280-0231-2022:p103:c169"
+      },
+      {
+        "field": "main_finding",
+        "text": "The finding in the doctrine that the Tribunal and the Court have broad powers in granting temporary legal protection under Article 279 TFEU37 should be confirmed, while the judge hearing an application for interim measures is more powerful than the Court in the main case, since it is for the parties to a case to draw the necessary consequences from a judgment, whereas the judge hearing an application for interim measures may determine how the ordered measure needs to be executed.38 Commenting on Poland’s failure to implement interim measures, the doctrine rightly argued that: “It was the time of a unique accumulation of multifarious events which, when put together, may be considered a continuation towards even deeper crisis of the rule of law in Poland and our country’s further divergence from European standards […] If the general impression of this review leaves one with a sense of chaos and uncertainty, and at times even of amazement and disbelief, rest assured that these feelings are fully justified.” 39 On the other hand, the very admissibility of their application in the realities of this case raises numerous doubts in the doctrine.",
+        "section": "conclusion",
+        "page_start": 168,
+        "page_end": 168,
+        "chunk_id": "10.5817/cz.muni.p280-0231-2022:p168:c287"
+      },
+      {
+        "field": "main_finding",
+        "text": "Courts of certain jurisdictions had been put in a position where they seemingly could have accepted the set-aside decision as having stripped an international arbitral award of its legal effect.",
+        "section": "conclusion",
+        "page_start": 298,
+        "page_end": 298,
+        "chunk_id": "10.5817/cz.muni.p280-0231-2022:p298:c524"
+      },
+      {
+        "field": "main_finding",
+        "text": "In this light, one can find it easier to navigate within the possibilities that the discretion granted by the Article V para.",
+        "section": "conclusion",
+        "page_start": 298,
+        "page_end": 298,
+        "chunk_id": "10.5817/cz.muni.p280-0231-2022:p298:c524"
+      },
+      {
+        "field": "limitation",
+        "text": "COFOLA INTERNATIONAL 2022 314 a limitation to confidentiality, it is far from the award being publicly available for a factual precedent-like coherent decision-making system to be built upon it.",
+        "section": "conclusion",
+        "page_start": 316,
+        "page_end": 316,
+        "chunk_id": "10.5817/cz.muni.p280-0231-2022:p316:c558"
+      },
+      {
+        "field": "topic_relation",
+        "text": "COFOLA International 2022. Current Challenges of Resolution of International (Cross-Border) Disputes",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s11747-024-01073-2",
+    "title": "Influencer marketing unlocked: Understanding the value chains driving the creator economy",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "By synthesizing diverse academic literature and current industry practices, this manuscript provides a comprehensive overview of the mechanisms of value creation and exchange in influencer marketing, offers strategic implications for marketers aiming to optimize their influencer engagements, and outlines future work in the form of the eleven “INFLUENCERS” research directions."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Influencer marketing unlocked: Understanding the value chains driving the creator economy",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "main_finding",
+        "text": "By synthesizing diverse academic literature and current industry practices, this manuscript provides a comprehensive overview of the mechanisms of value creation and exchange in influencer marketing, offers strategic implications for marketers aiming to optimize their influencer engagements, and outlines future work in the form of the eleven “INFLUENCERS” research directions.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s11747-024-01073-2:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Influencer marketing unlocked: Understanding the value chains driving the creator economy",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3389/fbloc.2023.1204090",
+    "title": "Decentralized justice: state of the art, recurring criticisms and next-generation research topics",
+    "research_question": "Determining what is “fair” is a subjective, controversial philosophical endeavor, and it is not the purpose of this paper to delve into such debates (Fennell and McAdams, 2014), but it must be noted that Ast and Deffains state that decentralized justice systems such as Kleros can be deemed to be “fair” in accordance with some formal models of deﬁning fairness, such as Daniel Dimov’s model of procedural fairness (Dimov, 2017; Ast and Deffains, 2021).",
+    "method": "What type of regulatory changes would be necessary for decentralized justice to become more acceptable as a method for dispute resolution?",
+    "data_or_sample": "There might be inadvertent friction even with other ﬁelds of emerging regulation, such as in the context of data protection.",
+    "main_findings": [
+      "For instance, in 2020, the Council of the European Union issued a series of conclusions that emphasize that “the use of digital technologies can also improve access to out-of-court/tribunal and alternative methods of dispute resolution while respecting the right to effective judicial protection in each individual case and the right to a fair trial, as well as access to information tools on rights and obligations for citizens, which can contribute to avoiding disputes” (Council Conclusions, 2020).",
+      "In order for decentralized systems to ensure seamless adoption, it may be desirable to provide them a layer of legal protection that takes the form of a “binding” effect, where courts will refuse to reopen a case that has been validly disposed of by a valid ADR mechanism.",
+      "Different frameworks have been proposed to answer this question, coming from normative perspectives such as utilitarianism (Elfstrom, 1991), Kantian ethics (Bowie, 2017) and Aristotelian virtue ethics (Solomon, 1992)."
+    ],
+    "limitations": [
+      "Perhaps future research about the regulation of decentralized arbitration mechanisms can be informed by contemporary cases where said mechanisms have interacted with national courts."
+    ],
+    "topic_relation": "Title scope: Decentralized justice: state of the art, recurring criticisms and next-generation research topics",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Determining what is “fair” is a subjective, controversial philosophical endeavor, and it is not the purpose of this paper to delve into such debates (Fennell and McAdams, 2014), but it must be noted that Ast and Deffains state that decentralized justice systems such as Kleros can be deemed to be “fair” in accordance with some formal models of deﬁning fairness, such as Daniel Dimov’s model of procedural fairness (Dimov, 2017; Ast and Deffains, 2021).",
+        "section": "unknown",
+        "page_start": 4,
+        "page_end": 4,
+        "chunk_id": "10.3389/fbloc.2023.1204090:p4:c9"
+      },
+      {
+        "field": "method",
+        "text": "What type of regulatory changes would be necessary for decentralized justice to become more acceptable as a method for dispute resolution?",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.3389/fbloc.2023.1204090:p12:c38"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "There might be inadvertent friction even with other ﬁelds of emerging regulation, such as in the context of data protection.",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.3389/fbloc.2023.1204090:p12:c38"
+      },
+      {
+        "field": "main_finding",
+        "text": "For instance, in 2020, the Council of the European Union issued a series of conclusions that emphasize that “the use of digital technologies can also improve access to out-of-court/tribunal and alternative methods of dispute resolution while respecting the right to effective judicial protection in each individual case and the right to a fair trial, as well as access to information tools on rights and obligations for citizens, which can contribute to avoiding disputes” (Council Conclusions, 2020).",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.3389/fbloc.2023.1204090:p11:c34"
+      },
+      {
+        "field": "main_finding",
+        "text": "In order for decentralized systems to ensure seamless adoption, it may be desirable to provide them a layer of legal protection that takes the form of a “binding” effect, where courts will refuse to reopen a case that has been validly disposed of by a valid ADR mechanism.",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.3389/fbloc.2023.1204090:p12:c37"
+      },
+      {
+        "field": "main_finding",
+        "text": "Different frameworks have been proposed to answer this question, coming from normative perspectives such as utilitarianism (Elfstrom, 1991), Kantian ethics (Bowie, 2017) and Aristotelian virtue ethics (Solomon, 1992).",
+        "section": "unknown",
+        "page_start": 14,
+        "page_end": 14,
+        "chunk_id": "10.3389/fbloc.2023.1204090:p14:c44"
+      },
+      {
+        "field": "limitation",
+        "text": "Perhaps future research about the regulation of decentralized arbitration mechanisms can be informed by contemporary cases where said mechanisms have interacted with national courts.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.3389/fbloc.2023.1204090:p10:c30"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Decentralized justice: state of the art, recurring criticisms and next-generation research topics",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.2478/minib-2022-0019",
+    "title": "Omnichannel environment — phenomena, processes and the directions of change",
+    "research_question": "Not only the data stealing and its usage not in accordance with the intended purpose, it might also be dangerous.",
+    "method": "We used the literature review method, focusing mainly on two professional journals: Total Retail and Multichannel Merchant.",
+    "data_or_sample": "For that reason, companies are forced to use the newest technologies for order completion or use historical data to accurately forecast the demand.",
+    "main_findings": [
+      "It is also noticeable that the spectre of delivery methods has developed significantly, including dock and load or instant delivery.",
+      "A Better Way to Find a 3PL: The Extensiv Fulfillment Marketplace Launched to Improve Omnichannel Fulfilment, Multichannel Merchant, 29 June 2022.",
+      "Retrieved from https://multichannelmerchant.com/press-releases/a-better-way-to-find- a-3pl-the-extensiv-fulfillment-marketplace-launched-to-improve-omnichannel- fulfillment/ (accessed 10 July 2022)."
+    ],
+    "limitations": [
+      "Although it is a serious limitation that the attention was focused only on two professional online journals, the number of over 300 analysed papers concerning omnichannel addressed mainly to enterprises which implement them can be of a certain value."
+    ],
+    "topic_relation": "Title scope: Omnichannel environment — phenomena, processes and the directions of change",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Not only the data stealing and its usage not in accordance with the intended purpose, it might also be dangerous.",
+        "section": "introduction",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.2478/minib-2022-0019:p12:c20"
+      },
+      {
+        "field": "method",
+        "text": "We used the literature review method, focusing mainly on two professional journals: Total Retail and Multichannel Merchant.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.2478/minib-2022-0019:p1:c1"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "For that reason, companies are forced to use the newest technologies for order completion or use historical data to accurately forecast the demand.",
+        "section": "introduction",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.2478/minib-2022-0019:p10:c16"
+      },
+      {
+        "field": "main_finding",
+        "text": "It is also noticeable that the spectre of delivery methods has developed significantly, including dock and load or instant delivery.",
+        "section": "discussion",
+        "page_start": 16,
+        "page_end": 16,
+        "chunk_id": "10.2478/minib-2022-0019:p16:c28"
+      },
+      {
+        "field": "main_finding",
+        "text": "A Better Way to Find a 3PL: The Extensiv Fulfillment Marketplace Launched to Improve Omnichannel Fulfilment, Multichannel Merchant, 29 June 2022.",
+        "section": "discussion",
+        "page_start": 19,
+        "page_end": 19,
+        "chunk_id": "10.2478/minib-2022-0019:p19:c35"
+      },
+      {
+        "field": "main_finding",
+        "text": "Retrieved from https://multichannelmerchant.com/press-releases/a-better-way-to-find- a-3pl-the-extensiv-fulfillment-marketplace-launched-to-improve-omnichannel- fulfillment/ (accessed 10 July 2022).",
+        "section": "discussion",
+        "page_start": 19,
+        "page_end": 19,
+        "chunk_id": "10.2478/minib-2022-0019:p19:c35"
+      },
+      {
+        "field": "limitation",
+        "text": "Although it is a serious limitation that the attention was focused only on two professional online journals, the number of over 300 analysed papers concerning omnichannel addressed mainly to enterprises which implement them can be of a certain value.",
+        "section": "discussion",
+        "page_start": 16,
+        "page_end": 16,
+        "chunk_id": "10.2478/minib-2022-0019:p16:c28"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Omnichannel environment — phenomena, processes and the directions of change",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1108/jfmm-08-2025-0462",
+    "title": "The rise of live shopping and immersive technologies in the fashion retail: from an exploratory literature review to a conceptual framework",
+    "research_question": "Purpose The study presents an exploratory literature review on the Live Shopping Streaming (LSS) phenomenon to map the evolving landscape within the broader context of digital transformation in fashion retail.",
+    "method": "Design/methodology/approach An exploratory literature review was conducted on peer-reviewed articles sourced from Scopus and Web of Science, spanning 2017 to 2025.",
+    "data_or_sample": null,
+    "main_findings": [
+      "Findings Starting from the results emerging from the exploratory literature review, the study proposes a conceptual framework that captures the multi-layered impact of LSS and related digital innovations on fashion retail."
+    ],
+    "limitations": [
+      "It highlights emerging trends, reshaped business models, and offers strategic insights to guide future research and practice in digital and omnichannel transformation."
+    ],
+    "topic_relation": "Title scope: The rise of live shopping and immersive technologies in the fashion retail: from an exploratory literature review to a conceptual framework",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Purpose The study presents an exploratory literature review on the Live Shopping Streaming (LSS) phenomenon to map the evolving landscape within the broader context of digital transformation in fashion retail.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/jfmm-08-2025-0462:abstract"
+      },
+      {
+        "field": "method",
+        "text": "Design/methodology/approach An exploratory literature review was conducted on peer-reviewed articles sourced from Scopus and Web of Science, spanning 2017 to 2025.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/jfmm-08-2025-0462:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Findings Starting from the results emerging from the exploratory literature review, the study proposes a conceptual framework that captures the multi-layered impact of LSS and related digital innovations on fashion retail.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/jfmm-08-2025-0462:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "It highlights emerging trends, reshaped business models, and offers strategic insights to guide future research and practice in digital and omnichannel transformation.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/jfmm-08-2025-0462:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The rise of live shopping and immersive technologies in the fashion retail: from an exploratory literature review to a conceptual framework",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "data_or_sample"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.36501/0197-9191/20-021",
+    "title": "Maritime Freight Data Collection Systems and Database to Support Performance Measures and Market Analyses",
+    "research_question": "RESEARCH OBJECTIVES The main objective of this research is to create an integrated, comprehensive, and maintainable database that enables performance measurement of maritime freight to, from, and through Illinois.",
+    "method": "70 APPENDIX B: STATE DOT AND STAKEHOLDERS GENERIC TELEPHONE INTERVIEW SCRIPT .",
+    "data_or_sample": "88 Category Index Measures Definition Justification Data Collection Comment 5:8 Income of Inland Waterways Trust Funds The Inland Waterways Trust Fund (IWTF) was created as part of the Inland Waterways Revenue Act of 1978.",
+    "main_findings": [
+      "Especially developed for southbound shipments originating along the Mississippi River.",
+      "Direct The indicator illustrates the impact of certain amounts of investment.",
+      "They proposed to collect the data for value of cargo lost or damaged1."
+    ],
+    "limitations": [
+      "ISSUES AND LIMITATIONS IDENTIFIED Several issues hindering the use of performance measures or the adoption of more data-informed operations were noted among and between stakeholder groups."
+    ],
+    "topic_relation": "Title scope: Maritime Freight Data Collection Systems and Database to Support Performance Measures and Market Analyses",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "RESEARCH OBJECTIVES The main objective of this research is to create an integrated, comprehensive, and maintainable database that enables performance measurement of maritime freight to, from, and through Illinois.",
+        "section": "unknown",
+        "page_start": 20,
+        "page_end": 20,
+        "chunk_id": "10.36501/0197-9191/20-021:p20:c29"
+      },
+      {
+        "field": "method",
+        "text": "70 APPENDIX B: STATE DOT AND STAKEHOLDERS GENERIC TELEPHONE INTERVIEW SCRIPT .",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.36501/0197-9191/20-021:p10:c12"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "88 Category Index Measures Definition Justification Data Collection Comment 5:8 Income of Inland Waterways Trust Funds The Inland Waterways Trust Fund (IWTF) was created as part of the Inland Waterways Revenue Act of 1978.",
+        "section": "unknown",
+        "page_start": 100,
+        "page_end": 100,
+        "chunk_id": "10.36501/0197-9191/20-021:p100:c602"
+      },
+      {
+        "field": "main_finding",
+        "text": "Especially developed for southbound shipments originating along the Mississippi River.",
+        "section": "unknown",
+        "page_start": 100,
+        "page_end": 100,
+        "chunk_id": "10.36501/0197-9191/20-021:p100:c605"
+      },
+      {
+        "field": "main_finding",
+        "text": "Direct The indicator illustrates the impact of certain amounts of investment.",
+        "section": "unknown",
+        "page_start": 100,
+        "page_end": 100,
+        "chunk_id": "10.36501/0197-9191/20-021:p100:c607"
+      },
+      {
+        "field": "main_finding",
+        "text": "They proposed to collect the data for value of cargo lost or damaged1.",
+        "section": "unknown",
+        "page_start": 104,
+        "page_end": 104,
+        "chunk_id": "10.36501/0197-9191/20-021:p104:c643"
+      },
+      {
+        "field": "limitation",
+        "text": "ISSUES AND LIMITATIONS IDENTIFIED Several issues hindering the use of performance measures or the adoption of more data-informed operations were noted among and between stakeholder groups.",
+        "section": "unknown",
+        "page_start": 49,
+        "page_end": 49,
+        "chunk_id": "10.36501/0197-9191/20-021:p49:c130"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Maritime Freight Data Collection Systems and Database to Support Performance Measures and Market Analyses",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3934/jimo.2026113",
+    "title": "Strategy selection of logistics services and live-streaming formats in the fresh agri-food supply chain",
+    "research_question": "Brunelli, Environmentally sustainable inventory control for per- ishable products: A bi-objective reorder-level policy, Int.",
+    "method": "The supplier chooses the agency sale model.",
+    "data_or_sample": "A multitude of data substantiate this trend.",
+    "main_findings": [
+      "Equilibrium analysis This section derives the equilibrium solutions for the model under Scenarios S, KA, and KR, respectively, and examines the impact of key parameter variations on the equilibrium outcomes.",
+      "Lemma 4.1 summarizes the impact of the 3PL’s decisions on the supplier’s optimal responses.",
+      "When the potential market size is small, the stimulus effect of price changes on sales volume is limited."
+    ],
+    "limitations": [
+      "Therefore, examining the impact of diﬀerent spoilage types and the allocation of compensation between sellers and 3PLs represents a promising direction for future research."
+    ],
+    "topic_relation": "Title scope: Strategy selection of logistics services and live-streaming formats in the fresh agri-food supply chain",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Brunelli, Environmentally sustainable inventory control for per- ishable products: A bi-objective reorder-level policy, Int.",
+        "section": "unknown",
+        "page_start": 32,
+        "page_end": 32,
+        "chunk_id": "10.3934/jimo.2026113:p32:c58"
+      },
+      {
+        "field": "method",
+        "text": "The supplier chooses the agency sale model.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.3934/jimo.2026113:p10:c19"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "A multitude of data substantiate this trend.",
+        "section": "unknown",
+        "page_start": 2,
+        "page_end": 2,
+        "chunk_id": "10.3934/jimo.2026113:p2:c3"
+      },
+      {
+        "field": "main_finding",
+        "text": "Equilibrium analysis This section derives the equilibrium solutions for the model under Scenarios S, KA, and KR, respectively, and examines the impact of key parameter variations on the equilibrium outcomes.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.3934/jimo.2026113:p11:c21"
+      },
+      {
+        "field": "main_finding",
+        "text": "Lemma 4.1 summarizes the impact of the 3PL’s decisions on the supplier’s optimal responses.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.3934/jimo.2026113:p11:c21"
+      },
+      {
+        "field": "main_finding",
+        "text": "When the potential market size is small, the stimulus effect of price changes on sales volume is limited.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.3934/jimo.2026113:p11:c22"
+      },
+      {
+        "field": "limitation",
+        "text": "Therefore, examining the impact of diﬀerent spoilage types and the allocation of compensation between sellers and 3PLs represents a promising direction for future research.",
+        "section": "unknown",
+        "page_start": 30,
+        "page_end": 30,
+        "chunk_id": "10.3934/jimo.2026113:p30:c56"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Strategy selection of logistics services and live-streaming formats in the fresh agri-food supply chain",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.31387/oscm0630502",
+    "title": "Optimal Channel Strategy in E-Commerce under Revised Consumer Preferences and Endogenous Commission Rates",
+    "research_question": "Based on Lemma 1, we investigate the manufacturer’s channel preference, which is summarized in Proposition 2.",
+    "method": "Marketplace, reseller, or hybrid: Strategic analysis of an emerging e‐ commerce model.",
+    "data_or_sample": "We further define Π𝑐ℎ𝑎𝑛𝑛𝑒𝑙 as the total channel profit, which is the total profit accrued across all participants in the distribution system, that is the sum of the manufacturer’s profit Π, the platform’s profit Π̂, and the retailer’s profit π.",
+    "main_findings": [
+      "The impact of contracts and competition on upstream innovation in a supply chain.",
+      "Combined effect of the multichannel retailer’s price self-matching strategy and channel role.",
+      "Thus, we find that: When 𝑝𝑚𝑑−(1 −𝛿) ≤𝑝𝑟𝑑≤𝛿𝑝𝑚𝑑 the demand in the reselling channel is 𝐷𝑟𝑑= 𝑝𝑚𝑑−𝑝𝑟𝑑 1−δ − 𝑝𝑟𝑑 δ ."
+    ],
+    "limitations": [
+      "In the early 2000s, it was widely assumed that consumers experienced diminished utility when shopping online, largely due to limitations in product inspection, trust, and overall customer experience (Chiang et al., 2003)."
+    ],
+    "topic_relation": "Title scope: Optimal Channel Strategy in E-Commerce under Revised Consumer Preferences and Endogenous Commission Rates",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Based on Lemma 1, we investigate the manufacturer’s channel preference, which is summarized in Proposition 2.",
+        "section": "unknown",
+        "page_start": 5,
+        "page_end": 5,
+        "chunk_id": "10.31387/oscm0630502:p5:c28"
+      },
+      {
+        "field": "method",
+        "text": "Marketplace, reseller, or hybrid: Strategic analysis of an emerging e‐ commerce model.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.31387/oscm0630502:p10:c60"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "We further define Π𝑐ℎ𝑎𝑛𝑛𝑒𝑙 as the total channel profit, which is the total profit accrued across all participants in the distribution system, that is the sum of the manufacturer’s profit Π, the platform’s profit Π̂, and the retailer’s profit π.",
+        "section": "unknown",
+        "page_start": 3,
+        "page_end": 3,
+        "chunk_id": "10.31387/oscm0630502:p3:c16"
+      },
+      {
+        "field": "main_finding",
+        "text": "The impact of contracts and competition on upstream innovation in a supply chain.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.31387/oscm0630502:p10:c62"
+      },
+      {
+        "field": "main_finding",
+        "text": "Combined effect of the multichannel retailer’s price self-matching strategy and channel role.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.31387/oscm0630502:p10:c62"
+      },
+      {
+        "field": "main_finding",
+        "text": "Thus, we find that: When 𝑝𝑚𝑑−(1 −𝛿) ≤𝑝𝑟𝑑≤𝛿𝑝𝑚𝑑 the demand in the reselling channel is 𝐷𝑟𝑑= 𝑝𝑚𝑑−𝑝𝑟𝑑 1−δ − 𝑝𝑟𝑑 δ .",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.31387/oscm0630502:p12:c69"
+      },
+      {
+        "field": "limitation",
+        "text": "In the early 2000s, it was widely assumed that consumers experienced diminished utility when shopping online, largely due to limitations in product inspection, trust, and overall customer experience (Chiang et al., 2003).",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.31387/oscm0630502:p1:c8"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Optimal Channel Strategy in E-Commerce under Revised Consumer Preferences and Endogenous Commission Rates",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.63781/xmzu5667",
+    "title": "APPLICATION OF BUSINESS ECONOMY IN THE LI NINGCOMPANY’S MANAGERIAL DECISIONS",
+    "research_question": "These techniques ensure that limited capital is not distributed based on intuition or hierarchy, but rather on measurable and objective value-creating potential.",
+    "method": "Furthermore, essential part of this research is a case study of Li Ning Company’s management practices.",
+    "data_or_sample": "Professional, outstandingly performing cross-functional team can operate a process for continuous updating of data and ongoing evaluation of demand and supply shocks.",
+    "main_findings": [
+      "Strategic planning allows managers to define goals, anticipate market changes, and develop actionable paths for sustainable growth.",
+      "Business economics plays a crucial role in enhancing this process by supplying decision-makers with tools to assess risk, model financial impact, and test hypothetical scenarios.",
+      "Cost-volume-profit models serve as planning instruments to assess whether proposed"
+    ],
+    "limitations": [
+      "For example, we couldn’t include data from markets like Africa or Latin America, which would make future research more complete."
+    ],
+    "topic_relation": "Title scope: APPLICATION OF BUSINESS ECONOMY IN THE LI NINGCOMPANY’S MANAGERIAL DECISIONS",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "These techniques ensure that limited capital is not distributed based on intuition or hierarchy, but rather on measurable and objective value-creating potential.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.63781/xmzu5667:p10:c38"
+      },
+      {
+        "field": "method",
+        "text": "Furthermore, essential part of this research is a case study of Li Ning Company’s management practices.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.63781/xmzu5667:p10:c36"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Professional, outstandingly performing cross-functional team can operate a process for continuous updating of data and ongoing evaluation of demand and supply shocks.",
+        "section": "unknown",
+        "page_start": 13,
+        "page_end": 13,
+        "chunk_id": "10.63781/xmzu5667:p13:c47"
+      },
+      {
+        "field": "main_finding",
+        "text": "Strategic planning allows managers to define goals, anticipate market changes, and develop actionable paths for sustainable growth.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.63781/xmzu5667:p10:c37"
+      },
+      {
+        "field": "main_finding",
+        "text": "Business economics plays a crucial role in enhancing this process by supplying decision-makers with tools to assess risk, model financial impact, and test hypothetical scenarios.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.63781/xmzu5667:p10:c37"
+      },
+      {
+        "field": "main_finding",
+        "text": "Cost-volume-profit models serve as planning instruments to assess whether proposed",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.63781/xmzu5667:p10:c38"
+      },
+      {
+        "field": "limitation",
+        "text": "For example, we couldn’t include data from markets like Africa or Latin America, which would make future research more complete.",
+        "section": "unknown",
+        "page_start": 21,
+        "page_end": 21,
+        "chunk_id": "10.63781/xmzu5667:p21:c88"
+      },
+      {
+        "field": "topic_relation",
+        "text": "APPLICATION OF BUSINESS ECONOMY IN THE LI NINGCOMPANY’S MANAGERIAL DECISIONS",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.58837/chula.is.2022.65",
+    "title": "The Chinese people’s intention to participate in livestream environmental marketing communications based on the technology acceptance model (tam)",
+    "research_question": "The Livestream shopping platform, in contrast to other Livestreaming platforms, is based on an e-commerce foundation and has a strong, results-oriented objective, namely, that more purchases should be produced by live viewers.",
+    "method": "CHAPTER 3 METHODOLOGY The current study aims to explore the effects of PU, PEU and PE on Chinese people’s intention to participate in Livestream environmental marketing communications.",
+    "data_or_sample": "An online survey is used as the research tool to collect data quantitatively for the study.",
+    "main_findings": [
+      "THE IMPACT OF TECHNOLOGY IN EDUCATION.",
+      "Effect of Website Quality Factors on the Success of Agricultural Products B2C E-commerce.",
+      "Participating in Livestream helps me find more sellers (as or suppose I am a consumer) or reach more customers (as or suppose I am a seller)."
+    ],
+    "limitations": [
+      "71 5.4 Limitations of the Study........................................................................................."
+    ],
+    "topic_relation": "Title scope: The Chinese people’s intention to participate in livestream environmental marketing communications based on the technology acceptance model (tam)",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The Livestream shopping platform, in contrast to other Livestreaming platforms, is based on an e-commerce foundation and has a strong, results-oriented objective, namely, that more purchases should be produced by live viewers.",
+        "section": "introduction",
+        "page_start": 16,
+        "page_end": 16,
+        "chunk_id": "10.58837/chula.is.2022.65:p16:c43"
+      },
+      {
+        "field": "method",
+        "text": "CHAPTER 3 METHODOLOGY The current study aims to explore the effects of PU, PEU and PE on Chinese people’s intention to participate in Livestream environmental marketing communications.",
+        "section": "method",
+        "page_start": 52,
+        "page_end": 52,
+        "chunk_id": "10.58837/chula.is.2022.65:p52:c116"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "An online survey is used as the research tool to collect data quantitatively for the study.",
+        "section": "method",
+        "page_start": 52,
+        "page_end": 52,
+        "chunk_id": "10.58837/chula.is.2022.65:p52:c116"
+      },
+      {
+        "field": "main_finding",
+        "text": "THE IMPACT OF TECHNOLOGY IN EDUCATION.",
+        "section": "results",
+        "page_start": 100,
+        "page_end": 100,
+        "chunk_id": "10.58837/chula.is.2022.65:p100:c225"
+      },
+      {
+        "field": "main_finding",
+        "text": "Effect of Website Quality Factors on the Success of Agricultural Products B2C E-commerce.",
+        "section": "results",
+        "page_start": 102,
+        "page_end": 102,
+        "chunk_id": "10.58837/chula.is.2022.65:p102:c229"
+      },
+      {
+        "field": "main_finding",
+        "text": "Participating in Livestream helps me find more sellers (as or suppose I am a consumer) or reach more customers (as or suppose I am a seller).",
+        "section": "results",
+        "page_start": 104,
+        "page_end": 104,
+        "chunk_id": "10.58837/chula.is.2022.65:p104:c236"
+      },
+      {
+        "field": "limitation",
+        "text": "71 5.4 Limitations of the Study.........................................................................................",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.58837/chula.is.2022.65:p11:c34"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The Chinese people’s intention to participate in livestream environmental marketing communications based on the technology acceptance model (tam)",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  }
+]

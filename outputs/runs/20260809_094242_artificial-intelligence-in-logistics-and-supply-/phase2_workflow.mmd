@@ -1,0 +1,43 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	parse_topic(parse_topic)
+	generate_queries(generate_queries)
+	retrieve(retrieve)
+	normalize(normalize)
+	deduplicate(deduplicate)
+	fetch_fulltext(fetch_fulltext)
+	screen(screen)
+	extract(extract)
+	discover_themes(discover_themes)
+	assign_themes(assign_themes)
+	build_synthesis(build_synthesis)
+	generate_review(generate_review)
+	audit_citations(audit_citations)
+	analyze_gaps(analyze_gaps)
+	generate_supplemental_queries(generate_supplemental_queries)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> parse_topic;
+	analyze_gaps -. &nbsp;end&nbsp; .-> __end__;
+	analyze_gaps -. &nbsp;supplement&nbsp; .-> generate_supplemental_queries;
+	assign_themes --> build_synthesis;
+	audit_citations --> analyze_gaps;
+	build_synthesis --> generate_review;
+	deduplicate --> fetch_fulltext;
+	discover_themes --> assign_themes;
+	extract --> discover_themes;
+	fetch_fulltext --> screen;
+	generate_queries --> retrieve;
+	generate_review --> audit_citations;
+	generate_supplemental_queries --> retrieve;
+	normalize --> deduplicate;
+	parse_topic --> generate_queries;
+	retrieve --> normalize;
+	screen --> extract;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

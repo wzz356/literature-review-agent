@@ -1,0 +1,536 @@
+[
+  {
+    "paper_id": "10.1016/j.tifs.2019.07.034",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through corpus-level contextual fit around the analytical signals: architecture.",
+    "confidence": "low"
+  },
+  {
+    "paper_id": "10.1109/access.2020.2988579",
+    "primary_theme_id": "theme_application",
+    "secondary_theme_ids": [
+      "theme_system_design",
+      "theme_methodology",
+      "theme_governance"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: application.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3390/su10103652",
+    "primary_theme_id": "theme_application",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: practice.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1016/j.bcra.2022.100067",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_governance",
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: survey.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1016/j.bcra.2021.100027",
+    "primary_theme_id": "theme_governance",
+    "secondary_theme_ids": [
+      "theme_methodology",
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: privacy.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1108/scm-08-2019-0300",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_governance"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: interview.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1016/j.iot.2020.100318",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_evaluation"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: review.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3390/logistics2030018",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: framework.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1177/1550147719853984",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: review, survey.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1007/s10479-022-04785-2",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_system_design",
+      "theme_evaluation"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: case study, review.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1016/j.dajour.2023.100344",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: review.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1080/09537287.2021.1983661",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [
+      "theme_methodology",
+      "theme_governance",
+      "theme_evaluation"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: framework.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1007/s10479-021-04423-3",
+    "primary_theme_id": "theme_evaluation",
+    "secondary_theme_ids": [
+      "theme_governance",
+      "theme_methodology",
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: performance.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.3390/pr8111431",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through corpus-level contextual fit around the analytical signals: architecture.",
+    "confidence": "low"
+  },
+  {
+    "paper_id": "10.1007/s42452-025-06472-w",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_governance",
+      "theme_system_design",
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: dataset, review.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1108/ijlm-03-2017-0059",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: review.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.24251/hicss.2019.824",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [
+      "theme_methodology",
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: framework.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3389/fenrg.2022.899632",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [
+      "theme_governance",
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: rag.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.3390/su14010083",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_evaluation"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: review.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1002/dac.5886",
+    "primary_theme_id": "theme_evaluation",
+    "secondary_theme_ids": [
+      "theme_governance",
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: performance.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1186/s40100-024-00301-1",
+    "primary_theme_id": "theme_governance",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: risk, safety.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1016/j.clscn.2022.100074",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: framework.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3390/app13020686",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: case study, review.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3390/app15095168",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_governance",
+      "theme_evaluation"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: review.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3390/info16050399",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_governance",
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: review.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1109/access.2023.3348813",
+    "primary_theme_id": "theme_application",
+    "secondary_theme_ids": [
+      "theme_methodology"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: application, healthcare.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1108/ejim-07-2024-0787",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: review.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3390/fi17010040",
+    "primary_theme_id": "theme_governance",
+    "secondary_theme_ids": [
+      "theme_methodology",
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: trust.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3390/su16166986",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: review.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1016/j.jik.2024.100611",
+    "primary_theme_id": "theme_application",
+    "secondary_theme_ids": [
+      "theme_evaluation"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: task.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.2478/pomr-2023-0052",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through corpus-level contextual fit around the analytical signals: architecture.",
+    "confidence": "low"
+  },
+  {
+    "paper_id": "10.3390/jtaer19030122",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_evaluation"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: review, survey.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1080/23311975.2024.2353222",
+    "primary_theme_id": "theme_evaluation",
+    "secondary_theme_ids": [
+      "theme_methodology",
+      "theme_governance"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: performance.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3390/futuretransp5010001",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through corpus-level contextual fit around the analytical signals: architecture.",
+    "confidence": "low"
+  },
+  {
+    "paper_id": "10.3390/foods14173004",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: framework.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3390/en14071885",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through corpus-level contextual fit around the analytical signals: architecture.",
+    "confidence": "low"
+  },
+  {
+    "paper_id": "10.1080/00207543.2024.2309309",
+    "primary_theme_id": "theme_application",
+    "secondary_theme_ids": [
+      "theme_system_design",
+      "theme_governance",
+      "theme_evaluation"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: application, practice.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3390/logistics5010002",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through corpus-level contextual fit around the analytical signals: architecture.",
+    "confidence": "low"
+  },
+  {
+    "paper_id": "10.3390/su16219145",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [
+      "theme_methodology"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: framework.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3390/joitmc7010054",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through corpus-level contextual fit around the analytical signals: architecture.",
+    "confidence": "low"
+  },
+  {
+    "paper_id": "10.1007/s42979-022-01148-3",
+    "primary_theme_id": "theme_governance",
+    "secondary_theme_ids": [
+      "theme_system_design"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: regulation, safety.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1021/acs.jafc.4c01934",
+    "primary_theme_id": "theme_application",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: application.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.31585/jbba-1-1-(10)2018",
+    "primary_theme_id": "theme_governance",
+    "secondary_theme_ids": [
+      "theme_methodology"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: risk, safety, trust.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1007/s10479-022-04868-0",
+    "primary_theme_id": "theme_governance",
+    "secondary_theme_ids": [
+      "theme_application",
+      "theme_system_design",
+      "theme_methodology"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: governance, trust.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1007/s40171-021-00281-x",
+    "primary_theme_id": "theme_evaluation",
+    "secondary_theme_ids": [
+      "theme_system_design",
+      "theme_methodology"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: evaluation, performance, test.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.3390/s20030828",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: survey.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1007/s10479-022-04906-x",
+    "primary_theme_id": "theme_evaluation",
+    "secondary_theme_ids": [
+      "theme_methodology"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: metric, performance.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1016/j.jobe.2021.103299",
+    "primary_theme_id": "theme_application",
+    "secondary_theme_ids": [
+      "theme_methodology",
+      "theme_governance"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: application.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1007/s10796-021-10228-3",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [
+      "theme_methodology"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: framework.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1016/j.clscn.2022.100087",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_governance",
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: interview, review, survey.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1109/access.2021.3072849",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [
+      "theme_methodology",
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: architecture, framework.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1108/ijopm-12-2019-0781",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: case study.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1109/ojcs.2020.3025313",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [
+      "theme_methodology",
+      "theme_governance"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: framework.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1111/jbl.12368",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: review.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1109/iciccs53718.2022.9788216",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: framework, mechanism, rag.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1007/s12553-021-00593-z",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_governance"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: review.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.6028/nist.ir.8301-draft",
+    "primary_theme_id": "theme_evaluation",
+    "secondary_theme_ids": [
+      "theme_methodology",
+      "theme_governance",
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: test.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.3390/su151712809",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through corpus-level contextual fit around the analytical signals: architecture.",
+    "confidence": "low"
+  },
+  {
+    "paper_id": "10.18543/ogtg8126",
+    "primary_theme_id": "theme_methodology",
+    "secondary_theme_ids": [
+      "theme_governance"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: sample, survey.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1007/s44312-023-00013-y",
+    "primary_theme_id": "theme_governance",
+    "secondary_theme_ids": [
+      "theme_application",
+      "theme_methodology"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: risk.",
+    "confidence": "high"
+  }
+]

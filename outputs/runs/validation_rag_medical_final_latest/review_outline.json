@@ -1,0 +1,70 @@
+{
+  "title": "Literature review: retrieval-augmented generation for medical question answering",
+  "introduction_points": [
+    "Scope and retained-paper basis",
+    "Theme-led analytical structure",
+    "Evidence qualifications"
+  ],
+  "theme_sections": [
+    {
+      "theme_id": "theme_system_design",
+      "heading": "System design and core mechanisms",
+      "key_points": [
+        "Studies grouped by a shared analytical role in the corpus. Signals: architecture, component, framework, mechanism, pipeline, retrieval, rag, workflow.",
+        "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+      ],
+      "paper_ids": [
+        "10.1038/s41746-024-01091-y",
+        "10.1371/journal.pdig.0000877",
+        "10.1038/s41746-025-01519-z",
+        "10.1093/bioinformatics/btae238",
+        "10.48550/arxiv.2009.13081",
+        "10.1038/s41746-025-01651-w",
+        "10.48550/arxiv.2309.16035",
+        "10.48550/arxiv.2411.00300",
+        "10.1002/bcp.70119",
+        "10.3390/make6040116",
+        "10.3390/ai6090226",
+        "10.1093/jamia/ocaf008",
+        "10.3389/fmed.2024.1392555"
+      ]
+    },
+    {
+      "theme_id": "theme_evaluation",
+      "heading": "Evaluation, benchmarking, and performance",
+      "key_points": [
+        "Studies grouped by a shared analytical role in the corpus. Signals: accuracy, benchmark, evaluation, metric, performance, test, validation.",
+        "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+      ],
+      "paper_ids": [
+        "10.18653/v1/2024.findings-acl.372",
+        "10.1016/j.artmed.2024.102938"
+      ]
+    },
+    {
+      "theme_id": "theme_application",
+      "heading": "Application contexts and task adaptation",
+      "key_points": [
+        "Studies grouped by a shared analytical role in the corpus. Signals: application, clinical, deployment, healthcare, patient, practice, setting, task.",
+        "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+      ],
+      "paper_ids": [
+        "10.1056/aioa2300068"
+      ]
+    },
+    {
+      "theme_id": "theme_methodology",
+      "heading": "Research methods and evidence bases",
+      "key_points": [
+        "Studies grouped by a shared analytical role in the corpus. Signals: case study, dataset, experiment, interview, review, sample, survey.",
+        "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+      ],
+      "paper_ids": []
+    }
+  ],
+  "conclusion_points": [
+    "Cross-theme synthesis",
+    "Evidence-bounded gaps",
+    "Research agenda"
+  ]
+}

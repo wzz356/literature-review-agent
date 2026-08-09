@@ -1,0 +1,150 @@
+[
+  {
+    "theme_id": "theme_application",
+    "consensus": [
+      {
+        "text": "The grouped studies address a shared mechanism, but substantive consensus must be read from the cited findings rather than inferred from retrieval membership.",
+        "supporting_paper_ids": [
+          "10.1016/j.ijinfomgt.2019.08.002",
+          "10.1186/s40537-020-00329-2"
+        ]
+      }
+    ],
+    "disagreements": [
+      {
+        "text": "The available findings should be compared for differences in focal setting, outcome, and stated boundary conditions; the corpus does not justify collapsing them into a single effect.",
+        "supporting_paper_ids": [
+          "10.1016/j.ijinfomgt.2019.08.002",
+          "10.1186/s40537-020-00329-2"
+        ]
+      }
+    ],
+    "method_differences": [
+      {
+        "text": "Method statements are retained to support comparison of how this mechanism has been investigated.",
+        "supporting_paper_ids": [
+          "10.1186/s40537-020-00329-2"
+        ]
+      }
+    ],
+    "evolution": [],
+    "limitations": [
+      {
+        "text": "Some records have abstract-only or incomplete evidence fields, which limits confident cross-study comparison.",
+        "supporting_paper_ids": [
+          "10.1016/j.ijinfomgt.2019.08.002"
+        ]
+      }
+    ],
+    "research_gaps": [
+      {
+        "text": "This theme has fewer than three primary studies and needs targeted supplementary retrieval before strong generalisation.",
+        "supporting_paper_ids": [
+          "10.1016/j.ijinfomgt.2019.08.002",
+          "10.1186/s40537-020-00329-2"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "theme_evaluation",
+    "consensus": [],
+    "disagreements": [],
+    "method_differences": [
+      {
+        "text": "Method statements are retained to support comparison of how this mechanism has been investigated.",
+        "supporting_paper_ids": [
+          "10.21275/sr24314073027"
+        ]
+      }
+    ],
+    "evolution": [],
+    "limitations": [
+      {
+        "text": "Some records have abstract-only or incomplete evidence fields, which limits confident cross-study comparison.",
+        "supporting_paper_ids": [
+          "10.21275/sr24314073027"
+        ]
+      }
+    ],
+    "research_gaps": [
+      {
+        "text": "This theme has fewer than three primary studies and needs targeted supplementary retrieval before strong generalisation.",
+        "supporting_paper_ids": [
+          "10.21275/sr24314073027"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "theme_methodology",
+    "consensus": [
+      {
+        "text": "The grouped studies address a shared mechanism, but substantive consensus must be read from the cited findings rather than inferred from retrieval membership.",
+        "supporting_paper_ids": [
+          "10.1016/j.ejor.2014.07.012",
+          "10.1080/00207543.2015.1030467",
+          "10.1080/00207543.2018.1530476",
+          "10.1016/j.jbusres.2020.09.009",
+          "10.30574/gscarr.2024.18.2.0063"
+        ]
+      }
+    ],
+    "disagreements": [
+      {
+        "text": "The available findings should be compared for differences in focal setting, outcome, and stated boundary conditions; the corpus does not justify collapsing them into a single effect.",
+        "supporting_paper_ids": [
+          "10.1016/j.ejor.2014.07.012",
+          "10.1080/00207543.2015.1030467",
+          "10.1080/00207543.2018.1530476",
+          "10.1016/j.jbusres.2020.09.009",
+          "10.30574/gscarr.2024.18.2.0063"
+        ]
+      }
+    ],
+    "method_differences": [
+      {
+        "text": "Method statements are retained to support comparison of how this mechanism has been investigated.",
+        "supporting_paper_ids": [
+          "10.1080/00207543.2018.1530476",
+          "10.30574/gscarr.2024.18.2.0063"
+        ]
+      }
+    ],
+    "evolution": [],
+    "limitations": [
+      {
+        "text": "Some records have abstract-only or incomplete evidence fields, which limits confident cross-study comparison.",
+        "supporting_paper_ids": [
+          "10.1016/j.ejor.2014.07.012",
+          "10.1080/00207543.2015.1030467",
+          "10.1016/j.jbusres.2020.09.009"
+        ]
+      }
+    ],
+    "research_gaps": []
+  },
+  {
+    "theme_id": "theme_system_design",
+    "consensus": [],
+    "disagreements": [],
+    "method_differences": [],
+    "evolution": [],
+    "limitations": [
+      {
+        "text": "Some records have abstract-only or incomplete evidence fields, which limits confident cross-study comparison.",
+        "supporting_paper_ids": [
+          "10.1111/jbl.12364"
+        ]
+      }
+    ],
+    "research_gaps": [
+      {
+        "text": "This theme has fewer than three primary studies and needs targeted supplementary retrieval before strong generalisation.",
+        "supporting_paper_ids": [
+          "10.1111/jbl.12364"
+        ]
+      }
+    ]
+  }
+]

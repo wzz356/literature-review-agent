@@ -1,0 +1,26 @@
+[
+  {
+    "query_id": "SQ01",
+    "query": "open access PDF generative AI applications in logistics and supply chain management Application contexts and task adaptation",
+    "parent_gap_id": "gap:evidence:theme_application",
+    "purpose": "Address missing_evidence: 1/1 papers in 'Application contexts and task adaptation' lack parsed full text."
+  },
+  {
+    "query_id": "SQ02",
+    "query": "open access PDF generative AI applications in logistics and supply chain management Research methods and evidence bases",
+    "parent_gap_id": "gap:evidence:theme_methodology",
+    "purpose": "Address missing_evidence: 1/1 papers in 'Research methods and evidence bases' lack parsed full text."
+  },
+  {
+    "query_id": "SQ03",
+    "query": "open access PDF generative AI applications in logistics and supply chain management System design and core mechanisms",
+    "parent_gap_id": "gap:evidence:theme_system_design",
+    "purpose": "Address missing_evidence: 2/2 papers in 'System design and core mechanisms' lack parsed full text."
+  },
+  {
+    "query_id": "SQ04",
+    "query": "generative AI applications in logistics and supply chain management Application contexts and task adaptation empirical or analytical study",
+    "parent_gap_id": "gap:thin:theme_application",
+    "purpose": "Address thin_theme: Theme 'Application contexts and task adaptation' has 1 primary paper(s); the plan requires at least three for reliable synthesis."
+  }
+]

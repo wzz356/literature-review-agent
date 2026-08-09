@@ -1,0 +1,20 @@
+﻿paper_id,primary_theme_id,secondary_theme_ids,reason,confidence
+10.1038/s41586-023-06291-2,theme_retrieval,,Assigned through corpus-level contextual fit around the recurring term 'retrieval'.,low
+10.1038/s41591-024-03423-7,theme_applications,,Assigned through title/question/finding around the recurring term 'applications'.,medium
+10.48550/arxiv.2312.10997,theme_retrieval,theme_rag,Assigned through title/question/finding around the recurring term 'retrieval'.,high
+10.1056/aioa2300068,theme_retrieval,,Assigned through title/question/finding around the recurring term 'retrieval'.,medium
+10.18653/v1/2024.findings-acl.372,theme_rag,theme_retrieval,Assigned through title/question/finding around the recurring term 'rag'.,high
+10.1007/s10462-024-10921-0,theme_healthcare,theme_applications,Assigned through title/question/finding around the recurring term 'healthcare'.,medium
+10.1038/s41746-024-01091-y,theme_retrieval,theme_rag; theme_healthcare,Assigned through title/question/finding around the recurring term 'retrieval'.,medium
+10.3389/frai.2024.1430984,theme_retrieval,theme_healthcare,Assigned through title/question/finding around the recurring term 'retrieval'.,medium
+10.1371/journal.pdig.0000877,theme_retrieval,theme_rag; theme_healthcare,Assigned through title/question/finding around the recurring term 'retrieval'.,medium
+10.3390/medicina60030445,theme_retrieval,theme_rag; theme_applications,Assigned through title/question/finding around the recurring term 'retrieval'.,medium
+10.1038/s41746-025-01519-z,theme_rag,theme_retrieval,Assigned through title/question/finding around the recurring term 'rag'.,medium
+10.18653/v1/2024.findings-acl.267,theme_retrieval,theme_rag; theme_healthcare,Assigned through title/question/finding around the recurring term 'retrieval'.,high
+10.48550/arxiv.2009.13081,theme_retrieval,theme_rag,Assigned through title/question/finding around the recurring term 'retrieval'.,high
+10.3390/make6040116,theme_rag,theme_retrieval; theme_applications,Assigned through title/question/finding around the recurring term 'rag'.,medium
+10.3390/ai6090226,theme_retrieval,theme_rag; theme_healthcare,Assigned through title/question/finding around the recurring term 'retrieval'.,medium
+10.18653/v1/2024.emnlp-main.62,theme_rag,theme_retrieval,Assigned through title/question/finding around the recurring term 'rag'.,high
+10.1007/s00521-025-11666-9,theme_rag,theme_healthcare; theme_retrieval; theme_applications,Assigned through title/question/finding around the recurring term 'rag'.,medium
+10.1101/2024.03.14.24304293,theme_rag,,Assigned through title/question/finding around the recurring term 'rag'.,high
+10.48550/arxiv.2411.00300,theme_rag,theme_retrieval,Assigned through title/question/finding around the recurring term 'rag'.,high

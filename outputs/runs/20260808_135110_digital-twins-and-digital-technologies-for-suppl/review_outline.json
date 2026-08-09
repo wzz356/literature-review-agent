@@ -1,0 +1,51 @@
+{
+  "title": "Literature review: digital twins and digital technologies for supply chain resilience",
+  "introduction_points": [
+    "Scope and retained-paper basis",
+    "Theme-led analytical structure",
+    "Evidence qualifications"
+  ],
+  "theme_sections": [
+    {
+      "theme_id": "theme_methodology",
+      "heading": "Research methods and evidence bases",
+      "key_points": [
+        "Studies grouped by a shared analytical role in the corpus. Signals: case study, dataset, experiment, interview, review, sample, survey.",
+        "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+      ],
+      "paper_ids": [
+        "10.1016/j.eng.2019.01.014",
+        "10.3390/asi4020029",
+        "10.1108/bij-04-2024-0286",
+        "10.51137/wrp.ijarbm.2025.mmtt.45812",
+        "10.62643/ijerst.2025.v21.n4.3595"
+      ]
+    },
+    {
+      "theme_id": "theme_system_design",
+      "heading": "System design and core mechanisms",
+      "key_points": [
+        "Studies grouped by a shared analytical role in the corpus. Signals: architecture, component, framework, mechanism, pipeline, retrieval, rag, workflow.",
+        "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+      ],
+      "paper_ids": [
+        "10.1016/j.crm.2021.100387",
+        "10.59261/jequi.v8i2.331"
+      ]
+    },
+    {
+      "theme_id": "theme_evaluation",
+      "heading": "Evaluation, benchmarking, and performance",
+      "key_points": [
+        "Studies grouped by a shared analytical role in the corpus. Signals: accuracy, benchmark, evaluation, metric, performance, test, validation.",
+        "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+      ],
+      "paper_ids": []
+    }
+  ],
+  "conclusion_points": [
+    "Cross-theme synthesis",
+    "Evidence-bounded gaps",
+    "Research agenda"
+  ]
+}

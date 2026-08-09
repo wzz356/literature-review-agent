@@ -1,0 +1,1645 @@
+[
+  {
+    "paper_id": "10.1016/j.tele.2018.11.006",
+    "title": "A systematic literature review of blockchain-based applications: Current status, classification and open issues",
+    "research_question": "The aim is to investigate the current state of blockchain technology and its applications and to highlight how specific characteristics of this disruptive technology can revolutionise “business-as-usual” practices.",
+    "method": null,
+    "data_or_sample": "Based on a structured, systematic review and thematic content analysis of the discovered literature, we present a comprehensive classification of blockchain-enabled applications across diverse sectors such as supply chain, business, healthcare, IoT, privacy, and data management, and we establish key themes, trends and emerging areas for research.",
+    "main_findings": [
+      "Building on these findings, we identify various research gaps and future exploratory directions that are anticipated to be of significant value both for academics and practitioners."
+    ],
+    "limitations": [
+      "We also point to the shortcomings identified in the relevant literature, particularly limitations the blockchain technology presents and how these limitations spawn across different sectors and industries."
+    ],
+    "topic_relation": "Title scope: A systematic literature review of blockchain-based applications: Current status, classification and open issues",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The aim is to investigate the current state of blockchain technology and its applications and to highlight how specific characteristics of this disruptive technology can revolutionise “business-as-usual” practices.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.tele.2018.11.006:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Based on a structured, systematic review and thematic content analysis of the discovered literature, we present a comprehensive classification of blockchain-enabled applications across diverse sectors such as supply chain, business, healthcare, IoT, privacy, and data management, and we establish key themes, trends and emerging areas for research.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.tele.2018.11.006:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Building on these findings, we identify various research gaps and future exploratory directions that are anticipated to be of significant value both for academics and practitioners.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.tele.2018.11.006:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "We also point to the shortcomings identified in the relevant literature, particularly limitations the blockchain technology presents and how these limitations spawn across different sectors and industries.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.tele.2018.11.006:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A systematic literature review of blockchain-based applications: Current status, classification and open issues",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/app10134482",
+    "title": "A New Concept of Digital Twin Supporting Optimization and Resilience of Factories of the Future",
+    "research_question": null,
+    "method": "In the context of Industry 4.0, a growing use is being made of simulation-based decision-support tools commonly named Digital Twins.",
+    "data_or_sample": null,
+    "main_findings": [
+      "In this paper, we address those limitations and propose innovations for cognitive modeling and co-simulation which may unleash novel uses of Digital Twins in Factories of the Future."
+    ],
+    "limitations": [
+      "In this paper, we address those limitations and propose innovations for cognitive modeling and co-simulation which may unleash novel uses of Digital Twins in Factories of the Future."
+    ],
+    "topic_relation": "Title scope: A New Concept of Digital Twin Supporting Optimization and Resilience of Factories of the Future",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "In the context of Industry 4.0, a growing use is being made of simulation-based decision-support tools commonly named Digital Twins.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app10134482:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "In this paper, we address those limitations and propose innovations for cognitive modeling and co-simulation which may unleash novel uses of Digital Twins in Factories of the Future.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app10134482:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "In this paper, we address those limitations and propose innovations for cognitive modeling and co-simulation which may unleash novel uses of Digital Twins in Factories of the Future.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app10134482:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A New Concept of Digital Twin Supporting Optimization and Resilience of Factories of the Future",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "data_or_sample"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/rs13112119",
+    "title": "Digital Ecosystems for Developing Digital Twins of the Earth: The Destination Earth Case",
+    "research_question": null,
+    "method": "This manuscript discusses the key characteristics of the Digital Ecosystems (DEs) model, which, we argue, is particularly appropriate for connecting and orchestrating the many heterogeneous and autonomous online systems, infrastructures, and platforms that constitute the bedrock of a digitally transformed society.",
+    "data_or_sample": "Big Data and AI systems have enabled the implementation of the Digital Twin paradigm (introduced first in the manufacturing sector) in all the sectors of society.",
+    "main_findings": [
+      "The conclusions present a set of conditions, best practices, and base capabilities for building a knowledge framework, which makes use of the Digital Twin paradigm and the DE approach to support decision makers with the SDG agenda implementation."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Digital Ecosystems for Developing Digital Twins of the Earth: The Destination Earth Case",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "This manuscript discusses the key characteristics of the Digital Ecosystems (DEs) model, which, we argue, is particularly appropriate for connecting and orchestrating the many heterogeneous and autonomous online systems, infrastructures, and platforms that constitute the bedrock of a digitally transformed society.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/rs13112119:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Big Data and AI systems have enabled the implementation of the Digital Twin paradigm (introduced first in the manufacturing sector) in all the sectors of society.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/rs13112119:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The conclusions present a set of conditions, best practices, and base capabilities for building a knowledge framework, which makes use of the Digital Twin paradigm and the DE approach to support decision makers with the SDG agenda implementation.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/rs13112119:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Digital Ecosystems for Developing Digital Twins of the Earth: The Destination Earth Case",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1109/ojcoms.2022.3219015",
+    "title": "Digital Twin for 6G: Taxonomy, Research Challenges, and the Road Ahead",
+    "research_question": "This paper aims at providing a comprehensive review of the current state-of-the-art DT-enabled 6G oriented network services.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "This paper is concluded by highlighting the most representative challenges and future directions necessary for the deployment of this promising and innovative technology."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Digital Twin for 6G: Taxonomy, Research Challenges, and the Road Ahead",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This paper aims at providing a comprehensive review of the current state-of-the-art DT-enabled 6G oriented network services.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/ojcoms.2022.3219015:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "This paper is concluded by highlighting the most representative challenges and future directions necessary for the deployment of this promising and innovative technology.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1109/ojcoms.2022.3219015:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Digital Twin for 6G: Taxonomy, Research Challenges, and the Road Ahead",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1080/09537287.2023.2252376",
+    "title": "Industry 4.0 digital transformation and opportunities for supply chain resilience: a comprehensive review and a strategic roadmap",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "Industry 4.0 contribution to SCR first involves delivering data-centric functions such as supply chain automation, information and communication quality, process monitoring, and visibility.",
+    "main_findings": [
+      "The study develops a roadmap that explains how supply chains can capitalize on Industry 4.0 SCR functions.",
+      "Results reveal that the Industry 4.0 SCR functions identified are highly interrelated, and supply chain members should align their digitalization strategies with the sequence in which Industry 4.0 delivers these functions."
+    ],
+    "limitations": [
+      "The study discusses possible implications and outlines important avenues for future research."
+    ],
+    "topic_relation": "Title scope: Industry 4.0 digital transformation and opportunities for supply chain resilience: a comprehensive review and a strategic roadmap",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "Industry 4.0 contribution to SCR first involves delivering data-centric functions such as supply chain automation, information and communication quality, process monitoring, and visibility.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/09537287.2023.2252376:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The study develops a roadmap that explains how supply chains can capitalize on Industry 4.0 SCR functions.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/09537287.2023.2252376:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Results reveal that the Industry 4.0 SCR functions identified are highly interrelated, and supply chain members should align their digitalization strategies with the sequence in which Industry 4.0 delivers these functions.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/09537287.2023.2252376:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "The study discusses possible implications and outlines important avenues for future research.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/09537287.2023.2252376:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Industry 4.0 digital transformation and opportunities for supply chain resilience: a comprehensive review and a strategic roadmap",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.egyr.2021.01.090",
+    "title": "Uses of the digital twins concept for energy services, intelligent recommendation systems, and demand side management: A review",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "Based on this review, we present new empirical evidence to validate data-driven twin technologies as novel ways of implementing consumer-oriented demand-side management via sophisticated abstraction of consumers energy behaviors, and identify various barriers associated with the adoption of energy services, especially as they relate to the implementation and overall adoption of the digital-twins concept.",
+    "main_findings": [
+      "Innovative solutions targeting improvements in the behavior of energy consumers will be required to achieve desired efficiency in the use of energy.",
+      "This is achieved by means of a content analysis of the state-of-the-art works, focusing on the IEEE Xplore and Scopus databases."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Uses of the digital twins concept for energy services, intelligent recommendation systems, and demand side management: A review",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "Based on this review, we present new empirical evidence to validate data-driven twin technologies as novel ways of implementing consumer-oriented demand-side management via sophisticated abstraction of consumers energy behaviors, and identify various barriers associated with the adoption of energy services, especially as they relate to the implementation and overall adoption of the digital-twins concept.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.egyr.2021.01.090:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Innovative solutions targeting improvements in the behavior of energy consumers will be required to achieve desired efficiency in the use of energy.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.egyr.2021.01.090:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "This is achieved by means of a content analysis of the state-of-the-art works, focusing on the IEEE Xplore and Scopus databases.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.egyr.2021.01.090:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Uses of the digital twins concept for energy services, intelligent recommendation systems, and demand side management: A review",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.heliyon.2023.e22601",
+    "title": "Application of digital technologies for ensuring agricultural productivity",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "Integrating different sub-branches of DA technologies such as artificial intelligence, automation and robotics, sensors, Internet of Things (IoT) and data analytics into agriculture practices to reduce waste, optimize farming inputs and enhance crop production.",
+    "main_findings": [
+      "Analyzing the results achieved by DA can help agricultural producers and scholars make better decisions to increase yields, improve efficiency, reduce costs, and manage resources."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Application of digital technologies for ensuring agricultural productivity",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "Integrating different sub-branches of DA technologies such as artificial intelligence, automation and robotics, sensors, Internet of Things (IoT) and data analytics into agriculture practices to reduce waste, optimize farming inputs and enhance crop production.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.heliyon.2023.e22601:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Analyzing the results achieved by DA can help agricultural producers and scholars make better decisions to increase yields, improve efficiency, reduce costs, and manage resources.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.heliyon.2023.e22601:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Application of digital technologies for ensuring agricultural productivity",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s10479-021-03956-x",
+    "title": "Artificial intelligence-driven innovation for enhancing supply chain resilience and performance under the effect of supply chain dynamism: an empirical investigation",
+    "research_question": "A question- naire along with a covering letter explaining the aim of the study and future use of data col- lected and a strict guarantee of data confidentiality.",
+    "method": "4 \u0007Research methodology 4.1 \u0007Instrument development A cross-sectional study design was used to collect the data through a survey-based instru- ment.",
+    "data_or_sample": "4 \u0007Research methodology 4.1 \u0007Instrument development A cross-sectional study design was used to collect the data through a survey-based instru- ment.",
+    "main_findings": [
+      "Hence, we propose that: H3a AI has a significant and positive effect on AC.",
+      "(2017) argued that SCRes relies heavily on AC, which mitigates the impact of unexpected events through the proactive identification of strategies enabling the supply chain to adapt aftershock, regaining or even enhancing its initial situation.",
+      "Further, Kochan and Nowicki (2018) supported the positive impact of AC on building SCRes through minimizing the likelihood of con- fronting non-routine events, withstand the propagation of shocks through holding con- trol over organization and processes, and responding by proactive plans to absorb the shock and rebuild the robust state of the operations in the supply chain."
+    ],
+    "limitations": [
+      "6 \u0007Conclusions, limitations, and future research possibilities The purpose of this study was to investigate the effect of AI-based systems in enhancing, directly and indirectly, SCP during the influence of dynamism and uncertainty."
+    ],
+    "topic_relation": "Title scope: Artificial intelligence-driven innovation for enhancing supply chain resilience and performance under the effect of supply chain dynamism: an empirical investigation",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "A question- naire along with a covering letter explaining the aim of the study and future use of data col- lected and a strict guarantee of data confidentiality.",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.1007/s10479-021-03956-x:p12:c28"
+      },
+      {
+        "field": "method",
+        "text": "4 \u0007Research methodology 4.1 \u0007Instrument development A cross-sectional study design was used to collect the data through a survey-based instru- ment.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1007/s10479-021-03956-x:p11:c26"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "4 \u0007Research methodology 4.1 \u0007Instrument development A cross-sectional study design was used to collect the data through a survey-based instru- ment.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1007/s10479-021-03956-x:p11:c26"
+      },
+      {
+        "field": "main_finding",
+        "text": "Hence, we propose that: H3a AI has a significant and positive effect on AC.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s10479-021-03956-x:p10:c23"
+      },
+      {
+        "field": "main_finding",
+        "text": "(2017) argued that SCRes relies heavily on AC, which mitigates the impact of unexpected events through the proactive identification of strategies enabling the supply chain to adapt aftershock, regaining or even enhancing its initial situation.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s10479-021-03956-x:p10:c23"
+      },
+      {
+        "field": "main_finding",
+        "text": "Further, Kochan and Nowicki (2018) supported the positive impact of AC on building SCRes through minimizing the likelihood of con- fronting non-routine events, withstand the propagation of shocks through holding con- trol over organization and processes, and responding by proactive plans to absorb the shock and rebuild the robust state of the operations in the supply chain.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s10479-021-03956-x:p10:c23"
+      },
+      {
+        "field": "limitation",
+        "text": "6 \u0007Conclusions, limitations, and future research possibilities The purpose of this study was to investigate the effect of AI-based systems in enhancing, directly and indirectly, SCP during the influence of dynamism and uncertainty.",
+        "section": "unknown",
+        "page_start": 19,
+        "page_end": 19,
+        "chunk_id": "10.1007/s10479-021-03956-x:p19:c44"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Artificial intelligence-driven innovation for enhancing supply chain resilience and performance under the effect of supply chain dynamism: an empirical investigation",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s10479-020-03912-1",
+    "title": "Supply chain disruptions and resilience: a major review and future research agenda",
+    "research_question": "On the other hand, stochastic programming modeling allows for the insertion of some uncertainty through probability distributions depicting disruption event scenarios and leads to optimal solutions by taking into account multiple objective functions (Sawik 2014).",
+    "method": "2019) Interviews-case study-observations Environmental directives for greening a SC and the ripple effect these enforcements may have on the SC, acknowledging the importance of SC partners collaboration at the planning stage (Koh et al.",
+    "data_or_sample": "Viewpoint A conceptual framework for researching the relationships between dig- italization (big data analytics, Industry 4.0, additive manufacturing, trace & tracking systems) and SC disruptions and how IT applica- tions can control the ripple effect (Ivanov et al.",
+    "main_findings": [
+      "The content analysis of these studies synthesized existing information about the types of disruptions, their impact on supply chains, resilience methods in supply chain design and recovery strategies proposed by the studies supported by cost–benefit analy- sis.",
+      "The aim of this study is to amalgamate knowledge on supply chain disruptions which constitutes an important and timely as the frequency and impact of disruptions increase.",
+      "Keywords Supply chain · Disruptions · Review · Resilience · Ripple effect · Modeling techniques · IT tools * S."
+    ],
+    "limitations": [
+      ": DESIGN AND MANAGEMENT OF HUMANITARIAN SUPPLY CHAINS Supply chain disruptions and resilience: a major review and future research agenda K."
+    ],
+    "topic_relation": "Title scope: Supply chain disruptions and resilience: a major review and future research agenda",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "On the other hand, stochastic programming modeling allows for the insertion of some uncertainty through probability distributions depicting disruption event scenarios and leads to optimal solutions by taking into account multiple objective functions (Sawik 2014).",
+        "section": "introduction",
+        "page_start": 14,
+        "page_end": 14,
+        "chunk_id": "10.1007/s10479-020-03912-1:p14:c39"
+      },
+      {
+        "field": "method",
+        "text": "2019) Interviews-case study-observations Environmental directives for greening a SC and the ripple effect these enforcements may have on the SC, acknowledging the importance of SC partners collaboration at the planning stage (Koh et al.",
+        "section": "method",
+        "page_start": 31,
+        "page_end": 31,
+        "chunk_id": "10.1007/s10479-020-03912-1:p31:c81"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Viewpoint A conceptual framework for researching the relationships between dig- italization (big data analytics, Industry 4.0, additive manufacturing, trace & tracking systems) and SC disruptions and how IT applica- tions can control the ripple effect (Ivanov et al.",
+        "section": "method",
+        "page_start": 31,
+        "page_end": 31,
+        "chunk_id": "10.1007/s10479-020-03912-1:p31:c81"
+      },
+      {
+        "field": "main_finding",
+        "text": "The content analysis of these studies synthesized existing information about the types of disruptions, their impact on supply chains, resilience methods in supply chain design and recovery strategies proposed by the studies supported by cost–benefit analy- sis.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.1007/s10479-020-03912-1:p1:c1"
+      },
+      {
+        "field": "main_finding",
+        "text": "The aim of this study is to amalgamate knowledge on supply chain disruptions which constitutes an important and timely as the frequency and impact of disruptions increase.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.1007/s10479-020-03912-1:p1:c1"
+      },
+      {
+        "field": "main_finding",
+        "text": "Keywords Supply chain · Disruptions · Review · Resilience · Ripple effect · Modeling techniques · IT tools * S.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.1007/s10479-020-03912-1:p1:c1"
+      },
+      {
+        "field": "limitation",
+        "text": ": DESIGN AND MANAGEMENT OF HUMANITARIAN SUPPLY CHAINS Supply chain disruptions and resilience: a major review and future research agenda K.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.1007/s10479-020-03912-1:p1:c1"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Supply chain disruptions and resilience: a major review and future research agenda",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.njas.2019.100315",
+    "title": "A review of social science on digital agriculture, smart farming and agriculture 4.0: New contributions and a future research agenda",
+    "research_question": "This is where this article aims to make a contribution, beyond introducing this special issue which presents seventeen articles dealing with social, economic and institutional dynamics of precision farming, digital agriculture, smart farming or agriculture 4.0.",
+    "method": null,
+    "data_or_sample": "While there is a lot of literature from a natural or technical sciences perspective on different forms of digitalization in agriculture (big data, internet of things, augmented reality, robotics, sensors, 3D printing, system integration, ubiquitous connectivity, artificial intelligence, digital twins, and blockchain among others), social science researchers have recently started investigating different aspects of digital agriculture in relation to farm production systems, value chains and food systems.",
+    "main_findings": [
+      "Also, four potential new thematic social science clusters are also identified, which so far seem weakly developed: 1) Digital agriculture socio-cyber-physical-ecological systems conceptualizations; 2) Digital agriculture policy processes; 3) Digitally enabled agricultural transition pathways; and 4) Global geography of digital agriculture development."
+    ],
+    "limitations": [
+      "Emerging lines of social science enquiry within these thematic clusters are identified and new lines are suggested to create a future research agenda on digital agriculture, smart farming and agriculture 4.0."
+    ],
+    "topic_relation": "Title scope: A review of social science on digital agriculture, smart farming and agriculture 4.0: New contributions and a future research agenda",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This is where this article aims to make a contribution, beyond introducing this special issue which presents seventeen articles dealing with social, economic and institutional dynamics of precision farming, digital agriculture, smart farming or agriculture 4.0.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.njas.2019.100315:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "While there is a lot of literature from a natural or technical sciences perspective on different forms of digitalization in agriculture (big data, internet of things, augmented reality, robotics, sensors, 3D printing, system integration, ubiquitous connectivity, artificial intelligence, digital twins, and blockchain among others), social science researchers have recently started investigating different aspects of digital agriculture in relation to farm production systems, value chains and food systems.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.njas.2019.100315:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Also, four potential new thematic social science clusters are also identified, which so far seem weakly developed: 1) Digital agriculture socio-cyber-physical-ecological systems conceptualizations; 2) Digital agriculture policy processes; 3) Digitally enabled agricultural transition pathways; and 4) Global geography of digital agriculture development.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.njas.2019.100315:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "Emerging lines of social science enquiry within these thematic clusters are identified and new lines are suggested to create a future research agenda on digital agriculture, smart farming and agriculture 4.0.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.njas.2019.100315:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A review of social science on digital agriculture, smart farming and agriculture 4.0: New contributions and a future research agenda",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/su13031530",
+    "title": "Digital Transformation and Environmental Sustainability: A Review and Research Agenda",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "Digital transformation refers to the unprecedented disruptions in society, industry, and organizations stimulated by advances in digital technologies such as artificial intelligence, big data analytics, cloud computing, and the Internet of Things (IoT).",
+    "main_findings": [
+      "This study proposes an agenda for future research in terms of organizational capabilities, performance, and digital transformation strategy regarding environmental sustainability."
+    ],
+    "limitations": [
+      "This study proposes an agenda for future research in terms of organizational capabilities, performance, and digital transformation strategy regarding environmental sustainability."
+    ],
+    "topic_relation": "Title scope: Digital Transformation and Environmental Sustainability: A Review and Research Agenda",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "Digital transformation refers to the unprecedented disruptions in society, industry, and organizations stimulated by advances in digital technologies such as artificial intelligence, big data analytics, cloud computing, and the Internet of Things (IoT).",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su13031530:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "This study proposes an agenda for future research in terms of organizational capabilities, performance, and digital transformation strategy regarding environmental sustainability.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su13031530:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "This study proposes an agenda for future research in terms of organizational capabilities, performance, and digital transformation strategy regarding environmental sustainability.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su13031530:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Digital Transformation and Environmental Sustainability: A Review and Research Agenda",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1002/bse.3015",
+    "title": "A framework of digital technologies for the circular economy: Digital functions and mechanisms",
+    "research_question": "This paper aims to address this knowledge gap by conducting a systematic literature review.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "The paper then proposes a framework which reveals seven mechanisms of how these digital functions can enhance different circular economy strategies.",
+      "The proposed framework and mechanisms build a theoretical foundation for future research, and we highlight five research areas for further studies."
+    ],
+    "limitations": [
+      "The proposed framework and mechanisms build a theoretical foundation for future research, and we highlight five research areas for further studies."
+    ],
+    "topic_relation": "Title scope: A framework of digital technologies for the circular economy: Digital functions and mechanisms",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This paper aims to address this knowledge gap by conducting a systematic literature review.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/bse.3015:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The paper then proposes a framework which reveals seven mechanisms of how these digital functions can enhance different circular economy strategies.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/bse.3015:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The proposed framework and mechanisms build a theoretical foundation for future research, and we highlight five research areas for further studies.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/bse.3015:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "The proposed framework and mechanisms build a theoretical foundation for future research, and we highlight five research areas for further studies.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1002/bse.3015:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A framework of digital technologies for the circular economy: Digital functions and mechanisms",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1080/09537287.2020.1712487",
+    "title": "Impact of Industry 4.0 on supply chain performance",
+    "research_question": "Considering the crucial role Information Technology (IT) plays in achieving performance improvements in business processes, this paper aims to explore the potential impact of the fourth industrial revolution – Industry 4.0 and its associated technological advances on Supply Chain (SC) performance.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "Considering the crucial role Information Technology (IT) plays in achieving performance improvements in business processes, this paper aims to explore the potential impact of the fourth industrial revolution – Industry 4.0 and its associated technological advances on Supply Chain (SC) performance.",
+      "Hence, through conducting a systematic literature review, the paper attempts to explore the impact of Industry 4.0 on SC performance and to conceptualise and develop findings into an operational framework underpinned by Systems Theory."
+    ],
+    "limitations": [
+      "This study is exploratory research, conducted based on inductive reasoning, which aims to bring new insights into the topic, and to provide forward-thinking for future research."
+    ],
+    "topic_relation": "Title scope: Impact of Industry 4.0 on supply chain performance",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Considering the crucial role Information Technology (IT) plays in achieving performance improvements in business processes, this paper aims to explore the potential impact of the fourth industrial revolution – Industry 4.0 and its associated technological advances on Supply Chain (SC) performance.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/09537287.2020.1712487:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Considering the crucial role Information Technology (IT) plays in achieving performance improvements in business processes, this paper aims to explore the potential impact of the fourth industrial revolution – Industry 4.0 and its associated technological advances on Supply Chain (SC) performance.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/09537287.2020.1712487:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Hence, through conducting a systematic literature review, the paper attempts to explore the impact of Industry 4.0 on SC performance and to conceptualise and develop findings into an operational framework underpinned by Systems Theory.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/09537287.2020.1712487:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "This study is exploratory research, conducted based on inductive reasoning, which aims to bring new insights into the topic, and to provide forward-thinking for future research.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1080/09537287.2020.1712487:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Impact of Industry 4.0 on supply chain performance",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/s21196340",
+    "title": "A Survey on AI-Driven Digital Twins in Industry 4.0: Smart Manufacturing and Advanced Robotics",
+    "research_question": null,
+    "method": "As a digital replica of a physical entity, the basis of DT is the infrastructure and data, the core is the algorithm and model, and the application is the software and service.",
+    "data_or_sample": "As a digital replica of a physical entity, the basis of DT is the infrastructure and data, the core is the algorithm and model, and the application is the software and service.",
+    "main_findings": [
+      "A route for AI-integration in multiscale/fidelity DTs with multiscale/fidelity data sources in Industry 4.0 is outlined."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: A Survey on AI-Driven Digital Twins in Industry 4.0: Smart Manufacturing and Advanced Robotics",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "As a digital replica of a physical entity, the basis of DT is the infrastructure and data, the core is the algorithm and model, and the application is the software and service.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/s21196340:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "As a digital replica of a physical entity, the basis of DT is the infrastructure and data, the core is the algorithm and model, and the application is the software and service.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/s21196340:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "A route for AI-integration in multiscale/fidelity DTs with multiscale/fidelity data sources in Industry 4.0 is outlined.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/s21196340:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A Survey on AI-Driven Digital Twins in Industry 4.0: Smart Manufacturing and Advanced Robotics",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1038/s41746-022-00640-7",
+    "title": "The health digital twin to tackle cardiovascular disease—a review of an emerging interdisciplinary field",
+    "research_question": "Therefore, the aims of this review were to describe the research designated ‘digital twin’, with a focus on uses of the term and concept within CVD-related research; to summarise the key concepts; to identify the disciplines contributing to the ﬁeld; and to describe the emerging challenges for the progress of digital twin research within the wider context of precision medicine.",
+    "method": "Fifteen companies with a commercial interest in health digital twin or simulation modelling had products focused on CVD.",
+    "data_or_sample": "An approach to realising this potential is the digital twin concept, whereby a virtual representation of a patient is constructed and receives real-time updates of a range of data variables in order to predict disease and optimise treatment selection for the real-life patient.",
+    "main_findings": [
+      "The advantages for clinical interpretability of such simulations may be constrained by the assumptions that are applied13, including the choice and impact of boundary conditions (Box 1) for measurements required to solve equations42.",
+      "Important developments within physics-based modelling involve improved affordability and ﬁdelity of computa- tional hardware to enable the equations governing a physical system (e.g., how vessels deform or interact with turbulent blood ﬂow) to be solved faster; to improve the quality of 3D visualisations; and to accelerate the availability of training data sets for machine-learning models that are needed to create the digital twin43.",
+      "At the healthcare facility and department level, testable scenarios based on real-time data inputs to a mirrored system are proposed to improve processes for staff allocation, visitor/patient ﬂow, waiting time, equipment and other internal resource provision, emergency vehicle access and other service-related operations10."
+    ],
+    "limitations": [
+      "Within an exploratory review of the term digital twin, several limitations should be noted."
+    ],
+    "topic_relation": "Title scope: The health digital twin to tackle cardiovascular disease—a review of an emerging interdisciplinary field",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Therefore, the aims of this review were to describe the research designated ‘digital twin’, with a focus on uses of the term and concept within CVD-related research; to summarise the key concepts; to identify the disciplines contributing to the ﬁeld; and to describe the emerging challenges for the progress of digital twin research within the wider context of precision medicine.",
+        "section": "unknown",
+        "page_start": 2,
+        "page_end": 2,
+        "chunk_id": "10.1038/s41746-022-00640-7:p2:c5"
+      },
+      {
+        "field": "method",
+        "text": "Fifteen companies with a commercial interest in health digital twin or simulation modelling had products focused on CVD.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41746-022-00640-7:metadata_abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "An approach to realising this potential is the digital twin concept, whereby a virtual representation of a patient is constructed and receives real-time updates of a range of data variables in order to predict disease and optimise treatment selection for the real-life patient.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41746-022-00640-7:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The advantages for clinical interpretability of such simulations may be constrained by the assumptions that are applied13, including the choice and impact of boundary conditions (Box 1) for measurements required to solve equations42.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1038/s41746-022-00640-7:p10:c25"
+      },
+      {
+        "field": "main_finding",
+        "text": "Important developments within physics-based modelling involve improved affordability and ﬁdelity of computa- tional hardware to enable the equations governing a physical system (e.g., how vessels deform or interact with turbulent blood ﬂow) to be solved faster; to improve the quality of 3D visualisations; and to accelerate the availability of training data sets for machine-learning models that are needed to create the digital twin43.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1038/s41746-022-00640-7:p10:c26"
+      },
+      {
+        "field": "main_finding",
+        "text": "At the healthcare facility and department level, testable scenarios based on real-time data inputs to a mirrored system are proposed to improve processes for staff allocation, visitor/patient ﬂow, waiting time, equipment and other internal resource provision, emergency vehicle access and other service-related operations10.",
+        "section": "unknown",
+        "page_start": 2,
+        "page_end": 2,
+        "chunk_id": "10.1038/s41746-022-00640-7:p2:c4"
+      },
+      {
+        "field": "limitation",
+        "text": "Within an exploratory review of the term digital twin, several limitations should be noted.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1038/s41746-022-00640-7:p10:c27"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The health digital twin to tackle cardiovascular disease—a review of an emerging interdisciplinary field",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.aei.2021.101332",
+    "title": "Digital Twins for the built environment: learning from conceptual and process models in manufacturing",
+    "research_question": "The overall aim of this paper is to contribute to a better understanding of the Digital Twin (DT) paradigm in the built environment by drawing inspiration from existing DT research in manufacturing.",
+    "method": "From the reviewed descriptions, four categories of DT conceptual models (prototypical, model-based, interface-oriented, and service-based) and six categories of DT process models (DT creation, DT synchronisation, asset monitoring, prognosis and simulation, optimal operations, and optimised design) were defined and its applicability to the AECO assessed.",
+    "data_or_sample": "conceptual models, system architectures, and data models) and three types of functional models (process and communication models) were identified.",
+    "main_findings": [
+      "Common to early research phases, DT research in the built environment has developed organically, setting the basis for mature definitions and robust research frameworks.",
+      "As DT research in manufacturing is the most developed, this paper seeks to advance the understanding of DTs in the built environment by analysing how the DT systems reported in manufacturing literature are structured and how they function.",
+      "The main contribution to knowledge of this study is that it compiles the DT’s structural and functional descriptions used in manufacturing and it provides the basis to develop DT conceptual and process models specific to requirements of the built environment sectors."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Digital Twins for the built environment: learning from conceptual and process models in manufacturing",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The overall aim of this paper is to contribute to a better understanding of the Digital Twin (DT) paradigm in the built environment by drawing inspiration from existing DT research in manufacturing.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.aei.2021.101332:abstract"
+      },
+      {
+        "field": "method",
+        "text": "From the reviewed descriptions, four categories of DT conceptual models (prototypical, model-based, interface-oriented, and service-based) and six categories of DT process models (DT creation, DT synchronisation, asset monitoring, prognosis and simulation, optimal operations, and optimised design) were defined and its applicability to the AECO assessed.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.aei.2021.101332:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "conceptual models, system architectures, and data models) and three types of functional models (process and communication models) were identified.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.aei.2021.101332:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Common to early research phases, DT research in the built environment has developed organically, setting the basis for mature definitions and robust research frameworks.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.aei.2021.101332:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "As DT research in manufacturing is the most developed, this paper seeks to advance the understanding of DTs in the built environment by analysing how the DT systems reported in manufacturing literature are structured and how they function.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.aei.2021.101332:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The main contribution to knowledge of this study is that it compiles the DT’s structural and functional descriptions used in manufacturing and it provides the basis to develop DT conceptual and process models specific to requirements of the built environment sectors.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.aei.2021.101332:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Digital Twins for the built environment: learning from conceptual and process models in manufacturing",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.crm.2021.100387",
+    "title": "Digital technologies can enhance climate resilience of critical infrastructure",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "We show how digital technologies will lead to infrastructure of enhanced resilience, by delivering efficient and reliable decision-making, in a proactive and/or reactive manner, prior, during and after hazard occurrences.",
+      "To achieve this we set an agenda, which is aligned with the relevant SDGs and highlights the urgent need to deliver holistic and inclusive standards and legislation, supported by coordinated alliances, to fully utilise emerging digital technologies."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Digital technologies can enhance climate resilience of critical infrastructure",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "main_finding",
+        "text": "We show how digital technologies will lead to infrastructure of enhanced resilience, by delivering efficient and reliable decision-making, in a proactive and/or reactive manner, prior, during and after hazard occurrences.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.crm.2021.100387:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "To achieve this we set an agenda, which is aligned with the relevant SDGs and highlights the urgent need to deliver holistic and inclusive standards and legislation, supported by coordinated alliances, to fully utilise emerging digital technologies.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.crm.2021.100387:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Digital technologies can enhance climate resilience of critical infrastructure",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/app142412056",
+    "title": "AI-Powered Digital Twins and Internet of Things for Smart Cities and Sustainable Building Environment",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "The study underscores the role of data-driven approaches in flood resilience and urban digital ecosystems.",
+    "main_findings": [
+      "This review contributes to sustainability by identifying how digital technologies and AI can optimize energy use and enhance resilience in both urban and industrial contexts."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: AI-Powered Digital Twins and Internet of Things for Smart Cities and Sustainable Building Environment",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "The study underscores the role of data-driven approaches in flood resilience and urban digital ecosystems.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app142412056:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "This review contributes to sustainability by identifying how digital technologies and AI can optimize energy use and enhance resilience in both urban and industrial contexts.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app142412056:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "AI-Powered Digital Twins and Internet of Things for Smart Cities and Sustainable Building Environment",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/su17104495",
+    "title": "Digital Transformation, Supply Chain Resilience, and Sustainability: A Comprehensive Review with Implications for Saudi Arabian Manufacturing",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "Through a comprehensive analysis of 124 peer-reviewed articles published between 2018 and 2024, we identify how emerging technologies—including Internet of Things (IoT), artificial intelligence, blockchain, and big data analytics—transform traditional supply chains into dynamic ecosystems capable of withstanding disruptions while advancing sustainability goals.",
+    "main_findings": [
+      "By addressing the identified research gaps—particularly the lack of industry-specific investigations in emerging economies—this review offers valuable insights for researchers and practitioners seeking to leverage digital transformation for simultaneously efficient, resilient, and sustainable supply chain operations in rapidly evolving business environments."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Digital Transformation, Supply Chain Resilience, and Sustainability: A Comprehensive Review with Implications for Saudi Arabian Manufacturing",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "Through a comprehensive analysis of 124 peer-reviewed articles published between 2018 and 2024, we identify how emerging technologies—including Internet of Things (IoT), artificial intelligence, blockchain, and big data analytics—transform traditional supply chains into dynamic ecosystems capable of withstanding disruptions while advancing sustainability goals.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su17104495:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "By addressing the identified research gaps—particularly the lack of industry-specific investigations in emerging economies—this review offers valuable insights for researchers and practitioners seeking to leverage digital transformation for simultaneously efficient, resilient, and sustainable supply chain operations in rapidly evolving business environments.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su17104495:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Digital Transformation, Supply Chain Resilience, and Sustainability: A Comprehensive Review with Implications for Saudi Arabian Manufacturing",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/su16177398",
+    "title": "Enhancing Urban Sustainability and Resilience: Employing Digital Twin Technologies for Integrated WEFE Nexus Management to Achieve SDGs",
+    "research_question": null,
+    "method": "The study in Irbid Camp utilizes a detailed 3D Revit model combined with real-time data and community insights processed through advanced machine learning algorithms.",
+    "data_or_sample": "The study in Irbid Camp utilizes a detailed 3D Revit model combined with real-time data and community insights processed through advanced machine learning algorithms.",
+    "main_findings": [
+      "This investigation highlights the capacity of digital twin technology to improve resource management, increase community resilience, and support sustainable urban growth, suggesting its wider implementation in comparable environments."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Enhancing Urban Sustainability and Resilience: Employing Digital Twin Technologies for Integrated WEFE Nexus Management to Achieve SDGs",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "The study in Irbid Camp utilizes a detailed 3D Revit model combined with real-time data and community insights processed through advanced machine learning algorithms.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su16177398:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "The study in Irbid Camp utilizes a detailed 3D Revit model combined with real-time data and community insights processed through advanced machine learning algorithms.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su16177398:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "This investigation highlights the capacity of digital twin technology to improve resource management, increase community resilience, and support sustainable urban growth, suggesting its wider implementation in comparable environments.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su16177398:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Enhancing Urban Sustainability and Resilience: Employing Digital Twin Technologies for Integrated WEFE Nexus Management to Achieve SDGs",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/logistics9010011",
+    "title": "The Impact of Digital Technology, Automation, and Data Integration on Supply Chain Performance: Exploring the Moderating Role of Digital Transformation",
+    "research_question": "Background: This study investigates digital transformation as a moderating variable in determining the effect of digital technologies, automation, and data integration of upstream and downstream providers on supply chain performance.",
+    "method": "Methods: A structured survey was applied to 181 supply chain managers in manufacturing firms scattered across Jordan.",
+    "data_or_sample": "Background: This study investigates digital transformation as a moderating variable in determining the effect of digital technologies, automation, and data integration of upstream and downstream providers on supply chain performance.",
+    "main_findings": [
+      "Background: This study investigates digital transformation as a moderating variable in determining the effect of digital technologies, automation, and data integration of upstream and downstream providers on supply chain performance.",
+      "By filling the existing research gap, the study reveals that more research regarding how digital transformation interventions impact the effectiveness of these technologies for industrial supply chains must be understood.",
+      "Results: The findings using SmartPLS for statistical analysis indicated that automation has the strongest positive effect on supply chain performance, followed by data integration."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: The Impact of Digital Technology, Automation, and Data Integration on Supply Chain Performance: Exploring the Moderating Role of Digital Transformation",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Background: This study investigates digital transformation as a moderating variable in determining the effect of digital technologies, automation, and data integration of upstream and downstream providers on supply chain performance.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/logistics9010011:abstract"
+      },
+      {
+        "field": "method",
+        "text": "Methods: A structured survey was applied to 181 supply chain managers in manufacturing firms scattered across Jordan.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/logistics9010011:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Background: This study investigates digital transformation as a moderating variable in determining the effect of digital technologies, automation, and data integration of upstream and downstream providers on supply chain performance.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/logistics9010011:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Background: This study investigates digital transformation as a moderating variable in determining the effect of digital technologies, automation, and data integration of upstream and downstream providers on supply chain performance.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/logistics9010011:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "By filling the existing research gap, the study reveals that more research regarding how digital transformation interventions impact the effectiveness of these technologies for industrial supply chains must be understood.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/logistics9010011:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Results: The findings using SmartPLS for statistical analysis indicated that automation has the strongest positive effect on supply chain performance, followed by data integration.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/logistics9010011:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The Impact of Digital Technology, Automation, and Data Integration on Supply Chain Performance: Exploring the Moderating Role of Digital Transformation",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/app15041911",
+    "title": "Digital Twin Technology in Transportation Infrastructure: A Comprehensive Survey of Current Applications, Challenges, and Future Directions",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "From a lifecycle perspective, DT systems for transportation infrastructure are categorized based on functional scope, data integration methods, and application stages, and their key technologies and basic frameworks are outlined.",
+    "main_findings": [
+      "The insights gained herein will be valuable for researchers, urban planners, engineers, and policymakers."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Digital Twin Technology in Transportation Infrastructure: A Comprehensive Survey of Current Applications, Challenges, and Future Directions",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "From a lifecycle perspective, DT systems for transportation infrastructure are categorized based on functional scope, data integration methods, and application stages, and their key technologies and basic frameworks are outlined.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app15041911:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The insights gained herein will be valuable for researchers, urban planners, engineers, and policymakers.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/app15041911:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Digital Twin Technology in Transportation Infrastructure: A Comprehensive Survey of Current Applications, Challenges, and Future Directions",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.heliyon.2025.e42137",
+    "title": "Digital twin-based applications in crop monitoring",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "The review identifies various modeling methods for digital twin development in crop monitoring, including physics-based, agent-based, data-driven, hybrid, and spatial models.",
+    "main_findings": [
+      "Technological advances in agriculture, particularly the use of digital twins, are having a significant impact on crop management."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Digital twin-based applications in crop monitoring",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "The review identifies various modeling methods for digital twin development in crop monitoring, including physics-based, agent-based, data-driven, hybrid, and spatial models.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.heliyon.2025.e42137:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Technological advances in agriculture, particularly the use of digital twins, are having a significant impact on crop management.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.heliyon.2025.e42137:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Digital twin-based applications in crop monitoring",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/agriengineering7050137",
+    "title": "Advancing Precision Agriculture Through Digital Twins and Smart Farming Technologies: A Review",
+    "research_question": "The objective of this study is to examine recent advancements in DTs-enabled precision agriculture and propose a comprehensive framework for designing, integrating, and optimizing DTs in smart farming.",
+    "method": "The agricultural sector is evolving with the adoption of smart farming technologies, where Digital Twins (DTs) offer new possibilities for real-time monitoring, simulation, and decision-making.",
+    "data_or_sample": null,
+    "main_findings": [
+      "The objective of this study is to examine recent advancements in DTs-enabled precision agriculture and propose a comprehensive framework for designing, integrating, and optimizing DTs in smart farming."
+    ],
+    "limitations": [
+      "The review sheds light on potential future research direction and implications for policy, with the aim to speed up the adoption of DTs-based farm management systems in their operational success and commercial viability through analysis of practical applications and future perspectives."
+    ],
+    "topic_relation": "Title scope: Advancing Precision Agriculture Through Digital Twins and Smart Farming Technologies: A Review",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The objective of this study is to examine recent advancements in DTs-enabled precision agriculture and propose a comprehensive framework for designing, integrating, and optimizing DTs in smart farming.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/agriengineering7050137:abstract"
+      },
+      {
+        "field": "method",
+        "text": "The agricultural sector is evolving with the adoption of smart farming technologies, where Digital Twins (DTs) offer new possibilities for real-time monitoring, simulation, and decision-making.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/agriengineering7050137:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The objective of this study is to examine recent advancements in DTs-enabled precision agriculture and propose a comprehensive framework for designing, integrating, and optimizing DTs in smart farming.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/agriengineering7050137:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "The review sheds light on potential future research direction and implications for policy, with the aim to speed up the adoption of DTs-based farm management systems in their operational success and commercial viability through analysis of practical applications and future perspectives.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/agriengineering7050137:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Advancing Precision Agriculture Through Digital Twins and Smart Farming Technologies: A Review",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "data_or_sample"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/su17083560",
+    "title": "Analysis of Digital Twin Applications in Energy Efficiency: A Systematic Review",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "Their impact is particularly notable in smart buildings, manufacturing, and industrial processes, where real-time data analytics contribute to better energy management.",
+    "main_findings": [
+      "The findings highlight that DT implementation can lead to energy savings of up to 30%, reduce operational costs, and improve predictive maintenance strategies.",
+      "Their impact is particularly notable in smart buildings, manufacturing, and industrial processes, where real-time data analytics contribute to better energy management."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Analysis of Digital Twin Applications in Energy Efficiency: A Systematic Review",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "Their impact is particularly notable in smart buildings, manufacturing, and industrial processes, where real-time data analytics contribute to better energy management.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su17083560:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The findings highlight that DT implementation can lead to energy savings of up to 30%, reduce operational costs, and improve predictive maintenance strategies.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su17083560:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Their impact is particularly notable in smart buildings, manufacturing, and industrial processes, where real-time data analytics contribute to better energy management.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su17083560:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Analysis of Digital Twin Applications in Energy Efficiency: A Systematic Review",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s40684-025-00750-z",
+    "title": "From Simulation to Autonomy: Reviews of the Integration of Artificial Intelligence and Digital Twins",
+    "research_question": "This study investigates the foundational concepts, archi- tectures, and enabling technologies of DTs, explores the challenges and maturity models relevant to their devel- opment, and examines how AI integration advances DTs toward full autonomy and resilience.",
+    "method": "AI plays a central role by introducing advanced techniques for data pre-processing, feature engineering, and model creation.",
+    "data_or_sample": "By employing advanced techniques, such as generative design, predictive analytics, and scenario simulations, this framework enhances DT autonomy and resilience while addressing critical challenges such as interoperability, scalability, and data security.",
+    "main_findings": [
+      "Case studies have demonstrated the transformative impact of AI on DT functionality, including self-optimisation, adaptive scheduling, and risk mitigation.",
+      "[127] emphasised role of AI in virtual prototyping, predic- tive analytics, and simulation-driven insights to improve initial model configurations.",
+      "Industries such as manufacturing, energy, and healthcare have leveraged AI-powered DTs to optimize effi- ciency, reduce operational costs, and improve system resil- ience."
+    ],
+    "limitations": [
+      "For instance, gen- erative adversarial networks (GANs) can generate synthetic datasets for training DT models, improving their generaliz- ability."
+    ],
+    "topic_relation": "Title scope: From Simulation to Autonomy: Reviews of the Integration of Artificial Intelligence and Digital Twins",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This study investigates the foundational concepts, archi- tectures, and enabling technologies of DTs, explores the challenges and maturity models relevant to their devel- opment, and examines how AI integration advances DTs toward full autonomy and resilience.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.1007/s40684-025-00750-z:p1:c2"
+      },
+      {
+        "field": "method",
+        "text": "AI plays a central role by introducing advanced techniques for data pre-processing, feature engineering, and model creation.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s40684-025-00750-z:p10:c34"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "By employing advanced techniques, such as generative design, predictive analytics, and scenario simulations, this framework enhances DT autonomy and resilience while addressing critical challenges such as interoperability, scalability, and data security.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s40684-025-00750-z:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Case studies have demonstrated the transformative impact of AI on DT functionality, including self-optimisation, adaptive scheduling, and risk mitigation.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s40684-025-00750-z:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "[127] emphasised role of AI in virtual prototyping, predic- tive analytics, and simulation-driven insights to improve initial model configurations.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1007/s40684-025-00750-z:p10:c34"
+      },
+      {
+        "field": "main_finding",
+        "text": "Industries such as manufacturing, energy, and healthcare have leveraged AI-powered DTs to optimize effi- ciency, reduce operational costs, and improve system resil- ience.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1007/s40684-025-00750-z:p11:c37"
+      },
+      {
+        "field": "limitation",
+        "text": "For instance, gen- erative adversarial networks (GANs) can generate synthetic datasets for training DT models, improving their generaliz- ability.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1007/s40684-025-00750-z:p11:c37"
+      },
+      {
+        "field": "topic_relation",
+        "text": "From Simulation to Autonomy: Reviews of the Integration of Artificial Intelligence and Digital Twins",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/su17093873",
+    "title": "The Impact of Digital Transformation on Supply Chain Resilience in Manufacturing: The Mediating Role of Supply Chain Integration",
+    "research_question": "This study examines whether business digital transformation affects supply chain resilience using the panel data of Chinese listed manufacturing companies from 2012 to 2022.",
+    "method": null,
+    "data_or_sample": "This study examines whether business digital transformation affects supply chain resilience using the panel data of Chinese listed manufacturing companies from 2012 to 2022.",
+    "main_findings": [
+      "The mediation mechanism test results show that supply chain integration plays a partial mediating role in the positive impact of enterprise digital transformation on supply chain resilience, and enterprises can promote digital transformation and enhance supply chain resilience through this mechanism of supply chain integration.",
+      "The moderating effect test results show that both environmental uncertainty and enterprise risk-taking level play a positive moderating role in the relationship between digital transformation and supply chain resilience."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: The Impact of Digital Transformation on Supply Chain Resilience in Manufacturing: The Mediating Role of Supply Chain Integration",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This study examines whether business digital transformation affects supply chain resilience using the panel data of Chinese listed manufacturing companies from 2012 to 2022.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su17093873:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "This study examines whether business digital transformation affects supply chain resilience using the panel data of Chinese listed manufacturing companies from 2012 to 2022.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su17093873:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The mediation mechanism test results show that supply chain integration plays a partial mediating role in the positive impact of enterprise digital transformation on supply chain resilience, and enterprises can promote digital transformation and enhance supply chain resilience through this mechanism of supply chain integration.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su17093873:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The moderating effect test results show that both environmental uncertainty and enterprise risk-taking level play a positive moderating role in the relationship between digital transformation and supply chain resilience.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/su17093873:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The Impact of Digital Transformation on Supply Chain Resilience in Manufacturing: The Mediating Role of Supply Chain Integration",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  }
+]

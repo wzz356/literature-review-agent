@@ -1,0 +1,22 @@
+﻿paper_id,primary_theme_id,secondary_theme_ids,reason,confidence
+10.1007/s10479-020-03640-6,theme_system_design,theme_governance,Assigned through title/question/finding around the analytical signals: mechanism.,medium
+10.1007/s10479-020-03685-7,theme_system_design,theme_methodology,Assigned through title/question/finding around the analytical signals: framework.,high
+10.1007/s40436-020-00302-5,theme_methodology,,Assigned through title/question/finding around the analytical signals: review.,medium
+10.1016/j.ijpe.2023.108790,theme_methodology,,Assigned through title/question/finding around the analytical signals: interview.,medium
+10.1038/s41746-022-00640-7,theme_application,theme_methodology; theme_evaluation,"Assigned through title/question/finding around the analytical signals: clinical, healthcare, patient.",high
+10.1016/j.crm.2021.100387,theme_system_design,,Assigned through corpus-level contextual fit around the analytical signals: architecture.,low
+10.1080/00207543.2023.2179859,theme_application,theme_system_design; theme_governance,Assigned through title/question/finding around the analytical signals: practice.,high
+10.1080/09537287.2021.1983661,theme_system_design,theme_methodology; theme_governance; theme_evaluation,Assigned through title/question/finding around the analytical signals: framework.,medium
+10.1108/scm-01-2021-0053,theme_evaluation,theme_application; theme_methodology,Assigned through title/question/finding around the analytical signals: metric.,medium
+10.3390/asi4020029,theme_methodology,theme_evaluation; theme_application,Assigned through title/question/finding around the analytical signals: review.,medium
+10.1007/s42524-021-0186-9,theme_evaluation,,Assigned through title/question/finding around the analytical signals: performance.,medium
+10.1109/access.2023.3295495,theme_governance,,Assigned through title/question/finding around the analytical signals: governance.,medium
+10.1007/s10479-021-03956-x,theme_methodology,theme_evaluation,Assigned through title/question/finding around the analytical signals: survey.,high
+10.1007/s10479-020-03912-1,theme_methodology,theme_system_design,"Assigned through title/question/finding around the analytical signals: case study, interview, review.",high
+10.1007/s10669-020-09777-w,theme_evaluation,theme_methodology; theme_governance; theme_application,"Assigned through title/question/finding around the analytical signals: metric, performance.",high
+10.1016/j.cie.2021.107133,theme_system_design,theme_methodology; theme_application,Assigned through title/question/finding around the analytical signals: rag.,medium
+10.1007/s10479-022-04735-y,theme_methodology,,Assigned through title/question/finding around the analytical signals: survey.,high
+10.1007/s10479-022-04785-2,theme_methodology,theme_system_design; theme_evaluation,"Assigned through title/question/finding around the analytical signals: case study, review.",high
+10.1515/auto-2021-0104,theme_system_design,,Assigned through title/question/finding around the analytical signals: framework.,medium
+10.1007/s10479-022-04765-6,theme_methodology,theme_evaluation; theme_governance,Assigned through title/question/finding around the analytical signals: review.,high
+10.3390/su151410908,theme_governance,theme_evaluation; theme_methodology; theme_application,"Assigned through title/question/finding around the analytical signals: governance, privacy, safety.",medium

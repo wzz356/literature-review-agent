@@ -1,0 +1,61 @@
+{
+  "topic": "digital twin applications in supply chain resilience",
+  "queries": [
+    {
+      "query_id": "IQ01",
+      "query": "digital twin applications in supply chain resilience",
+      "query_type": "broad",
+      "facet": "Core Concept",
+      "purpose": "Identify general research on digital twin applications in supply chain resilience.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ02",
+      "query": "mechanisms of digital twin in enhancing supply chain resilience",
+      "query_type": "focused",
+      "facet": "Mechanisms",
+      "purpose": "Explore the mechanisms through which digital twins improve supply chain resilience.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ03",
+      "query": "methods for implementing digital twin in supply chain resilience",
+      "query_type": "targeted",
+      "facet": "Methods",
+      "purpose": "Identify specific methods used to implement digital twins in supply chain resilience.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ04",
+      "query": "outcomes of digital twin applications in supply chain resilience",
+      "query_type": "focused",
+      "facet": "Outcomes",
+      "purpose": "Analyze the outcomes and impacts of digital twin applications on supply chain resilience.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ05",
+      "query": "contextual factors influencing digital twin applications in supply chain resilience",
+      "query_type": "targeted",
+      "facet": "Context",
+      "purpose": "Investigate contextual factors that affect the adoption and effectiveness of digital twins in supply chain resilience.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ06",
+      "query": "limitations and governance of digital twin applications in supply chain resilience",
+      "query_type": "targeted",
+      "facet": "Limitations/Governance",
+      "purpose": "Examine the limitations and governance frameworks for digital twin applications in supply chain resilience.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ07",
+      "query": "recent developments in digital twin applications for supply chain resilience",
+      "query_type": "focused",
+      "facet": "Recent Developments",
+      "purpose": "Identify recent advancements and trends in digital twin applications for supply chain resilience.",
+      "generator": "llm_structured"
+    }
+  ]
+}

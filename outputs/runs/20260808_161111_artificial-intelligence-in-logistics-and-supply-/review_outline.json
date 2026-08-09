@@ -1,0 +1,64 @@
+{
+  "title": "Literature review: artificial intelligence in logistics and supply chain management",
+  "introduction_points": [
+    "Scope and retained-paper basis",
+    "Theme-led analytical structure",
+    "Evidence qualifications"
+  ],
+  "theme_sections": [
+    {
+      "theme_id": "theme_methodology",
+      "heading": "Research methods and evidence bases",
+      "key_points": [
+        "Studies grouped by a shared analytical role in the corpus. Signals: case study, dataset, experiment, interview, review, sample, survey.",
+        "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+      ],
+      "paper_ids": [
+        "10.1016/j.ejor.2014.07.012",
+        "10.1080/00207543.2015.1030467",
+        "10.1080/00207543.2018.1530476",
+        "10.1016/j.jbusres.2020.09.009",
+        "10.30574/gscarr.2024.18.2.0063"
+      ]
+    },
+    {
+      "theme_id": "theme_application",
+      "heading": "Application contexts and task adaptation",
+      "key_points": [
+        "Studies grouped by a shared analytical role in the corpus. Signals: application, clinical, deployment, healthcare, patient, practice, setting, task.",
+        "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+      ],
+      "paper_ids": [
+        "10.1016/j.ijinfomgt.2019.08.002",
+        "10.1186/s40537-020-00329-2"
+      ]
+    },
+    {
+      "theme_id": "theme_evaluation",
+      "heading": "Evaluation, benchmarking, and performance",
+      "key_points": [
+        "Studies grouped by a shared analytical role in the corpus. Signals: accuracy, benchmark, evaluation, metric, performance, test, validation.",
+        "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+      ],
+      "paper_ids": [
+        "10.21275/sr24314073027"
+      ]
+    },
+    {
+      "theme_id": "theme_system_design",
+      "heading": "System design and core mechanisms",
+      "key_points": [
+        "Studies grouped by a shared analytical role in the corpus. Signals: architecture, component, framework, mechanism, pipeline, retrieval, rag, workflow.",
+        "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+      ],
+      "paper_ids": [
+        "10.1111/jbl.12364"
+      ]
+    }
+  ],
+  "conclusion_points": [
+    "Cross-theme synthesis",
+    "Evidence-bounded gaps",
+    "Research agenda"
+  ]
+}

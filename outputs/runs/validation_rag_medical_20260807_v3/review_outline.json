@@ -1,0 +1,74 @@
+{
+  "title": "Literature review: retrieval-augmented generation for medical question answering",
+  "introduction_points": [
+    "Scope and retained-paper basis",
+    "Theme-led analytical structure",
+    "Evidence qualifications"
+  ],
+  "theme_sections": [
+    {
+      "theme_id": "theme_rag",
+      "heading": "Rag: research mechanisms and evidence",
+      "key_points": [
+        "Studies whose extracted questions, methods, or findings repeatedly foreground 'Rag'.",
+        "This theme is induced from repeated evidence-card language for the current topic, not from a fixed domain taxonomy."
+      ],
+      "paper_ids": [
+        "10.18653/v1/2024.findings-acl.372",
+        "10.1038/s41746-025-01519-z",
+        "10.3390/make6040116",
+        "10.18653/v1/2024.emnlp-main.62",
+        "10.1007/s00521-025-11666-9",
+        "10.1101/2024.03.14.24304293",
+        "10.48550/arxiv.2411.00300"
+      ]
+    },
+    {
+      "theme_id": "theme_retrieval",
+      "heading": "Retrieval: research mechanisms and evidence",
+      "key_points": [
+        "Studies whose extracted questions, methods, or findings repeatedly foreground 'Retrieval'.",
+        "This theme is induced from repeated evidence-card language for the current topic, not from a fixed domain taxonomy."
+      ],
+      "paper_ids": [
+        "10.1038/s41586-023-06291-2",
+        "10.48550/arxiv.2312.10997",
+        "10.1056/aioa2300068",
+        "10.1038/s41746-024-01091-y",
+        "10.3389/frai.2024.1430984",
+        "10.1371/journal.pdig.0000877",
+        "10.3390/medicina60030445",
+        "10.18653/v1/2024.findings-acl.267",
+        "10.48550/arxiv.2009.13081",
+        "10.3390/ai6090226"
+      ]
+    },
+    {
+      "theme_id": "theme_applications",
+      "heading": "Applications: research mechanisms and evidence",
+      "key_points": [
+        "Studies whose extracted questions, methods, or findings repeatedly foreground 'Applications'.",
+        "This theme is induced from repeated evidence-card language for the current topic, not from a fixed domain taxonomy."
+      ],
+      "paper_ids": [
+        "10.1038/s41591-024-03423-7"
+      ]
+    },
+    {
+      "theme_id": "theme_healthcare",
+      "heading": "Healthcare: research mechanisms and evidence",
+      "key_points": [
+        "Studies whose extracted questions, methods, or findings repeatedly foreground 'Healthcare'.",
+        "This theme is induced from repeated evidence-card language for the current topic, not from a fixed domain taxonomy."
+      ],
+      "paper_ids": [
+        "10.1007/s10462-024-10921-0"
+      ]
+    }
+  ],
+  "conclusion_points": [
+    "Cross-theme synthesis",
+    "Evidence-bounded gaps",
+    "Research agenda"
+  ]
+}

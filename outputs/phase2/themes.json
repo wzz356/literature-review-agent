@@ -1,0 +1,54 @@
+[
+  {
+    "theme_id": "analytics_demand",
+    "name": "Demand intelligence and digital operations",
+    "description": "How data-driven methods support demand prediction and operational decisions in livestream commerce.",
+    "inclusion_rule": "A paper's stated question, method, or supported finding addresses this central mechanism.",
+    "exclusion_rule": "Do not assign a paper merely because it shares the livestream-commerce setting.",
+    "representative_paper_ids": [
+      "10.1038/s41598-024-71379-2",
+      "10.54394/qiqe7255",
+      "10.2478/minib-2022-0019"
+    ],
+    "distinction": "This theme is organised by the research mechanism, not author, year, or retrieval facet."
+  },
+  {
+    "theme_id": "contract_channel",
+    "name": "Channel and contractual governance",
+    "description": "How channel configurations, sales formats, and contracts allocate decisions among supply-chain actors.",
+    "inclusion_rule": "A paper's stated question, method, or supported finding addresses this central mechanism.",
+    "exclusion_rule": "Do not assign a paper merely because it shares the livestream-commerce setting.",
+    "representative_paper_ids": [
+      "10.1002/mde.4299",
+      "10.1002/mde.4102",
+      "10.3390/systems13050397"
+    ],
+    "distinction": "This theme is organised by the research mechanism, not author, year, or retrieval facet."
+  },
+  {
+    "theme_id": "coordination_operations",
+    "name": "Coordination, pricing, and operational decisions",
+    "description": "How participating firms coordinate incentives, information, service, pricing, or operating decisions.",
+    "inclusion_rule": "A paper's stated question, method, or supported finding addresses this central mechanism.",
+    "exclusion_rule": "Do not assign a paper merely because it shares the livestream-commerce setting.",
+    "representative_paper_ids": [
+      "10.5267/j.uscm.2024.4.003",
+      "10.1002/mde.4339",
+      "10.1371/journal.pone.0309371"
+    ],
+    "distinction": "This theme is organised by the research mechanism, not author, year, or retrieval facet."
+  },
+  {
+    "theme_id": "ecosystem_sustainability",
+    "name": "Ecosystems and sustainable supply-chain development",
+    "description": "How platform-enabled livestream commerce changes supply-chain ecosystems and sustainability outcomes.",
+    "inclusion_rule": "A paper's stated question, method, or supported finding addresses this central mechanism.",
+    "exclusion_rule": "Do not assign a paper merely because it shares the livestream-commerce setting.",
+    "representative_paper_ids": [
+      "10.3390/foods12173323",
+      "10.54254/2754-1169/2025.ld29513",
+      "10.5817/cz.muni.p280-0231-2022"
+    ],
+    "distinction": "This theme is organised by the research mechanism, not author, year, or retrieval facet."
+  }
+]

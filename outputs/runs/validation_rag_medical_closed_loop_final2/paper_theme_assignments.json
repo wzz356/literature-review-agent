@@ -1,0 +1,103 @@
+[
+  {
+    "paper_id": "10.1056/aioa2300068",
+    "primary_theme_id": "theme_application",
+    "secondary_theme_ids": [
+      "theme_system_design"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: clinical, task.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.18653/v1/2024.findings-acl.372",
+    "primary_theme_id": "theme_evaluation",
+    "secondary_theme_ids": [
+      "theme_system_design",
+      "theme_methodology",
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: benchmark, evaluation, performance, test.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1093/bioinformatics/btae238",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [
+      "theme_methodology",
+      "theme_evaluation",
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: component, framework, retrieval, rag.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.48550/arxiv.2009.13081",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [
+      "theme_methodology",
+      "theme_evaluation"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: retrieval, rag.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1038/s41746-025-01651-w",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [
+      "theme_evaluation"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: retrieval, rag, workflow.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.48550/arxiv.2411.00300",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [
+      "theme_methodology",
+      "theme_evaluation"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: retrieval, rag.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.48550/arxiv.2309.16035",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [
+      "theme_evaluation",
+      "theme_methodology"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: retrieval, rag.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3390/make6040116",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [
+      "theme_evaluation",
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: retrieval, rag.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3390/ai6090226",
+    "primary_theme_id": "theme_system_design",
+    "secondary_theme_ids": [
+      "theme_methodology",
+      "theme_evaluation",
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: retrieval, rag.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1016/j.artmed.2024.102938",
+    "primary_theme_id": "theme_evaluation",
+    "secondary_theme_ids": [
+      "theme_system_design",
+      "theme_application"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: benchmark, evaluation.",
+    "confidence": "medium"
+  }
+]

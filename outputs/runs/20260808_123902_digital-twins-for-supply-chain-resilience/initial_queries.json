@@ -1,0 +1,69 @@
+{
+  "topic": "digital twins for supply chain resilience",
+  "queries": [
+    {
+      "query_id": "IQ01",
+      "query": "digital twins in supply chain resilience",
+      "query_type": "broad",
+      "facet": "core concept",
+      "purpose": "Identify foundational literature on digital twins applied to supply chain resilience",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ02",
+      "query": "mechanisms of digital twin implementation for supply chain disruption recovery",
+      "query_type": "focused",
+      "facet": "mechanisms or determinants",
+      "purpose": "Examine technical and operational mechanisms enabling digital twins to mitigate supply chain disruptions",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ03",
+      "query": "real-time data integration in digital twin supply chain models",
+      "query_type": "focused",
+      "facet": "methods",
+      "purpose": "Investigate data integration techniques used in digital twin systems for supply chain resilience",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ04",
+      "query": "impact of digital twins on supply chain risk reduction metrics",
+      "query_type": "focused",
+      "facet": "outcomes",
+      "purpose": "Quantify measurable outcomes of digital twin adoption on supply chain risk metrics",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ05",
+      "query": "digital twin adoption barriers in global supply chains",
+      "query_type": "targeted",
+      "facet": "limitations/governance",
+      "purpose": "Identify organizational and technical barriers to digital twin implementation across global supply chains",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ06",
+      "query": "digital twin technology in pandemic-induced supply chain disruptions",
+      "query_type": "broad",
+      "facet": "contexts",
+      "purpose": "Analyze case studies of digital twins during recent global health crises affecting supply chains",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ07",
+      "query": "AI-driven digital twins for predictive supply chain resilience",
+      "query_type": "focused",
+      "facet": "recent developments",
+      "purpose": "Explore emerging AI-integrated digital twin approaches for proactive supply chain resilience",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ08",
+      "query": "regulatory frameworks for digital twin data sharing in supply chains",
+      "query_type": "targeted",
+      "facet": "limitations/governance",
+      "purpose": "Assess legal and compliance challenges in digital twin data exchange across supply chains",
+      "generator": "llm_structured"
+    }
+  ]
+}

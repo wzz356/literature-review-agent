@@ -1,0 +1,67 @@
+[
+  {
+    "theme_id": "theme_methodology",
+    "name": "Research methods and evidence bases",
+    "description": "Studies grouped by a shared analytical role in the corpus. Signals: case study, dataset, experiment, interview, review, sample, survey.",
+    "inclusion_rule": "Assign when the evidence card directly addresses one or more of: case study, dataset, experiment, interview, review, sample, survey.",
+    "exclusion_rule": "Do not assign solely because the paper shares a broad topic word or appears in the same search result.",
+    "representative_paper_ids": [
+      "10.1016/j.bcra.2021.100027",
+      "10.1108/scm-08-2019-0300",
+      "10.1016/j.iot.2020.100318"
+    ],
+    "distinction": "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+  },
+  {
+    "theme_id": "theme_system_design",
+    "name": "System design and core mechanisms",
+    "description": "Studies grouped by a shared analytical role in the corpus. Signals: architecture, component, framework, mechanism, pipeline, retrieval, rag, workflow.",
+    "inclusion_rule": "Assign when the evidence card directly addresses one or more of: architecture, component, framework, mechanism, pipeline, retrieval, rag, workflow.",
+    "exclusion_rule": "Do not assign solely because the paper shares a broad topic word or appears in the same search result.",
+    "representative_paper_ids": [
+      "10.1109/access.2020.2988579",
+      "10.3390/logistics2030018",
+      "10.1080/09537287.2021.1983661"
+    ],
+    "distinction": "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+  },
+  {
+    "theme_id": "theme_governance",
+    "name": "Safety, privacy, and governance",
+    "description": "Studies grouped by a shared analytical role in the corpus. Signals: bias, ethics, governance, harm, privacy, regulation, risk, safety, trust.",
+    "inclusion_rule": "Assign when the evidence card directly addresses one or more of: bias, ethics, governance, harm, privacy, regulation, risk, safety, trust.",
+    "exclusion_rule": "Do not assign solely because the paper shares a broad topic word or appears in the same search result.",
+    "representative_paper_ids": [
+      "10.1007/s10479-021-04423-3",
+      "10.1007/s42452-025-06472-w",
+      "10.1002/dac.5886"
+    ],
+    "distinction": "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+  },
+  {
+    "theme_id": "theme_application",
+    "name": "Application contexts and task adaptation",
+    "description": "Studies grouped by a shared analytical role in the corpus. Signals: application, clinical, deployment, healthcare, patient, practice, setting, task.",
+    "inclusion_rule": "Assign when the evidence card directly addresses one or more of: application, clinical, deployment, healthcare, patient, practice, setting, task.",
+    "exclusion_rule": "Do not assign solely because the paper shares a broad topic word or appears in the same search result.",
+    "representative_paper_ids": [
+      "10.3390/su10103652",
+      "10.1016/j.bcra.2022.100067",
+      "10.1109/access.2023.3348813"
+    ],
+    "distinction": "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+  },
+  {
+    "theme_id": "theme_evaluation",
+    "name": "Evaluation, benchmarking, and performance",
+    "description": "Studies grouped by a shared analytical role in the corpus. Signals: accuracy, benchmark, evaluation, metric, performance, test, validation.",
+    "inclusion_rule": "Assign when the evidence card directly addresses one or more of: accuracy, benchmark, evaluation, metric, performance, test, validation.",
+    "exclusion_rule": "Do not assign solely because the paper shares a broad topic word or appears in the same search result.",
+    "representative_paper_ids": [
+      "10.3390/su14010083",
+      "10.1016/j.jik.2024.100611",
+      "10.1007/s40171-021-00281-x"
+    ],
+    "distinction": "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+  }
+]

@@ -1,0 +1,305 @@
+[
+  {
+    "paper_id": "10.1038/s41586-023-06291-2",
+    "primary_theme_id": "theme_and",
+    "secondary_theme_ids": [
+      "theme_language",
+      "theme_models",
+      "theme_large"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'and'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1038/s41586-023-05881-4",
+    "primary_theme_id": "theme_models",
+    "secondary_theme_ids": [
+      "theme_and"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'models'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1038/s41591-024-03423-7",
+    "primary_theme_id": "theme_and",
+    "secondary_theme_ids": [
+      "theme_models",
+      "theme_large",
+      "theme_language"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'and'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1613/jair.5477",
+    "primary_theme_id": "theme_and",
+    "secondary_theme_ids": [
+      "theme_language"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'and'.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.48550/arxiv.2312.10997",
+    "primary_theme_id": "theme_and",
+    "secondary_theme_ids": [
+      "theme_rag",
+      "theme_models",
+      "theme_language",
+      "theme_large"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'and'.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1145/3637528.3671470",
+    "primary_theme_id": "theme_rag",
+    "secondary_theme_ids": [
+      "theme_models",
+      "theme_large",
+      "theme_language",
+      "theme_and"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'rag'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.48550/arxiv.2307.06435",
+    "primary_theme_id": "theme_large",
+    "secondary_theme_ids": [
+      "theme_models",
+      "theme_language",
+      "theme_and"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'large'.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1056/aioa2300068",
+    "primary_theme_id": "theme_language",
+    "secondary_theme_ids": [
+      "theme_models",
+      "theme_large",
+      "theme_and"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'language'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.18653/v1/2024.findings-acl.372",
+    "primary_theme_id": "theme_rag",
+    "secondary_theme_ids": [
+      "theme_and"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'rag'.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1007/s10462-024-10921-0",
+    "primary_theme_id": "theme_and",
+    "secondary_theme_ids": [
+      "theme_language",
+      "theme_models",
+      "theme_large"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'and'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1038/s41746-024-01091-y",
+    "primary_theme_id": "theme_and",
+    "secondary_theme_ids": [
+      "theme_rag",
+      "theme_models",
+      "theme_large",
+      "theme_language"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'and'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3389/frai.2024.1430984",
+    "primary_theme_id": "theme_and",
+    "secondary_theme_ids": [
+      "theme_language",
+      "theme_models"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'and'.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1371/journal.pdig.0000877",
+    "primary_theme_id": "theme_models",
+    "secondary_theme_ids": [
+      "theme_and",
+      "theme_language",
+      "theme_rag",
+      "theme_large"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'models'.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.3390/medicina60030445",
+    "primary_theme_id": "theme_and",
+    "secondary_theme_ids": [
+      "theme_models",
+      "theme_language",
+      "theme_rag",
+      "theme_large"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'and'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1038/s41746-025-01519-z",
+    "primary_theme_id": "theme_and",
+    "secondary_theme_ids": [
+      "theme_rag",
+      "theme_models",
+      "theme_large",
+      "theme_language"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'and'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3390/biomedinformatics4020062",
+    "primary_theme_id": "theme_models",
+    "secondary_theme_ids": [
+      "theme_and",
+      "theme_large",
+      "theme_language"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'models'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.18653/v1/2024.findings-acl.267",
+    "primary_theme_id": "theme_rag",
+    "secondary_theme_ids": [
+      "theme_and",
+      "theme_models",
+      "theme_large",
+      "theme_language"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'rag'.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.48550/arxiv.2009.13081",
+    "primary_theme_id": "theme_and",
+    "secondary_theme_ids": [
+      "theme_rag",
+      "theme_language"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'and'.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.3390/make6040116",
+    "primary_theme_id": "theme_and",
+    "secondary_theme_ids": [
+      "theme_rag"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'and'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3390/ai6090226",
+    "primary_theme_id": "theme_rag",
+    "secondary_theme_ids": [
+      "theme_models",
+      "theme_and",
+      "theme_large",
+      "theme_language"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'rag'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.18653/v1/2024.emnlp-main.62",
+    "primary_theme_id": "theme_models",
+    "secondary_theme_ids": [
+      "theme_rag",
+      "theme_language",
+      "theme_and"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'models'.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1007/s00521-025-11666-9",
+    "primary_theme_id": "theme_rag",
+    "secondary_theme_ids": [
+      "theme_and",
+      "theme_models"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'rag'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1101/2024.03.14.24304293",
+    "primary_theme_id": "theme_and",
+    "secondary_theme_ids": [
+      "theme_rag",
+      "theme_language",
+      "theme_models",
+      "theme_large"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'and'.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.48550/arxiv.2411.00300",
+    "primary_theme_id": "theme_rag",
+    "secondary_theme_ids": [
+      "theme_models",
+      "theme_large",
+      "theme_language",
+      "theme_and"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'rag'.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.48550/arxiv.2311.05232",
+    "primary_theme_id": "theme_and",
+    "secondary_theme_ids": [
+      "theme_language",
+      "theme_models",
+      "theme_large"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'and'.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1093/jamia/ocae045",
+    "primary_theme_id": "theme_language",
+    "secondary_theme_ids": [
+      "theme_and",
+      "theme_models",
+      "theme_large"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'language'.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.48550/arxiv.2501.00309",
+    "primary_theme_id": "theme_and",
+    "secondary_theme_ids": [
+      "theme_rag"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'and'.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.3390/bdcc9120320",
+    "primary_theme_id": "theme_and",
+    "secondary_theme_ids": [
+      "theme_rag"
+    ],
+    "reason": "Assigned through title/question/finding around the recurring term 'and'.",
+    "confidence": "medium"
+  }
+]

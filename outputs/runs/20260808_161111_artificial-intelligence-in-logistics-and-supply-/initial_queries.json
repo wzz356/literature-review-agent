@@ -1,0 +1,69 @@
+{
+  "topic": "artificial intelligence in logistics and supply chain management",
+  "queries": [
+    {
+      "query_id": "IQ01",
+      "query": "Artificial intelligence in logistics and supply chain management",
+      "query_type": "broad",
+      "facet": "Core Concept",
+      "purpose": "Identify general applications and scope of AI in logistics and supply chain management.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ02",
+      "query": "Machine learning applications in supply chain optimization",
+      "query_type": "focused",
+      "facet": "Mechanisms",
+      "purpose": "Explore specific machine learning techniques used for optimizing supply chain operations.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ03",
+      "query": "AI-driven demand forecasting in logistics",
+      "query_type": "targeted",
+      "facet": "Methods",
+      "purpose": "Investigate how AI is used for demand forecasting in logistics systems.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ04",
+      "query": "Impact of AI on supply chain efficiency and cost reduction",
+      "query_type": "focused",
+      "facet": "Outcomes",
+      "purpose": "Assess the effects of AI implementation on supply chain efficiency and cost.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ05",
+      "query": "AI in real-time supply chain monitoring and decision-making",
+      "query_type": "targeted",
+      "facet": "Contexts",
+      "purpose": "Analyze the role of AI in real-time monitoring and decision-making within supply chains.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ06",
+      "query": "Challenges and limitations of AI in supply chain management",
+      "query_type": "focused",
+      "facet": "Limitations",
+      "purpose": "Identify challenges and limitations in the adoption of AI in supply chain management.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ07",
+      "query": "Recent advancements in AI for sustainable supply chain practices",
+      "query_type": "targeted",
+      "facet": "Recent Developments",
+      "purpose": "Explore recent innovations in AI that support sustainable supply chain practices.",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ08",
+      "query": "AI integration in global supply chain networks",
+      "query_type": "focused",
+      "facet": "Contexts",
+      "purpose": "Investigate how AI is integrated into global supply chain networks for improved coordination.",
+      "generator": "llm_structured"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+﻿paper_id,primary_theme_id,secondary_theme_ids,reason,confidence
+10.1038/s41586-023-06291-2,theme_and,theme_language; theme_models; theme_large,Assigned through title/question/finding around the recurring term 'and'.,medium
+10.1038/s41586-023-05881-4,theme_models,theme_and,Assigned through title/question/finding around the recurring term 'models'.,medium
+10.1038/s41591-024-03423-7,theme_and,theme_models; theme_large; theme_language,Assigned through title/question/finding around the recurring term 'and'.,medium
+10.1613/jair.5477,theme_and,theme_language,Assigned through title/question/finding around the recurring term 'and'.,high
+10.48550/arxiv.2312.10997,theme_and,theme_rag; theme_models; theme_language; theme_large,Assigned through title/question/finding around the recurring term 'and'.,high
+10.1145/3637528.3671470,theme_rag,theme_models; theme_large; theme_language; theme_and,Assigned through title/question/finding around the recurring term 'rag'.,medium
+10.48550/arxiv.2307.06435,theme_large,theme_models; theme_language; theme_and,Assigned through title/question/finding around the recurring term 'large'.,high
+10.1056/aioa2300068,theme_language,theme_models; theme_large; theme_and,Assigned through title/question/finding around the recurring term 'language'.,medium
+10.18653/v1/2024.findings-acl.372,theme_rag,theme_and,Assigned through title/question/finding around the recurring term 'rag'.,high
+10.1007/s10462-024-10921-0,theme_and,theme_language; theme_models; theme_large,Assigned through title/question/finding around the recurring term 'and'.,medium
+10.1038/s41746-024-01091-y,theme_and,theme_rag; theme_models; theme_large; theme_language,Assigned through title/question/finding around the recurring term 'and'.,medium
+10.3389/frai.2024.1430984,theme_and,theme_language; theme_models,Assigned through title/question/finding around the recurring term 'and'.,high
+10.1371/journal.pdig.0000877,theme_models,theme_and; theme_language; theme_rag; theme_large,Assigned through title/question/finding around the recurring term 'models'.,high
+10.3390/medicina60030445,theme_and,theme_models; theme_language; theme_rag; theme_large,Assigned through title/question/finding around the recurring term 'and'.,medium
+10.1038/s41746-025-01519-z,theme_and,theme_rag; theme_models; theme_large; theme_language,Assigned through title/question/finding around the recurring term 'and'.,medium
+10.3390/biomedinformatics4020062,theme_models,theme_and; theme_large; theme_language,Assigned through title/question/finding around the recurring term 'models'.,medium
+10.18653/v1/2024.findings-acl.267,theme_rag,theme_and; theme_models; theme_large; theme_language,Assigned through title/question/finding around the recurring term 'rag'.,high
+10.48550/arxiv.2009.13081,theme_and,theme_rag; theme_language,Assigned through title/question/finding around the recurring term 'and'.,high
+10.3390/make6040116,theme_and,theme_rag,Assigned through title/question/finding around the recurring term 'and'.,medium
+10.3390/ai6090226,theme_rag,theme_models; theme_and; theme_large; theme_language,Assigned through title/question/finding around the recurring term 'rag'.,medium
+10.18653/v1/2024.emnlp-main.62,theme_models,theme_rag; theme_language; theme_and,Assigned through title/question/finding around the recurring term 'models'.,high
+10.1007/s00521-025-11666-9,theme_rag,theme_and; theme_models,Assigned through title/question/finding around the recurring term 'rag'.,medium
+10.1101/2024.03.14.24304293,theme_and,theme_rag; theme_language; theme_models; theme_large,Assigned through title/question/finding around the recurring term 'and'.,high
+10.48550/arxiv.2411.00300,theme_rag,theme_models; theme_large; theme_language; theme_and,Assigned through title/question/finding around the recurring term 'rag'.,high
+10.48550/arxiv.2311.05232,theme_and,theme_language; theme_models; theme_large,Assigned through title/question/finding around the recurring term 'and'.,high
+10.1093/jamia/ocae045,theme_language,theme_and; theme_models; theme_large,Assigned through title/question/finding around the recurring term 'language'.,medium
+10.48550/arxiv.2501.00309,theme_and,theme_rag,Assigned through title/question/finding around the recurring term 'and'.,high
+10.3390/bdcc9120320,theme_and,theme_rag,Assigned through title/question/finding around the recurring term 'and'.,medium

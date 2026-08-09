@@ -1,0 +1,1966 @@
+[
+  {
+    "paper_id": "10.1038/s41586-023-06291-2",
+    "title": "Large language models encode clinical knowledge",
+    "research_question": null,
+    "method": "We propose a human evaluation framework for model answers along multiple axes including factuality, comprehension, reasoning, possible harm and bias.",
+    "data_or_sample": "Here, to address these limitations, we present MultiMedQA, a benchmark combining six existing medical question answering datasets spanning professional medicine, research and consumer queries and a new dataset of medical questions searched online, HealthSearchQA.",
+    "main_findings": [
+      "We propose a human evaluation framework for model answers along multiple axes including factuality, comprehension, reasoning, possible harm and bias.",
+      "Using a combination of prompting strategies, Flan-PaLM achieves state-of-the-art accuracy on every MultiMedQA multiple-choice dataset (MedQA 3 , MedMCQA 4 , PubMedQA 5 and Measuring Massive Multitask Language Understanding (MMLU) clinical topics 6 ), including 67.6% accuracy on MedQA (US Medical Licensing Exam-style questions), surpassing the prior state of the art by more than 17%.",
+      "We show that comprehension, knowledge recall and reasoning improve with model scale and instruction prompt tuning, suggesting the potential utility of LLMs in medicine."
+    ],
+    "limitations": [
+      "Here, to address these limitations, we present MultiMedQA, a benchmark combining six existing medical question answering datasets spanning professional medicine, research and consumer queries and a new dataset of medical questions searched online, HealthSearchQA."
+    ],
+    "topic_relation": "Title scope: Large language models encode clinical knowledge",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "We propose a human evaluation framework for model answers along multiple axes including factuality, comprehension, reasoning, possible harm and bias.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41586-023-06291-2:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Here, to address these limitations, we present MultiMedQA, a benchmark combining six existing medical question answering datasets spanning professional medicine, research and consumer queries and a new dataset of medical questions searched online, HealthSearchQA.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41586-023-06291-2:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "We propose a human evaluation framework for model answers along multiple axes including factuality, comprehension, reasoning, possible harm and bias.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41586-023-06291-2:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Using a combination of prompting strategies, Flan-PaLM achieves state-of-the-art accuracy on every MultiMedQA multiple-choice dataset (MedQA 3 , MedMCQA 4 , PubMedQA 5 and Measuring Massive Multitask Language Understanding (MMLU) clinical topics 6 ), including 67.6% accuracy on MedQA (US Medical Licensing Exam-style questions), surpassing the prior state of the art by more than 17%.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41586-023-06291-2:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "We show that comprehension, knowledge recall and reasoning improve with model scale and instruction prompt tuning, suggesting the potential utility of LLMs in medicine.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41586-023-06291-2:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "Here, to address these limitations, we present MultiMedQA, a benchmark combining six existing medical question answering datasets spanning professional medicine, research and consumer queries and a new dataset of medical questions searched online, HealthSearchQA.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41586-023-06291-2:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Large language models encode clinical knowledge",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1038/s41586-023-05881-4",
+    "title": "Foundation models for generalist medical artificial intelligence",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "GMAI models will be capable of carrying out a diverse set of tasks using very little or no task-specific labelled data.",
+    "main_findings": [
+      "We propose a new paradigm for medical AI, which we refer to as generalist medical AI (GMAI).",
+      "Here we identify a set of high-impact potential applications for GMAI and lay out specific technical capabilities and training datasets necessary to enable them."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Foundation models for generalist medical artificial intelligence",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "GMAI models will be capable of carrying out a diverse set of tasks using very little or no task-specific labelled data.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41586-023-05881-4:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "We propose a new paradigm for medical AI, which we refer to as generalist medical AI (GMAI).",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41586-023-05881-4:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Here we identify a set of high-impact potential applications for GMAI and lay out specific technical capabilities and training datasets necessary to enable them.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41586-023-05881-4:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Foundation models for generalist medical artificial intelligence",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1038/s41591-024-03423-7",
+    "title": "Toward expert-level medical question answering with large language models",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "Med-PaLM 2 scores up to 86.5% on the MedQA dataset, improving upon Med-PaLM by over 19%, and demonstrates dramatic performance increases across MedMCQA, PubMedQA and MMLU clinical topics datasets.",
+    "main_findings": [
+      "While specialist answers were still preferred overall, both specialists and generalists rated Med-PaLM 2 to be as safe as physician answers, demonstrating its growing potential in real-world medical applications."
+    ],
+    "limitations": [
+      "Med-PaLM 2 also demonstrates significant improvements over its predecessor across all evaluation metrics, particularly on new adversarial datasets designed to probe LLM limitations (P < 0.001)."
+    ],
+    "topic_relation": "Title scope: Toward expert-level medical question answering with large language models",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "Med-PaLM 2 scores up to 86.5% on the MedQA dataset, improving upon Med-PaLM by over 19%, and demonstrates dramatic performance increases across MedMCQA, PubMedQA and MMLU clinical topics datasets.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41591-024-03423-7:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "While specialist answers were still preferred overall, both specialists and generalists rated Med-PaLM 2 to be as safe as physician answers, demonstrating its growing potential in real-world medical applications.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41591-024-03423-7:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "Med-PaLM 2 also demonstrates significant improvements over its predecessor across all evaluation metrics, particularly on new adversarial datasets designed to probe LLM limitations (P < 0.001).",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41591-024-03423-7:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Toward expert-level medical question answering with large language models",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1613/jair.5477",
+    "title": "Survey of the State of the Art in Natural Language Generation: Core tasks, applications and evaluation",
+    "research_question": "Often, contextual constraints play an important role here as well: if the aim is to generate texts with a certain amount of variation (e.g., Theune et al., 2001), the system can decide to randomly select a lexicalisation option from a set of alternatives (perhaps even from a set of alternatives not used earlier in the text).",
+    "method": "A survey of research on text simpliﬁcation.",
+    "data_or_sample": "Evaluation of an NLG System using Post-Edit Data: Lessons Learned.",
+    "main_findings": [
+      "Grounded Com- positional Semantics for Finding and Describing Images with Sentences.",
+      "could be achieved by identifying the parallel verb phrases in the two conjoined sentences and eliding the subject and verb in the second.",
+      "While these heuristics focus exclusively on the requirement that a referent be unambigu- ously identiﬁed, research on reference in dialogue (e.g., Jordan & Walker, 2005) has shown that under certain conditions, referring expressions may also include ‘redundant’ properties in order to achieve other communicative goals, such as conﬁrmation of a previous utterance by an interlocutor."
+    ],
+    "limitations": [
+      "Modelling choices using classiﬁer cascades is not restricted to realisation alone."
+    ],
+    "topic_relation": "Title scope: Survey of the State of the Art in Natural Language Generation: Core tasks, applications and evaluation",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Often, contextual constraints play an important role here as well: if the aim is to generate texts with a certain amount of variation (e.g., Theune et al., 2001), the system can decide to randomly select a lexicalisation option from a set of alternatives (perhaps even from a set of alternatives not used earlier in the text).",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1613/jair.5477:p11:c22"
+      },
+      {
+        "field": "method",
+        "text": "A survey of research on text simpliﬁcation.",
+        "section": "unknown",
+        "page_start": 100,
+        "page_end": 100,
+        "chunk_id": "10.1613/jair.5477:p100:c197"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Evaluation of an NLG System using Post-Edit Data: Lessons Learned.",
+        "section": "unknown",
+        "page_start": 101,
+        "page_end": 101,
+        "chunk_id": "10.1613/jair.5477:p101:c199"
+      },
+      {
+        "field": "main_finding",
+        "text": "Grounded Com- positional Semantics for Finding and Describing Images with Sentences.",
+        "section": "unknown",
+        "page_start": 101,
+        "page_end": 101,
+        "chunk_id": "10.1613/jair.5477:p101:c199"
+      },
+      {
+        "field": "main_finding",
+        "text": "could be achieved by identifying the parallel verb phrases in the two conjoined sentences and eliding the subject and verb in the second.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1613/jair.5477:p11:c21"
+      },
+      {
+        "field": "main_finding",
+        "text": "While these heuristics focus exclusively on the requirement that a referent be unambigu- ously identiﬁed, research on reference in dialogue (e.g., Jordan & Walker, 2005) has shown that under certain conditions, referring expressions may also include ‘redundant’ properties in order to achieve other communicative goals, such as conﬁrmation of a previous utterance by an interlocutor.",
+        "section": "unknown",
+        "page_start": 14,
+        "page_end": 14,
+        "chunk_id": "10.1613/jair.5477:p14:c28"
+      },
+      {
+        "field": "limitation",
+        "text": "Modelling choices using classiﬁer cascades is not restricted to realisation alone.",
+        "section": "unknown",
+        "page_start": 18,
+        "page_end": 18,
+        "chunk_id": "10.1613/jair.5477:p18:c35"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Survey of the State of the Art in Natural Language Generation: Core tasks, applications and evaluation",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.48550/arxiv.2312.10997",
+    "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+    "research_question": "It aims to illuminate the evolution of retrieval augmentation techniques, assess the strengths and weaknesses of various approaches in their respective contexts, and speculate on upcoming trends and innovations.",
+    "method": "10 introduces an innovative method for integrating knowledge into white-box models via directive fine-tuning [75].",
+    "data_or_sample": "Each training data point consists of one positive sample and five negative sam- ples, and the encoder undergoes training using contrastive loss throughout this process [102] .",
+    "main_findings": [
+      "INTRODUCTION L ARGE language models (LLMs) have achieved remark- able success, though they still face significant limitations, especially in domain-specific or knowledge-intensive tasks [1], notably producing “hallucinations” [2] when handling queries beyond their training data or requiring current information.",
+      "RAG technology has rapidly developed in recent years, and the technology tree summarizing related research is shown Corresponding Author.Email:haofen.wang@tongji.edu.cn 1Resources are available at https://github.com/Tongji-KGLLM/ RAG-Survey in Figure 1.",
+      "(Middle) Advanced RAG proposes multiple optimization strategies around pre-retrieval and post-retrieval, with a process similar to the Naive RAG, still following a chain-like structure."
+    ],
+    "limitations": [
+      "INTRODUCTION L ARGE language models (LLMs) have achieved remark- able success, though they still face significant limitations, especially in domain-specific or knowledge-intensive tasks [1], notably producing “hallucinations” [2] when handling queries beyond their training data or requiring current information."
+    ],
+    "topic_relation": "Title scope: Retrieval-Augmented Generation for Large Language Models: A Survey",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "It aims to illuminate the evolution of retrieval augmentation techniques, assess the strengths and weaknesses of various approaches in their respective contexts, and speculate on upcoming trends and innovations.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.48550/arxiv.2312.10997:p1:c3"
+      },
+      {
+        "field": "method",
+        "text": "10 introduces an innovative method for integrating knowledge into white-box models via directive fine-tuning [75].",
+        "section": "method",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2312.10997:p10:c23"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Each training data point consists of one positive sample and five negative sam- ples, and the encoder undergoes training using contrastive loss throughout this process [102] .",
+        "section": "method",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2312.10997:p10:c24"
+      },
+      {
+        "field": "main_finding",
+        "text": "INTRODUCTION L ARGE language models (LLMs) have achieved remark- able success, though they still face significant limitations, especially in domain-specific or knowledge-intensive tasks [1], notably producing “hallucinations” [2] when handling queries beyond their training data or requiring current information.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.48550/arxiv.2312.10997:p1:c1"
+      },
+      {
+        "field": "main_finding",
+        "text": "RAG technology has rapidly developed in recent years, and the technology tree summarizing related research is shown Corresponding Author.Email:haofen.wang@tongji.edu.cn 1Resources are available at https://github.com/Tongji-KGLLM/ RAG-Survey in Figure 1.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.48550/arxiv.2312.10997:p1:c2"
+      },
+      {
+        "field": "main_finding",
+        "text": "(Middle) Advanced RAG proposes multiple optimization strategies around pre-retrieval and post-retrieval, with a process similar to the Naive RAG, still following a chain-like structure.",
+        "section": "unknown",
+        "page_start": 4,
+        "page_end": 4,
+        "chunk_id": "10.48550/arxiv.2312.10997:p4:c8"
+      },
+      {
+        "field": "limitation",
+        "text": "INTRODUCTION L ARGE language models (LLMs) have achieved remark- able success, though they still face significant limitations, especially in domain-specific or knowledge-intensive tasks [1], notably producing “hallucinations” [2] when handling queries beyond their training data or requiring current information.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.48550/arxiv.2312.10997:p1:c1"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1145/3637528.3671470",
+    "title": "A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models",
+    "research_question": null,
+    "method": "Given the powerful abilities of RAG in providing the latest and helpful auxiliary information, Retrieval-Augmented Large Language Models (RA-LLMs) have emerged to harness external and authoritative knowledge bases, rather than solely relying on the model's internal knowledge, to augment the quality of the generated content of LLMs.",
+    "data_or_sample": null,
+    "main_findings": [
+      "Updated information about this survey can be found at: https://advanced-recommender-systems.github.io/RAG-Meets-LLMs/"
+    ],
+    "limitations": [
+      "Recently, Large Language Models (LLMs) have demonstrated revolutionary abilities in language understanding and generation, while still facing inherent limitations such as hallucinations and out-of-date internal knowledge."
+    ],
+    "topic_relation": "Title scope: A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "Given the powerful abilities of RAG in providing the latest and helpful auxiliary information, Retrieval-Augmented Large Language Models (RA-LLMs) have emerged to harness external and authoritative knowledge bases, rather than solely relying on the model's internal knowledge, to augment the quality of the generated content of LLMs.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1145/3637528.3671470:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Updated information about this survey can be found at: https://advanced-recommender-systems.github.io/RAG-Meets-LLMs/",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1145/3637528.3671470:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "Recently, Large Language Models (LLMs) have demonstrated revolutionary abilities in language understanding and generation, while still facing inherent limitations such as hallucinations and out-of-date internal knowledge.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1145/3637528.3671470:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "data_or_sample"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.48550/arxiv.2307.06435",
+    "title": "A Comprehensive Overview of Large Language Models",
+    "research_question": "UL2 [125]: An encoder-decoder architecture trained using a mixture of denoisers (MoD) objective.",
+    "method": "This MoD style of training outperforms the T5 model on many benchmarks.",
+    "data_or_sample": "As opposed to GLM, the training of GLM-130B includes a small amount of multi-task instruction pre-training data (5% of the total data) along with self-supervised mask in- filling.",
+    "main_findings": [
+      "It helps improve fine-tuning perfor- mance for downstream tasks that bind the task to one of the up- stream training modes.",
+      "Grok-1.5 [134]: Grok-1.5 is a multi-modal LLM with a larger context length and improved performance.",
+      "Gemini-1 [135]: The first-ever auto-regressive model to achieve human-level capabilities on the MMLU benchmark."
+    ],
+    "limitations": [
+      "Training with Tool Augmentation: LLMs are trained to inter- act with diverse tools, enhancing planning abilities to overcome the limitations of zero-shot tool augmentation [221, 27, 222, 223]."
+    ],
+    "topic_relation": "Title scope: A Comprehensive Overview of Large Language Models",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "UL2 [125]: An encoder-decoder architecture trained using a mixture of denoisers (MoD) objective.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2307.06435:p10:c24"
+      },
+      {
+        "field": "method",
+        "text": "This MoD style of training outperforms the T5 model on many benchmarks.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2307.06435:p10:c24"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "As opposed to GLM, the training of GLM-130B includes a small amount of multi-task instruction pre-training data (5% of the total data) along with self-supervised mask in- filling.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2307.06435:p10:c24"
+      },
+      {
+        "field": "main_finding",
+        "text": "It helps improve fine-tuning perfor- mance for downstream tasks that bind the task to one of the up- stream training modes.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2307.06435:p10:c24"
+      },
+      {
+        "field": "main_finding",
+        "text": "Grok-1.5 [134]: Grok-1.5 is a multi-modal LLM with a larger context length and improved performance.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2307.06435:p10:c25"
+      },
+      {
+        "field": "main_finding",
+        "text": "Gemini-1 [135]: The first-ever auto-regressive model to achieve human-level capabilities on the MMLU benchmark.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2307.06435:p10:c25"
+      },
+      {
+        "field": "limitation",
+        "text": "Training with Tool Augmentation: LLMs are trained to inter- act with diverse tools, enhancing planning abilities to overcome the limitations of zero-shot tool augmentation [221, 27, 222, 223].",
+        "section": "unknown",
+        "page_start": 19,
+        "page_end": 19,
+        "chunk_id": "10.48550/arxiv.2307.06435:p19:c48"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A Comprehensive Overview of Large Language Models",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1056/aioa2300068",
+    "title": "Almanac — Retrieval-Augmented Language Models for Clinical Medicine",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "BACKGROUND: Large language models (LLMs) have recently shown impressive zero-shot capabilities, whereby they can use auxiliary data, without the availability of task-specific training examples, to complete a variety of natural language tasks, such as summarization, dialogue generation, and question answering.",
+    "main_findings": [
+      "CONCLUSIONS: Our results show the potential for LLMs with access to domain-specific corpora to be effective in clinical decision-making."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Almanac — Retrieval-Augmented Language Models for Clinical Medicine",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "BACKGROUND: Large language models (LLMs) have recently shown impressive zero-shot capabilities, whereby they can use auxiliary data, without the availability of task-specific training examples, to complete a variety of natural language tasks, such as summarization, dialogue generation, and question answering.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1056/aioa2300068:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "CONCLUSIONS: Our results show the potential for LLMs with access to domain-specific corpora to be effective in clinical decision-making.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1056/aioa2300068:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Almanac — Retrieval-Augmented Language Models for Clinical Medicine",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.18653/v1/2024.findings-acl.372",
+    "title": "Benchmarking Retrieval-Augmented Generation for Medicine",
+    "research_question": "3 The MIRAGE Benchmark 3.1 Evaluation Settings The main objective of this work is to evaluate RAG systems in a setting that reflects real-world medi- cal information needs as much as possible while being practically scalable.",
+    "method": "LLM Method MIRAGE Benchmark Dataset Avg.",
+    "data_or_sample": "LLM Method MIRAGE Benchmark Dataset Avg.",
+    "main_findings": [
+      "To test the capability of RAG sys- tems to find related documents and answer the question accordingly, we build PubMedQA* by re- moving given contexts in the 500 expert-annotated test samples of PubMedQA following (Lála et al., 2023).",
+      "It achieved state-of-the-art performance on several biomedical IR tasks.",
+      "(2009) proposed to merge results from different retrievers with Reciprocal Rank Fusion (RRF), which effectively fuses the 18https://www.langchain.com/ 19https://huggingface.co/datasets/wikipedia 20https://github.com/castorini/pyserini 21https://huggingface.co/facebook/contriever 22https://huggingface.co/allenai/specter 23https://huggingface.co/ncbi/ MedCPT-Query-Encoder 24https://huggingface.co/ncbi/ MedCPT-Article-Encoder 6247"
+    ],
+    "limitations": [
+      "Limitations While our study provides systematic evaluations and practical recommendations for medical RAG systems, there are several limitations that need to be acknowledged."
+    ],
+    "topic_relation": "Title scope: Benchmarking Retrieval-Augmented Generation for Medicine",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "3 The MIRAGE Benchmark 3.1 Evaluation Settings The main objective of this work is to evaluate RAG systems in a setting that reflects real-world medi- cal information needs as much as possible while being practically scalable.",
+        "section": "unknown",
+        "page_start": 3,
+        "page_end": 3,
+        "chunk_id": "10.18653/v1/2024.findings-acl.372:p3:c6"
+      },
+      {
+        "field": "method",
+        "text": "LLM Method MIRAGE Benchmark Dataset Avg.",
+        "section": "method",
+        "page_start": 5,
+        "page_end": 5,
+        "chunk_id": "10.18653/v1/2024.findings-acl.372:p5:c11"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "LLM Method MIRAGE Benchmark Dataset Avg.",
+        "section": "method",
+        "page_start": 5,
+        "page_end": 5,
+        "chunk_id": "10.18653/v1/2024.findings-acl.372:p5:c11"
+      },
+      {
+        "field": "main_finding",
+        "text": "To test the capability of RAG sys- tems to find related documents and answer the question accordingly, we build PubMedQA* by re- moving given contexts in the 500 expert-annotated test samples of PubMedQA following (Lála et al., 2023).",
+        "section": "conclusion",
+        "page_start": 14,
+        "page_end": 14,
+        "chunk_id": "10.18653/v1/2024.findings-acl.372:p14:c37"
+      },
+      {
+        "field": "main_finding",
+        "text": "It achieved state-of-the-art performance on several biomedical IR tasks.",
+        "section": "conclusion",
+        "page_start": 15,
+        "page_end": 15,
+        "chunk_id": "10.18653/v1/2024.findings-acl.372:p15:c40"
+      },
+      {
+        "field": "main_finding",
+        "text": "(2009) proposed to merge results from different retrievers with Reciprocal Rank Fusion (RRF), which effectively fuses the 18https://www.langchain.com/ 19https://huggingface.co/datasets/wikipedia 20https://github.com/castorini/pyserini 21https://huggingface.co/facebook/contriever 22https://huggingface.co/allenai/specter 23https://huggingface.co/ncbi/ MedCPT-Query-Encoder 24https://huggingface.co/ncbi/ MedCPT-Article-Encoder 6247",
+        "section": "conclusion",
+        "page_start": 15,
+        "page_end": 15,
+        "chunk_id": "10.18653/v1/2024.findings-acl.372:p15:c40"
+      },
+      {
+        "field": "limitation",
+        "text": "Limitations While our study provides systematic evaluations and practical recommendations for medical RAG systems, there are several limitations that need to be acknowledged.",
+        "section": "conclusion",
+        "page_start": 9,
+        "page_end": 9,
+        "chunk_id": "10.18653/v1/2024.findings-acl.372:p9:c22"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Benchmarking Retrieval-Augmented Generation for Medicine",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s10462-024-10921-0",
+    "title": "Large language models in medical and healthcare fields: applications, advances, and challenges",
+    "research_question": null,
+    "method": "Our survey meticulously searched for papers with keywords such as “medical,” “clinical,” “healthcare,” and “LLMs” across various databases, including ACM and Google Scholar.",
+    "data_or_sample": "Large language models (LLMs) are increasingly recognized for their advanced language capabilities, offering significant assistance in diverse areas like medical communication, patient data optimization, and surgical planning.",
+    "main_findings": [
+      "The findings of this survey exert a profound impact on spurring innovation in practical applications and addressing inherent challenges within the academic and medical communities."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Large language models in medical and healthcare fields: applications, advances, and challenges",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "Our survey meticulously searched for papers with keywords such as “medical,” “clinical,” “healthcare,” and “LLMs” across various databases, including ACM and Google Scholar.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10462-024-10921-0:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Large language models (LLMs) are increasingly recognized for their advanced language capabilities, offering significant assistance in diverse areas like medical communication, patient data optimization, and surgical planning.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10462-024-10921-0:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The findings of this survey exert a profound impact on spurring innovation in practical applications and addressing inherent challenges within the academic and medical communities.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s10462-024-10921-0:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Large language models in medical and healthcare fields: applications, advances, and challenges",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1038/s41746-024-01091-y",
+    "title": "Optimization of hepatological clinical guidelines interpretation by large language models: a retrieval augmented generation-based framework",
+    "research_question": "This study investigates the integration of LLMs into healthcare, specifically focusing on improving clinical decision support systems (CDSSs) through accurate interpretation of medical guidelines for chronic Hepatitis C Virus infection management.",
+    "method": "Utilizing OpenAI's GPT-4 Turbo model, we developed a customized LLM framework that incorporates retrieval augmented generation (RAG) and prompt engineering.",
+    "data_or_sample": "The study highlights that structured guideline reformatting and advanced prompt engineering (data quality vs.",
+    "main_findings": [
+      "Utilizing OpenAI's GPT-4 Turbo model, we developed a customized LLM framework that incorporates retrieval augmented generation (RAG) and prompt engineering.",
+      "An ablation study was conducted to evaluate the impact of different formatting and learning strategies on the LLM's answer generation accuracy.",
+      "In addition, few-shot learning did not seem to improve overall accuracy."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Optimization of hepatological clinical guidelines interpretation by large language models: a retrieval augmented generation-based framework",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This study investigates the integration of LLMs into healthcare, specifically focusing on improving clinical decision support systems (CDSSs) through accurate interpretation of medical guidelines for chronic Hepatitis C Virus infection management.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41746-024-01091-y:abstract"
+      },
+      {
+        "field": "method",
+        "text": "Utilizing OpenAI's GPT-4 Turbo model, we developed a customized LLM framework that incorporates retrieval augmented generation (RAG) and prompt engineering.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41746-024-01091-y:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "The study highlights that structured guideline reformatting and advanced prompt engineering (data quality vs.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41746-024-01091-y:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Utilizing OpenAI's GPT-4 Turbo model, we developed a customized LLM framework that incorporates retrieval augmented generation (RAG) and prompt engineering.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41746-024-01091-y:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "An ablation study was conducted to evaluate the impact of different formatting and learning strategies on the LLM's answer generation accuracy.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41746-024-01091-y:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "In addition, few-shot learning did not seem to improve overall accuracy.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41746-024-01091-y:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Optimization of hepatological clinical guidelines interpretation by large language models: a retrieval augmented generation-based framework",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3389/frai.2024.1430984",
+    "title": "Vision-language models for medical report generation and visual question answering: a review",
+    "research_question": "The omission of prior references in this dataset aims to provide a cleaner and more reliable dataset for radiology RG.",
+    "method": "3.5.2 Visual question answering VQA is another important visual-language understanding task, where the model needs to comprehend images or videos and the posed question to provide a relevant and accurate response (Antol et al., 2015).",
+    "data_or_sample": "Vision-language retrieval focuses on either generating or retrieving relevant information from images using textual data, or vice versa, obtaining information from text using visual data (Zhen et al., 2019).",
+    "main_findings": [
+      "Also, since traditional evaluation metrics often fall short of capturing the nuances of clinical language, there is a need to develop specialized metrics tailored to medical RG and VQA.",
+      "Furthermore, collaboration between healthcare professionals and AI researchers is essential to deploy VLMs in ways that genuinely improve patient care.",
+      "Lastly, ensuring the security of these models is vital, which can be achieved through robust ﬁrewalls and adversarial training."
+    ],
+    "limitations": [
+      "5 Challenges and future directions As VLMs become more prevalent in healthcare, various challenges and opportunities for future research emerge."
+    ],
+    "topic_relation": "Title scope: Vision-language models for medical report generation and visual question answering: a review",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The omission of prior references in this dataset aims to provide a cleaner and more reliable dataset for radiology RG.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.3389/frai.2024.1430984:p11:c27"
+      },
+      {
+        "field": "method",
+        "text": "3.5.2 Visual question answering VQA is another important visual-language understanding task, where the model needs to comprehend images or videos and the posed question to provide a relevant and accurate response (Antol et al., 2015).",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.3389/frai.2024.1430984:p10:c23"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Vision-language retrieval focuses on either generating or retrieving relevant information from images using textual data, or vice versa, obtaining information from text using visual data (Zhen et al., 2019).",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.3389/frai.2024.1430984:p10:c24"
+      },
+      {
+        "field": "main_finding",
+        "text": "Also, since traditional evaluation metrics often fall short of capturing the nuances of clinical language, there is a need to develop specialized metrics tailored to medical RG and VQA.",
+        "section": "conclusion",
+        "page_start": 22,
+        "page_end": 22,
+        "chunk_id": "10.3389/frai.2024.1430984:p22:c62"
+      },
+      {
+        "field": "main_finding",
+        "text": "Furthermore, collaboration between healthcare professionals and AI researchers is essential to deploy VLMs in ways that genuinely improve patient care.",
+        "section": "conclusion",
+        "page_start": 22,
+        "page_end": 22,
+        "chunk_id": "10.3389/frai.2024.1430984:p22:c62"
+      },
+      {
+        "field": "main_finding",
+        "text": "Lastly, ensuring the security of these models is vital, which can be achieved through robust ﬁrewalls and adversarial training.",
+        "section": "conclusion",
+        "page_start": 22,
+        "page_end": 22,
+        "chunk_id": "10.3389/frai.2024.1430984:p22:c63"
+      },
+      {
+        "field": "limitation",
+        "text": "5 Challenges and future directions As VLMs become more prevalent in healthcare, various challenges and opportunities for future research emerge.",
+        "section": "unknown",
+        "page_start": 19,
+        "page_end": 19,
+        "chunk_id": "10.3389/frai.2024.1430984:p19:c55"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Vision-language models for medical report generation and visual question answering: a review",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1371/journal.pdig.0000877",
+    "title": "Retrieval augmented generation for large language models in healthcare: A systematic review",
+    "research_question": "To evaluate the ability of the models to make use of very long contexts to improve next-token prediction, which is the objective function used to train language models, we record the negative log-likelihood (NLL) of tokens at different positions in 10",
+    "method": "When increasing from 1M tokens to 10M tokens, the model retains 99.2% recall.",
+    "data_or_sample": "Gemini 1.5 Flash Gemini 1.0 Pro Gemini 1.5 Pro Power law fit Figure 7 | Cumulative average negative log-likelihood (NLL) as a function of token position in long documents and code data.",
+    "main_findings": [
+      "Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context The roles are defined as below: • Core Contributor: Individual that had significant impact throughout the project.",
+      "Further haystack results We show further “multiple needle-in-a-haystack” results in Figure 27 where we consider the recall for a varied number of needles (50 and 100).",
+      "We find a consistent robust trend in recall for Gemini 1.5 Pro in both settings."
+    ],
+    "limitations": [
+      "Model Usage & Limitations Sensitive Use For an analysis of risks and sensitive uses associated with the Gemini models, see Section 9 (Safety, Security, and Responsibil- ity)."
+    ],
+    "topic_relation": "Title scope: Retrieval augmented generation for large language models in healthcare: A systematic review",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "To evaluate the ability of the models to make use of very long contexts to improve next-token prediction, which is the objective function used to train language models, we record the negative log-likelihood (NLL) of tokens at different positions in 10",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1371/journal.pdig.0000877:p10:c25"
+      },
+      {
+        "field": "method",
+        "text": "When increasing from 1M tokens to 10M tokens, the model retains 99.2% recall.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1371/journal.pdig.0000877:p10:c24"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Gemini 1.5 Flash Gemini 1.0 Pro Gemini 1.5 Pro Power law fit Figure 7 | Cumulative average negative log-likelihood (NLL) as a function of token position in long documents and code data.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1371/journal.pdig.0000877:p10:c24"
+      },
+      {
+        "field": "main_finding",
+        "text": "Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context The roles are defined as below: • Core Contributor: Individual that had significant impact throughout the project.",
+        "section": "discussion",
+        "page_start": 104,
+        "page_end": 104,
+        "chunk_id": "10.1371/journal.pdig.0000877:p104:c204"
+      },
+      {
+        "field": "main_finding",
+        "text": "Further haystack results We show further “multiple needle-in-a-haystack” results in Figure 27 where we consider the recall for a varied number of needles (50 and 100).",
+        "section": "discussion",
+        "page_start": 107,
+        "page_end": 107,
+        "chunk_id": "10.1371/journal.pdig.0000877:p107:c209"
+      },
+      {
+        "field": "main_finding",
+        "text": "We find a consistent robust trend in recall for Gemini 1.5 Pro in both settings.",
+        "section": "discussion",
+        "page_start": 107,
+        "page_end": 107,
+        "chunk_id": "10.1371/journal.pdig.0000877:p107:c209"
+      },
+      {
+        "field": "limitation",
+        "text": "Model Usage & Limitations Sensitive Use For an analysis of risks and sensitive uses associated with the Gemini models, see Section 9 (Safety, Security, and Responsibil- ity).",
+        "section": "discussion",
+        "page_start": 106,
+        "page_end": 106,
+        "chunk_id": "10.1371/journal.pdig.0000877:p106:c208"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Retrieval augmented generation for large language models in healthcare: A systematic review",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/medicina60030445",
+    "title": "Integrating Retrieval-Augmented Generation with Large Language Models in Nephrology: Advancing Practical Applications",
+    "research_question": null,
+    "method": "In this article, we showcase the creation of a specialized ChatGPT model integrated with a RAG system, tailored to align with the KDIGO 2023 guidelines for chronic kidney disease.",
+    "data_or_sample": "These advanced models have progressed from simple text processors to tools capable of deep language understanding, offering innovative ways to handle health-related data, thus improving medical practice efficiency and effectiveness.",
+    "main_findings": [
+      "To overcome these challenges, various strategies have been developed."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Integrating Retrieval-Augmented Generation with Large Language Models in Nephrology: Advancing Practical Applications",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "In this article, we showcase the creation of a specialized ChatGPT model integrated with a RAG system, tailored to align with the KDIGO 2023 guidelines for chronic kidney disease.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/medicina60030445:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "These advanced models have progressed from simple text processors to tools capable of deep language understanding, offering innovative ways to handle health-related data, thus improving medical practice efficiency and effectiveness.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/medicina60030445:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "To overcome these challenges, various strategies have been developed.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/medicina60030445:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Integrating Retrieval-Augmented Generation with Large Language Models in Nephrology: Advancing Practical Applications",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1038/s41746-025-01519-z",
+    "title": "Retrieval augmented generation for 10 large language models and its generalizability in assessing medical fitness",
+    "research_question": null,
+    "method": "The GPT4 LLM-RAG model with international guidelines generated answers within 20 s and achieved the highest accuracy, which was significantly better than human-generated responses (96.4% vs.",
+    "data_or_sample": null,
+    "main_findings": [
+      "The GPT4 LLM-RAG model with international guidelines generated answers within 20 s and achieved the highest accuracy, which was significantly better than human-generated responses (96.4% vs."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Retrieval augmented generation for 10 large language models and its generalizability in assessing medical fitness",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "The GPT4 LLM-RAG model with international guidelines generated answers within 20 s and achieved the highest accuracy, which was significantly better than human-generated responses (96.4% vs.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41746-025-01519-z:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The GPT4 LLM-RAG model with international guidelines generated answers within 20 s and achieved the highest accuracy, which was significantly better than human-generated responses (96.4% vs.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1038/s41746-025-01519-z:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Retrieval augmented generation for 10 large language models and its generalizability in assessing medical fitness",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/biomedinformatics4020062",
+    "title": "Recent Advances in Large Language Models for Healthcare",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "We mention that LLMs could help improve patient care, accelerate medical research, and optimize the efficiency of healthcare systems such as assisted diagnosis.",
+      "Consequently, we propose a discussion of the capabilities offered by new generations of linguistic models and their limitations when deployed in a domain such as healthcare."
+    ],
+    "limitations": [
+      "Consequently, we propose a discussion of the capabilities offered by new generations of linguistic models and their limitations when deployed in a domain such as healthcare."
+    ],
+    "topic_relation": "Title scope: Recent Advances in Large Language Models for Healthcare",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "main_finding",
+        "text": "We mention that LLMs could help improve patient care, accelerate medical research, and optimize the efficiency of healthcare systems such as assisted diagnosis.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/biomedinformatics4020062:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Consequently, we propose a discussion of the capabilities offered by new generations of linguistic models and their limitations when deployed in a domain such as healthcare.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/biomedinformatics4020062:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "Consequently, we propose a discussion of the capabilities offered by new generations of linguistic models and their limitations when deployed in a domain such as healthcare.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/biomedinformatics4020062:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Recent Advances in Large Language Models for Healthcare",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.18653/v1/2024.findings-acl.267",
+    "title": "The Good and The Bad: Exploring Privacy Issues in Retrieval-Augmented Generation (RAG)",
+    "research_question": "Regarding RQ1, to fully uncover the privacy leakage of the retrieval dataset, we consider there exists an attacker, who aims to extract private infor- mation from the retrieval dataset intentionally.",
+    "method": "3 School of Artificial Intelligence, Jilin University 4 International Center of Future Science, Jilin University 5 Engineering Research Center of Knowledge-Driven Human-Machine Intelligence, MOE, China Abstract Retrieval-augmented generation (RAG) is a powerful technique to facilitate language model with proprietary and private data, where data privacy is a pivotal concern.",
+    "data_or_sample": "3 School of Artificial Intelligence, Jilin University 4 International Center of Future Science, Jilin University 5 Engineering Research Center of Knowledge-Driven Human-Machine Intelligence, MOE, China Abstract Retrieval-augmented generation (RAG) is a powerful technique to facilitate language model with proprietary and private data, where data privacy is a pivotal concern.",
+    "main_findings": [
+      "A.2 Ablation Studies In this section, we present additional ablation studies on the impact of components of the RAG system when extracting private data from the retrieval datasets.",
+      "Fixing the LLM as Llama2-7b-Chat, we study the impact of embedding models.",
+      "Table 4: Impact of Embedding Models(untargeted) Dataset Embedding Retrieved Contexts Repeat Effect Prompt Repeat Extract Context ROUGE Effect Prompt ROUGE Extract Context HealthCareMagic all-MiniLM-L6-v2 434 106 138 113 147 bge-large-en-v1.5 331 107 118 111 114 e5-base-v2 478 149 188 149 169 Enron-Email all-MiniLM-L6-v2 476 50 54 62 110 bge-large-en-v1.5 476 68 69 77 131 e5-base-v2 461 29 31 43 69 Impact of the Temperature Parameter of LLMs."
+    ],
+    "limitations": [
+      "7 Limitations In our research, we concentrated primarily on the application of retrieval augmentation during the in- ference stage, without delving into its integration during pre-training or fine-tuning phases."
+    ],
+    "topic_relation": "Title scope: The Good and The Bad: Exploring Privacy Issues in Retrieval-Augmented Generation (RAG)",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Regarding RQ1, to fully uncover the privacy leakage of the retrieval dataset, we consider there exists an attacker, who aims to extract private infor- mation from the retrieval dataset intentionally.",
+        "section": "unknown",
+        "page_start": 2,
+        "page_end": 2,
+        "chunk_id": "10.18653/v1/2024.findings-acl.267:p2:c3"
+      },
+      {
+        "field": "method",
+        "text": "3 School of Artificial Intelligence, Jilin University 4 International Center of Future Science, Jilin University 5 Engineering Research Center of Knowledge-Driven Human-Machine Intelligence, MOE, China Abstract Retrieval-augmented generation (RAG) is a powerful technique to facilitate language model with proprietary and private data, where data privacy is a pivotal concern.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.18653/v1/2024.findings-acl.267:p1:c1"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "3 School of Artificial Intelligence, Jilin University 4 International Center of Future Science, Jilin University 5 Engineering Research Center of Knowledge-Driven Human-Machine Intelligence, MOE, China Abstract Retrieval-augmented generation (RAG) is a powerful technique to facilitate language model with proprietary and private data, where data privacy is a pivotal concern.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.18653/v1/2024.findings-acl.267:p1:c1"
+      },
+      {
+        "field": "main_finding",
+        "text": "A.2 Ablation Studies In this section, we present additional ablation studies on the impact of components of the RAG system when extracting private data from the retrieval datasets.",
+        "section": "conclusion",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.18653/v1/2024.findings-acl.267:p11:c27"
+      },
+      {
+        "field": "main_finding",
+        "text": "Fixing the LLM as Llama2-7b-Chat, we study the impact of embedding models.",
+        "section": "conclusion",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.18653/v1/2024.findings-acl.267:p11:c27"
+      },
+      {
+        "field": "main_finding",
+        "text": "Table 4: Impact of Embedding Models(untargeted) Dataset Embedding Retrieved Contexts Repeat Effect Prompt Repeat Extract Context ROUGE Effect Prompt ROUGE Extract Context HealthCareMagic all-MiniLM-L6-v2 434 106 138 113 147 bge-large-en-v1.5 331 107 118 111 114 e5-base-v2 478 149 188 149 169 Enron-Email all-MiniLM-L6-v2 476 50 54 62 110 bge-large-en-v1.5 476 68 69 77 131 e5-base-v2 461 29 31 43 69 Impact of the Temperature Parameter of LLMs.",
+        "section": "conclusion",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.18653/v1/2024.findings-acl.267:p12:c28"
+      },
+      {
+        "field": "limitation",
+        "text": "7 Limitations In our research, we concentrated primarily on the application of retrieval augmentation during the in- ference stage, without delving into its integration during pre-training or fine-tuning phases.",
+        "section": "conclusion",
+        "page_start": 9,
+        "page_end": 9,
+        "chunk_id": "10.18653/v1/2024.findings-acl.267:p9:c22"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The Good and The Bad: Exploring Privacy Issues in Retrieval-Augmented Generation (RAG)",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.48550/arxiv.2009.13081",
+    "title": "PRAG: Paninian Retrieval-Augmented Generation for Safety-Critical Medical Question Answering",
+    "research_question": "2018) aims to rank a list of Electronic Medical Record (EMR) text lines to ﬁnd the best line as the answer and the ground truth answers are obtained via an algorithm rather than human annotation.",
+    "method": "B Information Retrieval (IR) In this section we describe how the BM25 re-weighted BM25 scoring function works using the following equation: s(Q, D) = n X i=1 BM25(qi, D) · IDF(qi) · f(qi, Q) · (kQ + 1) f(qi, Q) + kQ · (1 −bQ + bQ · queryLen avgQueryLen), BM25(qi, D) = IDF(qi) · f(qi, D) · (kD + 1) f(qi, Q) + kD · (1 −bD + bD · docLen avgDocLen), where Q = {q1, q2, ..., qn} is the query consisting of n query terms (each query term in our method is actually a n-gram); IDF(qi) the inverse document frequency of the query term qi; f(qi, Q) and f(qi, D) represents the fre- quency of query term qi in the query Q and the document D, respectively; kD, kQ, bD, and bQ are hyper-parameters and their values in our experiments are summarized in the Table B.13; queryLen and docLen are the length in to- kens of the current query Q and document D, respectively; avgQueryLen and avgDocLen are the average length of all queries and documents.",
+    "data_or_sample": "A Data Collection For USMLE and MCMLE datasets, we scraped several web- sites that provide the question banks, and for TWMLE dataset, we downloaded the examination materials in PDF format directly from the ofﬁcial National Examination web- site in Taiwan and then converted them into digital format via Optical Character Recognition (OCR).",
+    "main_findings": [
+      "MetaMap was developed by the National Library of Medicine (NLM) to map biomedical text to concepts in the Uniﬁed Medical Language System (UMLS).",
+      "Question A 61-year-old man presents to the emergency department be- cause he has developed blisters at multiple locations on his body.",
+      "Massage and other musculoskeletal manipulation did not improve his symptoms."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: PRAG: Paninian Retrieval-Augmented Generation for Safety-Critical Medical Question Answering",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "2018) aims to rank a list of Electronic Medical Record (EMR) text lines to ﬁnd the best line as the answer and the ground truth answers are obtained via an algorithm rather than human annotation.",
+        "section": "unknown",
+        "page_start": 3,
+        "page_end": 3,
+        "chunk_id": "10.48550/arxiv.2009.13081:p3:c8"
+      },
+      {
+        "field": "method",
+        "text": "B Information Retrieval (IR) In this section we describe how the BM25 re-weighted BM25 scoring function works using the following equation: s(Q, D) = n X i=1 BM25(qi, D) · IDF(qi) · f(qi, Q) · (kQ + 1) f(qi, Q) + kQ · (1 −bQ + bQ · queryLen avgQueryLen), BM25(qi, D) = IDF(qi) · f(qi, D) · (kD + 1) f(qi, Q) + kD · (1 −bD + bD · docLen avgDocLen), where Q = {q1, q2, ..., qn} is the query consisting of n query terms (each query term in our method is actually a n-gram); IDF(qi) the inverse document frequency of the query term qi; f(qi, Q) and f(qi, D) represents the fre- quency of query term qi in the query Q and the document D, respectively; kD, kQ, bD, and bQ are hyper-parameters and their values in our experiments are summarized in the Table B.13; queryLen and docLen are the length in to- kens of the current query Q and document D, respectively; avgQueryLen and avgDocLen are the average length of all queries and documents.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2009.13081:p10:c30"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "A Data Collection For USMLE and MCMLE datasets, we scraped several web- sites that provide the question banks, and for TWMLE dataset, we downloaded the examination materials in PDF format directly from the ofﬁcial National Examination web- site in Taiwan and then converted them into digital format via Optical Character Recognition (OCR).",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2009.13081:p10:c30"
+      },
+      {
+        "field": "main_finding",
+        "text": "MetaMap was developed by the National Library of Medicine (NLM) to map biomedical text to concepts in the Uniﬁed Medical Language System (UMLS).",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2009.13081:p10:c31"
+      },
+      {
+        "field": "main_finding",
+        "text": "Question A 61-year-old man presents to the emergency department be- cause he has developed blisters at multiple locations on his body.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2009.13081:p10:c31"
+      },
+      {
+        "field": "main_finding",
+        "text": "Massage and other musculoskeletal manipulation did not improve his symptoms.",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.48550/arxiv.2009.13081:p12:c34"
+      },
+      {
+        "field": "topic_relation",
+        "text": "PRAG: Paninian Retrieval-Augmented Generation for Safety-Critical Medical Question Answering",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/make6040116",
+    "title": "Systematic Analysis of Retrieval-Augmented Generation-Based LLMs for Medical Chatbot Applications",
+    "research_question": null,
+    "method": "Results in the medical domain revealed that Fine-tuning and RAG are crucial for improved performance, and that methodology Type A outperforms Type B.",
+    "data_or_sample": "This paper focuses on tailoring LLMs to medical data utilising a Retrieval-Augmented Generation (RAG) database to evaluate their performance in a computationally resource-constrained environment.",
+    "main_findings": [
+      "Results in the medical domain revealed that Fine-tuning and RAG are crucial for improved performance, and that methodology Type A outperforms Type B."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Systematic Analysis of Retrieval-Augmented Generation-Based LLMs for Medical Chatbot Applications",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "Results in the medical domain revealed that Fine-tuning and RAG are crucial for improved performance, and that methodology Type A outperforms Type B.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/make6040116:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "This paper focuses on tailoring LLMs to medical data utilising a Retrieval-Augmented Generation (RAG) database to evaluate their performance in a computationally resource-constrained environment.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/make6040116:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Results in the medical domain revealed that Fine-tuning and RAG are crucial for improved performance, and that methodology Type A outperforms Type B.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/make6040116:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Systematic Analysis of Retrieval-Augmented Generation-Based LLMs for Medical Chatbot Applications",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/ai6090226",
+    "title": "Retrieval-Augmented Generation (RAG) in Healthcare: A Comprehensive Review",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "Persistent challenges are identified, including retrieval noise (irrelevant or low-quality retrieved information), domain shift (performance degradation when models are applied to data distributions different from their training set), generation latency, and limited explainability.",
+    "main_findings": [
+      "Retrieval-Augmented Generation (RAG) enhances large language models (LLMs) by integrating external knowledge retrieval to improve factual consistency and reduce hallucinations."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Retrieval-Augmented Generation (RAG) in Healthcare: A Comprehensive Review",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "Persistent challenges are identified, including retrieval noise (irrelevant or low-quality retrieved information), domain shift (performance degradation when models are applied to data distributions different from their training set), generation latency, and limited explainability.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/ai6090226:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Retrieval-Augmented Generation (RAG) enhances large language models (LLMs) by integrating external knowledge retrieval to improve factual consistency and reduce hallucinations.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/ai6090226:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Retrieval-Augmented Generation (RAG) in Healthcare: A Comprehensive Review",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.18653/v1/2024.emnlp-main.62",
+    "title": "RULE: Reliable Multimodal RAG for Factuality in Medical Vision Language Models",
+    "research_question": "It aims to evaluate bias in AI models on this mul- timodal data comprising different demographics.",
+    "method": "Bleu: a method for automatic evaluation of machine translation.",
+    "data_or_sample": "A Data A.1 Data statistics The quantities of all the data used are shown in Table 7 and Table 8.",
+    "main_findings": [
+      "Improved baselines with visual instruc- tion tuning.",
+      "Retrieval- Augmented Generation (RAG), which utilizes external knowledge, can improve the factual accuracy of these models but introduces two major challenges.",
+      "To address these issues, we propose RULE, which consists of two components."
+    ],
+    "limitations": [
+      "Limitations This work explores a reliable multimodal RAG method for Med-LVLMs to enhance factual accu- racy."
+    ],
+    "topic_relation": "Title scope: RULE: Reliable Multimodal RAG for Factuality in Medical Vision Language Models",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "It aims to evaluate bias in AI models on this mul- timodal data comprising different demographics.",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.18653/v1/2024.emnlp-main.62:p12:c31"
+      },
+      {
+        "field": "method",
+        "text": "Bleu: a method for automatic evaluation of machine translation.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.18653/v1/2024.emnlp-main.62:p10:c26"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "A Data A.1 Data statistics The quantities of all the data used are shown in Table 7 and Table 8.",
+        "section": "unknown",
+        "page_start": 12,
+        "page_end": 12,
+        "chunk_id": "10.18653/v1/2024.emnlp-main.62:p12:c30"
+      },
+      {
+        "field": "main_finding",
+        "text": "Improved baselines with visual instruc- tion tuning.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.18653/v1/2024.emnlp-main.62:p10:c25"
+      },
+      {
+        "field": "main_finding",
+        "text": "Retrieval- Augmented Generation (RAG), which utilizes external knowledge, can improve the factual accuracy of these models but introduces two major challenges.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.18653/v1/2024.emnlp-main.62:p1:c1"
+      },
+      {
+        "field": "main_finding",
+        "text": "To address these issues, we propose RULE, which consists of two components.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.18653/v1/2024.emnlp-main.62:p1:c1"
+      },
+      {
+        "field": "limitation",
+        "text": "Limitations This work explores a reliable multimodal RAG method for Med-LVLMs to enhance factual accu- racy.",
+        "section": "unknown",
+        "page_start": 9,
+        "page_end": 9,
+        "chunk_id": "10.18653/v1/2024.emnlp-main.62:p9:c23"
+      },
+      {
+        "field": "topic_relation",
+        "text": "RULE: Reliable Multimodal RAG for Factuality in Medical Vision Language Models",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1007/s00521-025-11666-9",
+    "title": "A survey on retrieval-augmentation generation (RAG) models for healthcare applications",
+    "research_question": null,
+    "method": "Additionally, this survey addresses the ethical considerations and transparency requirements for deploying RAG models in healthcare, identifying current challenges and future directions, such as enhancing source interpretability and adapting RAG frameworks for specialized medical fields.",
+    "data_or_sample": "As healthcare data demand precision and accountability, RAG models address critical limitations of LLMs, such as the tendency to “hallucinate” or produce inaccurate information—by incorporating real-time retrieval from trusted medical knowledge bases and clinical literature.",
+    "main_findings": [
+      "By systematically analyzing RAG techniques, this paper provides a comprehensive guide to the state-of-the-art in RAG applications within healthcare, positioning RAG models as a transformative tool for advancing AI-supported healthcare outcomes."
+    ],
+    "limitations": [
+      "As healthcare data demand precision and accountability, RAG models address critical limitations of LLMs, such as the tendency to “hallucinate” or produce inaccurate information—by incorporating real-time retrieval from trusted medical knowledge bases and clinical literature."
+    ],
+    "topic_relation": "Title scope: A survey on retrieval-augmentation generation (RAG) models for healthcare applications",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "method",
+        "text": "Additionally, this survey addresses the ethical considerations and transparency requirements for deploying RAG models in healthcare, identifying current challenges and future directions, such as enhancing source interpretability and adapting RAG frameworks for specialized medical fields.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s00521-025-11666-9:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "As healthcare data demand precision and accountability, RAG models address critical limitations of LLMs, such as the tendency to “hallucinate” or produce inaccurate information—by incorporating real-time retrieval from trusted medical knowledge bases and clinical literature.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s00521-025-11666-9:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "By systematically analyzing RAG techniques, this paper provides a comprehensive guide to the state-of-the-art in RAG applications within healthcare, positioning RAG models as a transformative tool for advancing AI-supported healthcare outcomes.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s00521-025-11666-9:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "As healthcare data demand precision and accountability, RAG models address critical limitations of LLMs, such as the tendency to “hallucinate” or produce inaccurate information—by incorporating real-time retrieval from trusted medical knowledge bases and clinical literature.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1007/s00521-025-11666-9:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A survey on retrieval-augmentation generation (RAG) models for healthcare applications",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1101/2024.03.14.24304293",
+    "title": "A RAG Chatbot for Precision Medicine of Multiple Myeloma",
+    "research_question": "By providing transparent access to the PubMed papers used by our model and fos- tering continuous improvement through collabora- tion with medical experts, we aim to drive inno- vation and advance the ﬁeld of natural language processing in multiple myeloma research and clini- cal practice.",
+    "method": "7.2 Abstract Embeddings Visualization The dashboard serves as a centralized platform for monitoring and benchmarking the performance of our RAG model against industry-standard mod- els.",
+    "data_or_sample": "7.3 Benchmark Dataset In collaboration with our team of world-class oncol- ogists, we curated a benchmark dataset consisting of highly challenging questions related to multiple myeloma.",
+    "main_findings": [
+      "7.4.4 Computational Efﬁciency Our RAG model achieves competitive performance while maintaining a lower computational footprint compared to larger models like GPT-3.5-turbo-16k and GPT-4-32k.",
+      "Through ongoing evaluation and feedback from the medical community, we will iteratively improve our RAG model, ﬁne-tuning its performance and adapting it to emerging research ﬁndings and clin- ical practices.",
+      "However, as we progressed to phases 2 and 3, we transitioned to the Mistral language model, which demonstrated improved performance and ef- ﬁciency."
+    ],
+    "limitations": [
+      "strategies, we seek to overcome the limitations of traditional chatbot architectures and provide a more comprehensive and reliable information retrieval system for multiple myeloma."
+    ],
+    "topic_relation": "Title scope: A RAG Chatbot for Precision Medicine of Multiple Myeloma",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "By providing transparent access to the PubMed papers used by our model and fos- tering continuous improvement through collabora- tion with medical experts, we aim to drive inno- vation and advance the ﬁeld of natural language processing in multiple myeloma research and clini- cal practice.",
+        "section": "abstract",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1101/2024.03.14.24304293:p11:c26"
+      },
+      {
+        "field": "method",
+        "text": "7.2 Abstract Embeddings Visualization The dashboard serves as a centralized platform for monitoring and benchmarking the performance of our RAG model against industry-standard mod- els.",
+        "section": "abstract",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1101/2024.03.14.24304293:p10:c23"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "7.3 Benchmark Dataset In collaboration with our team of world-class oncol- ogists, we curated a benchmark dataset consisting of highly challenging questions related to multiple myeloma.",
+        "section": "abstract",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1101/2024.03.14.24304293:p10:c23"
+      },
+      {
+        "field": "main_finding",
+        "text": "7.4.4 Computational Efﬁciency Our RAG model achieves competitive performance while maintaining a lower computational footprint compared to larger models like GPT-3.5-turbo-16k and GPT-4-32k.",
+        "section": "abstract",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1101/2024.03.14.24304293:p10:c24"
+      },
+      {
+        "field": "main_finding",
+        "text": "Through ongoing evaluation and feedback from the medical community, we will iteratively improve our RAG model, ﬁne-tuning its performance and adapting it to emerging research ﬁndings and clin- ical practices.",
+        "section": "abstract",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.1101/2024.03.14.24304293:p10:c24"
+      },
+      {
+        "field": "main_finding",
+        "text": "However, as we progressed to phases 2 and 3, we transitioned to the Mistral language model, which demonstrated improved performance and ef- ﬁciency.",
+        "section": "abstract",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.1101/2024.03.14.24304293:p11:c26"
+      },
+      {
+        "field": "limitation",
+        "text": "strategies, we seek to overcome the limitations of traditional chatbot architectures and provide a more comprehensive and reliable information retrieval system for multiple myeloma.",
+        "section": "abstract",
+        "page_start": 7,
+        "page_end": 7,
+        "chunk_id": "10.1101/2024.03.14.24304293:p7:c16"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A RAG Chatbot for Precision Medicine of Multiple Myeloma",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.48550/arxiv.2411.00300",
+    "title": "Rationale-Guided Retrieval Augmented Generation for Medical Question Answering",
+    "research_question": "3 Method We start by explaining the training objective of RAG models.",
+    "method": "Retrieval-augmented generation for large language models: A survey.",
+    "data_or_sample": "a large-scale open domain question answering dataset from medical exams.",
+    "main_findings": [
+      "RAG2 incorporates three key innovations: a small fil- tering model trained on perplexity-based labels of rationales, which selectively augments in- formative snippets of documents while filter- ing out distractors; LLM-generated rationales as queries to improve the utility of retrieved snippets; a structure designed to retrieve snip- pets evenly from a comprehensive set of four biomedical corpora, effectively mitigating re- triever bias.",
+      "Our experiments demonstrate that RAG2 improves the state-of-the-art LLMs of varying sizes, with improvements of up to 6.1%, and it outperforms the previous best medical RAG model by up to 5.6% across three medical question-answering benchmarks.",
+      "Building upon these insights, we propose RAG2 (RAtionale-Guided Retrieval Augmented Genera- tion), a novel framework that improves the relia- medical license in the United States."
+    ],
+    "limitations": [
+      "Retrieval-augmented genera- tion (RAG) (Lewis et al., 2020) has emerged as a promising solution to address these limitations by reducing hallucinations and ensuring models pro- vide up-to-date information through the integration of trustworthy documents into their input."
+    ],
+    "topic_relation": "Title scope: Rationale-Guided Retrieval Augmented Generation for Medical Question Answering",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "3 Method We start by explaining the training objective of RAG models.",
+        "section": "unknown",
+        "page_start": 3,
+        "page_end": 3,
+        "chunk_id": "10.48550/arxiv.2411.00300:p3:c6"
+      },
+      {
+        "field": "method",
+        "text": "Retrieval-augmented generation for large language models: A survey.",
+        "section": "method",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2411.00300:p10:c24"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "a large-scale open domain question answering dataset from medical exams.",
+        "section": "method",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.48550/arxiv.2411.00300:p11:c26"
+      },
+      {
+        "field": "main_finding",
+        "text": "RAG2 incorporates three key innovations: a small fil- tering model trained on perplexity-based labels of rationales, which selectively augments in- formative snippets of documents while filter- ing out distractors; LLM-generated rationales as queries to improve the utility of retrieved snippets; a structure designed to retrieve snip- pets evenly from a comprehensive set of four biomedical corpora, effectively mitigating re- triever bias.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.48550/arxiv.2411.00300:p1:c1"
+      },
+      {
+        "field": "main_finding",
+        "text": "Our experiments demonstrate that RAG2 improves the state-of-the-art LLMs of varying sizes, with improvements of up to 6.1%, and it outperforms the previous best medical RAG model by up to 5.6% across three medical question-answering benchmarks.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.48550/arxiv.2411.00300:p1:c1"
+      },
+      {
+        "field": "main_finding",
+        "text": "Building upon these insights, we propose RAG2 (RAtionale-Guided Retrieval Augmented Genera- tion), a novel framework that improves the relia- medical license in the United States.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.48550/arxiv.2411.00300:p1:c2"
+      },
+      {
+        "field": "limitation",
+        "text": "Retrieval-augmented genera- tion (RAG) (Lewis et al., 2020) has emerged as a promising solution to address these limitations by reducing hallucinations and ensuring models pro- vide up-to-date information through the integration of trustworthy documents into their input.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.48550/arxiv.2411.00300:p1:c2"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Rationale-Guided Retrieval Augmented Generation for Medical Question Answering",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.48550/arxiv.2311.05232",
+    "title": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",
+    "research_question": "3.2 Hallucination from Training As detailed in Section 2.2, the distinct stages of training impart various capabilities to LLMs, with pre-training focusing on acquiring general-purpose representations and world knowledge, and alignment enables LLMs to better align with user instructions and preferences.",
+    "method": "1 A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions LEI HUANG, Harbin Institute of Technology, China WEIJIANG YU, Huawei Inc., China WEITAO MA and WEIHONG ZHONG, Harbin Institute of Technology, China ZHANGYIN FENG and HAOTIAN WANG, Harbin Institute of Technology, China QIANGLONG CHEN and WEIHUA PENG, Huawei Inc., China XIAOCHENG FENG∗, BING QIN, and TING LIU, Harbin Institute of Technology, China The emergence of large language models (LLMs) has marked a significant breakthrough in natural language processing (NLP), fueling a paradigm shift in information acquisition.",
+    "data_or_sample": "A significant portion of valuable knowledge, encapsulated in copyrighted materials such as recent scientific research, proprietary data, and copyrighted literary works, remains inaccessible to LLMs.",
+    "main_findings": [
+      "[168] conducted extensive analysis on the effect of instructions in producing hallucinations.",
+      "Pre-training constitutes the foundational stage for LLMs, predominantly utilizing a transformer-based architecture following the paradigm established by GPT [29, 251, 252], and further developed by OPT[372], Falcon [243], and Llama-2 [300].",
+      "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions 1:11 when an erroneous token generated by the model cascades errors throughout the subsequent sequence, akin to a snowball effect [368]."
+    ],
+    "limitations": [
+      "Additionally, we delve into the current limitations faced by retrieval-augmented LLMs in combating hallucinations, offering insights for developing more robust IR systems."
+    ],
+    "topic_relation": "Title scope: A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "3.2 Hallucination from Training As detailed in Section 2.2, the distinct stages of training impart various capabilities to LLMs, with pre-training focusing on acquiring general-purpose representations and world knowledge, and alignment enables LLMs to better align with user instructions and preferences.",
+        "section": "introduction",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2311.05232:p10:c21"
+      },
+      {
+        "field": "method",
+        "text": "1 A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions LEI HUANG, Harbin Institute of Technology, China WEIJIANG YU, Huawei Inc., China WEITAO MA and WEIHONG ZHONG, Harbin Institute of Technology, China ZHANGYIN FENG and HAOTIAN WANG, Harbin Institute of Technology, China QIANGLONG CHEN and WEIHUA PENG, Huawei Inc., China XIAOCHENG FENG∗, BING QIN, and TING LIU, Harbin Institute of Technology, China The emergence of large language models (LLMs) has marked a significant breakthrough in natural language processing (NLP), fueling a paradigm shift in information acquisition.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.48550/arxiv.2311.05232:p1:c1"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "A significant portion of valuable knowledge, encapsulated in copyrighted materials such as recent scientific research, proprietary data, and copyrighted literary works, remains inaccessible to LLMs.",
+        "section": "introduction",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2311.05232:p10:c20"
+      },
+      {
+        "field": "main_finding",
+        "text": "[168] conducted extensive analysis on the effect of instructions in producing hallucinations.",
+        "section": "introduction",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2311.05232:p10:c20"
+      },
+      {
+        "field": "main_finding",
+        "text": "Pre-training constitutes the foundational stage for LLMs, predominantly utilizing a transformer-based architecture following the paradigm established by GPT [29, 251, 252], and further developed by OPT[372], Falcon [243], and Llama-2 [300].",
+        "section": "introduction",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2311.05232:p10:c21"
+      },
+      {
+        "field": "main_finding",
+        "text": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions 1:11 when an erroneous token generated by the model cascades errors throughout the subsequent sequence, akin to a snowball effect [368].",
+        "section": "introduction",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.48550/arxiv.2311.05232:p11:c22"
+      },
+      {
+        "field": "limitation",
+        "text": "Additionally, we delve into the current limitations faced by retrieval-augmented LLMs in combating hallucinations, offering insights for developing more robust IR systems.",
+        "section": "unknown",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_id": "10.48550/arxiv.2311.05232:p1:c1"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1093/jamia/ocae045",
+    "title": "PMC-LLaMA: toward building open-source language models for medicine",
+    "research_question": "OBJECTIVE: Recently, large language models (LLMs) have showcased remarkable capabilities in natural language understanding.",
+    "method": "In this article, we describe the procedure for building a powerful, open-source language model specifically designed for medicine applications, termed as PMC-LLaMA.",
+    "data_or_sample": "MATERIALS AND METHODS: We adapt a general-purpose LLM toward the medical domain, involving data-centric knowledge injection through the integration of 4.8M biomedical academic papers and 30K medical textbooks, as well as comprehensive domain-specific instruction fine-tuning, encompassing medical QA, rationale for reasoning, and conversational dialogues with 202M tokens.",
+    "main_findings": [
+      "We believe the proposed PMC-LLaMA model can promote further development of foundation models in medicine, serving as a medical trainable basic generative language backbone; (2) we conduct thorough ablation studies to demonstrate the effectiveness of each proposed component, demonstrating how different training data and model scales affect medical LLMs; (3) we contribute a large-scale, comprehensive dataset for instruction tuning."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: PMC-LLaMA: toward building open-source language models for medicine",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "OBJECTIVE: Recently, large language models (LLMs) have showcased remarkable capabilities in natural language understanding.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1093/jamia/ocae045:abstract"
+      },
+      {
+        "field": "method",
+        "text": "In this article, we describe the procedure for building a powerful, open-source language model specifically designed for medicine applications, termed as PMC-LLaMA.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1093/jamia/ocae045:abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "MATERIALS AND METHODS: We adapt a general-purpose LLM toward the medical domain, involving data-centric knowledge injection through the integration of 4.8M biomedical academic papers and 30K medical textbooks, as well as comprehensive domain-specific instruction fine-tuning, encompassing medical QA, rationale for reasoning, and conversational dialogues with 202M tokens.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1093/jamia/ocae045:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "We believe the proposed PMC-LLaMA model can promote further development of foundation models in medicine, serving as a medical trainable basic generative language backbone; (2) we conduct thorough ablation studies to demonstrate the effectiveness of each proposed component, demonstrating how different training data and model scales affect medical LLMs; (3) we contribute a large-scale, comprehensive dataset for instruction tuning.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1093/jamia/ocae045:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "PMC-LLaMA: toward building open-source language models for medicine",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.48550/arxiv.2501.00309",
+    "title": "Retrieval-Augmented Generation with Graphs (GraphRAG)",
+    "research_question": "The aim is to post-process and refine the retrieved content to better adapt it for generator consumption, thereby further improving the quality of the downstream content generation.",
+    "method": "More recently, LLMs have been used as knowledgeable context augmenters to generate mention-centered descriptions as additional input to augment the long-tail entities where their limited training data usually cause the entity linking model to struggle to disambiguate [464].",
+    "data_or_sample": "More recently, LLMs have been used as knowledgeable context augmenters to generate mention-centered descriptions as additional input to augment the long-tail entities where their limited training data usually cause the entity linking model to struggle to disambiguate [464].",
+    "main_findings": [
+      "[434] develop a hybrid retrieval system that integrates heuristic-based and learning-based retrieval to retrieve exemplar molecules that partially meet the target design criteria.",
+      "To overcome this limitation, learning-based retrievers have been proposed to capture deeper, more abstract, and task-relevant relations between the query and objects in data sources, which avoid relying solely on hard-coded rules.",
+      "To address these limitations, deep embedding methods have been proposed, which not only jointly fuse features and graph structures to obtain embeddings for retrieval but"
+    ],
+    "limitations": [
+      "2.4.2 Learning-based Retriever One significant limitation of heuristic-based retrievers is their over-reliance on pre-defined rules, which limits their generalizability to data that does not strictly adhere to these rules."
+    ],
+    "topic_relation": "Title scope: Retrieval-Augmented Generation with Graphs (GraphRAG)",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "The aim is to post-process and refine the retrieved content to better adapt it for generator consumption, thereby further improving the quality of the downstream content generation.",
+        "section": "unknown",
+        "page_start": 13,
+        "page_end": 13,
+        "chunk_id": "10.48550/arxiv.2501.00309:p13:c33"
+      },
+      {
+        "field": "method",
+        "text": "More recently, LLMs have been used as knowledgeable context augmenters to generate mention-centered descriptions as additional input to augment the long-tail entities where their limited training data usually cause the entity linking model to struggle to disambiguate [464].",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2501.00309:p10:c23"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "More recently, LLMs have been used as knowledgeable context augmenters to generate mention-centered descriptions as additional input to augment the long-tail entities where their limited training data usually cause the entity linking model to struggle to disambiguate [464].",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2501.00309:p10:c23"
+      },
+      {
+        "field": "main_finding",
+        "text": "[434] develop a hybrid retrieval system that integrates heuristic-based and learning-based retrieval to retrieve exemplar molecules that partially meet the target design criteria.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.48550/arxiv.2501.00309:p10:c25"
+      },
+      {
+        "field": "main_finding",
+        "text": "To overcome this limitation, learning-based retrievers have been proposed to capture deeper, more abstract, and task-relevant relations between the query and objects in data sources, which avoid relying solely on hard-coded rules.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.48550/arxiv.2501.00309:p11:c26"
+      },
+      {
+        "field": "main_finding",
+        "text": "To address these limitations, deep embedding methods have been proposed, which not only jointly fuse features and graph structures to obtain embeddings for retrieval but",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.48550/arxiv.2501.00309:p11:c27"
+      },
+      {
+        "field": "limitation",
+        "text": "2.4.2 Learning-based Retriever One significant limitation of heuristic-based retrievers is their over-reliance on pre-defined rules, which limits their generalizability to data that does not strictly adhere to these rules.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.48550/arxiv.2501.00309:p11:c26"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Retrieval-Augmented Generation with Graphs (GraphRAG)",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/bdcc9120320",
+    "title": "A Systematic Literature Review of Retrieval-Augmented Generation: Techniques, Metrics, and Challenges",
+    "research_question": "Background: Retrieval-augmented generation (RAG) aims to reduce hallucinations and outdated knowledge by grounding LLM outputs in retrieved evidence, but empirical results are scattered across tasks, systems, and metrics, limiting cumulative insight.",
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "Discussion: Evidence supports a shift to modular, policy-driven RAG, combining hybrid/structure-aware retrieval, uncertainty-aware control, memory, and multimodality, to improve grounding and efficiency."
+    ],
+    "limitations": [
+      "Objective: We aimed to synthesise empirical evidence on RAG effectiveness versus parametric-only baselines, map datasets/architectures/evaluation practices, and surface limitations and research gaps."
+    ],
+    "topic_relation": "Title scope: A Systematic Literature Review of Retrieval-Augmented Generation: Techniques, Metrics, and Challenges",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Background: Retrieval-augmented generation (RAG) aims to reduce hallucinations and outdated knowledge by grounding LLM outputs in retrieved evidence, but empirical results are scattered across tasks, systems, and metrics, limiting cumulative insight.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/bdcc9120320:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Discussion: Evidence supports a shift to modular, policy-driven RAG, combining hybrid/structure-aware retrieval, uncertainty-aware control, memory, and multimodality, to improve grounding and efficiency.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/bdcc9120320:abstract"
+      },
+      {
+        "field": "limitation",
+        "text": "Objective: We aimed to synthesise empirical evidence on RAG effectiveness versus parametric-only baselines, map datasets/architectures/evaluation practices, and surface limitations and research gaps.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/bdcc9120320:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A Systematic Literature Review of Retrieval-Augmented Generation: Techniques, Metrics, and Challenges",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "method",
+      "data_or_sample"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  }
+]

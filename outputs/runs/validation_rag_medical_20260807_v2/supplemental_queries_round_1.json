@@ -1,0 +1,26 @@
+[
+  {
+    "query_id": "SQ01",
+    "query": "open access PDF retrieval-augmented generation for medical question answering And: research mechanisms and evidence",
+    "parent_gap_id": "gap:evidence:theme_and",
+    "purpose": "Address missing_evidence: 7/12 papers in 'And: research mechanisms and evidence' lack parsed full text."
+  },
+  {
+    "query_id": "SQ02",
+    "query": "open access PDF retrieval-augmented generation for medical question answering Language: research mechanisms and evidence",
+    "parent_gap_id": "gap:evidence:theme_language",
+    "purpose": "Address missing_evidence: 1/1 papers in 'Language: research mechanisms and evidence' lack parsed full text."
+  },
+  {
+    "query_id": "SQ03",
+    "query": "open access PDF retrieval-augmented generation for medical question answering Models: research mechanisms and evidence",
+    "parent_gap_id": "gap:evidence:theme_models",
+    "purpose": "Address missing_evidence: 2/4 papers in 'Models: research mechanisms and evidence' lack parsed full text."
+  },
+  {
+    "query_id": "SQ04",
+    "query": "open access PDF retrieval-augmented generation for medical question answering Rag: research mechanisms and evidence",
+    "parent_gap_id": "gap:evidence:theme_rag",
+    "purpose": "Address missing_evidence: 3/6 papers in 'Rag: research mechanisms and evidence' lack parsed full text."
+  }
+]

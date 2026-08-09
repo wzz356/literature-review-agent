@@ -1,0 +1,250 @@
+[
+  {
+    "paper_id": "10.3390/foods12173323",
+    "primary_theme_id": "ecosystem_sustainability",
+    "secondary_theme_ids": [],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.5267/j.uscm.2024.4.003",
+    "primary_theme_id": "coordination_operations",
+    "secondary_theme_ids": [],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1002/mde.4339",
+    "primary_theme_id": "coordination_operations",
+    "secondary_theme_ids": [
+      "contract_channel"
+    ],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1002/mde.4299",
+    "primary_theme_id": "contract_channel",
+    "secondary_theme_ids": [],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1002/mde.4102",
+    "primary_theme_id": "contract_channel",
+    "secondary_theme_ids": [
+      "ecosystem_sustainability"
+    ],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3390/systems13050397",
+    "primary_theme_id": "contract_channel",
+    "secondary_theme_ids": [
+      "ecosystem_sustainability"
+    ],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1002/mde.70055",
+    "primary_theme_id": "contract_channel",
+    "secondary_theme_ids": [],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1371/journal.pone.0309371",
+    "primary_theme_id": "coordination_operations",
+    "secondary_theme_ids": [],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1057/s41599-026-07251-7",
+    "primary_theme_id": "coordination_operations",
+    "secondary_theme_ids": [
+      "ecosystem_sustainability"
+    ],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.54254/2754-1169/122/20242368",
+    "primary_theme_id": "contract_channel",
+    "secondary_theme_ids": [],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1038/s41598-024-71379-2",
+    "primary_theme_id": "analytics_demand",
+    "secondary_theme_ids": [
+      "ecosystem_sustainability"
+    ],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1007/s10660-023-09718-0",
+    "primary_theme_id": "contract_channel",
+    "secondary_theme_ids": [
+      "coordination_operations"
+    ],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1007/s10660-022-09591-3",
+    "primary_theme_id": "contract_channel",
+    "secondary_theme_ids": [],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1007/s10660-022-09587-z",
+    "primary_theme_id": "contract_channel",
+    "secondary_theme_ids": [
+      "ecosystem_sustainability"
+    ],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1007/s10660-022-09581-5",
+    "primary_theme_id": "contract_channel",
+    "secondary_theme_ids": [
+      "coordination_operations",
+      "ecosystem_sustainability"
+    ],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1007/s10479-023-05201-z",
+    "primary_theme_id": "coordination_operations",
+    "secondary_theme_ids": [
+      "ecosystem_sustainability"
+    ],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1016/j.jbusres.2021.09.062",
+    "primary_theme_id": "contract_channel",
+    "secondary_theme_ids": [
+      "ecosystem_sustainability"
+    ],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.33096/jmb.v10i1.485",
+    "primary_theme_id": "coordination_operations",
+    "secondary_theme_ids": [],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.2478/ijmbr-2023-0005",
+    "primary_theme_id": "contract_channel",
+    "secondary_theme_ids": [],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.54254/2754-1169/2025.ld29513",
+    "primary_theme_id": "ecosystem_sustainability",
+    "secondary_theme_ids": [
+      "analytics_demand",
+      "coordination_operations"
+    ],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.54394/qiqe7255",
+    "primary_theme_id": "analytics_demand",
+    "secondary_theme_ids": [
+      "ecosystem_sustainability"
+    ],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.5817/cz.muni.p280-0231-2022",
+    "primary_theme_id": "ecosystem_sustainability",
+    "secondary_theme_ids": [],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1007/s11747-024-01073-2",
+    "primary_theme_id": "coordination_operations",
+    "secondary_theme_ids": [],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3389/fbloc.2023.1204090",
+    "primary_theme_id": "coordination_operations",
+    "secondary_theme_ids": [],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.2478/minib-2022-0019",
+    "primary_theme_id": "analytics_demand",
+    "secondary_theme_ids": [
+      "contract_channel"
+    ],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1108/jfmm-08-2025-0462",
+    "primary_theme_id": "coordination_operations",
+    "secondary_theme_ids": [],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.36501/0197-9191/20-021",
+    "primary_theme_id": "analytics_demand",
+    "secondary_theme_ids": [],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3934/jimo.2026113",
+    "primary_theme_id": "coordination_operations",
+    "secondary_theme_ids": [
+      "ecosystem_sustainability",
+      "contract_channel"
+    ],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.31387/oscm0630502",
+    "primary_theme_id": "contract_channel",
+    "secondary_theme_ids": [],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.63781/xmzu5667",
+    "primary_theme_id": "ecosystem_sustainability",
+    "secondary_theme_ids": [],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.58837/chula.is.2022.65",
+    "primary_theme_id": "ecosystem_sustainability",
+    "secondary_theme_ids": [],
+    "reason": "Assigned from terms and supported evidence in the compressed evidence card.",
+    "confidence": "medium"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "theme_id": "theme_integration",
+    "name": "Integration: research mechanisms and evidence",
+    "description": "Studies whose extracted questions, methods, or findings repeatedly foreground 'Integration'.",
+    "inclusion_rule": "Assign when the evidence card explicitly contains the recurring concept 'integration' in its title, question, method, or finding.",
+    "exclusion_rule": "Do not assign solely because a paper was returned by the same database query.",
+    "representative_paper_ids": [
+      "10.1007/s40684-025-00750-z",
+      "10.1002/bse.70038"
+    ],
+    "distinction": "This theme is induced from repeated evidence-card language for the current topic, not from a fixed domain taxonomy."
+  },
+  {
+    "theme_id": "theme_twin",
+    "name": "Twin: research mechanisms and evidence",
+    "description": "Studies whose extracted questions, methods, or findings repeatedly foreground 'Twin'.",
+    "inclusion_rule": "Assign when the evidence card explicitly contains the recurring concept 'twin' in its title, question, method, or finding.",
+    "exclusion_rule": "Do not assign solely because a paper was returned by the same database query.",
+    "representative_paper_ids": [
+      "10.1080/09537287.2020.1768450",
+      "10.3390/app10134482"
+    ],
+    "distinction": "This theme is induced from repeated evidence-card language for the current topic, not from a fixed domain taxonomy."
+  }
+]

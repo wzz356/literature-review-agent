@@ -1,0 +1,42 @@
+[
+  {
+    "gap_id": "gap:evidence:theme_methodology",
+    "gap_type": "missing_evidence",
+    "description": "15/21 papers in 'Research methods and evidence bases' lack parsed full text.",
+    "affected_theme_ids": [
+      "theme_methodology"
+    ],
+    "severity": "high",
+    "recommended_search_direction": "open access PDF blockchain applications in cold chain logistics Research methods and evidence bases"
+  },
+  {
+    "gap_id": "gap:evidence:theme_system_design",
+    "gap_type": "missing_evidence",
+    "description": "17/19 papers in 'System design and core mechanisms' lack parsed full text.",
+    "affected_theme_ids": [
+      "theme_system_design"
+    ],
+    "severity": "high",
+    "recommended_search_direction": "open access PDF blockchain applications in cold chain logistics System design and core mechanisms"
+  },
+  {
+    "gap_id": "gap:evidence:theme_application",
+    "gap_type": "missing_evidence",
+    "description": "7/7 papers in 'Application contexts and task adaptation' lack parsed full text.",
+    "affected_theme_ids": [
+      "theme_application"
+    ],
+    "severity": "high",
+    "recommended_search_direction": "open access PDF blockchain applications in cold chain logistics Application contexts and task adaptation"
+  },
+  {
+    "gap_id": "gap:methods:theme_application",
+    "gap_type": "limited_methods",
+    "description": "Theme 'Application contexts and task adaptation' has at most one extractable method statement.",
+    "affected_theme_ids": [
+      "theme_application"
+    ],
+    "severity": "medium",
+    "recommended_search_direction": "blockchain applications in cold chain logistics Application contexts and task adaptation method model survey case study"
+  }
+]

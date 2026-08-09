@@ -1,0 +1,26 @@
+[
+  {
+    "query_id": "SQ01",
+    "query": "open access PDF livestream e-commerce supply chain demand intelligence and digital operations",
+    "parent_gap_id": "gap:evidence:analytics_demand",
+    "purpose": "Address missing_evidence: 1/1 papers in 'Demand intelligence and digital operations' lack parsed full text."
+  },
+  {
+    "query_id": "SQ02",
+    "query": "open access PDF livestream e-commerce supply chain channel and contractual governance",
+    "parent_gap_id": "gap:evidence:contract_channel",
+    "purpose": "Address missing_evidence: 8/9 papers in 'Channel and contractual governance' lack parsed full text."
+  },
+  {
+    "query_id": "SQ03",
+    "query": "open access PDF livestream e-commerce supply chain coordination, pricing, and operational decisions",
+    "parent_gap_id": "gap:evidence:coordination_operations",
+    "purpose": "Address missing_evidence: 4/5 papers in 'Coordination, pricing, and operational decisions' lack parsed full text."
+  },
+  {
+    "query_id": "SQ04",
+    "query": "open access PDF livestream e-commerce supply chain ecosystems and sustainable supply-chain development",
+    "parent_gap_id": "gap:evidence:ecosystem_sustainability",
+    "purpose": "Address missing_evidence: 1/1 papers in 'Ecosystems and sustainable supply-chain development' lack parsed full text."
+  }
+]

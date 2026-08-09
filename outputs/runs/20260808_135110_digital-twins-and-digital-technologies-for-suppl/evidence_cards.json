@@ -1,0 +1,462 @@
+[
+  {
+    "paper_id": "10.1016/j.eng.2019.01.014",
+    "title": "Digital Twins and Cyber–Physical Systems toward Smart Manufacturing and Industry 4.0: Correlation and Comparison",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "State-of-the-art technologies such as the Internet of Things (IoT), cloud computing (CC), big data analytics (BDA), and artificial intelligence (AI) have greatly stimulated the development of smart manufacturing.",
+    "main_findings": [
+      "In order to highlight the differences and correlation between them, this paper reviews and analyzes CPS and DTs from multiple perspectives."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Digital Twins and Cyber–Physical Systems toward Smart Manufacturing and Industry 4.0: Correlation and Comparison",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "State-of-the-art technologies such as the Internet of Things (IoT), cloud computing (CC), big data analytics (BDA), and artificial intelligence (AI) have greatly stimulated the development of smart manufacturing.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.eng.2019.01.014:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "In order to highlight the differences and correlation between them, this paper reviews and analyzes CPS and DTs from multiple perspectives.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.eng.2019.01.014:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Digital Twins and Cyber–Physical Systems toward Smart Manufacturing and Industry 4.0: Correlation and Comparison",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1016/j.crm.2021.100387",
+    "title": "Digital technologies can enhance climate resilience of critical infrastructure",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": null,
+    "main_findings": [
+      "We show how digital technologies will lead to infrastructure of enhanced resilience, by delivering efficient and reliable decision-making, in a proactive and/or reactive manner, prior, during and after hazard occurrences.",
+      "To achieve this we set an agenda, which is aligned with the relevant SDGs and highlights the urgent need to deliver holistic and inclusive standards and legislation, supported by coordinated alliances, to fully utilise emerging digital technologies."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Digital technologies can enhance climate resilience of critical infrastructure",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "main_finding",
+        "text": "We show how digital technologies will lead to infrastructure of enhanced resilience, by delivering efficient and reliable decision-making, in a proactive and/or reactive manner, prior, during and after hazard occurrences.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.crm.2021.100387:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "To achieve this we set an agenda, which is aligned with the relevant SDGs and highlights the urgent need to deliver holistic and inclusive standards and legislation, supported by coordinated alliances, to fully utilise emerging digital technologies.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1016/j.crm.2021.100387:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Digital technologies can enhance climate resilience of critical infrastructure",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.3390/asi4020029",
+    "title": "Digital Twins Driven Supply Chain Visibility within Logistics: A New Paradigm for Future Logistics",
+    "research_question": null,
+    "method": null,
+    "data_or_sample": "This study used ATLAS.ti 9 software tools to save, classify, and evaluate the data for this analysis to systematically review the literature.",
+    "main_findings": [
+      "The research outcomes found that Digital Twins would help companies develop predictive metrics, diagnostics, projections, and physical asset descriptions for their logistics.",
+      "As for managerial implications, this study can be used to identify future strategies and technologies to fulfil certain logistics tasks and develop new technological solutions for current and future demands."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: Digital Twins Driven Supply Chain Visibility within Logistics: A New Paradigm for Future Logistics",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "data_or_sample",
+        "text": "This study used ATLAS.ti 9 software tools to save, classify, and evaluate the data for this analysis to systematically review the literature.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/asi4020029:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The research outcomes found that Digital Twins would help companies develop predictive metrics, diagnostics, projections, and physical asset descriptions for their logistics.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/asi4020029:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "As for managerial implications, this study can be used to identify future strategies and technologies to fulfil certain logistics tasks and develop new technological solutions for current and future demands.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.3390/asi4020029:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "Digital Twins Driven Supply Chain Visibility within Logistics: A New Paradigm for Future Logistics",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "research_question",
+      "method",
+      "limitations"
+    ],
+    "confidence": "low",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.1108/bij-04-2024-0286",
+    "title": "A multisectoral systematic literature review of digital twins in supply chain management",
+    "research_question": "PurposeThe study aims to provide a comprehensive review of digital twin (DT) literature and examine how various industrial sectors utilize the potential of DT.Design/methodology/approachThis study’s systematic literature review (SLR) and bibliometric analysis focus on utilizing DT in the supply chain (SC) and its applications across various industries between 2017 and 2024.",
+    "method": "PurposeThe study aims to provide a comprehensive review of digital twin (DT) literature and examine how various industrial sectors utilize the potential of DT.Design/methodology/approachThis study’s systematic literature review (SLR) and bibliometric analysis focus on utilizing DT in the supply chain (SC) and its applications across various industries between 2017 and 2024.",
+    "data_or_sample": null,
+    "main_findings": [
+      "The article also examines the various digital technologies used in digital twin literature.FindingsThe following are the main conclusions drawn from the research on digital twins and their implementation: Digital twins have been studied to improve visibility, traceability, resilience, risk identification and assessment, information sharing and decision-making in SC of various sectors."
+    ],
+    "limitations": [],
+    "topic_relation": "Title scope: A multisectoral systematic literature review of digital twins in supply chain management",
+    "evidence_source": "abstract",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "PurposeThe study aims to provide a comprehensive review of digital twin (DT) literature and examine how various industrial sectors utilize the potential of DT.Design/methodology/approachThis study’s systematic literature review (SLR) and bibliometric analysis focus on utilizing DT in the supply chain (SC) and its applications across various industries between 2017 and 2024.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/bij-04-2024-0286:abstract"
+      },
+      {
+        "field": "method",
+        "text": "PurposeThe study aims to provide a comprehensive review of digital twin (DT) literature and examine how various industrial sectors utilize the potential of DT.Design/methodology/approachThis study’s systematic literature review (SLR) and bibliometric analysis focus on utilizing DT in the supply chain (SC) and its applications across various industries between 2017 and 2024.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/bij-04-2024-0286:abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The article also examines the various digital technologies used in digital twin literature.FindingsThe following are the main conclusions drawn from the research on digital twins and their implementation: Digital twins have been studied to improve visibility, traceability, resilience, risk identification and assessment, information sharing and decision-making in SC of various sectors.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.1108/bij-04-2024-0286:abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "A multisectoral systematic literature review of digital twins in supply chain management",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [
+      "data_or_sample",
+      "limitations"
+    ],
+    "confidence": "medium",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.51137/wrp.ijarbm.2025.mmtt.45812",
+    "title": "The Impact of Digital Transformation on Supply Chain Optimisation in Industrial Engineering: A Systematic Literature Review",
+    "research_question": "They argue that I4.0 provides instruments for multi-objective optimisation; however, practical application requires the 'dynamic calibration of decision support systems.",
+    "method": "Key findings highlight the pivotal roles of digital technologies such as artificial intelligence AI, blockchain, the Internet of Things IoT, digital twins, and simulation-based analytics in enhancing supply chain visibility, resilience, and agility.",
+    "data_or_sample": "Integration, Visibility, and Real-Time Data Use Digital transformation considerably improves comprehensive supply chain visibility and integration through the adoption of technologies such as IoT, cloud computing, and big data analytics.",
+    "main_findings": [
+      "This systematic literature review investigates the impact of digital transformation on supply chain optimisation in the field of industrial engineering.",
+      "The review uncovers how these technologies are integrated into strategic frameworks and operational processes to improve real-time decision-making, sustainability, and customer responsiveness.",
+      "Integration, Visibility, and Real-Time Data Use Digital transformation considerably improves comprehensive supply chain visibility and integration through the adoption of technologies such as IoT, cloud computing, and big data analytics."
+    ],
+    "limitations": [
+      "Additionally, the paper discusses sector-specific insights, barriers to implementation, and future research directions, concluding that digital transformation represents both a technological evolution and a strategic imperative for modern supply chain systems in industrial engineering."
+    ],
+    "topic_relation": "Title scope: The Impact of Digital Transformation on Supply Chain Optimisation in Industrial Engineering: A Systematic Literature Review",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "They argue that I4.0 provides instruments for multi-objective optimisation; however, practical application requires the 'dynamic calibration of decision support systems.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.51137/wrp.ijarbm.2025.mmtt.45812:p10:c30"
+      },
+      {
+        "field": "method",
+        "text": "Key findings highlight the pivotal roles of digital technologies such as artificial intelligence AI, blockchain, the Internet of Things IoT, digital twins, and simulation-based analytics in enhancing supply chain visibility, resilience, and agility.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.51137/wrp.ijarbm.2025.mmtt.45812:metadata_abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Integration, Visibility, and Real-Time Data Use Digital transformation considerably improves comprehensive supply chain visibility and integration through the adoption of technologies such as IoT, cloud computing, and big data analytics.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.51137/wrp.ijarbm.2025.mmtt.45812:p10:c30"
+      },
+      {
+        "field": "main_finding",
+        "text": "This systematic literature review investigates the impact of digital transformation on supply chain optimisation in the field of industrial engineering.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.51137/wrp.ijarbm.2025.mmtt.45812:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The review uncovers how these technologies are integrated into strategic frameworks and operational processes to improve real-time decision-making, sustainability, and customer responsiveness.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.51137/wrp.ijarbm.2025.mmtt.45812:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Integration, Visibility, and Real-Time Data Use Digital transformation considerably improves comprehensive supply chain visibility and integration through the adoption of technologies such as IoT, cloud computing, and big data analytics.",
+        "section": "unknown",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.51137/wrp.ijarbm.2025.mmtt.45812:p10:c30"
+      },
+      {
+        "field": "limitation",
+        "text": "Additionally, the paper discusses sector-specific insights, barriers to implementation, and future research directions, concluding that digital transformation represents both a technological evolution and a strategic imperative for modern supply chain systems in industrial engineering.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.51137/wrp.ijarbm.2025.mmtt.45812:metadata_abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The Impact of Digital Transformation on Supply Chain Optimisation in Industrial Engineering: A Systematic Literature Review",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.59261/jequi.v8i2.331",
+    "title": "The Use of Digital Technology in The Optimization of Modern Industrial Supply Chain Management: A Systematic Literature Review",
+    "research_question": "Objective: This study aims to present the latest scientific literature on the use of digital technologies to improve, identify, classify, and integrate supply chain management (SCM) through a methodological literature review (SLR) approach.",
+    "method": "METHOD This study uses Systematic Literacy Review (SLR) as the primary methodological framework for finding, selecting, and integrating relevant scientific articles.",
+    "data_or_sample": "Research Theoretical Framework Theory Author Connection Industry 4.0 (Chehri et al., 2021; Emon & Khan, 2025; Sharma et al., 2022) Explains how integrating digital technologies such as the Internet of Things, artificial intelligence, big data, and consumer protection services can improve supply chain efficiency and performance Resource-Based Perspectives (RBVs) and dynamic capabilities (Wang et al., 2023; S.",
+    "main_findings": [
+      "The integration of technologies such as the Internet of Things, blockchain, and consumer protection services has been proven to increase transparency, improve resource efficiency, and reduce waste and environmental impact, thereby improving environmentally friendly supply chain practices (Ghadge et al., 2022).",
+      "Research Theoretical Framework Theory Author Connection Industry 4.0 (Chehri et al., 2021; Emon & Khan, 2025; Sharma et al., 2022) Explains how integrating digital technologies such as the Internet of Things, artificial intelligence, big data, and consumer protection services can improve supply chain efficiency and performance Resource-Based Perspectives (RBVs) and dynamic capabilities (Wang et al., 2023; S.",
+      "Supply chain integration and information exchange (Winter et al., 2023) It emphasizes the importance of integration and information exchange to improve the visibility and coordination of supply chains Green Supply Chain Management (GSCM) and Sustainable Supply Chain (Fatorachian & Pawar, 2025; Ghadge et al., 2022) Please explain how digital technology contributes to sustainability and environmental impact reduction?"
+    ],
+    "limitations": [
+      "Future research should go beyond a single technical study and provide a more comprehensive approach."
+    ],
+    "topic_relation": "Title scope: The Use of Digital Technology in The Optimization of Modern Industrial Supply Chain Management: A Systematic Literature Review",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "Objective: This study aims to present the latest scientific literature on the use of digital technologies to improve, identify, classify, and integrate supply chain management (SCM) through a methodological literature review (SLR) approach.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.59261/jequi.v8i2.331:metadata_abstract"
+      },
+      {
+        "field": "method",
+        "text": "METHOD This study uses Systematic Literacy Review (SLR) as the primary methodological framework for finding, selecting, and integrating relevant scientific articles.",
+        "section": "unknown",
+        "page_start": 2,
+        "page_end": 2,
+        "chunk_id": "10.59261/jequi.v8i2.331:p2:c16"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Research Theoretical Framework Theory Author Connection Industry 4.0 (Chehri et al., 2021; Emon & Khan, 2025; Sharma et al., 2022) Explains how integrating digital technologies such as the Internet of Things, artificial intelligence, big data, and consumer protection services can improve supply chain efficiency and performance Resource-Based Perspectives (RBVs) and dynamic capabilities (Wang et al., 2023; S.",
+        "section": "results",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.59261/jequi.v8i2.331:p10:c54"
+      },
+      {
+        "field": "main_finding",
+        "text": "The integration of technologies such as the Internet of Things, blockchain, and consumer protection services has been proven to increase transparency, improve resource efficiency, and reduce waste and environmental impact, thereby improving environmentally friendly supply chain practices (Ghadge et al., 2022).",
+        "section": "results",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.59261/jequi.v8i2.331:p10:c53"
+      },
+      {
+        "field": "main_finding",
+        "text": "Research Theoretical Framework Theory Author Connection Industry 4.0 (Chehri et al., 2021; Emon & Khan, 2025; Sharma et al., 2022) Explains how integrating digital technologies such as the Internet of Things, artificial intelligence, big data, and consumer protection services can improve supply chain efficiency and performance Resource-Based Perspectives (RBVs) and dynamic capabilities (Wang et al., 2023; S.",
+        "section": "results",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.59261/jequi.v8i2.331:p10:c54"
+      },
+      {
+        "field": "main_finding",
+        "text": "Supply chain integration and information exchange (Winter et al., 2023) It emphasizes the importance of integration and information exchange to improve the visibility and coordination of supply chains Green Supply Chain Management (GSCM) and Sustainable Supply Chain (Fatorachian & Pawar, 2025; Ghadge et al., 2022) Please explain how digital technology contributes to sustainability and environmental impact reduction?",
+        "section": "results",
+        "page_start": 10,
+        "page_end": 10,
+        "chunk_id": "10.59261/jequi.v8i2.331:p10:c54"
+      },
+      {
+        "field": "limitation",
+        "text": "Future research should go beyond a single technical study and provide a more comprehensive approach.",
+        "section": "conclusion",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.59261/jequi.v8i2.331:p11:c60"
+      },
+      {
+        "field": "topic_relation",
+        "text": "The Use of Digital Technology in The Optimization of Modern Industrial Supply Chain Management: A Systematic Literature Review",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  },
+  {
+    "paper_id": "10.62643/ijerst.2025.v21.n4.3595",
+    "title": "SUPPLY CHAIN RESILIENCE IN THE ERA OF DIGITAL TRANSFORMATION: A SYSTEMATIC LITERATURE REVIEW AND RESEARCH AGENDA",
+    "research_question": "This study aims to address these gaps through a systematic literature review and development of a comprehensive research agenda.",
+    "method": "Using the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) methodology, peer-reviewed articles published between 2015 and 2026 were analyzed to identify key themes, emerging trends, challenges, and research gaps.",
+    "data_or_sample": "Simultaneously, rapid advancements in digital technologies such as Artificial Intelligence (AI), Internet of Things (IoT), Blockchain, Big Data Analytics, Cloud Computing, and Digital Twins have transformed traditional supply chain management practices.",
+    "main_findings": [
+      "The review synthesizes findings from significant studies and develops a conceptual framework linking digital transformation capabilities with supply chain resilience dimensions, including visibility, agility, adaptability, collaboration, and recovery.",
+      "Based on the synthesis, this paper proposes a future research agenda emphasizing artificial intelligence-driven resilience, sustainable and circular supply chains, digital ecosystems, autonomous decision-making, and resilience measurement frameworks.",
+      "Harle, “Exploring the Dynamics of Vibration and Impact Loads: A Comprehensive Review,” International Journal of Structural Engineering, vol."
+    ],
+    "limitations": [
+      "Based on the synthesis, this paper proposes a future research agenda emphasizing artificial intelligence-driven resilience, sustainable and circular supply chains, digital ecosystems, autonomous decision-making, and resilience measurement frameworks."
+    ],
+    "topic_relation": "Title scope: SUPPLY CHAIN RESILIENCE IN THE ERA OF DIGITAL TRANSFORMATION: A SYSTEMATIC LITERATURE REVIEW AND RESEARCH AGENDA",
+    "evidence_source": "fulltext",
+    "supporting_spans": [
+      {
+        "field": "research_question",
+        "text": "This study aims to address these gaps through a systematic literature review and development of a comprehensive research agenda.",
+        "section": "unknown",
+        "page_start": 3,
+        "page_end": 3,
+        "chunk_id": "10.62643/ijerst.2025.v21.n4.3595:p3:c9"
+      },
+      {
+        "field": "method",
+        "text": "Using the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) methodology, peer-reviewed articles published between 2015 and 2026 were analyzed to identify key themes, emerging trends, challenges, and research gaps.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.62643/ijerst.2025.v21.n4.3595:metadata_abstract"
+      },
+      {
+        "field": "data_or_sample",
+        "text": "Simultaneously, rapid advancements in digital technologies such as Artificial Intelligence (AI), Internet of Things (IoT), Blockchain, Big Data Analytics, Cloud Computing, and Digital Twins have transformed traditional supply chain management practices.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.62643/ijerst.2025.v21.n4.3595:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "The review synthesizes findings from significant studies and develops a conceptual framework linking digital transformation capabilities with supply chain resilience dimensions, including visibility, agility, adaptability, collaboration, and recovery.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.62643/ijerst.2025.v21.n4.3595:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Based on the synthesis, this paper proposes a future research agenda emphasizing artificial intelligence-driven resilience, sustainable and circular supply chains, digital ecosystems, autonomous decision-making, and resilience measurement frameworks.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.62643/ijerst.2025.v21.n4.3595:metadata_abstract"
+      },
+      {
+        "field": "main_finding",
+        "text": "Harle, “Exploring the Dynamics of Vibration and Impact Loads: A Comprehensive Review,” International Journal of Structural Engineering, vol.",
+        "section": "unknown",
+        "page_start": 11,
+        "page_end": 11,
+        "chunk_id": "10.62643/ijerst.2025.v21.n4.3595:p11:c58"
+      },
+      {
+        "field": "limitation",
+        "text": "Based on the synthesis, this paper proposes a future research agenda emphasizing artificial intelligence-driven resilience, sustainable and circular supply chains, digital ecosystems, autonomous decision-making, and resilience measurement frameworks.",
+        "section": "abstract",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": "10.62643/ijerst.2025.v21.n4.3595:metadata_abstract"
+      },
+      {
+        "field": "topic_relation",
+        "text": "SUPPLY CHAIN RESILIENCE IN THE ERA OF DIGITAL TRANSFORMATION: A SYSTEMATIC LITERATURE REVIEW AND RESEARCH AGENDA",
+        "section": "metadata",
+        "page_start": null,
+        "page_end": null,
+        "chunk_id": null
+      }
+    ],
+    "missing_fields": [],
+    "confidence": "high",
+    "extraction_mode": "extractive"
+  }
+]

@@ -1,0 +1,1167 @@
+{
+  "topic": "generative AI in logistics and supply chain management",
+  "queries": [
+    {
+      "query_id": "IQ01",
+      "query": "The impact of generative AI on logistics and supply chain management",
+      "query_type": "broad",
+      "facet": "Core Concept",
+      "purpose": "To identify the overall influence of generative AI in logistics and supply chain management",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ02",
+      "query": "Mechanisms of generative AI in optimizing supply chain operations",
+      "query_type": "focused",
+      "facet": "Mechanisms",
+      "purpose": "To explore how generative AI improves supply chain operations",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ03",
+      "query": "Applications of generative AI in demand forecasting and inventory management",
+      "query_type": "targeted",
+      "facet": "Methods",
+      "purpose": "To identify specific applications of generative AI in demand forecasting and inventory management",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ04",
+      "query": "Outcomes of implementing generative AI in logistics and supply chain systems",
+      "query_type": "focused",
+      "facet": "Outcomes",
+      "purpose": "To evaluate the outcomes of generative AI implementation in logistics and supply chain systems",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ05",
+      "query": "Contexts in which generative AI is applied in logistics and supply chain management",
+      "query_type": "broad",
+      "facet": "Contexts",
+      "purpose": "To understand the contexts where generative AI is applied in logistics and supply chain management",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ06",
+      "query": "Limitations and governance challenges of generative AI in supply chain management",
+      "query_type": "targeted",
+      "facet": "Limitations/Governance",
+      "purpose": "To identify limitations and governance challenges of generative AI in supply chain management",
+      "generator": "llm_structured"
+    },
+    {
+      "query_id": "IQ07",
+      "query": "Recent developments in generative AI for logistics and supply chain optimization",
+      "query_type": "focused",
+      "facet": "Recent Developments",
+      "purpose": "To explore recent advancements in generative AI for logistics and supply chain optimization",
+      "generator": "llm_structured"
+    }
+  ],
+  "candidate_count": 29,
+  "statistics": {
+    "query_count": 7,
+    "raw_source_counts": {
+      "openalex": 70,
+      "semantic_scholar": 1
+    },
+    "deduplicated_candidate_count": 29,
+    "returned_candidate_count": 29
+  },
+  "query_errors": [
+    {
+      "source": "semantic_scholar",
+      "query_id": "IQ01",
+      "query": "The impact of generative AI on logistics and supply chain management",
+      "message": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=The+impact+of+generative+AI+on+logistics+and+supply+chain+management&limit=10&fields=paperId%2Ctitle%2Cauthors%2Cyear%2Cabstract%2Cvenue%2CcitationCount%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    },
+    {
+      "source": "semantic_scholar",
+      "query_id": "IQ02",
+      "query": "Mechanisms of generative AI in optimizing supply chain operations",
+      "message": "Client error '429 ' for url 'https://api.semanticscholar.org/graph/v1/paper/search?query=Mechanisms+of+generative+AI+in+optimizing+supply+chain+operations&limit=10&fields=paperId%2Ctitle%2Cauthors%2Cyear%2Cabstract%2Cvenue%2CcitationCount%2CexternalIds%2Curl%2CopenAccessPdf'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "10.1016/j.ijinfomgt.2019.08.002",
+      "title": "Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy",
+      "authors": [
+        "Yogesh K. Dwivedi",
+        "Laurie Hughes",
+        "Elvira Ismagilova",
+        "Gert Aarts",
+        "Crispin Coombs",
+        "Tom Crick",
+        "Yanqing Duan",
+        "Rohita Dwivedi",
+        "John S. Edwards",
+        "Aled Eirug",
+        "Vassilis Galanos",
+        "P. Vigneswara Ilavarasan",
+        "Marijn Janssen",
+        "Paul Jones",
+        "Arpan Kumar Kar",
+        "Hatice Kizgin",
+        "Bianca Kronemann",
+        "Banita Lal",
+        "Biagio Lucini",
+        "Rony Medaglia",
+        "Kenneth Le Meunier‐FitzHugh",
+        "Leslie Caroline Le Meunier-FitzHugh",
+        "Santosh K. Misra",
+        "Emmanuel Mogaji",
+        "Sujeet Kumar Sharma",
+        "Jang Bahadur Singh",
+        "Vishnupriya Raghavan",
+        "Ramakrishnan Raman",
+        "Nripendra P. Rana",
+        "Spyridon Samothrakis",
+        "Jak Spencer",
+        "Kuttimani Tamilmani",
+        "Annie Tubadji",
+        "Paul Walton",
+        "Michael D. Williams"
+      ],
+      "year": 2019,
+      "abstract": "As far back as the industrial revolution, significant development in technical innovation has succeeded in transforming numerous manual tasks and processes that had been in existence for decades where humans had reached the limits of physical capacity. Artificial Intelligence (AI) offers this same transformative potential for the augmentation and potential replacement of human tasks and activities within a wide range of industrial, intellectual and social applications. The pace of change for this new AI technological age is staggering, with new breakthroughs in algorithmic machine learning and autonomous decision-making, engendering new opportunities for continued innovation. The impact of AI could be significant, with industries ranging from: finance , healthcare, manufacturing, retail, supply chain , logistics and utilities, all potentially disrupted by the onset of AI technologies. The study brings together the collective insight from a number of leading expert contributors to highlight the significant opportunities, realistic assessment of impact, challenges and potential research agenda posed by the rapid emergence of AI within a number of domains: business and management, government, public sector, and science and technology . This research offers significant and timely insight to AI technology and its impact on the future of industry and society in general, whilst recognising the societal and industrial influence on pace and direction of AI development.",
+      "venue": "International Journal of Information Management",
+      "doi": "10.1016/j.ijinfomgt.2019.08.002",
+      "url": "https://doi.org/10.1016/j.ijinfomgt.2019.08.002",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ03",
+        "IQ04",
+        "IQ05",
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 4183,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S026840121930917X",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2969625533"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.ijinfomgt.2023.102642",
+      "title": "Opinion Paper: “So what if ChatGPT wrote it?” Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy",
+      "authors": [
+        "Yogesh K. Dwivedi",
+        "Nir Kshetri",
+        "Laurie Hughes",
+        "Emma Slade",
+        "Anand Jeyaraj",
+        "Arpan Kumar Kar",
+        "Abdullah M. Baabdullah",
+        "Alex Koohang",
+        "Vishnupriya Raghavan",
+        "Manju Ahuja",
+        "Hanaa Albanna",
+        "Mousa Ahmad Albashrawi",
+        "Adil S. Al-Busaidi",
+        "Janarthanan Balakrishnan",
+        "Yves Barlette",
+        "Sriparna Basu",
+        "Indranil Bose",
+        "Laurence Brooks",
+        "Dimitrios Buhalis",
+        "Lemuria Carter",
+        "Soumyadeb Chowdhury",
+        "Tom Crick",
+        "Scott W. Cunningham",
+        "Gareth H. Davies",
+        "Robert M. Davison",
+        "Rahul Dé",
+        "Denis Dennehy",
+        "Yanqing Duan",
+        "Rameshwar Dubey",
+        "Rohita Dwivedi",
+        "John S. Edwards",
+        "Carlos Flavián",
+        "Robin Gauld",
+        "Varun Grover",
+        "Mei‐Chih Hu",
+        "Marijn Janssen",
+        "Paul Jones",
+        "Iris Junglas",
+        "Sangeeta Khorana",
+        "Sascha Kraus",
+        "Kai R. Larsen",
+        "Paul Latreille",
+        "Sven Laumer",
+        "Tegwen Malik",
+        "Abbas Mardani",
+        "Marcello Mariani",
+        "Sunil Mithas",
+        "Emmanuel Mogaji",
+        "Jeretta Horn Nord",
+        "Siobhán O’Connor",
+        "Fevzi Okumus",
+        "Margherita Pagani",
+        "Neeraj Pandey",
+        "Savvas Papagiannidis",
+        "Ilias O. Pappas",
+        "Nishith Pathak",
+        "Jan Pries‐Heje",
+        "Ramakrishnan Raman",
+        "Nripendra P. Rana",
+        "Sven‐Volker Rehm",
+        "Samuel Ribeiro‐Navarrete",
+        "Alexander Richter",
+        "Frantz Rowe",
+        "Suprateek Sarker",
+        "Bernd Carsten Stahl",
+        "Manoj Tiwari",
+        "Wil van der Aalst",
+        "Viswanath Venkatesh",
+        "Giampaolo Viglia",
+        "Michael Wade",
+        "Paul Walton",
+        "Jochen Wirtz",
+        "Ryan Wright"
+      ],
+      "year": 2023,
+      "abstract": "Transformative artificially intelligent tools, such as ChatGPT, designed to generate sophisticated text indistinguishable from that produced by a human, are applicable across a wide range of contexts. The technology presents opportunities as well as, often ethical and legal, challenges, and has the potential for both positive and negative impacts for organisations, society, and individuals. Offering multi-disciplinary insight into some of these, this article brings together 43 contributions from experts in fields such as computer science, marketing, information systems, education, policy, hospitality and tourism, management, publishing, and nursing. The contributors acknowledge ChatGPT’s capabilities to enhance productivity and suggest that it is likely to offer significant gains in the banking, hospitality and tourism, and information technology industries, and enhance business activities, such as management and marketing. Nevertheless, they also consider its limitations, disruptions to practices, threats to privacy and security, and consequences of biases, misuse, and misinformation. However, opinion is split on whether ChatGPT’s use should be restricted or legislated. Drawing on these contributions, the article identifies questions requiring further research across three thematic areas: knowledge, transparency, and ethics; digital transformation of organisations and societies; and teaching, learning, and scholarly research. The avenues for further research include: identifying skills, resources, and capabilities needed to handle generative AI; examining biases of generative AI attributable to training datasets and processes; exploring business and societal contexts best suited for generative AI implementation; determining optimal combinations of human and generative AI for various tasks; identifying ways to assess accuracy of text produced by generative AI; and uncovering the ethical and legal issues in using generative AI across different contexts.",
+      "venue": "International Journal of Information Management",
+      "doi": "10.1016/j.ijinfomgt.2023.102642",
+      "url": "https://doi.org/10.1016/j.ijinfomgt.2023.102642",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 3946,
+        "oa_pdf_url": "https://linkinghub.elsevier.com/science/article/pii/S0268401223000233/pdfft?md5=492895056a2fa29b1cb81876a1c57544&pid=1-s2.0-S0268401223000233-main.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4360620450"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1109/access.2021.3140175",
+      "title": "A Metaverse: Taxonomy, Components, Applications, and Open Challenges",
+      "authors": [
+        "Sangmin Park",
+        "Young‐Gab Kim"
+      ],
+      "year": 2022,
+      "abstract": "Unlike previous studies on the Metaverse based on Second Life, the current Metaverse is based on the social value of Generation Z that online and offline selves are not different. With the technological development of deep learning-based high-precision recognition models and natural generation models, Metaverse is being strengthened with various factors, from mobile-based always-on access to connectivity with reality using virtual currency. The integration of enhanced social activities and neural-net methods requires a new definition of Metaverse suitable for the present, different from the previous Metaverse. This paper divides the concepts and essential techniques necessary for realizing the Metaverse into three components (i.e., hardware, software, and contents) and three approaches (i.e., user interaction, implementation, and application) rather than marketing or hardware approach to conduct a comprehensive analysis. Furthermore, we describe essential methods based on three components and techniques to Metaverse&#x2019;s representative Ready Player One, Roblox, and Facebook research in the domain of films, games, and studies. Finally, we summarize the limitations and directions for implementing the immersive Metaverse as social influences, constraints, and open challenges.",
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2021.3140175",
+      "url": "https://doi.org/10.1109/access.2021.3140175",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1794,
+        "oa_pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/9668973/09667507.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4206484811"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.im.2021.103434",
+      "title": "Artificial intelligence capability: Conceptualization, measurement calibration, and empirical study on its impact on organizational creativity and firm performance",
+      "authors": [
+        "Patrick Mikalef",
+        "Manjul Gupta"
+      ],
+      "year": 2021,
+      "abstract": "Artificial intelligence (AI) has been heralded by many as the next source of business value. Grounded on the resource-based theory of the firm and on recent work on AI at the organizational context, this study (1) identifies the AI-specific resources that jointly create an AI capability and provides a definition, (2) develops an instrument to capture the AI capability of the firms, and (3) examines the relationship between an AI capability and organizational creativity and performance. Findings empirically support the suggested theoretical framework and corresponding instrument and provide evidence that an AI capability results in increased organizational creativity and performance.",
+      "venue": "Information & Management",
+      "doi": "10.1016/j.im.2021.103434",
+      "url": "https://doi.org/10.1016/j.im.2021.103434",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1420,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S0378720621000082/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3124957586"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1007/s42979-022-01043-x",
+      "title": "AI-Based Modeling: Techniques, Applications and Research Issues Towards Automation, Intelligent and Smart Systems",
+      "authors": [
+        "Iqbal H. Sarker"
+      ],
+      "year": 2022,
+      "abstract": "Abstract Artificial intelligence (AI) is a leading technology of the current age of the Fourth Industrial Revolution (Industry 4.0 or 4IR), with the capability of incorporating human behavior and intelligence into machines or systems. Thus, AI-based modeling is the key to build automated, intelligent, and smart systems according to today’s needs. To solve real-world issues, various types of AI such as analytical, functional, interactive, textual, and visual AI can be applied to enhance the intelligence and capabilities of an application. However, developing an effective AI model is a challenging task due to the dynamic nature and variation in real-world problems and data. In this paper, we present a comprehensive view on “AI-based Modeling” with the principles and capabilities of potential AI techniques that can play an important role in developing intelligent and smart systems in various real-world application areas including business, finance, healthcare, agriculture, smart cities, cybersecurity and many more. We also emphasize and highlight the research issues within the scope of our study. Overall, the goal of this paper is to provide a broad overview of AI-based modeling that can be used as a reference guide by academics and industry people as well as decision-makers in various real-world scenarios and application domains.",
+      "venue": "SN Computer Science",
+      "doi": "10.1007/s42979-022-01043-x",
+      "url": "https://doi.org/10.1007/s42979-022-01043-x",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1123,
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s42979-022-01043-x.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4225716729"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1109/access.2018.2890507",
+      "title": "Blockchain for AI: Review and Open Research Challenges",
+      "authors": [
+        "Khaled Salah",
+        "Muhammad Habib ur Rehman",
+        "Nishara Nizamuddin",
+        "Ala Al‐Fuqaha"
+      ],
+      "year": 2019,
+      "abstract": "Recently, artificial intelligence (AI) and blockchain have become two of the most trending and disruptive technologies. Blockchain technology has the ability to automate payment in cryptocurrency and to provide access to a shared ledger of data, transactions, and logs in a decentralized, secure, and trusted manner. Also with smart contracts, blockchain has the ability to govern interactions among participants with no intermediary or a trusted third party. AI, on the other hand, offers intelligence and decision-making capabilities for machines similar to humans. In this paper, we present a detailed survey on blockchain applications for AI. We review the literature, tabulate, and summarize the emerging blockchain applications, platforms, and protocols specifically targeting AI area. We also identify and discuss open research challenges of utilizing blockchain technologies for AI.",
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2018.2890507",
+      "url": "https://doi.org/10.1109/access.2018.2890507",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ02",
+        "IQ03",
+        "IQ04",
+        "IQ05",
+        "IQ06",
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 992,
+        "oa_pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/8600701/08598784.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w2907683311"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/bioengineering11040337",
+      "title": "The Role of AI in Hospitals and Clinics: Transforming Healthcare in the 21st Century",
+      "authors": [
+        "Shiva Maleki Varnosfaderani",
+        "Mohamad Forouzanfar"
+      ],
+      "year": 2024,
+      "abstract": "As healthcare systems around the world face challenges such as escalating costs, limited access, and growing demand for personalized care, artificial intelligence (AI) is emerging as a key force for transformation. This review is motivated by the urgent need to harness AI's potential to mitigate these issues and aims to critically assess AI's integration in different healthcare domains. We explore how AI empowers clinical decision-making, optimizes hospital operation and management, refines medical image analysis, and revolutionizes patient care and monitoring through AI-powered wearables. Through several case studies, we review how AI has transformed specific healthcare domains and discuss the remaining challenges and possible solutions. Additionally, we will discuss methodologies for assessing AI healthcare solutions, ethical challenges of AI deployment, and the importance of data privacy and bias mitigation for responsible technology use. By presenting a critical assessment of AI's transformative potential, this review equips researchers with a deeper understanding of AI's current and future impact on healthcare. It encourages an interdisciplinary dialogue between researchers, clinicians, and technologists to navigate the complexities of AI implementation, fostering the development of AI-driven solutions that prioritize ethical standards, equity, and a patient-centered approach.",
+      "venue": "Bioengineering",
+      "doi": "10.3390/bioengineering11040337",
+      "url": "https://doi.org/10.3390/bioengineering11040337",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ02",
+        "IQ03",
+        "IQ04",
+        "IQ05",
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 834,
+        "oa_pdf_url": "https://www.mdpi.com/2306-5354/11/4/337/pdf?version=1711712822",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4393353064"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1111/1748-8583.12524",
+      "title": "Human resource management in the age of generative artificial intelligence: Perspectives and research directions on ChatGPT",
+      "authors": [
+        "Pawan Budhwar",
+        "Soumyadeb Chowdhury",
+        "Geoffrey Wood",
+        "Herman Aguinis",
+        "Greg J. Bamber",
+        "Jose R. Beltran",
+        "Paul Boselie",
+        "Fang Lee Cooke",
+        "Stephanie Decker",
+        "Angelo S. DeNisi",
+        "Prasanta Kumar Dey",
+        "David Guest",
+        "Andrew J. Knoblich",
+        "Ashish Malik",
+        "Jaap Paauwe",
+        "Savvas Papagiannidis",
+        "Charmi Patel",
+        "Vijay Pereira",
+        "Shuang Ren",
+        "Steven G. Rogelberg",
+        "Mark N. K. Saunders",
+        "Rosalie L. Tung",
+        "Arup Varma"
+      ],
+      "year": 2023,
+      "abstract": "Abstract ChatGPT and its variants that use generative artificial intelligence (AI) models have rapidly become a focal point in academic and media discussions about their potential benefits and drawbacks across various sectors of the economy, democracy, society, and environment. It remains unclear whether these technologies result in job displacement or creation, or if they merely shift human labour by generating new, potentially trivial or practically irrelevant, information and decisions. According to the CEO of ChatGPT, the potential impact of this new family of AI technology could be as big as “the printing press”, with significant implications for employment, stakeholder relationships, business models, and academic research, and its full consequences are largely undiscovered and uncertain. The introduction of more advanced and potent generative AI tools in the AI market, following the launch of ChatGPT, has ramped up the “AI arms race”, creating continuing uncertainty for workers, expanding their business applications, while heightening risks related to well‐being, bias, misinformation, context insensitivity, privacy issues, ethical dilemmas, and security. Given these developments, this perspectives editorial offers a collection of perspectives and research pathways to extend HRM scholarship in the realm of generative AI. In doing so, the discussion synthesizes the literature on AI and generative AI, connecting it to various aspects of HRM processes, practices, relationships, and outcomes, thereby contributing to shaping the future of HRM research.",
+      "venue": "Human Resource Management Journal",
+      "doi": "10.1111/1748-8583.12524",
+      "url": "https://doi.org/10.1111/1748-8583.12524",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ02",
+        "IQ04",
+        "IQ05",
+        "IQ06",
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 806,
+        "oa_pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1748-8583.12524",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4383913712"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1109/access.2023.3300381",
+      "title": "From ChatGPT to ThreatGPT: Impact of Generative AI in Cybersecurity and Privacy",
+      "authors": [
+        "Maanak Gupta",
+        "Charankumar Akiri",
+        "Kshitiz Aryal",
+        "Eli Parker",
+        "Lopamudra Praharaj"
+      ],
+      "year": 2023,
+      "abstract": "Undoubtedly, the evolution of Generative AI (GenAI) models has been the highlight of digital transformation in the year 2022. As the different GenAI models like ChatGPT and Google Bard continue to foster their complexity and capability, it’s critical to understand its consequences from a cybersecurity perspective. Several instances recently have demonstrated the use of GenAI tools in both the defensive and offensive side of cybersecurity, and focusing on the social, ethical and privacy implications this technology possesses. This research paper highlights the limitations, challenges, potential risks, and opportunities of GenAI in the domain of cybersecurity and privacy. The work presents the vulnerabilities of ChatGPT, which can be exploited by malicious users to exfiltrate malicious information bypassing the ethical constraints on the model. This paper demonstrates successful example attacks like Jailbreaks, reverse psychology, and prompt injection attacks on the ChatGPT. The paper also investigates how cyber offenders can use the GenAI tools in developing cyber attacks, and explore the scenarios where ChatGPT can be used by adversaries to create social engineering attacks, phishing attacks, automated hacking, attack payload generation, malware creation, and polymorphic malware. This paper then examines defense techniques and uses GenAI tools to improve security measures, including cyber defense automation, reporting, threat intelligence, secure code generation and detection, attack identification, developing ethical guidelines, incidence response plans, and malware detection. We will also discuss the social, legal, and ethical implications of ChatGPT. In conclusion, the paper highlights open challenges and future directions to make this GenAI secure, safe, trustworthy, and ethical as the community understands its cybersecurity impacts.",
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2023.3300381",
+      "url": "https://doi.org/10.1109/access.2023.3300381",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02",
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 722,
+        "oa_pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/10198233.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4385452929"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/fi15060192",
+      "title": "ChatGPT and Open-AI Models: A Preliminary Review",
+      "authors": [
+        "Konstantinos I. Roumeliotis",
+        "Nikolaos D. Tselikas"
+      ],
+      "year": 2023,
+      "abstract": "According to numerous reports, ChatGPT represents a significant breakthrough in the field of artificial intelligence. ChatGPT is a pre-trained AI model designed to engage in natural language conversations, utilizing sophisticated techniques from Natural Language Processing (NLP), Supervised Learning, and Reinforcement Learning to comprehend and generate text comparable to human-generated text. This article provides an overview of the training process and fundamental functionality of ChatGPT, accompanied by a preliminary review of the relevant literature. Notably, this article presents the first comprehensive literature review of this technology at the time of publication, aiming to aggregate all the available pertinent articles to facilitate further developments in the field. Ultimately, the authors aim to offer an appraisal of the technology’s potential implications on existing knowledge and technology, along with potential challenges that must be addressed.",
+      "venue": "Future Internet",
+      "doi": "10.3390/fi15060192",
+      "url": "https://doi.org/10.3390/fi15060192",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ04",
+        "IQ05",
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 702,
+        "oa_pdf_url": "https://www.mdpi.com/1999-5903/15/6/192/pdf?version=1685089354",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4378574344"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/s23115206",
+      "title": "Integration of IoT-Enabled Technologies and Artificial Intelligence (AI) for Smart City Scenario: Recent Advancements and Future Trends",
+      "authors": [
+        "Md Eshrat E. Alahi",
+        "Arsanchai Sukkuea",
+        "Fahmida Wazed Tina",
+        "Anindya Nag",
+        "Wattanapong Kurdthongmee",
+        "Korakot Suwannarat",
+        "Subhas Chandra Mukhopadhyay"
+      ],
+      "year": 2023,
+      "abstract": "As the global population grows, and urbanization becomes more prevalent, cities often struggle to provide convenient, secure, and sustainable lifestyles due to the lack of necessary smart technologies. Fortunately, the Internet of Things (IoT) has emerged as a solution to this challenge by connecting physical objects using electronics, sensors, software, and communication networks. This has transformed smart city infrastructures, introducing various technologies that enhance sustainability, productivity, and comfort for urban dwellers. By leveraging Artificial Intelligence (AI) to analyze the vast amount of IoT data available, new opportunities are emerging to design and manage futuristic smart cities. In this review article, we provide an overview of smart cities, defining their characteristics and exploring the architecture of IoT. A detailed analysis of various wireless communication technologies employed in smart city applications is presented, with extensive research conducted to determine the most appropriate communication technologies for specific use cases. The article also sheds light on different AI algorithms and their suitability for smart city applications. Furthermore, the integration of IoT and AI in smart city scenarios is discussed, emphasizing the potential contributions of 5G networks coupled with AI in advancing modern urban environments. This article contributes to the existing literature by highlighting the tremendous opportunities presented by integrating IoT and AI, paving the way for the development of smart cities that significantly enhance the quality of life for urban dwellers while promoting sustainability and productivity. By exploring the potential of IoT, AI, and their integration, this review article provides valuable insights into the future of smart cities, demonstrating how these technologies can positively impact urban environments and the well-being of their inhabitants.",
+      "venue": "Sensors",
+      "doi": "10.3390/s23115206",
+      "url": "https://doi.org/10.3390/s23115206",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 612,
+        "oa_pdf_url": "https://www.mdpi.com/1424-8220/23/11/5206/pdf?version=1685449538",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4378882744"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1109/access.2024.3389497",
+      "title": "GPT (Generative Pre-Trained Transformer)— A Comprehensive Review on Enabling Technologies, Potential Applications, Emerging Challenges, and Future Directions",
+      "authors": [
+        "Gokul Yenduri",
+        "M. Ramalingam",
+        "G. Chemmalar Selvi",
+        "Y. Supriya",
+        "Gautam Srivastava",
+        "Praveen Kumar Reddy Maddikunta",
+        "G. Deepti Raj",
+        "Rutvij H. Jhaveri",
+        "B. Prabadevi",
+        "Weizheng Wang",
+        "Athanasios V. Vasilakos",
+        "Thippa Reddy Gadekallu"
+      ],
+      "year": 2024,
+      "abstract": "The Generative Pre-trained Transformer (GPT) represents a notable breakthrough in the domain of natural language processing, which is propelling us toward the development of machines that can understand and communicate using language in a manner that closely resembles that of humans. GPT is based on the transformer architecture, a deep neural network designed for natural language processing tasks. Due to their impressive performance on natural language processing tasks and ability to effectively converse, GPT have gained significant popularity among researchers and industrial communities, making them one of the most widely used and effective models in natural language processing and related fields, which motivated to conduct this review. This review provides a detailed overview of the GPT, including its architecture, working process, training procedures, enabling technologies, and its impact on various applications. In this review, we also explored the potential challenges and limitations of a GPT. Furthermore, we discuss potential solutions and future directions. Overall, this paper aims to provide a comprehensive understanding of GPT, its enabling technologies, their impact on various applications, emerging challenges, and potential solutions.",
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2024.3389497",
+      "url": "https://doi.org/10.1109/access.2024.3389497",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03",
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 562,
+        "oa_pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/10500411.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4394828356"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1108/ijchm-05-2023-0686",
+      "title": "Leveraging ChatGPT and other generative artificial intelligence (AI)-based applications in the hospitality and tourism industry: practices, challenges and research agenda",
+      "authors": [
+        "Yogesh K. Dwivedi",
+        "Neeraj Pandey",
+        "Wendy L. Currie",
+        "Adrian Micu"
+      ],
+      "year": 2023,
+      "abstract": "Purpose The hospitality and tourism sector has witnessed phenomenal growth in customer numbers during the postpandemic times. This growth has been accompanied by the use of technologies in customer interface and backend activities, including the adoption of self-serving technologies. This study aims to analyze the existing practices and challenges and establish a research agenda for the implementation of generative artificial intelligence (AI) (such as ChatGPT) and similar tools in the hospitality and tourism industry. Design/methodology/approach This study analyzes the existing literature and practices. This study draws upon these practices to outline a novel research agenda for scholars and practitioners working in this domain. Findings The integration of generative AI technologies, such as ChatGPT, will have a transformational impact on the hospitality and tourism industry. This study highlights the potential challenges of implementing such technologies from the perspectives of companies, customers and regulators. Research limitations/implications This study serves as a reference material for those who are planning to use generative AI tools like ChatGPT in their hospitality and tourism businesses. This study also highlights potential pitfalls that ChatGPT-enabled systems may encounter during service delivery processes. Originality/value This study is a pioneering work that assesses the applications of ChatGPT in the hospitality and tourism industry. This study highlights the potential and challenges in implementing ChatGPT within the hospitality and tourism industry.",
+      "venue": "International Journal of Contemporary Hospitality Management",
+      "doi": "10.1108/ijchm-05-2023-0686",
+      "url": "https://hal.science/hal-04392036",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 508,
+        "oa_pdf_url": "https://hal.science/hal-04392036/document",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4379416244"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.ijpe.2023.108790",
+      "title": "Dynamic digital capabilities and supply chain resilience: The role of government effectiveness",
+      "authors": [
+        "Rameshwar Dubey",
+        "David Bryde",
+        "Yogesh K. Dwivedi",
+        "Gary Graham",
+        "Cyril Foropon",
+        "Θάνος Παπαδόπουλος"
+      ],
+      "year": 2023,
+      "abstract": "Organizations in recent times are increasingly investing in building supply chain resilience following disruptions due to natural disasters, geo-political crises, and pandemics. A lack of government support has exacerbated the disruption to supply chains in some regions of the world. The positive influence of digitalization on social inclusion, government accountability, and creating a more open environment is well understood. Despite this, different countries have shown varying degrees of digital responsiveness during the pandemic as they attempted to deal with the effects of various COVID strains. The influence of government policies on the supply chain has not been examined in the literature so far and, hence, to address this research gap, we examine the interaction effect of government support effectiveness i.e., tax credits, interest deferral, digital investment, soft loans on dynamic capabilities i.e., digital adaptabilities and digital agilities and on supply chain resilience, using a multi-method approach. To understand how digital adaptability and agility improve supply chain resilience, we conducted 13 semi-structured interviews. Additionally, we pretested our measurement instrument using qualitative semi-structured interviews to validate our hypothesized relationships. We collected data at a specific point of time using a survey-based instrument (N = 203) to address our research questions. Based on data analyses of both the qualitative and survey-based data, our findings indicate that digital adaptability is an important driver of digital agility. Furthermore, the results indicate that government effectiveness is crucial to enhancing supply chain resilience by enhancing digital adaptability and agility. Our research makes some useful contributions to the dynamic capability view by enhancing theoretical understanding, of the role of government in building digital capabilities in uncertain times, to improve supply chain resilience. It also bridges the research gaps between macro and micro perspectives, as identified by management scholars. Lastly, we noted the weaknesses and limitations in the study and therefore we have offered multiple research directions forward, that could help researchers to further develop our current work.",
+      "venue": "International Journal of Production Economics",
+      "doi": "10.1016/j.ijpe.2023.108790",
+      "url": "https://doi.org/10.1016/j.ijpe.2023.108790",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ02",
+        "IQ04",
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 422,
+        "oa_pdf_url": null,
+        "source_ids": {
+          "openalex": "https://openalex.org/w4316497066"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1111/jbl.12364",
+      "title": "Artificial intelligence in logistics and supply chain management: A primer and roadmap for research",
+      "authors": [
+        "R. Glenn Richey",
+        "Soumyadeb Chowdhury",
+        "Beth Davis‐Sramek",
+        "Mihalis Giannakis",
+        "Yogesh K. Dwivedi"
+      ],
+      "year": 2023,
+      "abstract": "Abstract The dawn of generative artificial intelligence (AI) has the potential to transform logistics and supply chain management radically. However, this promising innovation is met with a scholarly discourse grappling with an interplay between the promising capabilities and potential drawbacks. This conversation frequently includes dystopian forecasts of mass unemployment and detrimental repercussions concerning academic research integrity. Despite the current hype, existing research exploring the intersection between AI and the logistics and supply chain management (L&amp;SCM) sector remains limited. Therefore, this editorial seeks to fill this void, synthesizing the potential applications of AI within the L&amp;SCM domain alongside an analysis of the implementation challenges. In doing so, we propose a robust research framework as a primer and roadmap for future research. This will give researchers and organizations comprehensive insights and strategies to navigate the complex yet promising landscape of AI integration within the L&amp;SCM domain.",
+      "venue": "Journal of Business Logistics",
+      "doi": "10.1111/jbl.12364",
+      "url": "https://doi.org/10.1111/jbl.12364",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ02",
+        "IQ04",
+        "IQ05",
+        "IQ06",
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 418,
+        "oa_pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jbl.12364",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4387163553"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1145/3593013.3594067",
+      "title": "Regulating ChatGPT and other Large Generative AI Models",
+      "authors": [
+        "Philipp Hacker",
+        "Andreas Engel",
+        "Marco Mauer"
+      ],
+      "year": 2023,
+      "abstract": "Large generative AI models (LGAIMs), such as ChatGPT, GPT-4 or Stable Diffusion, are rapidly transforming the way we communicate, illustrate, and create. However, AI regulation, in the EU and beyond, has primarily focused on conventional AI models, not LGAIMs. This paper will situate these new generative models in the current debate on trustworthy AI regulation, and ask how the law can be tailored to their capabilities. After laying technical foundations, the legal part of the paper proceeds in four steps, covering (1) direct regulation, (2) data protection, (3) content moderation, and (4) policy proposals. It suggests a novel terminology to capture the AI value chain in LGAIM settings by differentiating between LGAIM developers, deployers, professional and non-professional users, as well as recipients of LGAIM output. We tailor regulatory duties to these different actors along the value chain and suggest strategies to ensure that LGAIMs are trustworthy and deployed for the benefit of society at large. Rules in the AI Act and other direct regulation must match the specificities of pre-trained models. The paper argues for three layers of obligations concerning LGAIMs (minimum standards for all LGAIMs; high-risk obligations for high-risk use cases; collaborations along the AI value chain). In general, regulation should focus on concrete high-risk applications, and not the pre-trained model itself, and should include (i) obligations regarding transparency and (ii) risk management. Non-discrimination provisions (iii) may, however, apply to LGAIM developers. Lastly, (iv) the core of the DSA's content moderation rules should be expanded to cover LGAIMs. This includes notice and action mechanisms, and trusted flaggers.",
+      "venue": null,
+      "doi": "10.1145/3593013.3594067",
+      "url": "https://doi.org/10.1145/3593013.3594067",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 417,
+        "oa_pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3593013.3594067",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4380319827"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1080/00207543.2024.2309309",
+      "title": "Generative artificial intelligence in supply chain and operations management: a capability-based framework for analysis and implementation",
+      "authors": [
+        "Ilya Jackson",
+        "Dmitry Ivanov",
+        "Alexandre Dolgui",
+        "Jafar Namdar"
+      ],
+      "year": 2024,
+      "abstract": "This research examines the transformative potential of artificial intelligence (AI) in general and Generative AI (GAI) in particular in supply chain and operations management (SCOM).Through the lens of the resource-based view and based on key AI capabilities such as learning, perception, prediction, interaction, adaptation, and reasoning, we explore how AI and GAI can impact 13 distinct SCOM decision-making areas.These areas include but are not limited to demand forecasting, inventory management, supply chain design, and risk management.With its outcomes, this study provides a comprehensive understanding of AI and GAI's functionality and applications in the SCOM context, offering a practical framework for both practitioners and researchers.The proposed framework systematically identifies where and how AI and GAI can be applied in SCOM, focussing on decision-making enhancement, process optimisation, investment prioritisation, and skills development.Managers can use it as a guidance to evaluate their operational processes and identify areas where AI and GAI can deliver improved efficiency, accuracy, resilience, and overall effectiveness.The research underscores that AI and GAI, with their multifaceted capabilities and applications, open a revolutionary potential and substantial implications for future SCOM practices, innovations, and research.",
+      "venue": "International Journal of Production Research",
+      "doi": "10.1080/00207543.2024.2309309",
+      "url": "https://doi.org/10.1080/00207543.2024.2309309",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ02",
+        "IQ03",
+        "IQ04",
+        "IQ05",
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 384,
+        "oa_pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/00207543.2024.2309309?needAccess=true",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4391403992"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.jbusres.2024.114542",
+      "title": "Generative artificial intelligence in innovation management: A preview of future research developments",
+      "authors": [
+        "Marcello M. Mariani",
+        "Yogesh K. Dwivedi"
+      ],
+      "year": 2024,
+      "abstract": "This study outlines the future research opportunities related to Generative Artificial Intelligence (GenAI) in innovation management. To this end, it combines a review of the academic literature with the results of a Delphi study involving leading innovation management scholars. Ten major research themes emerged that can guide future research developments at the intersection of GenAI and innovation management: 1) Gen AI and innovation types; 2) GenAI, dominant designs and technology evolution; 3) Scientific and artistic creativity and GenAI-enabled innovations; 4) GenAI-enabled innovations and intellectual property; 5) GenAI and new product development; 6) Multimodal/unimodal GenAI and innovation outcomes; 7) GenAI, agency and ecosystems; 8) Policymakers, lawmakers and anti-trust authorities in the regulation of GenAI-enabled innovation; 9) Misuse and unethical use of GenAI leading to biased innovation; and 10) Organizational design and boundaries for GenAI-enabled innovation. The paper concludes by discussing how these themes can inform theoretical development in innovation management studies.",
+      "venue": "Journal of Business Research",
+      "doi": "10.1016/j.jbusres.2024.114542",
+      "url": "https://doi.org/10.1016/j.jbusres.2024.114542",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 358,
+        "oa_pdf_url": null,
+        "source_ids": {
+          "openalex": "https://openalex.org/w4391830676"
+        }
+      }
+    },
+    {
+      "paper_id": "10.2196/53008",
+      "title": "Generative AI in Medical Practice: In-Depth Exploration of Privacy and Security Challenges",
+      "authors": [
+        "Yan Chen",
+        "Pouyan Esmaeilzadeh"
+      ],
+      "year": 2024,
+      "abstract": "As advances in artificial intelligence (AI) continue to transform and revolutionize the field of medicine, understanding the potential uses of generative AI in health care becomes increasingly important. Generative AI, including models such as generative adversarial networks and large language models, shows promise in transforming medical diagnostics, research, treatment planning, and patient care. However, these data-intensive systems pose new threats to protected health information. This Viewpoint paper aims to explore various categories of generative AI in health care, including medical diagnostics, drug discovery, virtual health assistants, medical research, and clinical decision support, while identifying security and privacy threats within each phase of the life cycle of such systems (ie, data collection, model development, and implementation phases). The objectives of this study were to analyze the current state of generative AI in health care, identify opportunities and privacy and security challenges posed by integrating these technologies into existing health care infrastructure, and propose strategies for mitigating security and privacy risks. This study highlights the importance of addressing the security and privacy threats associated with generative AI in health care to ensure the safe and effective use of these systems. The findings of this study can inform the development of future generative AI systems in health care and help health care organizations better understand the potential benefits and risks associated with these systems. By examining the use cases and benefits of generative AI across diverse domains within health care, this paper contributes to theoretical discussions surrounding AI ethics, security vulnerabilities, and data privacy regulations. In addition, this study provides practical insights for stakeholders looking to adopt generative AI solutions within their organizations.",
+      "venue": "Journal of Medical Internet Research",
+      "doi": "10.2196/53008",
+      "url": "https://doi.org/10.2196/53008",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 315,
+        "oa_pdf_url": "https://www.jmir.org/2024/1/e53008/PDF",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4392599656"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.techfore.2022.121598",
+      "title": "How AI revolutionizes innovation management – Perceptions and implementation preferences of AI-based innovators",
+      "authors": [
+        "Johann Füller",
+        "Katja Hutter",
+        "Julian Wahl",
+        "Volker Bilgram",
+        "Željko Tekić"
+      ],
+      "year": 2022,
+      "abstract": "The application of AI is expected to enable new opportunities for innovation management and reshape innovation practice in organizations. Our exploratory study among 150 AI-savvy innovation managers reveals four different clusters in terms of how organizations may use and implement AI in their innovation management ranging from (1) AI-Frontrunners, (2) AI-Practitioners, and (3) AI-Occasional innovators to (4) Non-AI innovators. The different groups vary not only in their strategy, organizational structure, and skill-building but also in their perceived potential, understanding of the required changes, encountered challenges, and organizational contexts. Our study contributes to a better understanding of the current state of AI-based innovation management, its impact on future innovation practice, and differences in organizations’ AI ambitions and chosen implementation approaches.",
+      "venue": "Technological Forecasting and Social Change",
+      "doi": "10.1016/j.techfore.2022.121598",
+      "url": "https://doi.org/10.1016/j.techfore.2022.121598",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01",
+        "IQ04",
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 312,
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S0040162522001305/pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4214807058"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/informatics11030058",
+      "title": "Ethical Challenges and Solutions of Generative AI: An Interdisciplinary Perspective",
+      "authors": [
+        "Mousa Al-kfairy",
+        "Dheya Mustafa",
+        "Nir Kshetri",
+        "Mazen Insiew",
+        "Omar Alfandi"
+      ],
+      "year": 2024,
+      "abstract": "This paper conducts a systematic review and interdisciplinary analysis of the ethical challenges of generative AI technologies (N = 37), highlighting significant concerns such as privacy, data protection, copyright infringement, misinformation, biases, and societal inequalities. The ability of generative AI to produce convincing deepfakes and synthetic media, which threaten the foundations of truth, trust, and democratic values, exacerbates these problems. The paper combines perspectives from various disciplines, including education, media, and healthcare, underscoring the need for AI systems that promote equity and do not perpetuate social inequalities. It advocates for a proactive approach to the ethical development of AI, emphasizing the necessity of establishing policies, guidelines, and frameworks that prioritize human rights, fairness, and transparency. The paper calls for a multidisciplinary dialogue among policymakers, technologists, and researchers to ensure responsible AI development that conforms to societal values and ethical standards. It stresses the urgency of addressing these ethical concerns and advocates for the development of generative AI in a socially beneficial and ethically sound manner, contributing significantly to the discourse on managing AI’s ethical implications in the modern digital era. The study highlights the theoretical and practical implications of these challenges and suggests a number of future research directions.",
+      "venue": "Informatics",
+      "doi": "10.3390/informatics11030058",
+      "url": "https://doi.org/10.3390/informatics11030058",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ02",
+        "IQ06"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 259,
+        "oa_pdf_url": "https://www.mdpi.com/2227-9709/11/3/58/pdf?version=1723204964",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4401509761"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/su16219145",
+      "title": "Artificial Intelligence in Logistics Optimization with Sustainable Criteria: A Review",
+      "authors": [
+        "Wenwen Chen",
+        "Yangchongyi Men",
+        "Noelia Fuster",
+        "Celia Osorio",
+        "Ángel A. Juan"
+      ],
+      "year": 2024,
+      "abstract": "In recent years, the integration of artificial intelligence (AI) into logistics optimization has gained significant attention, particularly concerning sustainability criteria. This article provides an overview of the diverse AI models and algorithms employed in logistics optimization, with a focus on sustainable practices. The discussion covers several techniques, including generative models, machine learning methods, metaheuristic algorithms, and their synergistic combinations with traditional optimization and simulation methods. By employing AI capabilities, logistics stakeholders can enhance decision-making processes, optimize resource utilization, and minimize environmental impacts. Moreover, this paper identifies and analyzes prominent challenges within sustainable logistics, such as reducing carbon emissions, minimizing waste generation, and optimizing transportation routes while considering ecological factors. Furthermore, the paper explores emerging trends in AI-driven logistics optimization, such as the integration of real-time data analytics, blockchain technology, and autonomous systems, which hold immense potential for enhancing efficiency and sustainability. Finally, the paper outlines future research directions, emphasizing the need for further exploration of hybrid AI approaches, robust optimization frameworks, and scalable solutions that accommodate dynamic and uncertain logistics environments.",
+      "venue": "Sustainability",
+      "doi": "10.3390/su16219145",
+      "url": "https://doi.org/10.3390/su16219145",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 208,
+        "oa_pdf_url": "https://www.mdpi.com/2071-1050/16/21/9145/pdf?version=1729584422",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4403651750"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1111/jscm.12304",
+      "title": "Artificial intelligence for supply chain management: Disruptive innovation or innovative disruption?",
+      "authors": [
+        "Christian Hendriksen"
+      ],
+      "year": 2023,
+      "abstract": "Abstract This article examines the theoretical and practical implications of artificial intelligence (AI) integration in supply chain management (SCM). AI has developed dramatically in recent years, embodied by the newest generation of large language models (LLMs) that exhibit human‐like capabilities in various domains. However, SCM as a discipline seems unprepared for this potential revolution, as existing perspectives do not capture the potential for disruption offered by AI tools. Moreover, AI integration in SCM is not only a technical but also a social process, influenced by human sensemaking and interpretation of AI systems. This article offers a novel theoretical lens called the AI Integration (AII) framework, which considers two key dimensions: the level of AI integration across the supply chain and the role of AI in decision‐making. It also incorporates human meaning‐making as an overlaying factor that shapes AI integration and disruption dynamics. The article demonstrates that different ways of integrating AI will lead to different kinds of disruptions, both in theory and in practice. It also discusses the implications of AI integration for SCM theorizing and practice, highlighting the need for cross‐disciplinary collaboration and sociotechnical perspectives.",
+      "venue": "Journal of Supply Chain Management",
+      "doi": "10.1111/jscm.12304",
+      "url": "https://doi.org/10.1111/jscm.12304",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ01"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 182,
+        "oa_pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jscm.12304",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4379521334"
+        }
+      }
+    },
+    {
+      "paper_id": "10.53022/oarjms.2024.7.2.0044",
+      "title": "Leveraging artificial intelligence for enhanced supply chain optimization",
+      "authors": [
+        "Nsisong Louis Eyo-Udo"
+      ],
+      "year": 2024,
+      "abstract": "This study provides a comprehensive review of the integration of Artificial Intelligence (AI) into Supply Chain Management (SCM), focusing on its impact on operational efficiency, strategic innovation, and sustainability. Employing a systematic literature review and content analysis methodology, the research synthesizes findings from peer-reviewed articles and conference papers published between 2013 and 2023. The study identifies key advancements in AI technologies, such as machine learning, natural language processing, and robotics, and their applications across various supply chain processes including demand forecasting, inventory management, and logistics optimization. Key findings reveal that AI significantly enhances supply chain efficiency by improving decision-making, reducing costs, and optimizing resource allocation. However, challenges such as data privacy concerns, ethical considerations, and the need for skilled personnel emerge as critical factors influencing AI adoption in SCM. The future outlook for AI-enhanced supply chains is promising, with potential for further innovation and resilience, albeit contingent upon addressing existing challenges. The study concludes with strategic recommendations for practitioners and policymakers, emphasizing the importance of fostering a culture of innovation, developing digital competencies, and creating supportive regulatory frameworks for AI integration. Directions for future research include exploring the long-term impacts of AI on supply chain sustainability, ethical implications of autonomous systems, and the interplay between AI and emerging technologies. This research contributes to the academic discourse on AI in SCM, offering insights for enhancing supply chain operations in the digital age.",
+      "venue": "Open Access Research Journal of Multidisciplinary Studies",
+      "doi": "10.53022/oarjms.2024.7.2.0044",
+      "url": "https://doi.org/10.53022/oarjms.2024.7.2.0044",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ07"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 87,
+        "oa_pdf_url": "https://oarjpublication.com/journals/oarjms/sites/default/files/OARJMS-2023-0044.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4394018102"
+        }
+      }
+    },
+    {
+      "paper_id": "10.3390/app15052775",
+      "title": "AI Applications in Supply Chain Management: A Survey",
+      "authors": [
+        "Adamos Daios",
+        "Nikolaos Kladovasilakis",
+        "Athanasios Kelemis",
+        "Ioannis Kostavelis"
+      ],
+      "year": 2025,
+      "abstract": "The advent of Industry 4.0 and the integration of Artificial Intelligence (AI) is transforming supply chain management (SCM), improving efficiency, resilience and strategic decision-making capabilities. This research study provides a comprehensive overview of AI applications in key SCM processes, including customer relationship management, inventory management, transportation networks, procurement, demand forecasting and risk management. AI technologies such as Machine Learning, Natural Language Processing and Generative AI offer transformative solutions to streamline logistics, reduce operational risk and improve demand forecasting. In addition, this study identifies barriers to AI adoption, such as implementation challenges, organizational readiness and ethical concerns, and highlights the critical role of AI in promoting supply chain visibility and resilience in the midst of global crises. Future trends emphasize human-centric AI, increasing digital maturity, and addressing ethical and security concerns. This review concludes by confirming the critical role of AI in shaping sustainable, flexible and resilient supply chains while providing a roadmap for future research and application in SCM.",
+      "venue": "Applied Sciences",
+      "doi": "10.3390/app15052775",
+      "url": "https://doi.org/10.3390/app15052775",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 45,
+        "oa_pdf_url": "https://www.mdpi.com/2076-3417/15/5/2775/pdf?version=1741147338",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4408145636"
+        }
+      }
+    },
+    {
+      "paper_id": "10.24294/jipd.v8i10.6637",
+      "title": "Generative AI for enhanced operations and supply chain management",
+      "authors": [
+        "Khaoula Khlie",
+        "Zoubida Benmamoun",
+        "Ikhlef Jebbor",
+        "Driss Serrou"
+      ],
+      "year": 2024,
+      "abstract": "In this paper, we will provide an extensive analysis of how Generative Artificial Intelligence (GenAI) could be applied when handling Supply Chain Management (SCM). The paper focuses on how GenAI is more relevant in industries, and for instance, SCM where it is employed in tasks such as predicting when machines are due for a check-up, man-robot collaboration, and responsiveness. The study aims to answer two main questions: (1) What prospects can be identified when the tools of GenAI are applied in SCM? Secondly, it aims to examine the following question: (2) what difficulties may be encountered when implementing GenAI in SCM? This paper assesses studies published in academic databases and applies a structured analytical framework to explore GenAI technology in SCM. It looks at how GenAI is deployed within SCM and the challenges that have been encountered, in addition to the ethics. Moreover, this paper also discusses the problems that AI can pose once used in SCM, for instance, the quality of data used, and the ethical concerns that come with, the use of AI in SCM. A grasp of the specifics of how GenAI operates as well as how to implement it successfully in the supply chain is essential in assessing the performance of this relatively new technology as well as prognosticating the future of generation AI in supply chain planning.",
+      "venue": "Journal of Infrastructure Policy and Development",
+      "doi": "10.24294/jipd.v8i10.6637",
+      "url": "https://doi.org/10.24294/jipd.v8i10.6637",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 34,
+        "oa_pdf_url": "https://systems.enpress-publisher.com/index.php/jipd/article/download/6637/4087",
+        "source_ids": {
+          "openalex": "https://openalex.org/w4402929446"
+        }
+      }
+    },
+    {
+      "paper_id": "10.32628/ijsrst2295157",
+      "title": "Transforming E-Commerce with Generative AI : Toward Intelligent Demand Forecasting and Adaptive Pricing",
+      "authors": [
+        "A. Krishnakumar"
+      ],
+      "year": 2022,
+      "abstract": "Generative AI in e-commerce enhances demand forecasting and pricing strategies, improving operational efficiency and increasing customer satisfaction. This paper comprehensively overviews how generative AI adds value to intelligent demand forecasting and adaptive pricing models. It enables online businesses to predict consumer behavior and adjust prices dynamically. By analyzing key applications, this study highlights the advantages of AI-powered algorithms, including improvements in inventory management, adaptation to market fluctuations, and large-scale customer personalization. It also addresses ethical considerations, such as data privacy and transparency in AI-driven pricing, offering a well-rounded perspective on implementation This work supports the argument that generative AI provides a competitive edge, with extensive research findings from real-world applications helping to establish this.",
+      "venue": "International Journal of Scientific Research in Science and Technology",
+      "doi": "10.32628/ijsrst2295157",
+      "url": "https://www.semanticscholar.org/paper/a7c9a8a799fc254ad5554740050f2fc60ab05082",
+      "source": "semantic_scholar",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_and_abstract",
+      "matched_queries": [
+        "IQ03"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 1,
+        "oa_pdf_url": "https://ijsrst.com/paper/13395.pdf",
+        "source_ids": {
+          "semantic_scholar": "a7c9a8a799fc254ad5554740050f2fc60ab05082"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1007/s42979-021-00592-x",
+      "title": "Machine Learning: Algorithms, Real-World Applications and Research Directions",
+      "authors": [
+        "Iqbal H. Sarker"
+      ],
+      "year": 2021,
+      "abstract": null,
+      "venue": "SN Computer Science",
+      "doi": "10.1007/s42979-021-00592-x",
+      "url": "https://doi.org/10.1007/s42979-021-00592-x",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_only",
+      "matched_queries": [
+        "IQ03",
+        "IQ04",
+        "IQ05"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 5245,
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s42979-021-00592-x.pdf",
+        "source_ids": {
+          "openalex": "https://openalex.org/w3135028703"
+        }
+      }
+    },
+    {
+      "paper_id": "10.1016/j.tre.2025.104135",
+      "title": "Generative AI: Opportunities, challenges, and research directions for supply chain resilience",
+      "authors": [
+        "Tonya Boone",
+        "Behnam Fahimnia",
+        "Ram Ganeshan",
+        "David M. Herold",
+        "Nada R. Sanders"
+      ],
+      "year": 2025,
+      "abstract": null,
+      "venue": "Transportation Research Part E Logistics and Transportation Review",
+      "doi": "10.1016/j.tre.2025.104135",
+      "url": "https://doi.org/10.1016/j.tre.2025.104135",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": "title_only",
+      "matched_queries": [
+        "IQ02"
+      ],
+      "retrieval_stages": [
+        "initial"
+      ],
+      "raw": {
+        "citation_count": 84,
+        "oa_pdf_url": null,
+        "source_ids": {
+          "openalex": "https://openalex.org/w4409877967"
+        }
+      }
+    }
+  ]
+}

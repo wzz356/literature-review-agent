@@ -1,0 +1,456 @@
+{
+  "round": 1,
+  "queries": [
+    {
+      "query_id": "SQ01",
+      "query": "open access PDF digital twin applications in supply chain resilience Safety, privacy, and governance",
+      "parent_gap_id": "gap:evidence:theme_governance",
+      "purpose": "Address missing_evidence: 1/1 papers in 'Safety, privacy, and governance' lack parsed full text."
+    },
+    {
+      "query_id": "SQ02",
+      "query": "digital twin applications in supply chain resilience Safety, privacy, and governance empirical or analytical study",
+      "parent_gap_id": "gap:thin:theme_governance",
+      "purpose": "Address thin_theme: Theme 'Safety, privacy, and governance' has 1 primary paper(s); the plan requires at least three for reliable synthesis."
+    },
+    {
+      "query_id": "SQ03",
+      "query": "digital twin applications in supply chain resilience Safety, privacy, and governance method model survey case study",
+      "parent_gap_id": "gap:methods:theme_governance",
+      "purpose": "Address limited_methods: Theme 'Safety, privacy, and governance' has at most one extractable method statement."
+    },
+    {
+      "query_id": "SQ04",
+      "query": "digital twin applications in supply chain resilience Application contexts and task adaptation empirical or analytical study",
+      "parent_gap_id": "gap:thin:theme_application",
+      "purpose": "Address thin_theme: Theme 'Application contexts and task adaptation' has 2 primary paper(s); the plan requires at least three for reliable synthesis."
+    }
+  ],
+  "candidate_count_before": 31,
+  "retrieved_unique_count": 31,
+  "candidate_count_after": 45,
+  "new_paper_count": 14,
+  "new_papers": [
+    {
+      "paper_id": "10.1109/access.2018.2890507",
+      "title": "Blockchain for AI: Review and Open Research Challenges",
+      "authors": [
+        "Khaled Salah",
+        "Muhammad Habib ur Rehman",
+        "Nishara Nizamuddin",
+        "Ala Al‐Fuqaha"
+      ],
+      "year": 2019,
+      "abstract": "Recently, artificial intelligence (AI) and blockchain have become two of the most trending and disruptive technologies. Blockchain technology has the ability to automate payment in cryptocurrency and to provide access to a shared ledger of data, transactions, and logs in a decentralized, secure, and trusted manner. Also with smart contracts, blockchain has the ability to govern interactions among participants with no intermediary or a trusted third party. AI, on the other hand, offers intelligence and decision-making capabilities for machines similar to humans. In this paper, we present a detailed survey on blockchain applications for AI. We review the literature, tabulate, and summarize the emerging blockchain applications, platforms, and protocols specifically targeting AI area. We also identify and discuss open research challenges of utilizing blockchain technologies for AI.",
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2018.2890507",
+      "url": "https://doi.org/10.1109/access.2018.2890507",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/8600701/08598784.pdf",
+        "parent_gap_id": "gap:evidence:theme_governance"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.autcon.2022.104421",
+      "title": "Towards Civil Engineering 4.0: Concept, workflow and application of Digital Twins for existing infrastructure",
+      "authors": [
+        "Maria Pregnolato",
+        "Sam Gunner",
+        "Elia Voyagaki",
+        "Raffaele De Risi",
+        "Neil Carhart",
+        "G. Gavriel",
+        "Patrick Tully",
+        "Theo Tryfonas",
+        "John H G Macdonald",
+        "Curtis R. Taylor"
+      ],
+      "year": 2022,
+      "abstract": "Digital Twins (DTs) are forecasted to be used in two-thirds of large industrial companies in the next decade. In the Architecture, Engineering and Construction (AEC) sector, their actual application is still largely at the prototype stage. Industry and academia are currently reconciling many competing definitions and unclear processes for developing DTs. There is a compelling need to establish DTs as practice in AEC by developing common procedures and standards tailored to the sector's procedures and use cases. This paper proposes a step-by-step workflow process for developing a DT for an existing asset in the built environment, providing a proof-of-concept case study based on the Clifton Suspension Bridge in Bristol (UK). To achieve its aim, this paper (i) reviews the state-of-the-art of DTs in Civil Engineering, (ii) proposes a working DT-based workflow framework for the built environment applicable to existing assets, (iii) applies the framework and develops of the physical-virtual architecture to a case study of bridge management, and finally ( iv ) discusses insights from the application. The main novelty lies in the development of a versatile methodological framework that can be applied to the broad context of civil infrastructure. This paper's importance resides in the knowledge challenge, value proposition and operation dictated by developing a DT workflow for the built environment, which ultimately represents a relevant use case for the digital transformation of national infrastructure.",
+      "venue": "Automation in Construction",
+      "doi": "10.1016/j.autcon.2022.104421",
+      "url": "https://doi.org/10.1016/j.autcon.2022.104421",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.sciencedirect.com/science/article/pii/S0926580522002941/pdf",
+        "parent_gap_id": "gap:evidence:theme_governance"
+      }
+    },
+    {
+      "paper_id": "10.1007/s10479-022-04785-2",
+      "title": "Artificial intelligence and blockchain implementation in supply chains: a pathway to sustainability and data monetisation?",
+      "authors": [
+        "Naoum Tsolakis",
+        "Roman Schumacher",
+        "Manoj Dora",
+        "Mukesh Kumar"
+      ],
+      "year": 2022,
+      "abstract": "Digitalisation is expected to transform end-to-end supply chain operations by leveraging the technical capabilities of advanced technology applications. Notwithstanding the operations-wise merits associated with the implementation of digital technologies, individually, their combined effect has been overlooked owing to limited real-world evidence. In this regard, this research explores the joint implementation of Artificial Intelligence (AI) and Blockchain Technology (BCT) in supply chains for extending operations performance boundaries and fostering sustainable development and data monetisation. Specifically, this study empirically studied the tuna fish supply chain in Thailand to identify respective end-to-end operations, observe material and data-handling processes, and envision the implementation of AI and BCT. Therefore, we first mapped the business processes and the system-level interactions to understand the governing material, data, and information flows that could be facilitated through the combined implementation of AI and BCT in the respective supply chain. The mapping results illustrate the central role of AI and BCT in digital supply chains' management, while the associated sustainability and data monetisation impact depends on the parameters and objectives set by the involved system stakeholders. Afterwards, we proposed a unified framework that captures the key data elements that need to be digitally handled in AI and BCT enabled food supply chains for driving value delivery. Overall, the empirically-driven modelling approach is anticipated to support academics and practitioners' decision-making in studying and introducing digital interventions toward sustainability and data monetisation.",
+      "venue": "Annals of Operations Research",
+      "doi": "10.1007/s10479-022-04785-2",
+      "url": "https://doi.org/10.1007/s10479-022-04785-2",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s10479-022-04785-2.pdf",
+        "parent_gap_id": "gap:evidence:theme_governance"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.heliyon.2023.e22601",
+      "title": "Application of digital technologies for ensuring agricultural productivity",
+      "authors": [
+        "Rambod Abiri",
+        "Nastaran Rizan",
+        "Siva K. Balasundram",
+        "Arash Bayat Shahbazi",
+        "Hazandy Abdul Hamid"
+      ],
+      "year": 2023,
+      "abstract": "Over the decades, agri-food security has become one of the most critical concerns in the world. Sustainable agri-food production technologies have been reliable in mitigating poverty caused by high demands for food. Recently, the applications of agri-food system technologies have been meaningfully changing the worldwide scene due to both external strengths and internal forces. Digital agriculture (DA) is a pioneering technology helping to meet the growing global demand for sustainable food production. Integrating different sub-branches of DA technologies such as artificial intelligence, automation and robotics, sensors, Internet of Things (IoT) and data analytics into agriculture practices to reduce waste, optimize farming inputs and enhance crop production. This can help shift from tedious operations to continuously automated processes, resulting in increasing agricultural production by enabling the traceability of products and processes. The application of DA provides agri-food producers with accurate and real-time observations regarding different features influencing their productivity, such as plant health, soil quality, weather conditions, and pest and disease pressure. Analyzing the results achieved by DA can help agricultural producers and scholars make better decisions to increase yields, improve efficiency, reduce costs, and manage resources. The core focus of the current work is to clarify the benefits of some sub-branches of DA in increasing agricultural production efficiency, discuss the challenges of practical DA in the field, and highlight the future perspectives of DA. This review paper can open new directions to speed up the DA application on the farm and link traditional agriculture with modern farming technologies.",
+      "venue": "Heliyon",
+      "doi": "10.1016/j.heliyon.2023.e22601",
+      "url": "https://doi.org/10.1016/j.heliyon.2023.e22601",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "http://www.cell.com/article/S2405844023098092/pdf",
+        "parent_gap_id": "gap:evidence:theme_governance"
+      }
+    },
+    {
+      "paper_id": "10.1515/auto-2021-0104",
+      "title": "Digital Twin conceptual framework for improving critical infrastructure resilience",
+      "authors": [
+        "Eva Brucherseifer",
+        "H. Winter",
+        "Andrea Mentges",
+        "Max Mühlhäuser",
+        "Martin Hellmann"
+      ],
+      "year": 2021,
+      "abstract": "Abstract Critical infrastructures are the backbone of our societies with increasingly complex and networked characteristics and high availability demands. This makes them vulnerable to a wide range of threats that can lead to major incidents. Resilience is a concept that describes a system’s ability to absorb and respond to disturbances, as well as to learn from the past and anticipate new threats. In this article, we apply the Digital Twin concept to the infrastructure domain to improve the system’s resilience capabilities. We conduct a comprehensive requirements analysis related to infrastructure characteristics, crisis management and resilience measures. As a result, we propose a Digital Twin Conceptual Framework for critical infrastructures. We conclude that the Digital Twin paradigm is well suited to enhance critical infrastructure resilience.",
+      "venue": "at - Automatisierungstechnik",
+      "doi": "10.1515/auto-2021-0104",
+      "url": "https://doi.org/10.1515/auto-2021-0104",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.degruyter.com/document/doi/10.1515/auto-2021-0104/pdf",
+        "parent_gap_id": "gap:evidence:theme_governance"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.tre.2024.103613",
+      "title": "Modelling supply chain Visibility, digital Technologies, environmental dynamism and healthcare supply chain Resilience: An organisation information processing theory perspective",
+      "authors": [
+        "Manisha Tiwari",
+        "David Bryde",
+        "Foteini Stavropoulou",
+        "Rameshwar Dubey",
+        "Sushma Kumari",
+        "Cyril Foropon"
+      ],
+      "year": 2024,
+      "abstract": null,
+      "venue": "Transportation Research Part E Logistics and Transportation Review",
+      "doi": "10.1016/j.tre.2024.103613",
+      "url": "https://hull-repository.worktribe.com/output/4704284",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://hull-repository.worktribe.com/file/4704284/1/Accepted%20manuscript",
+        "parent_gap_id": "gap:evidence:theme_governance"
+      }
+    },
+    {
+      "paper_id": "10.3390/buildings13020441",
+      "title": "BIM and Digital Twin for Developing Convergence Technologies as Future of Digital Construction",
+      "authors": [
+        "Samad M. E. Sepasgozar",
+        "Ayaz Ahmad Khan",
+        "Kai Smith",
+        "Juan Romero",
+        "Xiaohan Shen",
+        "Sara Shirowzhan",
+        "Heng Li",
+        "Faham Tahmasebinia"
+      ],
+      "year": 2023,
+      "abstract": "The construction industry is slow to adopt new technologies. The implementation of digital technologies and remote operations using robots were considered farfetched affairs and unbelievable approaches. However, the effect of COVID-19 on clients and construction companies put high pressure on construction managers to seek digital solutions and justified the need for remote operating or distant controlling technologies. This paper aims to investigate the state of play in construction technology implementation and presents a roadmap for developing and implementing required technologies for the construction industry. The COVID-19 disruption required new methods of working safely and remotely and coincided with the advent of advanced automation and autonomous technologies. This paper aims to identify gaps and 11 disruptive technologies that may lead to upheaval and transformation of the construction sector, perhaps in this decade. A road map for technology implementation can be helpful in developing business strategies at the organizational level as a theoretical measure, and it can facilitate the technology implementation process at the industry level as a practical measure. The roadmap can be used as a framework for policymakers to set industry or company strategies for the next 10 years (2030).",
+      "venue": "Buildings",
+      "doi": "10.3390/buildings13020441",
+      "url": "https://doi.org/10.3390/buildings13020441",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.mdpi.com/2075-5309/13/2/441/pdf?version=1675732708",
+        "parent_gap_id": "gap:evidence:theme_governance"
+      }
+    },
+    {
+      "paper_id": "10.3390/s23031151",
+      "title": "Ethical Dilemmas and Privacy Issues in Emerging Technologies: A Review",
+      "authors": [
+        "Lubna Luxmi Dhirani",
+        "Noorain Mukhtiar",
+        "Bhawani Shankar Chowdhry",
+        "Thomas Newe"
+      ],
+      "year": 2023,
+      "abstract": "Industry 5.0 is projected to be an exemplary improvement in digital transformation allowing for mass customization and production efficiencies using emerging technologies such as universal machines, autonomous and self-driving robots, self-healing networks, cloud data analytics, etc., to supersede the limitations of Industry 4.0. To successfully pave the way for acceptance of these technologies, we must be bound and adhere to ethical and regulatory standards. Presently, with ethical standards still under development, and each region following a different set of standards and policies, the complexity of being compliant increases. Having vague and inconsistent ethical guidelines leaves potential gray areas leading to privacy, ethical, and data breaches that must be resolved. This paper examines the ethical dimensions and dilemmas associated with emerging technologies and provides potential methods to mitigate their legal/regulatory issues.",
+      "venue": "Sensors",
+      "doi": "10.3390/s23031151",
+      "url": "https://doi.org/10.3390/s23031151",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ01"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.mdpi.com/1424-8220/23/3/1151/pdf?version=1674121456",
+        "parent_gap_id": "gap:evidence:theme_governance"
+      }
+    },
+    {
+      "paper_id": "10.1016/j.njas.2019.100315",
+      "title": "A review of social science on digital agriculture, smart farming and agriculture 4.0: New contributions and a future research agenda",
+      "authors": [
+        "Laurens Klerkx",
+        "Emma Jakku",
+        "Pierre Labarthe"
+      ],
+      "year": 2019,
+      "abstract": "While there is a lot of literature from a natural or technical sciences perspective on different forms of digitalization in agriculture (big data, internet of things, augmented reality, robotics, sensors, 3D printing, system integration, ubiquitous connectivity, artificial intelligence, digital twins, and blockchain among others), social science researchers have recently started investigating different aspects of digital agriculture in relation to farm production systems, value chains and food systems. This has led to a burgeoning but scattered social science body of literature. There is hence lack of overview of how this field of study is developing, and what are established, emerging, and new themes and topics. This is where this article aims to make a contribution, beyond introducing this special issue which presents seventeen articles dealing with social, economic and institutional dynamics of precision farming, digital agriculture, smart farming or agriculture 4.0. An exploratory literature review shows that five thematic clusters of extant social science literature on digitalization in agriculture can be identified: 1) Adoption, uses and adaptation of digital technologies on farm; 2) Effects of digitalization on farmer identity, farmer skills, and farm work; 3) Power, ownership, privacy and ethics in digitalizing agricultural production systems and value chains; 4) Digitalization and agricultural knowledge and innovation systems (AKIS); and 5) Economics and management of digitalized agricultural production systems and value chains. The main contributions of the special issue articles are mapped against these thematic clusters, revealing new insights on the link between digital agriculture and farm diversity, new economic, business and institutional arrangements both on-farm, in the value chain and food system, and in the innovation system, and emerging ways to ethically govern digital agriculture. Emerging lines of social science enquiry within these thematic clusters are identified and new lines are suggested to create a future research agenda on digital agriculture, smart farming and agriculture 4.0. Also, four potential new thematic social science clusters are also identified, which so far seem weakly developed: 1) Digital agriculture socio-cyber-physical-ecological systems conceptualizations; 2) Digital agriculture policy processes; 3) Digitally enabled agricultural transition pathways; and 4) Global geography of digital agriculture development. This future research agenda provides ample scope for future interdisciplinary and transdisciplinary science on precision farming, digital agriculture, smart farming and agriculture 4.0.",
+      "venue": "NJAS - Wageningen Journal of Life Sciences",
+      "doi": "10.1016/j.njas.2019.100315",
+      "url": "https://doi.org/10.1016/j.njas.2019.100315",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ02"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.tandfonline.com/doi/pdf/10.1016/j.njas.2019.100315?needAccess=true",
+        "parent_gap_id": "gap:thin:theme_governance"
+      }
+    },
+    {
+      "paper_id": "10.1007/s10479-022-04765-6",
+      "title": "Digital Innovation, Data Analytics, and Supply Chain Resiliency: A Bibliometric-based Systematic Literature Review",
+      "authors": [
+        "Anas Iftikhar",
+        "Imran Ali",
+        "Ahmad Arslan",
+        "Shlomo Y. Tarba"
+      ],
+      "year": 2022,
+      "abstract": "In recent times, the literature has seen considerable growth in research at the intersection of digital innovation, data analytics, and supply chain resilience. While the number of studies on the topic has been burgeoning, due to the absence of a comprehensive literature review, it remains unclear what aspects of the subject have already been investigated and what are the avenues for impactful future research. Integrating bibliometric analysis with a systematic review approach, this paper offers the review of 262 articles at the nexus of innovative technologies, data analytics, and supply chain resiliency. The analysis uncovers the critical research clusters, the evolution of research over time, knowledge trajectories and methodological development in the area. Our thorough analysis enriches contemporary knowledge on the subject by consolidating the dispersed literature on the significance of innovative technologies, data analytics and supply chain resilience thereby recognizing major research clusters or domains and fruitful paths for future research. The review also helps improve practitioners' awareness of the recent research on the topic by recapping key findings of a large amount of literature in one place.",
+      "venue": "Annals of Operations Research",
+      "doi": "10.1007/s10479-022-04765-6",
+      "url": "https://doi.org/10.1007/s10479-022-04765-6",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ02"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://link.springer.com/content/pdf/10.1007/s10479-022-04765-6.pdf",
+        "parent_gap_id": "gap:thin:theme_governance"
+      }
+    },
+    {
+      "paper_id": "10.3390/s23156666",
+      "title": "Digital Transformation and Cybersecurity Challenges for Businesses Resilience: Issues and Recommendations",
+      "authors": [
+        "Saqib Saeed",
+        "Salha A. Altamimi",
+        "Norah A. Alkayyal",
+        "Ebtisam Alshehri",
+        "Dina A. Alabbad"
+      ],
+      "year": 2023,
+      "abstract": "This systematic literature review explores the digital transformation (DT) and cybersecurity implications for achieving business resilience. DT involves transitioning organizational processes to IT solutions, which can result in significant changes across various aspects of an organization. However, emerging technologies such as artificial intelligence, big data and analytics, blockchain, and cloud computing drive digital transformation worldwide while increasing cybersecurity risks for businesses undergoing this process. This literature survey article highlights the importance of comprehensive knowledge of cybersecurity threats during DT implementation to prevent interruptions due to malicious activities or unauthorized access by attackers aiming at sensitive information alteration, destruction, or extortion from users. Cybersecurity is essential to DT as it protects digital assets from cyber threats. We conducted a systematic literature review using the PRISMA methodology in this research. Our literature review found that DT has increased efficiency and productivity but poses new challenges related to cybersecurity risks, such as data breaches and cyber-attacks. We conclude by discussing future vulnerabilities associated with DT implementation and provide recommendations on how organizations can mitigate these risks through effective cybersecurity measures. The paper recommends a staged cybersecurity readiness framework for business organizations to be prepared to pursue digital transformation.",
+      "venue": "Sensors",
+      "doi": "10.3390/s23156666",
+      "url": "https://doi.org/10.3390/s23156666",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ02"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.mdpi.com/1424-8220/23/15/6666/pdf?version=1690287801",
+        "parent_gap_id": "gap:thin:theme_governance"
+      }
+    },
+    {
+      "paper_id": "10.3390/smartcities4010006",
+      "title": "Introducing the “15-Minute City”: Sustainability, Resilience and Place Identity in Future Post-Pandemic Cities",
+      "authors": [
+        "Carlos Moreno",
+        "Zaheer Allam",
+        "Didier Chabaud",
+        "Catherine Gall",
+        "Florent Pratlong"
+      ],
+      "year": 2021,
+      "abstract": "The socio-economic impacts on cities during the COVID-19 pandemic have been brutal, leading to increasing inequalities and record numbers of unemployment around the world. While cities endure lockdowns in order to ensure decent levels of health, the challenges linked to the unfolding of the pandemic have led to the need for a radical re-think of the city, leading to the re-emergence of a concept, initially proposed in 2016 by Carlos Moreno: the “15-Minute City”. The concept, offering a novel perspective of “chrono-urbanism”, adds to existing thematic of Smart Cities and the rhetoric of building more humane urban fabrics, outlined by Christopher Alexander, and that of building safer, more resilient, sustainable and inclusive cities, as depicted in the Sustainable Development Goal 11 of the United Nations. With the concept gaining ground in popular media and its subsequent adoption at policy level in a number of cities of varying scale and geographies, the present paper sets forth to introduce the concept, its origins, intent and future directions.",
+      "venue": "Smart Cities",
+      "doi": "10.3390/smartcities4010006",
+      "url": "https://doi.org/10.3390/smartcities4010006",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ03"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.mdpi.com/2624-6511/4/1/6/pdf?version=1610095098",
+        "parent_gap_id": "gap:methods:theme_governance"
+      }
+    },
+    {
+      "paper_id": "10.3390/su151410908",
+      "title": "Digital Twins in the Construction Industry: A Comprehensive Review of Current Implementations, Enabling Technologies, and Future Directions",
+      "authors": [
+        "Hossein Omrany",
+        "Karam M. Al-Obaidi",
+        "A. Sakeer Husain",
+        "Amirhosein Ghaffarianhoseini"
+      ],
+      "year": 2023,
+      "abstract": "This paper presents a comprehensive understanding of current digital twin (DT) implementations in the construction industry, along with providing an overview of technologies enabling the operation of DTs in the industry. To this end, 145 publications were identified using a systematic literature review. The results revealed eight key areas of DT implementation including (i) virtual design, (ii) project planning and management, (iii) asset management and maintenance, (iv) safety management, (v) energy efficiency and sustainability, (vi) quality control and management, (vii) supply chain management and logistics, and (viii) structural health monitoring. The findings demonstrate that DT technology has the capacity to revolutionise the construction industry across these areas, enabling optimised designs, improved collaboration, real-time monitoring, predictive maintenance, enhanced safety practices, energy performance optimisation, quality inspections, efficient supply chain management, and proactive maintenance. This study also identified several challenges that hinder the widespread implementation of DT in construction, including (i) data integration and interoperability, (ii) data accuracy and completeness, (iii) scalability and complexity, (iv) privacy and security, and (v) standards and governance. To address these challenges, this paper recommends prioritising standardised data formats, protocols, and APIs for seamless collaboration, exploring semantic data modelling and ontologies for data integration, implementing validation processes and robust data governance for accuracy and completeness, harnessing high-performance computing and advanced modelling techniques for scalability and complexity, establishing comprehensive data protection and access controls for privacy and security, and developing widely accepted standards and governance frameworks with industry-wide collaboration. By addressing these challenges, the construction industry can unlock the full potential of DT technology, thus enhancing safety, reliability, and efficiency in construction projects.",
+      "venue": "Sustainability",
+      "doi": "10.3390/su151410908",
+      "url": "https://doi.org/10.3390/su151410908",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ03"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.mdpi.com/2071-1050/15/14/10908/pdf?version=1689142997",
+        "parent_gap_id": "gap:methods:theme_governance"
+      }
+    },
+    {
+      "paper_id": "10.3390/app14020675",
+      "title": "Balancing Privacy and Progress: A Review of Privacy Challenges, Systemic Oversight, and Patient Perceptions in AI-Driven Healthcare",
+      "authors": [
+        "S. Williamson",
+        "Victor R. Prybutok"
+      ],
+      "year": 2024,
+      "abstract": "Integrating Artificial Intelligence (AI) in healthcare represents a transformative shift with substantial potential for enhancing patient care. This paper critically examines this integration, confronting significant ethical, legal, and technological challenges, particularly in patient privacy, decision-making autonomy, and data integrity. A structured exploration of these issues focuses on Differential Privacy as a critical method for preserving patient confidentiality in AI-driven healthcare systems. We analyze the balance between privacy preservation and the practical utility of healthcare data, emphasizing the effectiveness of encryption, Differential Privacy, and mixed-model approaches. The paper navigates the complex ethical and legal frameworks essential for AI integration in healthcare. We comprehensively examine patient rights and the nuances of informed consent, along with the challenges of harmonizing advanced technologies like blockchain with the General Data Protection Regulation (GDPR). The issue of algorithmic bias in healthcare is also explored, underscoring the urgent need for effective bias detection and mitigation strategies to build patient trust. The evolving roles of decentralized data sharing, regulatory frameworks, and patient agency are discussed in depth. Advocating for an interdisciplinary, multi-stakeholder approach and responsive governance, the paper aims to align healthcare AI with ethical principles, prioritize patient-centered outcomes, and steer AI towards responsible and equitable enhancements in patient care.",
+      "venue": "Applied Sciences",
+      "doi": "10.3390/app14020675",
+      "url": "https://doi.org/10.3390/app14020675",
+      "source": "openalex",
+      "decision": null,
+      "total_score": null,
+      "evidence_available": null,
+      "matched_queries": [
+        "SQ03"
+      ],
+      "retrieval_stages": [
+        "supplemental"
+      ],
+      "raw": {
+        "oa_pdf_url": "https://www.mdpi.com/2076-3417/14/2/675/pdf?version=1705396255",
+        "parent_gap_id": "gap:methods:theme_governance"
+      }
+    }
+  ],
+  "selected_paper_count_before_rescreen": 17,
+  "query_errors": []
+}

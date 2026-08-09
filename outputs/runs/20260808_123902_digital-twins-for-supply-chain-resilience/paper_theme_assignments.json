@@ -1,0 +1,43 @@
+[
+  {
+    "paper_id": "10.1080/09537287.2020.1768450",
+    "primary_theme_id": "theme_twin",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: twin.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3390/s22145396",
+    "primary_theme_id": "theme_twin",
+    "secondary_theme_ids": [
+      "theme_integration"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: twin.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.3390/app10134482",
+    "primary_theme_id": "theme_twin",
+    "secondary_theme_ids": [],
+    "reason": "Assigned through title/question/finding around the analytical signals: twin.",
+    "confidence": "medium"
+  },
+  {
+    "paper_id": "10.1007/s40684-025-00750-z",
+    "primary_theme_id": "theme_integration",
+    "secondary_theme_ids": [
+      "theme_twin"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: integration.",
+    "confidence": "high"
+  },
+  {
+    "paper_id": "10.1002/bse.70038",
+    "primary_theme_id": "theme_twin",
+    "secondary_theme_ids": [
+      "theme_integration"
+    ],
+    "reason": "Assigned through title/question/finding around the analytical signals: twin.",
+    "confidence": "medium"
+  }
+]

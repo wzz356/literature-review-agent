@@ -1,0 +1,19 @@
+{
+  "citation_count": 14,
+  "unique_citation_ids": [
+    "P001",
+    "P002",
+    "P003",
+    "P004",
+    "P005"
+  ],
+  "invalid_citation_ids": [],
+  "uncited_retained_paper_ids": [],
+  "citation_validity_rate": 1.0,
+  "pass": true,
+  "structure": {
+    "pass": true,
+    "issues": [],
+    "missing_headings": []
+  }
+}

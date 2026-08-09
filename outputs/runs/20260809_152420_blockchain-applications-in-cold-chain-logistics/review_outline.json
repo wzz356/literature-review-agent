@@ -1,0 +1,125 @@
+{
+  "title": "Literature review: blockchain applications in cold chain logistics",
+  "introduction_points": [
+    "Scope and retained-paper basis",
+    "Theme-led analytical structure",
+    "Evidence qualifications"
+  ],
+  "theme_sections": [
+    {
+      "theme_id": "theme_methodology",
+      "heading": "Research methods and evidence bases",
+      "key_points": [
+        "Studies grouped by a shared analytical role in the corpus. Signals: case study, dataset, experiment, interview, review, sample, survey.",
+        "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+      ],
+      "paper_ids": [
+        "10.1016/j.bcra.2022.100067",
+        "10.1108/scm-08-2019-0300",
+        "10.1016/j.iot.2020.100318",
+        "10.1177/1550147719853984",
+        "10.1007/s10479-022-04785-2",
+        "10.1016/j.dajour.2023.100344",
+        "10.1007/s42452-025-06472-w",
+        "10.1108/ijlm-03-2017-0059",
+        "10.3390/su14010083",
+        "10.3390/app13020686",
+        "10.3390/app15095168",
+        "10.3390/info16050399",
+        "10.1108/ejim-07-2024-0787",
+        "10.3390/su16166986",
+        "10.3390/jtaer19030122",
+        "10.3390/s20030828",
+        "10.1016/j.clscn.2022.100087",
+        "10.1108/ijopm-12-2019-0781",
+        "10.1111/jbl.12368",
+        "10.1007/s12553-021-00593-z",
+        "10.18543/ogtg8126"
+      ]
+    },
+    {
+      "theme_id": "theme_system_design",
+      "heading": "System design and core mechanisms",
+      "key_points": [
+        "Studies grouped by a shared analytical role in the corpus. Signals: architecture, component, framework, mechanism, pipeline, retrieval, rag, workflow.",
+        "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+      ],
+      "paper_ids": [
+        "10.1016/j.tifs.2019.07.034",
+        "10.3390/logistics2030018",
+        "10.1080/09537287.2021.1983661",
+        "10.3390/pr8111431",
+        "10.24251/hicss.2019.824",
+        "10.3389/fenrg.2022.899632",
+        "10.1016/j.clscn.2022.100074",
+        "10.2478/pomr-2023-0052",
+        "10.3390/futuretransp5010001",
+        "10.3390/foods14173004",
+        "10.3390/en14071885",
+        "10.3390/logistics5010002",
+        "10.3390/su16219145",
+        "10.3390/joitmc7010054",
+        "10.1007/s10796-021-10228-3",
+        "10.1109/access.2021.3072849",
+        "10.1109/ojcs.2020.3025313",
+        "10.1109/iciccs53718.2022.9788216",
+        "10.3390/su151712809"
+      ]
+    },
+    {
+      "theme_id": "theme_governance",
+      "heading": "Safety, privacy, and governance",
+      "key_points": [
+        "Studies grouped by a shared analytical role in the corpus. Signals: bias, ethics, governance, harm, privacy, regulation, risk, safety, trust.",
+        "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+      ],
+      "paper_ids": [
+        "10.1016/j.bcra.2021.100027",
+        "10.1186/s40100-024-00301-1",
+        "10.3390/fi17010040",
+        "10.1007/s42979-022-01148-3",
+        "10.31585/jbba-1-1-(10)2018",
+        "10.1007/s10479-022-04868-0",
+        "10.1007/s44312-023-00013-y"
+      ]
+    },
+    {
+      "theme_id": "theme_application",
+      "heading": "Application contexts and task adaptation",
+      "key_points": [
+        "Studies grouped by a shared analytical role in the corpus. Signals: application, clinical, deployment, healthcare, patient, practice, setting, task.",
+        "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+      ],
+      "paper_ids": [
+        "10.1109/access.2020.2988579",
+        "10.3390/su10103652",
+        "10.1109/access.2023.3348813",
+        "10.1016/j.jik.2024.100611",
+        "10.1080/00207543.2024.2309309",
+        "10.1021/acs.jafc.4c01934",
+        "10.1016/j.jobe.2021.103299"
+      ]
+    },
+    {
+      "theme_id": "theme_evaluation",
+      "heading": "Evaluation, benchmarking, and performance",
+      "key_points": [
+        "Studies grouped by a shared analytical role in the corpus. Signals: accuracy, benchmark, evaluation, metric, performance, test, validation.",
+        "This cross-domain theme identifies an evidence-backed research role rather than a generic high-frequency word."
+      ],
+      "paper_ids": [
+        "10.1007/s10479-021-04423-3",
+        "10.1002/dac.5886",
+        "10.1080/23311975.2024.2353222",
+        "10.1007/s40171-021-00281-x",
+        "10.1007/s10479-022-04906-x",
+        "10.6028/nist.ir.8301-draft"
+      ]
+    }
+  ],
+  "conclusion_points": [
+    "Cross-theme synthesis",
+    "Evidence-bounded gaps",
+    "Research agenda"
+  ]
+}

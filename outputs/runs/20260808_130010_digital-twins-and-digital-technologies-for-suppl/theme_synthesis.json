@@ -1,0 +1,48 @@
+[
+  {
+    "theme_id": "theme_twin",
+    "consensus": [
+      {
+        "text": "The grouped studies address a shared mechanism, but substantive consensus must be read from the cited findings rather than inferred from retrieval membership.",
+        "supporting_paper_ids": [
+          "10.1016/j.eng.2019.01.014",
+          "10.33889/ijmems.2020.5.6.111",
+          "10.3390/logistics9010022",
+          "10.1016/j.crm.2021.100387"
+        ]
+      }
+    ],
+    "disagreements": [
+      {
+        "text": "The available findings should be compared for differences in focal setting, outcome, and stated boundary conditions; the corpus does not justify collapsing them into a single effect.",
+        "supporting_paper_ids": [
+          "10.1016/j.eng.2019.01.014",
+          "10.33889/ijmems.2020.5.6.111",
+          "10.3390/logistics9010022",
+          "10.1016/j.crm.2021.100387"
+        ]
+      }
+    ],
+    "method_differences": [
+      {
+        "text": "Method statements are retained to support comparison of how this mechanism has been investigated.",
+        "supporting_paper_ids": [
+          "10.33889/ijmems.2020.5.6.111"
+        ]
+      }
+    ],
+    "evolution": [],
+    "limitations": [
+      {
+        "text": "Some records have abstract-only or incomplete evidence fields, which limits confident cross-study comparison.",
+        "supporting_paper_ids": [
+          "10.1016/j.eng.2019.01.014",
+          "10.33889/ijmems.2020.5.6.111",
+          "10.3390/logistics9010022",
+          "10.1016/j.crm.2021.100387"
+        ]
+      }
+    ],
+    "research_gaps": []
+  }
+]
