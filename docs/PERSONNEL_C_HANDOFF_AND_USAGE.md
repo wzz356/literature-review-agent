@@ -41,9 +41,11 @@ src/phase2/
   calibration.py                       # 人工 Gold 评估（供 C 使用）
   manual_review.py                     # 人工复筛表校验（供 C 使用）
 prompts/                               # 当前版本的结构化提示词
+evaluation/                            # M4 五项设计决策对比实验（C 增补，五件套规范）
 outputs/runs/<运行目录>/               # 每个新主题独立、可复现实验单元
 docs/PERSONNEL_B_GENERIC_WORKFLOW.md   # B 的实现边界和技术选择
 docs/phase2_decision_log.md            # 可写入报告的设计决策依据
+requirements-lock.txt                  # 干净 venv 依赖闭包（45 个固定版本，复现用）
 ```
 
 `outputs/phase2/phase1_input_snapshot/` 是历史校准样本的冻结输入，不是新主题的
@@ -59,23 +61,35 @@ pip install -r requirements.txt
 python -m pytest -q
 ```
 
-推荐使用本机 Ollama，论文证据不会因模型调用被发送给 OpenAI。安装并启动 Ollama 后：
+推荐使用本机 Ollama，论文证据不会因模型调用被发送给外部服务。安装并启动 Ollama 后：
 
 ```powershell
-ollama pull qwen3:4b
+ollama pull qwen3:8b
 ```
 
 在 `.env` 写入（`.env` 不应提交）：
 
 ```dotenv
 PHASE2_LLM_PROVIDER=ollama
-PHASE2_OLLAMA_MODEL=qwen3:4b
+PHASE2_OLLAMA_MODEL=qwen3:8b
 PHASE2_OLLAMA_BASE_URL=http://127.0.0.1:11434
 ```
 
-如果没有本地模型或模型服务暂时不可用，不要中断演示准备；使用 `--offline-baseline`
-即可得到确定性、可审计的基线结果。OpenAI 是可选后端，只有在设置
-`PHASE2_LLM_PROVIDER=openai` 时才需要 `OPENAI_API_KEY`。
+人员 C 增补的第三个后端为 DeepSeek（云端，OpenAI 兼容）：
+
+```dotenv
+PHASE2_LLM_PROVIDER=deepseek
+DEEPSEEK_API_KEY=<自行申请>
+DEEPSEEK_MODEL=deepseek-v4-pro
+```
+
+注意：DeepSeek 后端会将证据文本发送至云端，正式对比实验须在报告中披露后端差异；
+其推理模型的隐藏思维链计入 max_tokens，代码已对该后端放宽上限。OpenAI 仍是可选
+后端（`PHASE2_LLM_PROVIDER=openai` + `OPENAI_API_KEY`）。当前测试基线为 **26 项**
+（21 项原有 + 5 项鲁棒性场景）。
+
+如果没有任何模型服务可用，不要中断演示准备；使用 `--offline-baseline`
+即可得到确定性、可审计的基线结果（跳过全部 LLM 调用，但文献检索仍需网络）。
 
 ## 4. 运行一个新主题
 
@@ -209,7 +223,8 @@ Gold 表和指标 JSON 的摘录。
 - [x] 报告引用了实际产物和设计决策，而非未验证的功能声明。
   （`docs/技术报告.md`，引用 B1–B12 与各运行目录产物）
 - [x] 演示命令、依赖说明、离线降级方案和无密钥打包均已检查。
-  （干净 venv 21 测试通过；`--offline-baseline` 实测；zip 无 `.env`/密钥/PDF）
+  （干净 venv + requirements-lock.txt 安装后 26 项测试全部通过；`--offline-baseline` 实测；
+  最终 zip 12.2 MB / 341 文件，机器校验无 `.env`/密钥/PDF；git tag `final-submission-2026-08-20`）
 
 ## 9. 对照《逐日实施计划》的差距与收尾计划（人员 C，2026-08-09 增补）
 

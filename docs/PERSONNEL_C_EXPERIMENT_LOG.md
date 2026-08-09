@@ -101,3 +101,33 @@
 - 干净环境验证：交付 zip 解包 → 新建 venv → `pip install -r requirements.txt` →
   pytest 21 项全部通过（首轮 6 项失败，根因是测试套件依赖
   `outputs/phase2/phase1_input_snapshot/` 冻结快照，补入后重打通过）。
+
+## M4 五项设计决策对比实验（2026-08-09 晚，计划第 20 天补齐）
+
+全部产物在 `evaluation/`（每实验含 `experiment_config.json` / `raw_outputs/` /
+`metrics.csv` / `error_cases.md` / `conclusion.md`），索引见 `evaluation/README.md`。
+后端 DeepSeek v4-pro；主观维度评分为 LLM-as-judge 自动评判，已在结论中披露，
+不与人工 Gold 标签混淆。
+
+| # | 决策点 | 方案对比 | 关键结果 | 选择 |
+| --- | --- | --- | --- | --- |
+| 1 | 查询生成 | A 自由生成 / B 分面拆解 / C 分面+反馈轮 | 去重候选 26 / 42 / 49 篇；分面较自由 +62%，自由方案不达 30 篇门槛 | B 默认 + C 有界补检（与生产一致） |
+| 2 | 筛选策略 | 二值 / 五分制 / 十分制（Gold 36 篇人工标注） | P 全 1.000；F1 0.111 / 0.583 / 0.211 | 五分制多维打分 + 边界队列（既有结论归档） |
+| 3 | 信息抽取 | A 自由文本 / B Schema / C Schema+逐字片段 | 可追溯率 0.00 / 0.05 / **0.86**；不支持声明 13% / 0% / 0% | C（与生产一致） |
+| 4 | 主题组织 | A 一次性 / B 定义后归类 / C B+自动平衡 | B 无单论文主题；C 平衡修正使连贯性 5→4 | B，平衡仅作诊断（与生产一致） |
+| 5 | 综述生成 | A 一次性 / B 分节写作 / C B+引用审计 | 引用合法率均 1.000；证据密度 25 vs 42 处引用 | 分节+审计+确定性回退（与生产一致） |
+
+- 实验 1 仅 OpenAlex 单源（S2 限流，已披露）；Top-10 相关性代理指标三方案无区分度，
+  已记录为局限 E1-2。
+- 过程修复：实验脚本 sys.path 修正；DeepSeek 思维链耗尽 max_tokens 返回空内容，
+  实验助手 `evaluation/_common.py` 加一次预算加倍重试（生产代码未动）。
+
+## 工程收尾与最终核验（2026-08-09 晚）
+
+- 新增 `tests/test_robustness.py` 5 项（空主题快速失败 / 双源 429 容错 /
+  title_only 不可纳入 / 冻结阈值边界 / LLM 非法 JSON 拒绝）→ 全套 **26 项通过**。
+- `requirements-lock.txt` 须在干净 venv 内 freeze（用户机 freeze 会混入
+  `torch_cluster==1.6.3+pt211cpu` 等本地构建，干净环境安装必失败；已纠正为 45 包闭包）。
+- 最终核验：重打包 zip（12.2 MB，341 文件）→ 解包 → 干净 venv →
+  `pip install -r requirements-lock.txt` → pytest **26/26 通过**；
+  机器校验包内无 `.env` / 无 PDF / 无 key 明文；git tag `final-submission-2026-08-20`。
