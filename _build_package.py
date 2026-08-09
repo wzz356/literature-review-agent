@@ -54,9 +54,9 @@ def main():
         shutil.rmtree(PKG)
     PKG.mkdir(parents=True)
 
-    for name in ["README.md", "requirements.txt", "phase2_cli.py", ".gitignore"]:
+    for name in ["README.md", "requirements.txt", "requirements-lock.txt", "phase2_cli.py", ".gitignore", ".env.example"]:
         shutil.copy2(ROOT / name, PKG / name)
-    for name in ["src", "prompts", "tests", "docs"]:
+    for name in ["src", "prompts", "tests", "docs", "evaluation"]:
         copy_tree(ROOT / name, PKG / name)
 
     for run in FORMAL_RUNS + PROCESS_RUNS + DEMO_RUNS:
@@ -78,7 +78,8 @@ def main():
     manifest.write_text(
         "# 打包说明（人员 C 交付物）\n\n"
         "## 内容\n"
-        "- `src/` `prompts/` `tests/` `phase2_cli.py` `requirements.txt`：系统源码与测试\n"
+        "- `src/` `prompts/` `tests/` `phase2_cli.py` `requirements.txt` `requirements-lock.txt`：系统源码与测试\n"
+        "- `evaluation/`：M4 五项设计决策对比实验（配置/原始输出/指标/错误案例/结论五件套）\n"
         "- `docs/`：技术报告、答辩材料、实验记录、工作日志、设计决策等全部文档\n"
         "- `outputs/runs/20260808_151231_...`：主题一正式运行（数字孪生×供应链韧性，21 入选）\n"
         "- `outputs/runs/20260809_094242_...`：主题二正式运行（AI×物流与供应链，15 入选）\n"
